@@ -1,4 +1,6 @@
-ErrorDocument 404 /index.html
+ErrorDocument 404 /404.html
+RedirectMatch 301 ^/(site/)?directory/?$ /directorio/
+RedirectMatch 301 ^/(site/)?(ca|en)/directory/?$ /$2/
 Options -Indexes
 <IfModule mod_expires.c>
 ExpiresActive On
