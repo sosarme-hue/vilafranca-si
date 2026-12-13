@@ -34,5 +34,35 @@
   "artist": "MARIA ROSA FERRE ✿",
   "lic": "CC BY-SA 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Capella_de_Sant_Joan_%28Vilafranca_del_Pened%C3%A8s%29_-_11.jpg"
+ },
+ "p-palaubalta": {
+  "title": "Palau Baltà (Vilafranca del Penedès) - 4.jpg",
+  "artist": "Angela Llop",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Palau_Balt%C3%A0_(Vilafranca_del_Pened%C3%A8s)_-_4.jpg"
+ },
+ "p-palaubalta2": {
+  "title": "26 Palau Baltà (Vilafranca del Penedès), detall.jpg",
+  "artist": "Enric",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:26_Palau_Balt%C3%A0_(Vilafranca_del_Pened%C3%A8s),_detall.jpg"
+ },
+ "p-santjoan": {
+  "title": "069 Capella de Sant Joan Baptista, pl. Sant Joan 1 (Vilafranca del Penedès).jpg",
+  "artist": "Enric",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:069_Capella_de_Sant_Joan_Baptista,_pl._Sant_Joan_1_(Vilafranca_del_Pened%C3%A8s).jpg"
+ },
+ "p-santjoanpl": {
+  "title": "068 Plaça de Sant Joan (Vilafranca del Penedès), amb la font i la capella.jpg",
+  "artist": "Enric",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:068_Pla%C3%A7a_de_Sant_Joan_(Vilafranca_del_Pened%C3%A8s),_amb_la_font_i_la_capella.jpg"
+ },
+ "p-smnau": {
+  "title": "079 Basílica de Santa Maria (Vilafranca del Penedès), interior de la nau.jpg",
+  "artist": "Enric",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:079_Bas%C3%ADlica_de_Santa_Maria_(Vilafranca_del_Pened%C3%A8s),_interior_de_la_nau.jpg"
  }
 }
