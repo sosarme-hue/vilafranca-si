@@ -9,13 +9,16 @@ $dir = dirname(__DIR__) . '/vf-cache';
 if (!is_dir($dir)) @mkdir($dir, 0750, true);
 $cache = $dir . '/guardia.json';
 $last = $dir . '/guardia-last.json';
-if (is_file($cache) && time() - filemtime($cache) < 1800) { readfile($cache); exit; }
+$dbg = isset($_GET['diag']);
+if (!$dbg && is_file($cache) && time() - filemtime($cache) < 1800) { readfile($cache); exit; }
+$diag = [];
 
 function vf_get($url, $headers = []) {
   $ch = curl_init($url);
   curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 12, CURLOPT_FOLLOWLOCATION => true,
     CURLOPT_USERAGENT => 'VilafrancaSi/1.0 (+https://vilafranca.si)', CURLOPT_HTTPHEADER => $headers]);
-  $b = curl_exec($ch); $code = curl_getinfo($ch, CURLINFO_HTTP_CODE); curl_close($ch);
+  global $diag;
+  $b = curl_exec($ch); $code = curl_getinfo($ch, CURLINFO_HTTP_CODE); $diag[] = [parse_url($url, PHP_URL_PATH), $code, strlen((string)$b), curl_error($ch), substr((string)$b, 0, 120)]; curl_close($ch);
   return $code === 200 ? $b : null;
 }
 $mkf = $dir . '/mk.txt';
@@ -43,4 +46,4 @@ if ($mk) {
 }
 if ($out) { $s = json_encode($out, JSON_UNESCAPED_UNICODE); @file_put_contents($cache, $s); @file_put_contents($last, $s); echo $s; exit; }
 if (is_file($last)) { $d = json_decode(file_get_contents($last), true); $d['stale'] = true; echo json_encode($d, JSON_UNESCAPED_UNICODE); exit; }
-echo json_encode(['ts' => '', 'guardia' => [], 'abiertas' => [], 'error' => true]);
+echo json_encode(['ts' => '', 'guardia' => [], 'abiertas' => [], 'error' => true] + ($dbg ? ['diag' => $diag, 'mk' => (bool)$mk] : []));
