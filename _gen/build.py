@@ -14,7 +14,7 @@ def write(path, html_):
 HOME_ES = open(GEN + '/home_main_es.html', encoding='utf-8').read()
 HOME_ES = HOME_ES[HOME_ES.find('>') + 1:]  # quita <main ...>
 HOME_TR = [  # (es, ca, en)
- ('Vilafranca, capital del vino y de los castells.', 'Vilafranca, capital del vi i dels castells.', 'Vilafranca, capital of wine and human towers.'),
+ ('Vilafranca del Penedès, capital del vino y de los castells.', 'Vilafranca del Penedès, capital del vi i dels castells.', 'Vilafranca del Penedès, capital of wine and human towers.'),
  ('Bodegas y cava, mercado, restaurantes, salud, castellers y agenda de la capital del Alt Penedès, en una sola guía hecha con vecinos y negocios. Lo oficial, siempre enlazado a su fuente.',
   'Cellers i cava, mercat, restaurants, salut, castellers i agenda de la capital de l\'Alt Penedès, en una sola guia feta amb veïns i negocis. Allò oficial, sempre enllaçat a la seva font.',
   'Wineries and cava, the market, restaurants, health, castellers and events in the capital of the Alt Penedès, in one guide made with residents and businesses. Official information always links to its source.'),
@@ -24,7 +24,7 @@ HOME_TR = [  # (es, ca, en)
  ('Lo más consultado', 'El més consultat', 'Most viewed'), ('Farmacia de guardia', 'Farmàcia de guàrdia', 'Duty pharmacy'), ('Hoy en Vilafranca', 'Avui a Vilafranca', 'Today in Vilafranca'),
  ('Mercado del sábado', 'Mercat del dissabte', 'Saturday market'), ('>Bodegas<', '>Cellers<', '>Wineries<'), ('>Aparcar<', '>Aparcar<', '>Parking<'), ('Tren y bus', 'Tren i bus', 'Train & bus'),
  ('>Vivienda<', '>Habitatge<', '>Housing<'), ('>Trabajo<', '>Treball<', '>Work<'), ('>Mapa<', '>Mapa<', '>Map<'),
- ('Explora Vilafranca', 'Explora Vilafranca', 'Explore Vilafranca'), ('Nueve puertas de entrada, para visitantes y para vecinos.', 'Nou portes d\'entrada, per a visitants i per a veïns.', 'Nine ways in, for visitors and residents alike.'),
+ ('Explora Vilafranca del Penedès', 'Explora Vilafranca del Penedès', 'Explore Vilafranca del Penedès'), ('Nueve puertas de entrada, para visitantes y para vecinos.', 'Nou portes d\'entrada, per a visitants i per a veïns.', 'Nine ways in, for visitors and residents alike.'),
  ('>Visitar<', '>Visitar<', '>Visit<'),
  ('Basílica de Santa Maria, Vinseum, el Palau Baltà, la Rambla y el centro modernista.', 'Basílica de Santa Maria, Vinseum, el Palau Baltà, la Rambla i el centre modernista.', 'The basilica of Santa Maria, the Vinseum, Palau Baltà, the Rambla and the Modernista centre.'),
  ('Hoteles en el centro y masías entre viñas, con licencia y filtros útiles.', 'Hotels al centre i masies entre vinyes, amb llicència i filtres útils.', 'Central hotels and farmhouses among the vines, licensed and easy to filter.'),
@@ -34,7 +34,7 @@ HOME_TR = [  # (es, ca, en)
  ('>Comprar y servicios<', '>Comprar i serveis<', '>Shopping & services<'),
  ('El gran mercado de los sábados, comercio del centro y servicios del día a día.', 'El gran mercat dels dissabtes, comerç del centre i serveis del dia a dia.', 'The big Saturday market, town-centre shops and everyday services.'),
  ('Hospital Comarcal, CAP, farmacias, dentistas, fisioterapia y veterinarios.', 'Hospital Comarcal, CAP, farmàcies, dentistes, fisioteràpia i veterinaris.', 'District hospital, health centres, pharmacies, dentists, physio and vets.'),
- ('>Vivir en Vilafranca<', '>Viure a Vilafranca<', '>Living in Vilafranca<'),
+ ('>Vivir en Vilafranca del Penedès<', '>Viure a Vilafranca del Penedès<', '>Living in Vilafranca del Penedès<'),
  ('Vivienda, trabajo, tren R4 a Barcelona, educación, deporte y trámites.', 'Habitatge, treball, tren R4 a Barcelona, educació, esport i tràmits.', 'Housing, work, the R4 train to Barcelona, education, sport and paperwork.'),
  ('Festa Major de Sant Fèlix, castells, Fira del Gall, Vijazz y vida asociativa.', 'Festa Major de Sant Fèlix, castells, Fira del Gall, Vijazz i vida associativa.', 'Festa Major of Sant Fèlix, castells, the Rooster Fair, Vijazz and community life.'),
  ('>Directorio<', '>Directori<', '>Directory<'),
@@ -44,7 +44,7 @@ HOME_TR = [  # (es, ca, en)
  ('"today":"Hoy","rain":"lluvia","wind":"viento","sea":"Agua del mar","src":"Datos: ","off":"Previsión oficial (Meteocat)"', '"today":"Avui","rain":"pluja","wind":"vent","sea":"Aigua del mar","src":"Dades: ","off":"Previsió oficial (Meteocat)"', '"today":"Today","rain":"rain","wind":"wind","sea":"Sea","src":"Data: ","off":"Official forecast (Meteocat)"'),
  ('"L":"es"', '"L":"ca"', '"L":"en"'), ('ssiwx-es', 'ssiwx-ca', 'ssiwx-en'),
  ('Datos:', 'Dades:', 'Data:'), ('Previsión oficial (Meteocat)', 'Previsió oficial (Meteocat)', 'Official forecast (Meteocat)'),
- ('Grandes citas del año en Vilafranca', 'Grans cites de l\'any a Vilafranca', 'Big dates in the Vilafranca year'), ('Próximamente en Vilafranca', 'Properament a Vilafranca', 'Coming up in Vilafranca'), ('Ver toda la agenda →', 'Veure tota l\'agenda →', 'See all events →'),
+ ('Grandes citas del año en Vilafranca del Penedès', 'Grans cites de l\'any a Vilafranca del Penedès', 'Big dates in the Vilafranca del Penedès year'), ('Próximamente en Vilafranca del Penedès', 'Properament a Vilafranca del Penedès', 'Coming up in Vilafranca del Penedès'), ('Ver toda la agenda →', 'Veure tota l\'agenda →', 'See all events →'),
  ('Tu opinión', 'La teva opinió', 'Your voice'), ('Esta guía la hacemos entre todos.', 'Aquesta guia la fem entre tots.', 'We make this guide together.'),
  ('Opina, corrige y propone. Cada aportación se revisa antes de publicarse para que la guía sea fiable.', 'Opina, corregeix i proposa. Cada aportació es revisa abans de publicar-se perquè la guia sigui fiable.', 'Comment, correct and suggest. Every contribution is reviewed before it goes live so the guide stays reliable.'),
  ('Opina sobre un sitio', 'Opina sobre un lloc', 'Review a place'), ('Reseñas de usuarios verificados.', 'Ressenyes d\'usuaris verificats.', 'Reviews from verified users.'),
@@ -81,7 +81,7 @@ def home(lang):
             seen.add(k); L6.append(e)
             if len(L6) == 6: break
         evh = ''.join(f'<article class="ssi-event"><span class="ssi-badge ssi-badge--{badge[i % 3]}" aria-hidden="true"><span>{AL.MON[lang][int(e["start"][5:7])-1]}</span><b>{int(e["start"][8:10])}</b></span><div><p class="ssi-kicker">{E(e["place"][:40])}</p><h3><a href="{E(e["url"])}" rel="noopener">{E(e["title_ca"])}</a></h3><p class="ssi-meta">{AL.when(e, lang)}</p></div></article>' for i, e in enumerate(L6))
-        m = m.replace('Grandes citas del año en Vilafranca', 'Próximamente en Vilafranca')
+        m = m.replace('Grandes citas del año en Vilafranca', 'Próximamente en Vilafranca del Penedès')
     m = re.sub(r'<p class="ssi-lead-mute wp-block-paragraph">[^<]*</p><section class="ssi-finde"><div class="ssi-events">.*?</div></section>',
                lambda _: f'<section class="ssi-finde"><div class="ssi-events">{evh}</div></section>', m, count=1, flags=re.S)
     # directorio: fichas destacadas (más valoradas con muchas opiniones, de secciones distintas)
@@ -91,7 +91,7 @@ def home(lang):
         if c: pick.append(c[0])
     fr = ''.join(f'<article class="ssi-fresh__item ssi-fresh__item--noimg"><p class="ssi-kicker">{E(sublab(x["sub"], lang))}</p><h3><a href="{UF(x["slug"], lang)}">{E(x["name"])}</a></h3><p class="ssi-meta">{E(x["street"])}</p></article>' for x in pick[:4])
     m = re.sub(r'<div class="ssi-fresh">.*?</div>\n</div></div>', lambda _: f'<div class="ssi-fresh">{fr}</div>\n</div></div>', m, count=1, flags=re.S)
-    m = m.replace('El directorio de Vilafranca', {'es': 'Del directorio de Vilafranca', 'ca': 'Del directori de Vilafranca', 'en': 'From the Vilafranca directory'}[lang]) if lang != 'es' else m.replace('El directorio de Vilafranca', 'Del directorio de Vilafranca')
+    m = m.replace('El directorio de Vilafranca', {'es': 'Del directorio de Vilafranca del Penedès', 'ca': 'Del directori de Vilafranca del Penedès', 'en': 'From the Vilafranca del Penedès directory'}[lang]) if lang != 'es' else m.replace('El directorio de Vilafranca', 'Del directorio de Vilafranca del Penedès')
     m = m.replace('Ver directorio →', {'es': 'Ver directorio →', 'ca': 'Veure el directori →', 'en': 'See the directory →'}[lang])
     # búsqueda: al directorio
     m = re.sub(r'<form class="ssi-search"[^>]*action="[^"]*"', f'<form class="ssi-search" role="search" method="get" action="{U("directorio", lang)}"', m)
