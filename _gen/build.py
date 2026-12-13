@@ -106,8 +106,8 @@ def home(lang):
     # búsqueda: al directorio
     m = re.sub(r'<form class="ssi-search"[^>]*action="[^"]*"', f'<form class="ssi-search" role="search" method="get" action="{U("directorio", lang)}"', m)
     m = m.replace('name="s"', 'name="q"')
-    m = re.sub(r'<select id="ssi-cat" name="ssi">.*?</select>', lambda _: f'<select id="ssi-cat" name="tipo"><option value="" selected>Toda la guía</option><option value="hotel">Dormir</option><option value="rest">Comer y beber</option><option value="food">Comprar</option><option value="farm">Salud</option><option value="bodega">Bodegas</option></select>', m, flags=re.S)
-    m = m.replace('>Bodegas</option>', '>Bodegas</option>' if lang == 'es' else ('>Cellers</option>' if lang == 'ca' else '>Wineries</option>'))
+    m = re.sub(r'<label class="screen-reader-text" for="ssi-cat">.*?</select>', '', m, flags=re.S)
+    m = m.replace('<input id="ssi-q" type="search"', '<input id="ssi-q" type="search" enterkeyhint="search" spellcheck="false"')
     # imágenes
     m = m.replace('src="img/', 'src="/img/').replace('url(img/', 'url(/img/')
     m = m.replace('href="https://vilafranca.si/', 'href="/')
@@ -135,25 +135,29 @@ PAGES = {'home': home, 'visitar': visitar, 'dormir': dormir, 'comer': comer, 'vi
 def build_search():
     import unicodedata
     def nk(*xs):
-        t = ' '.join(x for x in xs if x)
-        return re.sub(r'\s+', ' ', unicodedata.normalize('NFD', t.lower()).encode('ascii', 'ignore').decode())
-    PL = {'es': 'Página', 'ca': 'Pàgina', 'en': 'Page'}
-    VL = {'es': 'Qué ver', 'ca': 'Què veure', 'en': 'What to see'}
-    PE = {'es': 'Personaje', 'ca': 'Personatge', 'en': 'Notable person'}
+        t = ' '.join(str(x) for x in xs if x)
+        return ' ' + re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFD', t.lower()).encode('ascii', 'ignore').decode()).strip() + ' '
+    CNT = {}
+    for x in F: CNT[x['sub']] = CNT.get(x['sub'], 0) + 1
+    NS = {'es': 'sitios', 'ca': 'llocs', 'en': 'places'}
     for lang in LANGS:
         out = []
-        for key, fn in PAGES.items():
-            if key == 'home': continue
-            t = fn(lang)[0]
-            out.append([t.split(' · ')[0].split(' | ')[0], U(key, lang), PL[lang], '', nk(t, fn(lang)[1]), 3])
+        for sub, n in sorted(CNT.items(), key=lambda kv: -kv[1]):
+            lab = sublab(sub, lang)
+            out.append([lab, U('directorio', lang) + '?tipo=' + sub, 'cat', f'{n} {NS[lang]}', nk(lab, sublab(sub, 'es'), sublab(sub, 'ca'), sublab(sub, 'en'), ' '.join(SUB[sub][0:1]) if isinstance(SUB[sub][0], str) else ''), 6])
         for sg in SIGHTS:
             n = L3(sg['name'], lang)
-            out.append([n, sight_url(sg, lang), VL[lang], L3(sg['addr'], lang), nk(n, L3(sg['kind'], lang), L3(sg['lead'], lang)), 4])
+            out.append([n, sight_url(sg, lang), 'place', L3(sg['kind'], lang), nk(n, L3(sg['kind'], lang), L3(sg['addr'], lang)), 5])
+        for key, fn in PAGES.items():
+            if key in ('home', 'legal', 'privacidad', 'cookies', 'normas'): continue
+            t, d = fn(lang)[:2]
+            out.append([t.split(' · ')[0].split(' | ')[0], U(key, lang), 'page', '', nk(t, d), 4])
         for k, n, yrs, role, bio, born in P:
-            out.append([n, U('personajes', lang) + '#' + k, PE[lang], yrs, nk(n, L3(role, lang)), 2])
+            out.append([n, U('personajes', lang) + '#' + k, 'person', f'{yrs} · {L3(role, lang)}', nk(n, L3(role, lang)), 3])
         for x in F:
             sl = sublab(x['sub'], lang)
-            out.append([x['name'], UF(x['slug'], lang), sl, x['street'], nk(x['name'], sl, x['street'], ' '.join(x['cats'])), 1])
+            meta = sl + ' · ' + x['street'] + (f" · {str(x['rating']).replace('.', ',') if lang != 'en' else x['rating']} ★" if x.get('rating') else '')
+            out.append([x['name'], UF(x['slug'], lang), 'biz', meta, nk(x['name'], sl, sublab(x['sub'], 'es'), sublab(x['sub'], 'ca'), sublab(x['sub'], 'en'), x['street'], ' '.join(x['cats'])), 2 + min(x.get('votes') or 0, 2000) / 2000])
         open(f'{OUT}/assets/search-{lang}.json', 'w').write(json.dumps(out, ensure_ascii=False, separators=(',', ':')))
 
 def main(only=None, fichas_too=True):

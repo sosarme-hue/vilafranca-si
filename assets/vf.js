@@ -23,9 +23,9 @@
     if(url.get('tipo'))cur=url.get('tipo');
     if(q&&url.get('q'))q.value=url.get('q');
     function vis(){
-      var t=q?norm(q.value.trim()):'',z=zone?zone.value:'',n=0,list=[];
+      var t=q?norm(q.value.trim()):'',z=zone?zone.value:'',n=0,list=[];var ws=t.split(/\s+/).filter(function(w){return w.length>1}).map(function(w){return w.length>4&&/es$/.test(w)?w.slice(0,-2):(w.length>3&&/s$/.test(w)?w.slice(0,-1):w)});
       cards.forEach(function(c){
-        var ok=(!cur||(' '+c.getAttribute('data-t')+' ').indexOf(' '+cur+' ')>=0)&&(!z||c.getAttribute('data-z')===z)&&(!t||norm(c.getAttribute('data-s')).indexOf(t)>=0);
+        var ok=(!cur||(' '+c.getAttribute('data-t')+' ').indexOf(' '+cur+' ')>=0)&&(!z||c.getAttribute('data-z')===z)&&(!ws.length||ws.every(function(w){return norm(c.getAttribute('data-s')).indexOf(w)>=0}));
         if(ok){n++;list.push(c);}
         c.classList.toggle('vf-hide',!ok||n>shown);
       });
