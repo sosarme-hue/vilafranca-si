@@ -1,0 +1,63 @@
+{
+ "fetched": "2026-12-13 20:51",
+ "source": "https://www.farmacialagirada.com/guardies",
+ "checked_with": "https://www.eixdiari.cat/serveis/farmacies-de-guardia.html",
+ "dias": [
+  {
+   "fecha": "2026-12-13",
+   "nom": "Farmàcia Puerto",
+   "adreca": "C/ d'Amàlia Soler, 130",
+   "tel": "938903026",
+   "horari": "9:00 a 9:00 del dia següent"
+  },
+  {
+   "fecha": "2026-12-14",
+   "nom": "Farmàcia la Girada",
+   "adreca": "Rambla de la Girada, 15",
+   "tel": "938906258",
+   "horari": "9:00 a 9:00 del dia següent"
+  },
+  {
+   "fecha": "2026-12-15",
+   "nom": "Farmàcia Av Barcelona",
+   "adreca": "Avinguda Barcelona 85-87",
+   "tel": "932069394",
+   "horari": "9:00 a 9:00 del dia següent"
+  },
+  {
+   "fecha": "2026-12-16",
+   "nom": "Farmàcia Laura Rey",
+   "adreca": "C/ d'Igualada, 48",
+   "tel": "938181581",
+   "horari": "9:00 a 9:00 del dia següent"
+  },
+  {
+   "fecha": "2026-12-17",
+   "nom": "Farmàcia Nord",
+   "adreca": "C/ Subirats, 16",
+   "tel": "932655153",
+   "horari": "9:00 a 9:00 del dia següent"
+  },
+  {
+   "fecha": "2026-12-18",
+   "nom": "Farmàcia Olivé",
+   "adreca": "C/ de l'Espirall",
+   "tel": "938922144",
+   "horari": "9:00 a 9:00 del dia següent"
+  },
+  {
+   "fecha": "2026-12-19",
+   "nom": "Farmàcia Pedrerol",
+   "adreca": "C/ de la Parellada, 39",
+   "tel": "938920591",
+   "horari": "9:00 a 9:00 del dia següent"
+  },
+  {
+   "fecha": "2026-12-20",
+   "nom": "Farmàcia Bosch",
+   "adreca": "C/ de la Parellada, 25",
+   "tel": "938920173",
+   "horari": "9:00 a 9:00 del dia següent"
+  }
+ ]
+}

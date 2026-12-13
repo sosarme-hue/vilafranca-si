@@ -59,16 +59,44 @@ def salud(lang):
         (T_('Urgente pero no vital', 'Urgent però no vital', 'Urgent, not life-threatening'), T_('Urgencias del hospital o tu CAP', 'Urgències de l\'hospital o el teu CAP', 'Hospital A&E or your CAP'), None, T_('En horario del CAP, ve a tu centro; fuera de horario, a urgencias del Hospital Comarcal.', 'En horari del CAP, ves al teu centre; fora d\'horari, a urgències de l\'Hospital Comarcal.', 'During CAP opening hours go to your centre; outside them, to the hospital\'s emergency department.')),
         (T_('Tengo dudas', 'Tinc dubtes', 'Not sure'), T_('Llama al 061', 'Truca al 061', 'Call 061'), None, T_('Profesionales sanitarios te orientan las 24 horas.', 'Professionals sanitaris t\'orienten les 24 hores.', 'Health professionals will advise you 24 hours a day.')),
         (T_('Salud mental', 'Salut mental', 'Mental health'), T_('Línea 024', 'Línia 024', '024 helpline'), None, T_('Atención a la conducta suicida, gratuita y confidencial, las 24 horas.', 'Atenció a la conducta suïcida, gratuïta i confidencial, les 24 hores.', 'Free, confidential support for people in suicidal crisis, 24 hours a day.'))], four=True))
+    em = em + band(guardia_block(lang, compact=True), soft=True)
     lst = band(h2(T_('Farmacias, dentistas, fisioterapia y más', 'Farmàcies, dentistes, fisioteràpia i més', 'Pharmacies, dentists, physio and more')) + listing(lang, sec_items('salud'), subs_of('salud')), soft=True)
     return subpage(lang, 'salud', T_('Salud', 'Salut', 'Health'), T_('Salud en Vilafranca del Penedès', 'Salut a Vilafranca del Penedès', 'Health in Vilafranca del Penedès'),
         T_('Hospital, CAP, farmacias y qué hacer en cada situación.', 'Hospital, CAP, farmàcies i què fer en cada situació.', 'Hospital, primary care, pharmacies and what to do in each situation.'), 'u-farmacia', T_('Farmacia', 'Farmàcia', 'Pharmacy'), em + lst)
+
+def guardia_block(lang, compact=False):
+    import json as _j, os as _o, datetime as _dt
+    T_ = lambda es, ca, en: t3(es, ca, en, lang)
+    p = _o.path.join(GEN, 'data', 'guardias.json')
+    d = _j.load(open(p)) if _o.path.exists(p) else {'dias': []}
+    hoy = _dt.date.today().isoformat()
+    dias = [x for x in d.get('dias', []) if x['fecha'] >= (_dt.date.today() - _dt.timedelta(days=1)).isoformat()]
+    DOW = {'es': ['lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo'], 'ca': ['dilluns', 'dimarts', 'dimecres', 'dijous', 'divendres', 'dissabte', 'diumenge'], 'en': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']}[lang]
+    MES = {'es': ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'], 'ca': ['de gener', 'de febrer', 'de març', 'd\'abril', 'de maig', 'de juny', 'de juliol', 'd\'agost', 'de setembre', 'd\'octubre', 'de novembre', 'de desembre'], 'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']}[lang]
+    def fd(f):
+        x = _dt.date.fromisoformat(f)
+        if lang == 'en': return f'{DOW[x.weekday()]} {x.day} {MES[x.month-1]}'
+        if lang == 'ca': return f'{DOW[x.weekday()]} {x.day} {MES[x.month-1]}'
+        return f'{DOW[x.weekday()]} {x.day} de {MES[x.month-1]}'
+    rows = ''.join(f'<tr data-f="{x["fecha"]}"><th scope="row">{fd(x["fecha"])}</th><td><b>{E(x["nom"])}</b><br>{E(x["adreca"])}</td><td><a href="tel:+34{x["tel"]}">{x["tel"][:3]} {x["tel"][3:5]} {x["tel"][5:7]} {x["tel"][7:]}</a></td></tr>' for x in dias)
+    js = _j.dumps([{'f': x['fecha'], 'n': x['nom'], 'a': x['adreca'], 't': x['tel']} for x in dias], ensure_ascii=False).replace('</', '<\\/')
+    now = ('<div id="vf-gu" class="vf-gu" data-lang="' + lang + '"><span class="vf-gu-badge">' + T_('De guardia ahora', 'De guàrdia ara', 'On duty now') + '</span>'
+           '<article class="vf-gu-c vf-gu-c--main"><h3 class="vf-gu-n"></h3><p class="vf-gu-a"></p><p><strong>' + T_('Horario de guardia', 'Horari de guàrdia', 'Duty hours') + ':</strong> ' + T_('de 9 h a 9 h del día siguiente. A partir de medianoche, avisa antes a la Policia Local (93 892 38 38).', 'de 9 h a 9 h de l\'endemà. A partir de mitjanit, avisa abans la Policia Local (93 892 38 38).', '9am to 9am the next day. After midnight, call the Local Police first (93 892 38 38).') + '</p>'
+           '<div class="vf-gu-b"><a class="vf-gu-tel" href="#">' + T_('Llamar', 'Truca', 'Call') + '</a><a class="is-line vf-gu-map" target="_blank" rel="noopener" href="#">' + T_('Cómo llegar', 'Com arribar-hi', 'Directions') + '</a></div></article>'
+           f'<script type="application/json" id="vf-gu-data">{js}</script><noscript><p>{T_("Consulta la tabla de la semana.", "Consulta la taula de la setmana.", "See the weekly table.")}</p></noscript></div><script src="/assets/guardia.js" defer></script>')
+    if compact:
+        return now + f'<p class="ssi-more"><a href="{U("farmacia", lang)}">' + T_('Guardias de toda la semana →', 'Guàrdies de tota la setmana →', 'This week\'s rota →') + '</a></p>'
+    tab = (h2(T_('Farmacias de guardia de esta semana', 'Farmàcies de guàrdia d\'aquesta setmana', 'Duty pharmacies this week'), 'semana') +
+           f'<div class="vf-tablewrap"><table class="vf-gu-t"><thead><tr><th>{T_("Día (desde las 9 h)", "Dia (des de les 9 h)", "Day (from 9am)")}</th><th>{T_("Farmacia", "Farmàcia", "Pharmacy")}</th><th>{T_("Teléfono", "Telèfon", "Phone")}</th></tr></thead><tbody>{rows}</tbody></table></div>' +
+           '<p class="vf-gu-note">' + T_('Turno oficial de las farmacias de Vilafranca del Penedès, actualizado automáticamente cada semana', 'Torn oficial de les farmàcies de Vilafranca del Penedès, actualitzat automàticament cada setmana', 'Official rota of the Vilafranca del Penedès pharmacies, updated automatically every week') + f' ({d.get("fetched", "")[:10]}). ' + T_('Antes de ir, confirma por teléfono. Urgencias médicas: 112.', 'Abans d\'anar-hi, confirma-ho per telèfon. Urgències mèdiques: 112.', 'Phone before you go. Medical emergencies: 112.') + '</p>')
+    return now + tab
 
 def farmacia(lang):
     T_ = lambda es, ca, en: t3(es, ca, en, lang)
     head = pagehead(lang, [(T_('Salud', 'Salut', 'Health'), U('salud', lang)), (T_('Farmacia de guardia', 'Farmàcia de guàrdia', 'Duty pharmacy'), None)], T_('Salud', 'Salut', 'Health'),
         T_('Farmacia de guardia en Vilafranca', 'Farmàcia de guàrdia a Vilafranca', 'Duty pharmacy in Vilafranca'),
-        T_('La farmacia de guardia de ahora mismo en Vilafranca del Penedès, actualizada automáticamente con los datos del Col·legi de Farmacèutics de Barcelona. En una emergencia, llama al 112.', 'La farmàcia de guàrdia d\'ara mateix a Vilafranca del Penedès, actualitzada automàticament amb les dades del Col·legi de Farmacèutics de Barcelona. En una emergència, truca al 112.', 'The pharmacy on duty right now in Vilafranca del Penedès, updated automatically with data from the Barcelona College of Pharmacists. In an emergency, call 112.'))
-    gu = band('<div id="vf-gu" class="vf-gu" data-lang="' + lang + '"><span class="vf-gu-badge">' + T_('De guardia ahora', 'De guàrdia ara', 'On duty now') + '</span><p class="vf-gu-load">' + T_('Consultando la farmacia de guardia…', 'Consultant la farmàcia de guàrdia…', 'Checking the duty pharmacy…') + '</p></div><script src="/assets/guardia.js" defer></script>')
+        T_('La farmacia de guardia de ahora mismo en Vilafranca del Penedès, según el turno oficial de las farmacias de la ciudad, que actualizamos cada semana. En una emergencia, llama al 112.', 'La farmàcia de guàrdia d\'ara mateix a Vilafranca del Penedès, segons el torn oficial de les farmàcies de la ciutat, que actualitzem cada setmana. En una emergència, truca al 112.', 'The pharmacy on duty right now in Vilafranca del Penedès, according to the town's official pharmacy rota, which we update every week. In an emergency, call 112.'))
+    gu = band(guardia_block(lang))
     b = gu + band(info([(T_('Otras fechas', 'Altres dates', 'Other dates'), T_('Para consultar la guardia de otro día, el buscador oficial del Col·legi.', 'Per consultar la guàrdia d\'un altre dia, el cercador oficial del Col·legi.', 'To check the rota for another day, use the College\'s official finder.'), '<a href="https://www.cofb.org/ca/que-oferim/ciutadans/farmacies-obertes/" rel="noopener">' + T_('Farmacias abiertas · Col·legi de Farmacèutics', 'Farmàcies obertes · Col·legi de Farmacèutics', 'Open pharmacies · College of Pharmacists') + ' ↗</a>'),
                    (T_('Si es urgente', 'Si és urgent', 'If it is urgent'), T_('Llama al 061 o al 112. En el hospital comarcal también te pueden orientar.', 'Truca al 061 o al 112. A l\'hospital comarcal també t\'hi poden orientar.', 'Call 061 or 112. The district hospital can also advise you.'))]) +
         h2(T_('Farmacias de Vilafranca', 'Farmàcies de Vilafranca', 'Pharmacies in Vilafranca')) + listing(lang, [x for x in F if x['sub'] == 'farm'], None, cta=False))

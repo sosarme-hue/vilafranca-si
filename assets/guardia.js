@@ -1,27 +1,14 @@
-// Farmacia de guardia de Vilafranca del Penedès (datos de /guardia.php, Farmaguia · COFB)
+// Farmacia de guardia de Vilafranca del Penedès: elige la de ahora (turno de 9 h a 9 h) entre las de la semana.
 (function(){
-  var box=document.getElementById('vf-gu'); if(!box) return;
-  var L=box.getAttribute('data-lang')||'es';
-  var T={none:{es:'Ahora no hemos podido consultar la guardia. Llama al 061 o mira el buscador oficial más abajo.',ca:'Ara no hem pogut consultar la guàrdia. Truca al 061 o mira el cercador oficial més avall.',en:'We could not check the duty pharmacy right now. Call 061 or use the official finder below.'},
-    call:{es:'Llamar',ca:'Truca',en:'Call'},map:{es:'Cómo llegar',ca:'Com arribar-hi',en:'Directions'},hor:{es:'Horario de guardia',ca:'Horari de guàrdia',en:'Duty hours'},
-    open:{es:'Otras farmacias abiertas en este momento',ca:'Altres farmàcies obertes en aquest moment',en:'Other pharmacies open right now'},
-    upd:{es:'Antes de ir, confirma por teléfono. Urgencias médicas: 112. Datos de Farmaguia (Col·legi de Farmacèutics de Barcelona), actualizados',ca:'Abans d’anar-hi, confirma-ho per telèfon. Urgències mèdiques: 112. Dades de Farmaguia (Col·legi de Farmacèutics de Barcelona), actualitzades',en:'Phone before you go. Medical emergencies: 112. Data from Farmaguia (Barcelona College of Pharmacists), updated'},
-    stale:{es:' (último dato disponible)',ca:' (última dada disponible)',en:' (latest available)'}};
-  function t(k){return (T[k]||{})[L]||T[k].es}
-  function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  function tc(s){return String(s||'').toLowerCase().replace(/(^|[\s'(.-])(\S)/g,function(m,a,b){return a+b.toUpperCase()})}
-  function card(f,main){
-    var tel=String(f.tel||'').replace(/\D/g,'');
-    var h='<article class="vf-gu-c'+(main?' vf-gu-c--main':'')+'"><h3>Farmàcia '+esc(tc(f.nom))+'</h3><p>'+esc(tc(f.adreca))+'</p>';
-    if(main&&f.horari) h+='<p><strong>'+t('hor')+':</strong> '+esc(String(f.horari).replace(/, /g,' · '))+'</p>'; else if(f.ara) h+='<p>'+esc(f.ara)+'</p>';
-    h+='<div class="vf-gu-b">'+(tel?'<a href="tel:'+tel+'">'+t('call')+' '+esc(f.tel)+'</a>':'')+(f.lat?'<a class="is-line" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat='+f.lat+'&mlon='+f.lng+'#map=18/'+f.lat+'/'+f.lng+'">'+t('map')+'</a>':'')+'</div></article>';
-    return h;
-  }
-  fetch('/guardia.php',{headers:{'Accept':'application/json'}}).then(function(r){return r.json()}).then(function(d){
-    var h=box.querySelector('.vf-gu-badge').outerHTML;
-    if(d.guardia&&d.guardia.length) d.guardia.forEach(function(f){h+=card(f,true)}); else h+='<p>'+t('none')+'</p>';
-    if(d.abiertas&&d.abiertas.length){h+='<h3 class="vf-gu-h">'+t('open')+'</h3><div class="vf-gu-open">'+d.abiertas.slice(0,24).map(function(f){return card(f,false)}).join('')+'</div>'}
-    if(d.ts) h+='<p class="vf-gu-note">'+t('upd')+' '+esc(d.ts)+(d.stale?t('stale'):'')+'.</p>';
-    box.innerHTML=h;
-  }).catch(function(){box.querySelector('.vf-gu-load').textContent=t('none')});
+  var box=document.getElementById('vf-gu'), el=document.getElementById('vf-gu-data'); if(!box||!el) return;
+  var L=box.getAttribute('data-lang')||'es', D=[]; try{D=JSON.parse(el.textContent)}catch(e){}
+  var now=new Date(); if(now.getHours()<9) now=new Date(now.getTime()-864e5);
+  var p=function(n){return (n<10?'0':'')+n}, k=now.getFullYear()+'-'+p(now.getMonth()+1)+'-'+p(now.getDate());
+  var g=null; D.forEach(function(x){if(x.f===k) g=x});
+  var c=box.querySelector('.vf-gu-c');
+  if(!g){c.innerHTML='<p>'+({es:'No tenemos el turno de hoy. Llama al 061 o a la Policia Local (93 892 38 38).',ca:'No tenim el torn d’avui. Truca al 061 o a la Policia Local (93 892 38 38).',en:'We do not have today’s rota. Call 061 or the Local Police (93 892 38 38).'}[L])+'</p>';return}
+  box.querySelector('.vf-gu-n').textContent=g.n; box.querySelector('.vf-gu-a').textContent=g.a+', Vilafranca del Penedès';
+  var t=box.querySelector('.vf-gu-tel'); t.href='tel:+34'+g.t; t.textContent+=' '+g.t.replace(/(\d{3})(\d{2})(\d{2})(\d{2})/,'$1 $2 $3 $4');
+  box.querySelector('.vf-gu-map').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(g.n+', '+g.a+', Vilafranca del Penedès');
+  var r=document.querySelector('.vf-gu-t tr[data-f="'+k+'"]'); if(r) r.className='is-now';
 })();
