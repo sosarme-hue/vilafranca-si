@@ -1,6 +1,8 @@
 <?php
 // Formularios de vilafranca.si: envía el mensaje por correo y vuelve a la página con ?ok=1
-$to = 'info@vilafranca.si';
+// El destinatario se guarda en el servidor (public_html/vf-config.php), fuera del repositorio
+$cfg = @include dirname(__DIR__) . '/vf-config.php';
+$to = (is_array($cfg) && !empty($cfg['mail_to'])) ? $cfg['mail_to'] : 'info@vilafranca.si';
 if ($_SERVER['REQUEST_METHOD'] !== 'POST' || !empty($_POST['web_hp'])) { header('Location: /'); exit; }
 $tipo = preg_replace('/[^a-z]/', '', $_POST['tipo'] ?? 'contacto');
 $lines = [];
