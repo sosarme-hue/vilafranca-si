@@ -1,0 +1,47 @@
+10023388178459356837|Margalef|Clothing store|Carrer de la Parellada, 23|+34938925166||4.9|35|41.3466358|1.6992501|1
+10465955908704444796|La Llimona|Gift shop;Photography studio|Carrer de Sant Pere, 16|+34938904011|https://www.lallimona.com/|4.8|36|41.3450088|1.6968875|1
+10526608299687482308|Llibreria L'Odissea|Book store|Carrer de la Font, 26|+34938181473|http://www.lodissea.com/|4.7|339|41.3477497|1.7000572|1
+10591449137885453944|Llibreria La Montse|Book store|Carrer de Francesc de P. Bové, 2|+34938902690||4.5|168|41.3445668|1.6924819|1
+10700902853653357050|Lalu & You|Jewelry store|Carrer de la Parellada, 54|+34620543820|http://www.laluandyou.com/|5|13|41.3460031|1.7007082|1
+10909063410016099363|La Sabata|Shoe repair shop;Key duplication|Carrer dels Banys, 13|+34692334845||4.9|11|41.3486051|1.6991326|1
+11026337340180604429|Lidia Joieria|Jewelry store|Carrer de la Granada, 19|+34931251595||4.3|32|41.3508479|1.7033903|0
+11037291290091241547|Juguetes de Madera|Toy store|Carrer de la Font, 5|+34637419508||4.5|20|41.3470232|1.6989083|1
+11037661469424612003|Happy Moda Style 168|Clothing store|Carrer de Sant Pere, 152|+34672594121||4.0|22|41.3416739|1.6944|0
+11064658034718591838|Drim|Toy store;Baby store|Avinguda de Tarragona, 68|+34938173533|https://www.drim.es/|3.5|66|41.3426764|1.6958741|1
+11221920172287287048|Casa Romeu|Home goods store;Gift shop|Carrer de la Palma, 7|+34938920364|http://www.gadgetscooking.com/|4.4|21|41.3460462|1.7001956|1
+11471881620564541225|Lágrima Blanca Ritual|Candle store;Esoteric shop|Plaça de Jaume I, 15|+34931943553|https://lagrimablancaritual.es/|5|49|41.3470038|1.6962598|1
+11558919238646472357|Paris Moda|Clothing store|Avinguda de Tarragona, 71|+34611396911||4.0|11|41.3426414|1.6962826|0
+11674887695400382106|Espardenya.cat|Shoe store;Handicraft|Carrer de la Palma, 9|+34930246488|https://espardenya.cat/ca/|4.4|48|41.3459924|1.7001324|1
+119776839267468037|Intersport Olaria|Sporting goods store|Carrer de Santa Clara, 5|+34938141436|https://www.intersport.es/|3.8|258|41.3464373|1.7013707|1
+12155702725561463805|Ferreteria Ca la Viuda|Hardware store|Carrer d'Hermenegild Clascar, 11|+34938902050||4.6|307|41.346241|1.6957081|1
+12217170286531472148|Joieria Orfi|Jewelry store;Watch store|Carrer de la Indústria, 5|+34938925505|https://joieriaorfi.es/|4.7|128|41.34658|1.698658|1
+12642370884456342692|Impremta Esteva (des de 1891)|Print shop;Gift shop|Plaça de la Constitució, 15|+34938182266||3.9|14|41.347151|1.69795|1
+13001044435861670118|LesLaines|Clothing store|Carrer de la Palma, 15|+34600788898||4.6|24|41.3459028|1.6999756|1
+13067810660715662211|Joieria Maem|Jewelry store|Carrer de la Parellada, 27|+34938923053|https://maemjoieria.com/|4.6|77|41.3465035|1.6995801|1
+13082542506711825576|Kechulas|Children's shoe store|Plaça de la Constitució, 22, 1r|+34938180507|http://www.kechulas.com/|4.8|119|41.3473769|1.697901|1
+14796754232980443209|Esteba Fustes i Ferreteria|Lumber store;Hardware store|Avinguda de Tarragona, 161-163|+34938902177|http://www.esteba.com/|4.0|70|41.3314828|1.6799583|1
+14939527898193939472|No 4 Esports & Univolei|Sporting goods store|Plaça de Llorens i Barba, 2|+34931406180|http://www.univolei.com/|4.3|76|41.3458205|1.7001048|1
+15011254713610405388|Joieria Marimon|Jewelry store;Watch repair|Carrer dels Ferrers, 48|+34938922302|https://joyeriamarimon.com/|5|172|41.3480564|1.6994166|1
+15251054306588946114|Inside|Clothing store;Shoe store|Carrer de Sant Joan, 14|+34938922559|https://inside-shops.com/|3.9|152|41.3452988|1.6995681|1
+15261366049173903088|Calzedonia|Clothing store;Swimwear|Carrer de la Parellada, 17|+34938091139|https://www.calzedonia.com/|4.5|28|41.3467737|1.6991931|1
+1539907478854045398|Isolana Vilafranca|Building materials store;Bathroom and tiles|Pol. Ind. dels Domenys, c. de l'Enologia, 1-2|+34938921024|https://isolana.es/|4.3|63|41.333868|1.6775175|1
+15632916461080553314|Kiddy's Class|Children's clothing store|Carrer de la Parellada, 20|+34938182680||4.1|180|41.346489|1.699489|1
+15747135778144823114|women'secret|Lingerie store|Carrer de la Parellada, 9|+34936847958|https://womensecret.com/es/es|3.3|135|41.3468188|1.6986935|1
+15798200537277485762|El Gerd (còmic i manga)|Comic book store|Carrer dels Ferrers, 41|+34930116893|http://www.elgerd.com/|4.4|54|41.3480166|1.6992493|1
+15840313885021746048|Juguettos|Toy store|Avinguda de Tarragona, 77|+34933804600|https://juguettos.com/|4.6|599|41.3425592|1.6961029|1
+15992147606653972857|Dormity|Mattress store|Rambla de Nostra Senyora, 12|+34938180769|http://dormity.com/|4.9|759|41.3452977|1.6998379|1
+16581686911461692028|Giralt Sabaters|Shoe store|Carrer de la Parellada, 24|+34938920459|https://giraltsabaters.cat/|4.0|35|41.346386|1.6996428|1
+16626040331772141388|Mobiprix|Furniture store|Carrer de la Lluna, 1|+34937377677|https://www.mobiprix.com/|4.5|332|41.3473355|1.7007137|1
+1674378460682159165|Joieria Rellotgeria Boix|Jewelry store|Plaça de la Constitució, 7|+34931526691||4.5|10|41.3470839|1.6980727|0
+167961703140711888|Desigual|Clothing store|Carrer de la Parellada, 30|||3.7|16|41.3463288|1.6997918|1
+16898406870004991645|Stir 180|Shoe store|Rambla de Sant Francesc, 35|||3.7|12|41.3450751|1.6988703|0
+16927782474066316434|MacMobles Penedès|Furniture store|Carrer de Sant Sadurní, 66|+34938923841|https://macmobles.com/|4.5|88|41.3527731|1.7019535|1
+17110449729212443587|Calzados Lares|Shoe store|Carrer de la Parellada, 43|+34687247529|http://www.calzadoslares.com/|4.4|30|41.3463776|1.7001712|1
+17356904903521632667|Joieria Casademunt (des de 1935)|Jewelry store|Plaça de la Constitució, 24|+34938920361|https://www.joieriacasademunt.com/ca/|4.7|24|41.3474128|1.6978351|1
+17479195278398146534|Zeeman|Clothing store|Avinguda de Tarragona, 103|+34934451218|https://www.zeeman.com/es/|4.1|518|41.3414766|1.6947455|1
+18129662976446252053|Kelly Flors|Florist|Plaça de Puigmoltó, 5|+34938923054|https://kellyflors.com/|4.8|133|41.3480438|1.7011346|1
+1840836020529299804|Mireia Gual Florista|Florist|Carrer d'Ignasi Iglesias, 30|+34633843649|https://www.mireiagual-florista.es/|4.8|18|41.3399404|1.6978332|1
+1861057780173906838|Llibreria La Cultural|Book store|Carrer de Sant Joan, 12|+34938920848|http://www.llibrerialacultural.cat/|4.6|222|41.3455075|1.699326|0
+1917129204265282908|Casa Indalesi|Clothing store|Plaça de la Constitució, 27|+34938922645|http://www.casaindalesi.com/|4.8|31|41.3473294|1.6977159|1
+2057737051341273444|Ferreteria Ustrell|Hardware store;Industrial supplies|Carrer de la Parellada, 51|+34938920109|https://www.ferreteriaustrell.info/ca/|4.3|270|41.3462154|1.7005104|1
+2084570078235373376|Klsat's|Shoe store|Carrer de la Palma, 14|+34938922265|https://www.klsats.com/|4.6|20|41.3457387|1.6997183|0

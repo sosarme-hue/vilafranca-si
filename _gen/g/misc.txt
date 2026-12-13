@@ -1,0 +1,19 @@
+15046296319679002555|VINSEUM – Museu de les Cultures del Vi de Catalunya|Museum;Wine store|Plaça de Jaume I, 1-7|+34938900582|http://www.vinseum.cat/|4.5|1043|41.3466605|1.6969049|1|culture
+1547100817795253491|La Biciclera|Bicycle repair shop;Bicycle store;Cafe|Carrer del General Cortijo, 23|+34936799200|http://www.labiciclera.com/|4.7|148|41.3424384|1.7003667|1|shop
+14527380445453909501|Serveis Penedès (gasolinera 24 h)|Gas station;Convenience store|Carrer d'Igualada, 70-78|+34938922244|http://www.serveispenedes.com/|4.1|489|41.3506238|1.7056783|1|car
+4032551409138643672|Hospital Comarcal de l'Alt Penedès|General hospital;Emergency room|Carrer de l'Espirall, s/n|+34938180440|https://www.csapg.cat/|2.8|446|41.3563603|1.7049286|1|publ
+12393393542686082155|CAP Alt Penedès|Public medical center|Plaça del Penedès, 1|+34938915401||2.2|139|41.3444025|1.699577|1|publ
+1524031795981116578|CAP Vilafranca Nord|Public medical center|Av. de la Pelegrina, 70|+34938879255||2.6|224|41.3533568|1.7069176|0|publ
+18222347174770463704|Mútua Penedès|General hospital|Carrer de Vidal, 7|+34938917100|https://www.mutuapenedes.com/|3.5|80|41.3443682|1.6976739|1|clinic
+10520874233960525107|Serveis Mèdics Penedès (SMP)|Medical Center;Dental clinic;Emergency care physician|Plaça de la Creu de Santa Digna, 1|+34938172299|http://www.smp.cat/|2.4|523|41.3430765|1.701754|1|clinic
+16451838690267793369|Milenium Medical|Medical Center|Carrer del General Prim, 9|+34938199020|http://www.mileniummedical.com/|4.0|50|41.3457217|1.6968357|1|clinic
+14062760479298734004|Casa de la Festa Major de Vilafranca|Museum;Tourist attraction|Plaça Vall del Castell, 10|+34938901847||4.5|159|41.347871|1.6969324|1|culture
+3186047717397898848|Fòrum Berger Balaguer|Cultural center;Museum|Rambla de Nostra Senyora, 6|+34938916552|https://pinnae.cat/promocio-cultural/espai-cultural-forum-berger/|4.4|151|41.3456605|1.7003326|1|culture
+5933339455323991511|Coffee Experience by Cafès Novell|Museum|Avinguda de Tarragona, 159|+34935850785|https://experience.cafesnovell.com/|4.8|21|41.3318769|1.6805916|1|culture
+5168473498074029342|Oficina de Turisme de Vilafranca del Penedès|Tourist information center|Carrer Hermenegild Clascar, 2|+34938181254|https://www.turismevilafranca.com/|4.7|38|41.3461353|1.696339|1|culture
+17057530025076450781|Consorci de Promoció Turística del Penedès|Tourist information center|Carrer de Sant Bernat, 16|+34938170160|https://penedesturisme.cat/|4.3|46|41.3461586|1.6964459|1|culture
+16282650224948935468|Mercat dels dissabtes|Market|Plaça de la Vila|+34938171169|https://comercimercats.vilafranca.cat/|4.3|566|41.3452911|1.6983397|0|mercat
+17583070781559242836|Mercat Municipal de Sant Salvador|Market;Grocery store|Carrer de Francesc Macià, s/n|+34938920562||4.1|904|41.3417892|1.6929057|1|mercat
+7095217887847786886|Mercat Municipal de la Carn|Market|Plaça del Vall del Castell, 17|+34938920562||4.1|204|41.3478085|1.6963587|1|mercat
+11149207548963380798|Parking Saba Plaça del Penedès|Parking lot;Electric vehicle charging station|Plaça del Penedès|+34935575627|https://www.saba.es/|3.7|357|41.3447|1.6984|1|park
+12320795352928657675|Parking Saba Cal Rondina|Parking lot|Carrer del Cid, 40|+34935575627|https://www.saba.es/|3.4|102|41.3467034|1.7038291|1|park

@@ -1,0 +1,29 @@
+10038846285061457979|Adasde Assessors|Tax consultant|Avinguda de Tarragona, 16|+34938172997|https://www.adasde.com/es|4.8|8|41.3438957|1.6976779|0
+1031599361659995382|DKV Seguros (oficina Vilafranca)|Insurance agency|Avinguda de Tarragona, 41|+34938029024||5|86|41.3432647|1.697315|1
+1037602314274900004|Jané & Associats Advocats|Lawyer;Tax consultant|Carrer de Sant Joan, 12, 1r 3a|+34938175965|http://www.janeassociats.com/|4.6|10|41.3454991|1.6993261|1
+10538351257052127597|Natan Fotografia|Wedding photographer|Carrer dels Xicots de Vilafranca, 29|+34609853504|https://natanfotografia.com/|4.6|18|41.3353891|1.699504|1
+10539690999643998088|S&N Assessors|Lawyer;Labour and immigration law|Carrer de Montblanc, 28|+34938915177||4.2|21|41.3399447|1.69579|1
+10982151383913838138|Instatec|Electrician;Solar energy engineering|Carrer de la Riera Gran, 14|+34938902072|http://www.instatec.net/|4.2|13|41.3356173|1.6808036|1
+11729312859953089469|Caser (agent exclusiu)|Insurance agency|Rambla de Sant Francesc, 20|+34938906441||4.2|46|41.3447741|1.6980348|1
+12189551900246433558|Fotógrafo Confianza|Photographer|Carrer de les Cabanyes, 26|+34676504044|http://www.fotografo-confianza.com/|4.6|12|41.3550767|1.7024272|0
+12207295220141571301|Hèlix Arquitectes Associats|Architect|Carrer del Comerç, 26|+34938171611|http://www.helixarquitectes.cat/|5|9|41.3444166|1.7037448|1
+12833321346319886835|Ventura Extranjería Abogados|Lawyer;Immigration attorney|Av. Ronda de Mar, 24, 5a planta|+34930508888|https://venturaextranjeria.com/|4.8|23241|41.3348334|1.7000493|1
+13664897045561691057|Allianz – Agència Masdeu|Insurance agency|Avinguda del Pla del Diable, 3|+34938199343|https://www.masdeu.cat/|4.9|386|41.348213|1.690393|1
+14727636237252416149|Notaria de Vilafranca del Penedès|Notary public|Carrer del General Prim, 9|+34938171998||3.0|38|41.3457393|1.696862|0
+14729890955766791119|Lex Penedès Advocats|Lawyer|Avinguda d'Europa, 15|+34938173638|http://lexpenedes.com/|4.8|14|41.3397284|1.7010879|0
+15713711844747919718|Batlle & Casanovas Advocats|Law firm;Family law|Avinguda de Tarragona, 16, 2n 3a|+34938902194|http://www.batllecasanovas.com/|4.5|25|41.343815|1.697587|1
+15788743307754087845|AGP Arquitectes (Genís Planelles)|Architect|Carrer dels Consellers, 14, 2n A|+34938924704|http://www.agparquitectes.com/|4.4|8|41.3459786|1.6979073|1
+16062662091375973214|RACC Oficina Vilafranca|Insurance agency;Motoring club|Carrer dels Boters, 2|+34938903778|https://www.racc.es/|4.3|45|41.342414|1.6973621|1
+16114837585252490920|Tarrada Assegurances AXA|Insurance agency|Plaça del Vall del Castell, 7|+34938901105|https://tarrada.com/|3.5|20|41.347724|1.696779|1
+15601342335535305291|Reale Assegurances|Insurance agency|Carrer del Bisbe Morgades, 19|+34938903044|https://www.reale.es/|3.9|18|41.3427824|1.6981618|1
+1694278724259016968|Morejón Abogados|Lawyer;Tax and labour advice|Rambla de Sant Francesc, 21, 3r|+34695535792|https://morejonabogados.com/|5|18|41.3455137|1.6983386|1
+16951045396643923283|Santalucía Assegurances|Insurance agency|Carrer de Santa Digna, 7|+34938170070|https://www.santalucia.es/|4.5|78|41.3453811|1.7020228|1
+16998772689427136168|Hèctor Cardelo, arquitecte|Architect|Carrer de Montserrat, 23 bis|+34636864356|https://www.hectorcardelo.com/|5|27|41.3498457|1.701384|1
+17183922097513641401|Assessoria Calvet|Tax consultant|Rambla de la Girada, 101|+34935389830|http://assessoriacalvet.cat/|4.4|17|41.3354725|1.7021476|0
+18223976497498762774|Visual Art Foto|Photographer|Av. de Catalunya, 18|+34938173920|http://visualartfoto.com/|4.5|11|41.347802|1.6905308|1
+2075604051237809448|Paula Martí Fotografia|Photographer|Carrer d'Amàlia Soler, 161|+34696377172||5|70|41.3402452|1.6952159|1
+2308200358191859312|Assessoria Jurídica La Girada|Tax consultant|Rambla de la Girada, 54|+34938173009||5|8|41.33778|1.7016984|0
+2644283135755873555|Allianz – Agent Anna Mañé Parellada|Insurance agency|Carrer de la Font, 21|+34628887131|https://www.allianz.es/agencia/annamaneparellada.html|5|30|41.3473376|1.6993321|1
+2941487613424274632|Àngel Gallego Gómez, advocat|Lawyer|Carrer de Francesc Macià, 12|+34938906133||3.8|13|41.3424251|1.6927132|1
+3079933580080055640|Joan Mateu Advocats|Family law attorney;Real estate attorney|Carrer del Cid, 2|+34938920008|http://www.joanmateuadvocats.com/|4.9|9|41.3474187|1.7026616|1
+3127831883214954751|Galofré Corredor d'Assegurances|Insurance broker|Rambla de Nostra Senyora, 21|+34938173806||5|9|41.3454696|1.7009108|0

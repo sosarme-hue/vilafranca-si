@@ -1,0 +1,25 @@
+9440439616640835555|Família Torres – Centre de visites (Mas La Plana)|Winery;Restaurant;Wine store|Finca el Maset, s/n, 08796 Pacs del Penedès|+34938177330|https://www.torres.es/visitas-maridajes|4.7|870|41.3497911|1.6654973|1
+1060898884155402892|Família Torres – Restaurant El Celleret|Restaurant;Wine bar|Finca el Maset, s/n, 08796 Pacs del Penedès|+34938177881|https://www.torres.es/gastronomia|4.6|660|41.3498653|1.6657924|1
+8337871108850123406|Parés Baltà|Winery;Organic wines and cava|Masia Parés Baltà, s/n, 08796 Pacs del Penedès|+34938901399|https://paresbalta.com/|4.9|2655|41.3695118|1.6556702|1
+6221006107629054209|Cava Rovellats|Winery;Cava|Ctra. de la Bleda, 08731 Sant Martí Sarroca|+34699428443|http://www.cavarovellats.com/|4.9|514|41.353913|1.647037|1
+11344496716675334011|Cellers Maset|Winery;Wine store|C-15, km 19, 08792 La Granada|+34900200250|http://www.maset.com/|4.3|453|41.3799348|1.7131821|1
+4364377975744249343|Finca Viladellops|Winery;Organic wines|Carrer Principal, 7, 08734 Viladellops (Olèrdola)|+34696730799|https://www.viladellops.com/|4.8|441|41.3064126|1.7367178|1
+15218717551503301287|Cantina Viladellops Hnos. Alonso|Restaurant;Wine bar|Carrer Principal, s/n, 08734 Viladellops (Olèrdola)|+34931313064|https://www.grupo-sagaz.com/cantinaviladellops|4.3|746|41.3064828|1.7369818|1
+12761811919043781455|Vinateria Inzolia|Wine store;Wine bar|Carrer de la Palma, 21, 08720 Vilafranca del Penedès|+34938181938|https://inzolia.com/vinateria/|4.4|262|41.3457213|1.6998551|1
+5188634030038828330|Cavas Alsinac|Wine store;Cava|Carrer del Nord, 24-26, 08720 Vilafranca del Penedès|+34930247369|http://alsinac.com/|4.9|262|41.3509458|1.7021012|1
+12029837169539343193|Cava Jané Santacana|Winery;Cava|Masia Baldús, 9, 08792 Santa Fe del Penedès|+34938988205|http://www.janesantacana.com/|4.9|220|41.3926703|1.7064812|1
+4887394001278466970|Família Torres (seu)|Winery|Carrer de Miquel Torres i Carbó, 6, 08720 Vilafranca del Penedès|+34938177400|http://www.torres.es/|4.7|115|41.3448037|1.7047824|1
+4303681157405066956|Celler Pinord (oficina i botiga)|Winery;Wine store|Carrer del Dr. Pasteur, 6, 08720 Vilafranca del Penedès|+34938903066|https://www.pinord.com/|4.5|113|41.3430928|1.7031186|1
+14208219627628159454|Enoteca La Central|Wine store;Gourmet|Carrer de la Múnia, 26 (Pol. Domenys), 08720 Vilafranca del Penedès|+34938170248|https://www.lacentral.wine/|4.4|51|41.3393057|1.6871712|1
+1571922534437829823|Masia Torreblanca|Winery;Event venue|Masia Torreblanca, 08734 Sant Miquel d'Olèrdola|+34938900102|http://www.vinatorreblanca.com/|4.7|102|41.3320618|1.7339632|1
+8483588288632418441|Cavas Hill|Winery;Cava;Wine bar|Carrer de la Bonavista, 2, 08734 Moja (Olèrdola)|+34938900588|http://www.cavashill.es/|4.6|78|41.3227451|1.6901876|1
+2726582097740913921|Martí Grau Viticultors|Winery|Barri La Bleda, Masia Cal Xic Andreu, 08731 Sant Martí Sarroca|+34670567168|http://www.martigrau.net/|4.9|83|41.33858|1.657916|1
+5557187521217708753|Celler Cooperatiu de la Granada|Winery|Carrer de l'Estació, 59, 08792 La Granada|+34938974201|https://cellerlagranada.com/|4.5|104|41.3754253|1.7208607|1
+15729146095474674278|Caves Miquel Pons|Winery;Cava|Carrer del Baix Llobregat, 5, 08792 La Granada|+34938974541|http://www.cavamiquelpons.com/|4.8|71|41.3718894|1.7254295|1
+16479137498127027199|C.A.P. Colomé|Winery;Cava|El Mas, 11, 08792 La Granada|+34938974251|http://www.capcolome.com/|4.6|61|41.3777377|1.7272781|1
+15093646657389904516|Ferré i Catasús|Winery;Restaurant|Ctra. de Sant Sadurní, km 8, 08792 La Granada|+34938974558|http://www.ferreicatasus.com/|4.3|51|41.3741712|1.7266286|1
+3240326179880711128|Loxarel|Winery;Natural wines|Masia Can Mayol, 165, 08735 Vilobí del Penedès|+34938978001|http://www.loxarel.com/|4.8|61|41.37322|1.6672499|1
+1188514434083456474|Vallformosa|Winery|Carrer La Sala, 45, 08735 Vilobí del Penedès|+34938978286|http://www.vallformosa.com/|4.3|176|41.383914|1.6778887|1
+13882915142250365514|U Mes U|Winery;Organic wines|Mas Romaní, s/n, 08736 Font-rubí|+34938974069|https://www.umesu.wine/|4.7|86|41.3941496|1.6956599|1
+4671931252427800213|Giró Ribot|Winery|Finca el Pont, s/n, 08792 Santa Fe del Penedès|+34938974050|http://giroribot.es/|4.7|131|41.3886679|1.7159275|1
+6023074434677679656|Giró del Gorner|Winery;Wine store|Finca Giró del Gorner, 08797 Puigdàlber|+34938988032|http://www.girodelgorner.com/|4.9|143|41.401342|1.719295|1

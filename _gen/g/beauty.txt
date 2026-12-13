@@ -1,0 +1,46 @@
+1001984077185736970|Ester Estilista Perruqueria Unisex|Hair salon|Plaça de Sant Joan, 9|+34938920225||4.6|25|41.3459502|1.6985265|1
+10054027140531283482|Old Brooklyn Barber & Tattoo Studio|Barber shop;Tattoo shop|Carrer de Sant Pere, 11|||4.6|161|41.3443443|1.6967447|1
+10149582121344344310|Barber Brothers|Barber shop|Carrer dels Ferrers, 31|+34644334003||4.8|136|41.3478261|1.6990411|1
+10271882227424136810|Perruqueria Maria Pauné|Hair salon|Rambla de Sant Francesc, 10|+34938905854|http://instagram.com/perruqueria_maria_paune|4.4|45|41.3451851|1.6976271|1
+10276459239264874036|Perruqueria Teisa|Hair salon|Carrer d'Eugeni d'Ors, 33|+34938170496||4.5|35|41.3437067|1.6926888|1
+1031731306075741989|Yolanda Còrcoles Estètica Avançada|Beauty salon|Carrer d'Hermenegild Clascar, 40|+34622209649|https://www.yolandacorcoles.com/|5|65|41.3468482|1.6947926|1
+10603543999730962742|Bea Moreno Estètica i Teràpies Manuals|Massage therapist;Beautician|Carrer del General Cortijo, 64|+34690315949||5|21|41.3422239|1.7003611|1
+10772704389170393265|Perruqueria Engràcia|Hair salon|Carrer de Montserrat, 32|+34938181814||5|24|41.3504428|1.701764|0
+10816629857494256314|Soma Beauty|Beauty salon;Laser hair removal|Carrer de Cal Bolet, 9|+34938170769|https://somabeauty.net/|5|178|41.3439265|1.700418|1
+10866372463824909121|Xavi Perruquers|Hair salon;Barber shop|Carrer de Sant Fèlix, 30|+34938900129|http://www.xaviperruquers.com/|4.7|112|41.3459955|1.6942183|1
+10920735903484152695|Evérite Estètica i Perruqueria|Beauty salon|Carrer d'Amàlia Soler, 158|+34938904820||4.7|95|41.339355|1.6923698|1
+10934799582859334841|Estètica Ada|Beauty salon;Nail salon|Carrer de Francesc Macià, 6|+34628569491||5|14|41.3418849|1.6935441|1
+11296482202051772765|Nails Home|Nail salon|Carrer de la Font, 10|+34603090568||4.1|295|41.3471649|1.6992658|1
+11601884089775321013|Glòria Estètica|Beauty salon|Passatge de les Sínies, 6|+34637554722|https://gloriaestetica.cat/|4.9|78|41.3460211|1.7095741|1
+11653064435671135431|YÊN Centre de Ioga i Teràpies Manuals|Yoga studio;Massage|Carrer de Germanor, 51|+34611027205||5|26|41.3401147|1.6985863|1
+11896684573293924209|Garage 72 Tattoo Studio|Tattoo shop|Carrer dels Ferrers, 44|+34686113742||5|90|41.3479917|1.6993271|1
+12073126258018132446|Ekura's Tattoo|Tattoo shop|Carrer de Santa Clara, 10|||4.6|48|41.3463657|1.701643|1
+12248919280678479160|Love Nails|Nail salon|Carrer de la Parellada, 45|+34631423061||3.7|130|41.3462878|1.7002624|1
+12351115328630420545|Stylart Perruqueria|Hair salon|Rambla de la Girada, 97|+34938198047||4.9|72|41.3355904|1.7021463|1
+12376716754113538731|Perruqueria i Barberia Joan Cardó|Hair salon;Barber shop|Carrer de Torrelles de Foix, 42|+34938170053||4.8|30|41.3498175|1.6957348|1
+12452217626019173694|Hello Nails|Nail salon|Carrer de la Cort, 16|+34613056969|https://hellonails.es/|3.9|126|41.3464047|1.6979205|1
+12771047703607158252|Men's Barber|Barber shop|Avinguda de Tarragona, 70|+34607303613||3.9|11|41.3425293|1.6957731|1
+12988158601346082887|Perruqueria Styl|Hair salon|Carrer de l'Arboç, 16|+34938172459||4.7|14|41.3447979|1.6942843|0
+1310875744318157159|Inés Centre Estètica|Beauty salon;Nail salon|Rambla de Nostra Senyora, 17|+34687934433||4.7|46|41.3455729|1.701127|1
+13545906191077427120|Perruqueria i Barberia Ben's|Barber shop;Hairdresser|Carrer de la Muralla de Sant Magí, 13|+34643828522||4.9|174|41.3466193|1.7009015|1
+13686207542142529978|Estètica Andia|Beauty salon|Carrer de la Parellada, 20, 2n 2a|+34938920289||5|14|41.3463992|1.6993641|1
+13694269203138603608|Actual Perruqueria|Hair salon|Carrer dels Ferrers, 61|+34938923103||4.9|16|41.348577|1.6995893|1
+14011666599692849365|Mon Perruqueria (Montse Bonet)|Hair salon|Passatge Camp dels Rolls, s/n|+34938902905|http://www.montsebonet.com/|4.6|96|41.3438496|1.7023313|1
+14194160917195345055|Alicia Perruqueria|Hair salon|Carrer del Coll, 13|+34938921691||4.7|70|41.3461968|1.697084|1
+14206719531655408560|Narayana|Acupuncture;Massage;Yoga studio|Carrer del Pare Manyanet, 15|+34651664517|http://narayana.es/|4.8|49|41.3385007|1.69626|1
+14315543156801757711|Arpa Studio|Nail salon;Tattoo artist|Carrer dels Ferrers, 32|+34611939243|https://arpastudio.booksy.com/|4.9|33|41.3476981|1.6990904|1
+14377261023125035918|Anel CB Salud y Belleza|Beauty salon|Carrer de Sant Fèlix, 30|+34938905224|http://anelesteticaybelleza.com/|4.9|45|41.3461151|1.6940284|1
+14531193911404061549|Sisternails|Beauty salon;Nail salon;Eyelash salon|Carrer del Coll, 7|+34651651593||4.5|258|41.3460492|1.6974089|1
+14543774702414428707|Perruqueria Marrakech|Hair salon|Carrer de Mas i Jornet, 15|+34631998218||4.7|36|41.3505706|1.7033792|1
+14592049466858044107|Perruqueria Bronze|Hair salon|Carrer d'Igualada, 28|+34934638607||4.4|27|41.3483553|1.7033431|1
+14679477236383474049|Perruqueria Unisex Otília Aller|Hair salon|Carrer de Sant Sadurní d'Anoia, 76|+34938180946||4.4|10|41.3528683|1.701748|0
+14771836262687038006|BeQ Hairstyle|Hair salon|Carrer de Puigmoltó, 9|+34936050245|http://www.beqhairstyle.com/|4.8|90|41.3469021|1.6997819|1
+15081129442286842283|Harmoni Centre d'Estètica|Beautician;Massage;Laser hair removal|Carrer de Tossa de Mar, 7|+34633579900|https://www.centreharmoni.com/|4.8|96|41.341277|1.6959282|1
+15333689060398890180|La Perruqueria|Hair salon|Carrer del Nord, 21|+34936884191||4.9|24|41.3493095|1.7031429|1
+15338420614150722833|Barberia Joan|Barber shop|Carrer de Sant Pere, 7|+34938173293|https://www.barberiajoan.com/|4.7|167|41.3445176|1.6967087|1
+15385055217693903175|MCV Perruqueria|Hair salon|Carrer d'Amàlia Soler, 18|+34938174848||4.6|36|41.343519|1.7008595|1
+15436971072165801102|Santi Productes de Perruqueria|Hair salon;Beauty supply|Carrer de Sant Pere, 26|+34938170292||4.2|18|41.3448621|1.696743|0
+15506073734291758197|Frankko Barber|Barber shop|Rambla de la Generalitat, 48|+34933908021||5|10|41.3371517|1.7009355|1
+15533636200004008576|Estètica Kea|Beauty salon|Carrer del Dos de Maig, 25|+34938923252|https://keaestetica.com/|4.6|110|41.3475565|1.7015268|1
+15604669318925686866|Perruqueria Mireia Caraltó Estilistes|Hair salon|Carrer de la Indústria, 13|+34938180299||4.6|74|41.3464106|1.6984949|1
+15651741242945167645|The Good Barber|Barber shop|Plaça del Vall del Castell, 1|+34634741485||4.5|13|41.3476619|1.6970603|0

@@ -1,0 +1,15 @@
+10647967260883530749|Casas & Raluy|Real estate agency|Plaça de la Vila, 6, 3r 2a|+34687746107|http://www.casasraluy.com/|4.9|166|41.3462822|1.6980414|1
+10732561504774069111|Plusvila Real Estate|Real estate agency|Carrer de Santa Clara, 28|+34938180960|http://www.plusvila.com/|4.3|262|41.3467109|1.701997|1
+11271997344458029862|Proarc Immobiliària Industrial|Real estate agency;Industrial units|Carrer de Misser Rufet, 10|+34938182117|http://www.finquesproarc.com/|4.5|15|41.345394|1.702868|1
+112907722643387388|Llach Serra & Associats|Real estate agency;Property management|Avinguda de Tarragona, 40|+34938172714|http://llachserra.com/|4.8|330|41.3433045|1.6967494|1
+11724153518833479638|ARQ Gestió Immobiliària|Real estate agency|Carrer de la Múnia, 70|+34610403776|http://arqimmobiliaria.com/|4.6|9|41.3375569|1.6846202|1
+12076265336556445284|Fusiona Penedès|Real estate agency;Property management|Carrer de Tossa de Mar, 6|+34938180362|http://www.fusionapenedes.com/|4.3|73|41.3413223|1.6956839|1
+12650971634379068825|Finques Vilafranca Immobiliària|Real estate agency|Avinguda de Lluís Companys, 26|+34938199900|https://www.finquesvilafranca.com/|4.3|59|41.3387105|1.7026345|1
+1432162035936620401|OR Inmobiliaria|Real estate agency|Carrer de Mossèn Trens, 16, local 6|+34613016703|http://www.orinmobiliaria.com/|5|247|41.3476322|1.7077091|1
+15075942913192401083|JD Red Vanders Real Estate|Real estate agency|Carrer de Cortina, 16|+34675467744|http://redvanders.com/|4.9|175|41.3430472|1.7045366|1
+15290671392648175392|ViuPenedès Serveis Immobiliaris|Real estate agency|Rambla de Sant Francesc, 21, despatx 2D|+34639862152|http://www.viupenedes.com/|4.8|116|41.3455137|1.6983386|1
+15587672435519235748|Rovira Jubert Finques|Real estate agency|Carrer de Josep Tarradellas, 3|+34938171977|https://www.rovira-jubertfinques.com/|4.1|26|41.3394372|1.7028985|1
+16118836834821780885|Finques AMP|Real estate agency|Carrer dels Ferrers, 58|+34938181788||2.7|49|41.3483227|1.6995657|1
+16700850721683846956|donpiso Vilafranca|Real estate agency|Carrer del General Prim, 8|+34931613903|http://www.donpiso.com/|4.7|43|41.3459458|1.6969855|1
+17229405579574026194|Immobiliària Totpenedès|Real estate agency|Av. de Catalunya, 18|+34938173920|https://totpenedes.com/|5|48|41.3477604|1.6906082|1
+4311526967550039391|Urbenorte|Real estate agency|Rambla de la Girada, 97|+34935389322|http://urbenorte.cat/|2.3|61|41.3355947|1.7022533|1

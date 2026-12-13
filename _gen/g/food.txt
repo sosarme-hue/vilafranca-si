@@ -1,0 +1,41 @@
+10987058224024715465|Carns Masó (Mas i Jornet)|Butcher shop|Carrer de Mas i Jornet, 21|+34938920519|http://www.carniquesmaso.com/|4.2|13|41.3506932|1.7036376|1
+12416145352093836959|Carns Masó (pl. Constitució)|Butcher shop|Plaça de la Constitució, 43|+34938173715|http://www.carniquesmaso.com/|4.4|74|41.3475965|1.6971972|1
+14822970075794928209|Carns Masó (Mercat de Sant Salvador)|Butcher shop|Carrer de Francesc Macià, s/n (Mercat de Sant Salvador)|+34938174224|http://www.carniquesmaso.com/|4.1|54|41.3420934|1.692942|1
+11047016610000044214|Supermercat Spar|Supermarket|Carrer de Tossa de Mar, 48-50|+34649817753|http://www.fragadis.es/|4.1|152|41.338917|1.6980425|1
+11056220371558864709|Forn de Pa J. Rius Pastisseria|Bakery;Pastry shop|Carrer de Torrelles de Foix, 66|+34938172557||4.4|109|41.3496567|1.6947562|0
+11095721957855641409|Forn de Pa Cal Celis|Bakery|Plaça de la Constitució, 7|+34693237897|https://www.instagram.com/forndepa_celis/|4.7|18|41.3470761|1.6980662|1
+11470488374581112527|Carrefour Express (c. Gelida)|Supermarket|Carrer de Gelida, 32|+34914908900|https://www.carrefour.es/|3.6|132|41.3531425|1.7025862|1
+16516748331496028570|Carrefour Express (c. Santa Digna)|Supermarket|Carrer de Santa Digna, 3-5|+34914908900|https://www.carrefour.es/|3.8|546|41.345622|1.701853|1
+11696362046028308152|Cansaladeries i Xarcuteries Antón|Butcher shop;Delicatessen|Camí de Moja, 2|+34938172659|http://www.xarcuteriesanton.cat/|4.7|25|41.3377935|1.6913316|0
+117270700955210271|Supermercats Dia|Supermarket|Avinguda de Tarragona, s/n|+34912170453|https://www.dia.es/|3.9|316|41.3382207|1.6905535|1
+12424668932271035496|Forn Sant Joan|Bakery|Carrer de Sant Joan, 9|+34938920155||3.3|28|41.3455385|1.6994723|0
+12846230958460498713|Esteve Carnissers|Butcher shop|Carrer de Tossa de Mar, 29|+34648200574|https://www.estevecarnissers.cat/|5|15|41.3395895|1.6977499|1
+12919713105381707915|Le Petite Amélie|Bakery;Cafe|Carrer de Joan XXIII, 10|+34938171482||4.7|21|41.3449611|1.6946357|1
+13352743652246042664|Covirán|Supermarket|Carrer d'Eugeni d'Ors, 10|+34632796042||3.8|12|41.3448678|1.6928439|1
+13652006802555512082|Carnisseria Bazar Riad|Butcher shop;Supermarket|Carrer de la Granada, 7|+34650438760||4.4|16|41.3505088|1.704226|1
+14282005531949325374|Forn Jana (pastisseria àrab)|Pastry shop;Bakery|Carrer de l'Espirall, 41|+34930239183||4.3|70|41.3534574|1.7034602|1
+14744182768825527879|Melisa BakeHouse|Pastry shop|Carrer d'Amàlia Soler, 146|+34696271848|https://www.melisabakehouse.com/|5|23|41.339996|1.6940661|1
+1492808293319887527|Condis Express (la Girada)|Supermarket|Rambla de la Girada, 36|+34931870741|http://www.condis.es/|3.5|125|41.3384787|1.7016932|1
+15612182685790496192|Condis Express (av. Tarragona)|Supermarket|Avinguda de Tarragona, 37|+34938559502|https://www.condis.es/|3.4|18|41.3431979|1.6973701|1
+14972910026017425585|Carnisseria Said Rifi|Butcher shop;Halal|Carrer de Sant Sadurní, 40|+34664803630||4.7|56|41.3521331|1.7031886|1
+15259802413069448203|Carns Uberni|Butcher shop;Cheese shop|Avinguda de Tarragona, 41|+34938901416||4.5|29|41.3432447|1.6971468|1
+15308418022982286776|Xerigots (afinadors de formatges)|Cheese shop|Carrer del Comerç, 36|+34938199286|http://www.xerigots.cat/|4.8|391|41.3431241|1.7026947|1
+15331085830817102166|Bake it by Yume (sense gluten)|Pastry shop|Carrer del Carme, 8|+34627507803||4.8|48|41.3472367|1.699804|1
+15663789017599674084|Panaderia La Sultana|Bakery|Carrer de Sant Pere, 104|+34930045002||4.2|85|41.3430211|1.695429|1
+1579959072554743174|Mercadona|Supermarket|Carrer de Francesc Macià, 1|+34938173454|https://www.mercadona.es/|3.8|1665|41.3420399|1.6928681|1
+16043397497134623979|Pastisseria Bertran|Pastry shop|Carrer de la Cort, 20|+34938920353||4.7|268|41.3462345|1.6977547|1
+16374247807169804873|Carnisseria 4 Germans|Butcher shop|Rambla de la Girada, 44|+34931126721||4.7|18|41.3381324|1.7016503|1
+1638003999540038004|Xixona M. Mira Gelats i Torrons|Ice cream shop;Horchata|Rambla de la Girada, 12-14|+34938170088|http://www.botigatorrons.com/|4.4|742|41.3397139|1.701625|1
+16886390801409561521|Lidl|Discount supermarket|Avinguda de Tarragona, 110|+34900958311|https://www.lidl.es/|4.1|2958|41.33535|1.68486|1
+17100848254302838207|Pastisseria Sant Pau|Bakery;Pastry shop|Carrer d'Eugeni d'Ors, 9|+34660118637||4.3|41|41.3457474|1.6938126|1
+17201010418091337902|Peixateria Mediterrània|Fish store|Rambla de la Girada, 41|+34935388877|https://www.peixateriamediterrania.com/|4.8|22|41.3381986|1.7021779|1
+17862031970400163976|Peixos Bundo|Fish store|Carrer dels Ferrers, 29|+34938921592||4.3|36|41.3477299|1.6990085|1
+18055605984395974872|Forn de Pa Mitjans (Amàlia Soler)|Bakery|Carrer d'Amàlia Soler, 43|+34938900840||4.4|29|41.3427956|1.6998312|0
+18081710138883865379|Forn de Pa Mitjans (pl. de la Vila)|Bakery|Plaça de la Vila, 1|+34938920716||4.4|10|41.3465141|1.6981835|1
+18067855347607368933|Peixateria Joana|Fish store|Plaça del Vall del Castell, 3|+34938172469||4.6|31|41.3476788|1.6969403|1
+17566276010414203883|Fleca Parés|Bakery;Cake shop;Cafe|Avinguda de Tarragona, 5|+34938900216|http://www.flecapares.cat/|4.1|309|41.3439884|1.6982319|1
+10951431745452019944|Granier|Bakery;Coffee shop|Carrer de la Indústria, 7|+34930252469|http://www.pansgranier.com/|4.1|11|41.3465579|1.6986971|1
+11171532521945102813|Esclat (Ctra. de Barcelona)|Supermarket|Ctra. de Barcelona, 115-117|+34937099430|https://www.bonpreuesclat.cat/|4.3|1877|41.348041|1.710321|1
+294263442397630391|Esclat (Av. de Tarragona)|Supermarket|Avinguda de Tarragona, 132-142|+34937099400|https://www.bonpreuesclat.cat/|4.3|1759|41.332074|1.679572|1
+3950307352389779175|Ametller Origen|Supermarket;Fruit and vegetable store|Avinguda de Tarragona, 47|+34672131889|https://www.ametllerorigen.com/|3.8|116|41.3431776|1.6969593|1
+1969130747966997738|Caprabo|Supermarket|Carrer de Jaume Balmes, 11|+34932616060|https://www.caprabo.com/|3.7|123|41.3436003|1.6948792|1

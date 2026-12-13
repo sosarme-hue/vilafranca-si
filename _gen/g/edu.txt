@@ -1,0 +1,25 @@
+3371034045653506|Academia Challenge|Language school|Rambla de la Girada, 55|+34639962091|https://www.challenge-school.net/|4.7|28|41.3376013|1.7021797|1
+10202883761393594953|Autoescola Pallars|Driving school|Rambla de la Girada, 30-34|+34628632194|https://www.autoescolapallars.com/|4.4|173|41.3389159|1.7016485|1
+11394775730191832515|Autoescola Vilafranca (Centre Espirall)|Driving school|Carrer de Mossèn Coy, 17|+34931243880|http://autoescolavilafranca.com/|4.9|311|41.3516509|1.702927|1
+12558683585018318621|Autoescola RACC Start Vilafranca|Driving school|Carrer del General Prim, 9, entresòl|+34935152894|https://raccautoescola.cat/racc-vilafranca-ca/|4.8|425|41.3456669|1.6967539|1
+6462862919651690004|Autoescola Magí|Driving school|Carrer d'Amàlia Soler, 34|+34938902773|http://www.autoescolamagi.com/|4.8|360|41.342996|1.6998969|1
+8895523043039380131|Autoescola Olivella|Driving school;Gestoria|Rambla de Nostra Senyora, 26|+34938922408|http://www.autoescolaolivella.com/|4.5|96|41.344831|1.699077|1
+5812208504740925649|hoy-voy Autoescuela|Driving school|Carrer de Misser Rufet, 1|+34877237157|https://hoy-voy.com/|4.8|49|41.3458463|1.7027513|1
+3106479786248289097|Formació Integral de Conductors|Driving school|Carrer d'Amàlia Soler, 144|+34671694455|https://formacioconductors.cat/|4.9|38|41.3399534|1.6941685|1
+6496266010895857247|Autoescola La Clau|Driving school|Carrer d'Eugeni d'Ors, 40-43|+34938915708|http://www.autoescolalaclau.com/|4.4|34|41.3427876|1.6916251|0
+9289525722248727314|Autoescola Mas Jornet|Driving school|Carrer de Mossèn Coy, 8|+34935166163|https://autoescuelamasjornet.com/|3.6|33|41.3512406|1.7025372|1
+15996076035631061335|Autoescola Freixedas|Driving school|Carrer de Sant Joan, 14|+34938922599||4.0|8|41.3452988|1.6995681|1
+14322553409747934196|Acadèmia Aprèn|Tutoring service;Learning center|Plaça de Josep Anselm Clavé, 9|+34640518684|https://www.academiaapren.cat/|4.9|20|41.3470806|1.7009593|1
+9057918163979549866|La Míriam Acadèmia d'Estudi|Tutoring service;English school|Carrer de Santa Magdalena, 12|+34687983255||5|44|41.3494526|1.7004519|1
+15545281138215385675|Escola de Música Albert Martín|Music school|Carrer de Montserrat, 19|+34628318097|https://emam.cat/|4.9|36|41.3496375|1.7013011|1
+3930833046016046521|Escola de Música Clau de Sons|Music school|Carrer del Mestre Josep Recasens, 13|+34938903795||4.4|19|41.3415978|1.6960998|0
+15793875680381767682|Haru Studio (escola de còmic i manga)|Art school|Carrer de la Font, 44|+34640721638|http://www.haruthestudio.com/|5|20|41.3481841|1.7003154|1
+16486095639566302720|English Queraltó|Language school|Carrer de la Lluna, 2|+34938921803|http://englishqueralto.com/|4.9|10|41.3472164|1.7008377|1
+17488876155081426789|The Cottage English School|Language school|Plaça de Josep Anselm Clavé, 11|+34938923104|http://thecottageenglishschool.com/|4.5|19|41.3469234|1.7009973|1
+5211045441997026869|Acadèmia de Francès Neus Fransi|Language school|Carrer d'Ignasi Iglesias, 44, 1r|+34938902135|http://www.academiedefrancaisneusfransi.com/|4.6|13|41.3390884|1.6963661|1
+5518881544926429682|Centre de Normalització Lingüística|Language school (Catalan)|Carrer de Pere el Gran, 32|+34938906179|http://www.cpnl.cat/xarxa/cnlaltpenedes/|4.0|14|41.3435233|1.692079|1
+6493543193694661714|Kids&Us Vilafranca|English language school|Carrer d'Eugeni d'Ors, 8|+34671613718|https://www.kidsandus.es/ca/academies-dangles/vilafranca|4.7|38|41.345042|1.6929161|1
+12414589777886693126|Escola de Dansa CAS|Dance school|Carrer del Dos de Maig, 21|+34606979733|https://www.escoladansacas.com/|4.4|11|41.3474625|1.7014762|1
+700273883711224673|Golden Dance Lab|Dance school|Carrer del Bisbe Morgades, 34|+34607282892|http://www.goldendancelab.com/|4.8|53|41.3409157|1.69944|1
+7958359355161561641|Fania Dance Studio|Dance school|Avinguda de Tarragona, 131|+34634381855|https://faniadancestudio.com/|4.9|100|41.3375916|1.6894424|1
+8075546043402412534|Més Gimdans|Dance school;Gymnastics|Carrer de Pau Benach, 5|+34667921275|https://www.mesgimdans.com/|4.8|40|41.3435128|1.6940736|1

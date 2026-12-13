@@ -1,0 +1,15 @@
+4372995404465900935|Complex Aquàtic de Vilafranca|Aquatic center;Gym|Antic Camí de Sant Martí, 12|+34938173776|http://www.complexaquatic.cat/|4.2|1319|41.3479296|1.6836387|1
+17565112462146612587|Basic-Fit|Gym|Av. de Barcelona, 58|+34851960467|https://www.basic-fit.com/|4.5|622|41.3472595|1.7087326|1
+7454569409242610547|Synergym Vilafranca|Gym|Carrer de Jaume Balmes, 11||http://www.synergym.es/|4.7|183|41.3436003|1.6948792|1
+16348905898900660206|Gimnàs Merino|Gym|Carrer del Camí d'en Morató, 7|+34938983142|http://merinogimnas.com/|4.7|197|41.3384529|1.6837943|1
+9932690258583060597|Centre d'Entrenament Xavier Vallès|Gym|Carrer d'Ignasi Iglesias, 27|+34938170943||4.4|62|41.3397837|1.6978318|1
+18338367003795809667|Gimnàs CAS|Gym;Dance school|Carrer del Dos de Maig, 21|+34647898381|http://www.gimnascasvilafranca.com/|4.8|12|41.3474625|1.7014762|1
+5765242086745018590|Carmenfit Terapèutic|Pilates studio;Yoga|Carrer de la Vídua Almirall, 2|+34660653703|https://carmenfit.es/|4.8|22|41.34399|1.69454|1
+9283795205249313579|Laia O.R. Pilates & Fitness|Gym;Pilates|Rambla de Sant Francesc, 25, 3a planta||http://www.laiaorpilatesandfitness.com/|5|42|41.3453262|1.6984025|1
+8693377156895768586|Choi's Vilafranca|Gym;Martial arts|Carrer del General Cortijo, 23|+34656450987|http://choisvilafranca.com/|4.7|24|41.3424384|1.7003667|1
+4816132504178836748|Mugendo Vilafranca|Martial arts school|Carrer de la Muralla de Sant Magí, 8|+34616426879|https://vilafranca.mugendo.es/|4.7|86|41.3466266|1.7012062|1
+10602010875914476940|DYM Vilafranca (defensa personal)|Martial arts school|Rambla de la Girada, 7|+34672883364|https://centrosdym.com/|4.9|32|41.3398676|1.7021642|1
+2046300367036076507|Maki Thai|Gym;Muay thai|Carrer de Valls, 15|+34930075823||4.8|21|41.3498661|1.7023408|0
+2713242424985282057|Club Patí Vilafranca|Sports club;Roller hockey|Av. de Catalunya, s/n|+34938173131|http://cpvilafranca.cat/|4.4|38|41.3470756|1.6833044|0
+12136431145616168581|Pavelló Joan Marquès (S.E. Casal)|Sports club|Passatge d'Alcover, 6|||3.6|74|41.3449134|1.7005759|0
+8129782762597653712|Club Tennis Casino Vilafranca|Tennis club;Padel;Swimming pool|Barri Bordalet, s/n|+34938921091|http://www.ctcasinovilafranca.org/|4.5|153|41.3515524|1.7254523|0

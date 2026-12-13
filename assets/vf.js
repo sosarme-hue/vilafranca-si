@@ -1,0 +1,60 @@
+/* vilafranca.si: menú móvil, listados con filtros, buscador y mapa */
+(function(){
+  var b=document.querySelector('.ssi-burger'),p=document.getElementById('ssi-nav');
+  if(b&&p){b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));document.documentElement.classList.toggle('ssi-menu-open',!o);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){b.click();b.focus();}});}
+})();
+(function(){
+  function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
+  function loadLeaflet(cb){
+    if(window.L&&window.L.map)return cb();
+    var c=document.createElement('link');c.rel='stylesheet';c.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';document.head.appendChild(c);
+    var s=document.createElement('script');s.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';s.onload=cb;document.head.appendChild(s);
+  }
+  document.querySelectorAll('.vf-list').forEach(function(box){
+    var cards=[].slice.call(box.querySelectorAll('.vf-card'));
+    var chips=[].slice.call(box.querySelectorAll('.vf-chips button'));
+    var q=box.querySelector('input[type=search]'),zone=box.querySelector('select.vf-zone');
+    var count=box.querySelector('.vf-list__count'),more=box.querySelector('.vf-more button');
+    var grid=box.querySelector('.vf-grid'),mapEl=box.querySelector('.vf-map');
+    var lbl=count?count.getAttribute('data-l'):'%n';
+    var PAGE=parseInt(box.getAttribute('data-page')||'60',10),shown=PAGE,cur='',map=null,layer=null;
+    var url=new URLSearchParams(location.search);
+    if(url.get('tipo'))cur=url.get('tipo');
+    if(q&&url.get('q'))q.value=url.get('q');
+    function vis(){
+      var t=q?norm(q.value.trim()):'',z=zone?zone.value:'',n=0,list=[];
+      cards.forEach(function(c){
+        var ok=(!cur||(' '+c.getAttribute('data-t')+' ').indexOf(' '+cur+' ')>=0)&&(!z||c.getAttribute('data-z')===z)&&(!t||norm(c.getAttribute('data-s')).indexOf(t)>=0);
+        if(ok){n++;list.push(c);}
+        c.classList.toggle('vf-hide',!ok||n>shown);
+      });
+      if(count)count.textContent=lbl.replace('%n',n);
+      if(more)more.parentNode.classList.toggle('vf-hide',n<=shown);
+      chips.forEach(function(ch){ch.setAttribute('aria-pressed',String((ch.getAttribute('data-t')||'')===cur));});
+      if(map)drawMap(list);
+      return list;
+    }
+    function drawMap(list){
+      if(layer)layer.remove();layer=L.featureGroup();
+      list.forEach(function(c){var la=parseFloat(c.getAttribute('data-la')),lo=parseFloat(c.getAttribute('data-lo'));if(!la)return;
+        var a=c.querySelector('h3 a');L.circleMarker([la,lo],{radius:7,color:'#561228',weight:2,fillColor:'#E0A93B',fillOpacity:.95}).bindPopup('<b><a href="'+a.getAttribute('href')+'">'+a.textContent.replace(/</g,'&lt;')+'</a></b><br>'+(c.getAttribute('data-k')||'')).addTo(layer);});
+      layer.addTo(map);if(list.length)map.fitBounds(layer.getBounds(),{padding:[30,30],maxZoom:16});
+    }
+    chips.forEach(function(ch){ch.addEventListener('click',function(){cur=ch.getAttribute('data-t')||'';shown=PAGE;vis();});});
+    if(q)q.addEventListener('input',function(){shown=PAGE;vis();});
+    if(zone)zone.addEventListener('change',function(){shown=PAGE;vis();});
+    var f=box.querySelector('form.vf-list__bar');if(f)f.addEventListener('submit',function(e){e.preventDefault();vis();});
+    if(more)more.addEventListener('click',function(){shown+=PAGE;vis();});
+    box.querySelectorAll('.vf-toggle button').forEach(function(tb){tb.addEventListener('click',function(){
+      var m=tb.getAttribute('data-v')==='map';
+      box.querySelectorAll('.vf-toggle button').forEach(function(x){x.setAttribute('aria-pressed',String(x===tb));});
+      grid.classList.toggle('vf-hide',m);mapEl.classList.toggle('vf-hide',!m);
+      if(m){var all=vis();loadLeaflet(function(){if(!map){map=L.map(mapEl,{scrollWheelZoom:false}).setView([41.3463,1.6997],14);
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);}
+        setTimeout(function(){map.invalidateSize();drawMap(vis());},50);});}
+    });});
+    vis();
+    if(box.getAttribute('data-view')==='map'){var mb=box.querySelector('.vf-toggle button[data-v=map]');if(mb)mb.click();}
+  });
+})();

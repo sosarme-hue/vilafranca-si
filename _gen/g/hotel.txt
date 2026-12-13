@@ -1,0 +1,13 @@
+7957684444163725175|Cava & Hotel Mastinell|Hotel;Winery;Spa|Ctra. de Sant Martí Sarroca, km 0,5|+34931156132|http://www.mastinell.com/|4.6|1667|41.3530989|1.6849187|1
+8967390153930515963|Mercer Casa Torner i Güell|Hotel|Rambla de Sant Francesc, 26|+34938174755|https://www.casatorneriguell.com/|4.2|104|41.3445845|1.6983501|1
+1558140135745181068|Hotel Domo|Hotel;Spa|Carrer de Francesc Macià, 4|+34938172426|https://domohotel.com/|3.4|841|41.3415833|1.6939838|1
+2378587669420107612|Hotel Pere III el Gran|Hotel|Plaça del Penedès, 2|+34938903100|https://www.hotelpedrotercero.com/|3.8|724|41.3440929|1.6996649|1
+11301722287105018733|Hotel Air Penedès|Hotel;Swimming pool|Carrer Font de les Graus, 2|+34930095508|http://www.airhotelpenedes.com/|3.4|1009|41.3291667|1.6775|1
+7892489639574461405|Bàsic Hotel|Hotel|Carrer Trepat, 5|+34938173993|http://www.basichotelpenedes.com/|3.3|1067|41.3329896|1.6826262|1
+15676684308219148239|Pensió L'Avenida|Guest house;Restaurant|Carrer d'Eugeni d'Ors, 48|+34938171319|https://restaurantelavenida.com/|4.3|1127|41.3425407|1.6914839|1
+16153312796556825573|Alberg Municipal de Joventut|Hostel|Av. de Catalunya, 22|+34938180330|https://alberg.vilafranca.cat/|4.1|102|41.3494536|1.6884921|1
+15336336944884810275|Hostel Penedès|Hostel|Carrer d'Amàlia Soler, 7|+34694602741|http://www.hostelpenedes.es/|2.5|100|41.3436211|1.7014044|1
+5935959573085042080|Cal Martí Guest Nest|Guest house|Carrer de Ferran, 11|||5.0|7|41.3476413|1.6951964|1
+18202145833150628018|Cal Roig Hotel Rural|Bed & breakfast;Winery|Carrer de la Germandat, 13, 08734 Moja (Olèrdola)|+34622379565||4.8|102|41.32595|1.69153|1
+8821023150909811617|Masia Cal Tonarro|Country house|Barri La Bleda, 65, 08731 Sant Martí Sarroca|+34699338444|https://masiacaltonarro.com/|4.9|127|41.3422514|1.6554755|1
+1300278100421445531|Cal Papiol|Holiday apartment rental|Barri de la Bleda, 152, 08731 Sant Martí Sarroca|+34699931011|https://calpapiol.com/|4.9|18|41.350896|1.6567495|1

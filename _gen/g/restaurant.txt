@@ -1,0 +1,88 @@
+1001830552446650145|Cèntric Gastro-Bar|Restaurant|Rambla de Nostra Senyora, 10|+34938921468|http://www.centricgastrobar.es/|4.3|2021|41.3454505|1.6999718|1
+10294090450403031299|La Pèrgola|Mediterranean restaurant;Pizza restaurant|Avinguda del Pla del Diable, 1|+34938174747|https://www.lapergola.restaurant/|4.4|788|41.3484011|1.6902177|1
+1035687359592820187|20A|Mediterranean restaurant|Carrer de Sant Bernat, 6|+34935663276||4.6|336|41.3464287|1.6966904|1
+10411467464268218429|Cal Ton|Mediterranean restaurant|Carrer del Casal, 8|+34938903741|https://www.restaurantcalton.com/|4.5|781|41.3440991|1.7005993|1
+105896458955826319|Burger King|Fast food restaurant|Carrer la Bisbal del Penedès, 3|+34638808616|https://www.burgerking.es/|3.3|4776|41.3354521|1.6835795|1
+10619274315440686230|El Celler de l'Avi|Wine bar|Aparcament de la Biblioteca|+34679361253|https://www.instagram.com/elcellerdelavi_/|4.0|145|41.3479151|1.6959283|1
+10794103002639325618|Companys 24|Restaurant|Avinguda de Lluís Companys, 24|+34935128255|http://companys24.com|4.5|139|41.3387097|1.7027121|1
+10836841338981770484|L'Oca Restaurant|Bar & grill;Mediterranean restaurant|Carrer de Baltà de Cela, 48-50|+34938926182|https://www.facebook.com/share/1Kao2ckQuw/|4.0|626|41.3554398|1.703716|1
+10931443116913495130|Bon Appetit|Bar;Restaurant|Carrer Subirats, 2|+34934107785|https://bonappetitvilafranca.com/|4.3|239|41.3510736|1.7063425|1
+11273205367681697769|Bamboo Frankfurt Cerveseria|Restaurant|Carrer del General Prim, 4|+34931456268|https://linktr.ee/Frankfurts|3.2|33|41.3458281|1.6972166|1
+11682753105151247969|Punt de Trobada|Restaurant;Coffee shop|Avinguda del Garraf, 12|+34938902427||4.5|62|41.3393887|1.7049253|0
+11971144268684218145|Restaurant La Martina|Argentinian restaurant|Carrer de Sant Pere, 39|+34938901057||4.2|573|41.343724|1.696131|1
+11974854572016093726|Grill Nou|Piano bar;Restaurant|Rambla de Nostra Senyora, 49|+34938900761||3.7|664|41.3446617|1.699633|1
+12573588280762391986|La Botiga|Wine store;Restaurant|Carrer del Bisbe Morgades, 27|+34938171035||4.7|31|41.342072|1.6989606|0
+13639150488968879194|Cal Figarot - Castellers de Vilafranca|Restaurant;Basque restaurant;Tapas|Carrer del General Prim, 11|+34930026641|https://www.castellersdevilafranca.cat/|4.4|1912|41.3458387|1.6966219|1
+137480774780221742|Restaurant En Rima (Hotel Mastinell)|Restaurant|Ctra. Sant Martí Sarroca, km 0,5|+34931156132|https://mastinell.com/restaurante/|4.6|453|41.3531762|1.6850328|1
+14061778417845904875|Central Park|Restaurant;Cafe;Wine bar|Passatge Camp dels Rolls, 6|+34934636473||4.0|91|41.3436628|1.7021695|1
+14163221504667309287|Bar Romaní|Bar;Restaurant;Wine bar|Carrer de la Palma, 10|+34931836720|http://www.romanivilafranca.com/|4.4|356|41.3458819|1.6998623|1
+14945165334996150025|El Purgatori|Mediterranean restaurant|Plaça del Campanar, 6|+34938921263||4.0|182|41.3469154|1.6978228|0
+15292000553090549883|Platets per Picar|Tapas restaurant;Mediterranean restaurant|Av. de Barcelona, 41|+34938922588|http://www.platets.com/|4.1|1373|41.3461279|1.702498|1
+1546685842268590354|Texas|Restaurant|Av. de Barcelona, 53|+34662496008||4.1|244|41.3461955|1.7027999|1
+1550186936594105853|Casa Joan|Mediterranean restaurant;Spanish restaurant|Plaça de l'Estació, 8|+34938903171||4.4|401|41.345156|1.7030282|1
+15676684308219148239|Restaurant L'Avenida|Mediterranean restaurant;Inn|Carrer d'Eugeni d'Ors, 48|+34938171319|https://restaurantelavenida.com/|4.3|1127|41.3425407|1.6914839|1
+15703814892676657486|Manny|Restaurant;Tapas|Avinguda de Lluís Companys, 24|+34611486455|https://www.mannygastrobar.com/|4.7|229|41.338705|1.7027715|1
+15705725997039877738|Taverna la Fornal|Restaurant|Carrer de Pines, 17|+34619735289||4.4|307|41.3480561|1.7018964|1
+16101090227948696991|Bar Restaurant Albet Torres|Restaurant|Carrer de Francesc Macià, 10|+34934316394||3.8|77|41.3422793|1.6930569|1
+16328171029222347156|soTabosc|Restaurant|Carrer de Santa Clara, 18|+34930219928|https://www.instagram.com/restaurant_sotabosc/|4.9|291|41.3465055|1.7016653|1
+16351932891744827944|7 de Nit Pizzeria|Pizza restaurant|Carrer de Tossa de Mar, 12|+34938170764|http://www.grupbiennal.com/7-de-nit-pizzeria/|4.3|1274|41.3410639|1.6959675|1
+16401671843808033632|Bar Crème de la Crème|Bar;Restaurant|Avinguda de Tarragona, 54|+34934909687||3.9|83|41.3429395|1.6963412|1
+16567829422292756779|Restaurante Marrakech|Moroccan restaurant|Carrer Mas Jornet, 16|+34663860382||4.5|12|41.3505426|1.7036814|1
+16967758910305242652|Diamante Luxury Hookah Restaurant|Restaurant|Carrer Subirats, 2|+34603162061|http://www.diamanteluxuryhookahrestaurant.com/|4.6|120|41.3512215|1.7065377|1
+16976241327821777345|Desperta Ferro|Mediterranean restaurant|Rambla de Nostra Senyora, 37|+34936884609|https://www.ferro.cat/|4.5|827|41.345115|1.7002609|1
+17521328826939906552|Homu|Japanese restaurant;Sushi|Carrer de Montblanc, 21|+34933805538|https://www.instagram.com/japoneshomu/|4.2|1338|41.3399894|1.6960601|1
+17560437683131711968|Cal Noi Noi (Xicots de Vilafranca)|Restaurant;Tapas|Plaça de Manuel Milà i Fontanals, 3|+34650620939|https://xicotsvilafranca.cat/|4.1|468|41.3488617|1.7010163|1
+17996331619869734834|Frankfurt Munster 5|Restaurant|Carrer del General Cortijo, 8|+34931823148||3.8|181|41.3438913|1.6987691|1
+1844300438405088237|Kokomo|Latin American restaurant;Mexican restaurant|Carrer de Francesc Macià, 4|+34930389485|https://mirestaurante.app/kokomo|4.8|923|41.3415935|1.6939768|1
+2029235533660168068|Restaurant La Pelegrina|Restaurant;Tavern|Av. de la Peregrina, 14|+34938181134||4.0|720|41.3565238|1.7020923|1
+17500775939045126752|El Cigró d'Or|Catalan restaurant;Mediterranean restaurant|Plaça de l'Oli, 1|+34938905609|http://elcigrodor.com/|4.4|1617|41.3477829|1.6963854|1
+1943082205445623172|L'Era Pizzeria|Pizza restaurant;Italian restaurant|Carrer del Progrés, 3|+34938904600|http://www.pizzerialera.es/|4.4|264|41.346905|1.6943827|1
+212310111549413191|Tr3s de N9u|Restaurant|Carrer de Ramon Freixas, 35|||4.5|298|41.3405999|1.6982816|1
+2301405123839827190|Il Forno d'Aroma|Pizza restaurant;Italian restaurant|Carrer de Santa Digna, 12|+34938175000||4.1|175|41.3453751|1.7016551|1
+2460132781128398164|Cal 33|Mediterranean restaurant;Tapas|Rambla de Nostra Senyora, 33|+34651419569||4.4|134|41.345168|1.7005415|1
+2996152567206266719|Guga Pizzeria|Pizza restaurant|Avinguda de Lluís Companys, 6|+34691394748|http://www.pizzeriaguga.com/|4.4|1349|41.3386977|1.7035415|1
+3020440784242374896|Restaurant Mestizo|Restaurant|Raval de la Font, 6|+34931298321||4.8|615|41.348728|1.700428|1
+3098709418645792527|Grami|Restaurant;Vermouth bar|Plaça de l'Estació, 1|+34672898653||4.6|27|41.3448582|1.703164|1
+3172819352197948121|Bar Restaurant La Central|Restaurant;Wine bar|Carrer de la Múnia, 25 (Pol. Domenys)|+34931293895|https://restaurant-lacentral.com/|4.3|875|41.3391685|1.6870676|1
+3282754749636460614|Cal Ramon|Bar;Mediterranean restaurant|Plaça de Sant Joan, 13|+34938921234|https://instagram.com/calramon_vilafranca|4.5|1348|41.3461118|1.6983127|1
+3486437803597518956|MD's Lounge y Cafè|Restaurant;Cafe|Carrer del Parlament, 5|+34932781002||5.0|18|41.3424002|1.6972186|1
+3612071120372197586|Vila Rico Kebab|Kebab shop|Avinguda d'Europa, 21|+34935046348||4.1|154|41.3394156|1.7006856|1
+3710174343620142537|Bar Victòria|Bar & grill;Restaurant|Carrer d'Amàlia Soler, 97|+34932064692|https://www.instagram.com/femunvictoria/|4.8|71|41.3418638|1.6982152|1
+3759735899876105453|Dallas Pizza|Pizza restaurant;American restaurant|Passatge del Noucentisme, 34|+34938925462|https://dallaspizza.es/|4.3|314|41.3400087|1.7068654|1
+3934502786827223725|Precuinats Márquez|Takeout restaurant|Carrer de Martorell, 29|+34938181469||4.6|52|41.3542948|1.7026702|1
+4755893610969899600|KPC Vilafranca|Halal restaurant;Kebab shop|Avinguda de Tarragona, 125|+34938174203|http://www.kpchalal.com/|4.1|598|41.3390293|1.6914979|1
+4759406500404489261|Bar Tony|Tapas bar|Carrer de Mas i Jornet, 3|+34931694391||4.4|197|41.3503251|1.7026886|1
+5031094728039613422|Bar Catalunya|Bar & grill;Breakfast restaurant|Carrer de Melió, 115|+34935166240|https://linktr.ee/barcatalunya|3.8|823|41.3470183|1.708069|1
+5154778547465079454|Bar Restaurant El Casino|Bar & grill;Mediterranean restaurant|Rambla de Sant Francesc, 25|+34613389747||3.4|1023|41.3454765|1.6987927|0
+517015803769658838|Restaurant Ronda de Mar|Bar & grill;Seafood restaurant|Av. Ronda de Mar, 45|+34938198156||3.6|191|41.3352687|1.7006959|1
+5236438160732768032|Bar El Paseo|Restaurant;Bar|Av. Catalunya, 16|+34936598415||3.8|422|41.3476386|1.690897|1
+5670923344321251826|Manpuk|Japanese restaurant;Ramen|Plaça de Santa Maria, 3|+34938528121|https://www.manpuk.com/|4.4|390|41.3467508|1.6970759|1
+5684452669129911715|El Coro Café|Coffee shop;Bar|Plaça de Sant Joan, 5|+34932061291||4.0|877|41.3459197|1.6987213|0
+5774294536754917131|Cafè de la Rambla|Mediterranean restaurant|Rambla de Nostra Senyora, 8|+34938921052||4.0|815|41.3454398|1.7000907|1
+5802338613886071345|Restaurant Nou Bacus|Mediterranean restaurant|Carrer d'Eugeni d'Ors, 56|+34930150711||4.5|606|41.3422099|1.6912568|1
+581387471259893952|Hídric Gastrobar|Restaurant;Bar|Antic Camí de Sant Martí, s/n (Complex Aquàtic)|+34661839781|https://www.complexaquatic.cat/hidric/|4.0|491|41.3479133|1.6849396|1
+5880873659570387875|Cafeteria Restaurant La Penedès|Mediterranean restaurant;Cafeteria|Carrer d'Igualada, 78|+34938924271|https://www.lapenedes.cat/|4.2|910|41.350382|1.7055395|1
+6069299089894283606|Snack Burger & Taco|Fast food restaurant|Carrer dels Ferrers, 80|+34631230549||4.4|73|41.3488175|1.7000097|1
+6267541138244093219|La Taqueria Halal|Fast food restaurant|Carrer del Parlament, 5|+34601516220||3.9|40|41.3425301|1.6972317|1
+6324166385382273258|Piccola Pizzeria|Pizza restaurant;Italian restaurant|Carrer del Casal, 1|+34938198185|http://www.pizzeriapiccola.cat/|4.4|529|41.3443951|1.7006426|1
+6398280617437466209|El Tupí Menjars com a Casa|Takeout restaurant|Carrer de Germanor, 4|+34938170719|https://www.eltupi.com/|4.2|69|41.3420832|1.6962308|1
+6586651731025215062|El Forat del Pany|Restaurant;Concert hall;Night club|Carrer del Pati del Gall, 11|+34938924236|https://elforatdelpany.cat/|4.4|427|41.3494469|1.7028334|1
+6816295218065916107|Entrepaneria Les Clotes|Sandwich shop|Carrer de Torrelles de Foix, 15|+34938905772||4.2|61|41.3496951|1.6963353|0
+7036372373522044099|Telepizza|Pizza restaurant;Pizza delivery|Av. de Barcelona, 85|+34938181600|https://www.telepizza.es/|3.6|547|41.346576|1.704266|1
+7175334299426874343|Kanalla (7 de Nit & Biennal)|Pizza restaurant|Carrer de Santa Magdalena, 49|+34938180512|http://www.kanalla.cat/|4.0|590|41.3505556|1.7005556|1
+7180534220030236436|Dona'ns la Llauna|Restaurant|Carrer de la Beneficència, 15|+34698928501||4.9|18|41.3484552|1.6977599|0
+7246733314472607668|Gala Urban Food|Hamburger restaurant|Carrer d'Amàlia Soler, 8|+34665988681|https://www.galaurbanfood.com/|4.2|754|41.3438259|1.7012631|1
+7403208216933325417|Restaurant Jawhart Chamal|Halal restaurant|Carrer de Sant Sadurní, 47|+34932123547||4.7|44|41.3522897|1.7025557|1
+7530776214035527105|El Gat Blau|Catalan restaurant;Mediterranean restaurant|Carrer d'Amàlia Soler, 120|+34610243747|http://www.elgatblau.cat/|4.1|306|41.3411111|1.6963889|1
+7594640610387294681|Bar Restaurant Drac|Restaurant|Rambla de Sant Francesc, 21|+34935385672||3.5|100|41.3455137|1.6983386|1
+7942153845063946396|Bar Restaurant Totty|Restaurant;Bar;Pizza|Carrer de Montserrat, 6|+34673319801||3.8|92|41.3491411|1.7012319|0
+7969749788975280421|Bar Los Picatochos|Tapas bar;Mediterranean restaurant|Carrer d'Igualada, 38|+34931021417||4.3|12|41.3486545|1.7037606|1
+8029355920326741643|Sibaris|Restaurant|Carrer del Carme, 8|+34632887600||4.1|24|41.347272|1.699794|0
+8540437367366383967|Pizzeria Nou Cal Turbo|Italian restaurant;Pizza restaurant|Carrer de Santa Clara, 36|+34935386969|https://www.pizzeriacalturbo.es/|4.4|1417|41.3469491|1.7020681|1
+8863739545013479890|Torradeta|Bar;Cocktail bar|Rambla de la Girada, 62|+34937044521||4.1|107|41.3375835|1.7016661|1
+9244925382932879982|Mi Rincón Valluno|Colombian restaurant|Carrer d'Igualada, 38|+34611716822||4.6|83|41.3486545|1.7037606|1
+9405429319232193925|El Racó de la Calma|Restaurant|Carrer del Casal, 1|+34938199299||4.0|121|41.3443947|1.7005972|0
+9464733000395590231|Mihran Bar Restaurant|Sandwich shop;Tapas bar|Av. Catalunya, 18|+34938173600||3.5|877|41.347747|1.6906578|1
+9478120641703145523|La Flauta|Bar & grill;Spanish restaurant|Carrer de l'Espirall, 68|+34933803798||3.0|92|41.3561915|1.7063268|0
+9533862721720971191|Can Tina|Restaurant|Carrer del Coll, 7|+34747775304||4.5|265|41.3460174|1.6973701|1
+9892121793312224556|Taverna de l'Ateneu|Mediterranean restaurant;Wine bar|Carrer de l'Ateneu, 18|+34938900817||4.5|381|41.3428802|1.6988639|1

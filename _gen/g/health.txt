@@ -1,0 +1,81 @@
+10089216259924409937|Òptica Universitària|Optician;Audiologist;Contact lenses supplier;Optometrist|Rambla de Nostra Senyora, 22|+34938923156|https://www.opticauniversitaria.es/|4|66|41.3450038|1.6992838|1
+10380782682279684054|MUB Fisioteràpia i Entrenament|Physical therapist;Personal trainer|Carrer d'Amàlia Soler, 121|+34690733196|https://www.mubvilafranca.com/|5|55|41.3412511|1.6971037|1
+10520874233960525107|Serveis Mèdics Penedès|Medical Center;Dental clinic;Emergency care physician;Medical group|Plaça de la Creu de Santa Digna, 1|+34938172299|http://www.smp.cat/|2.4|523|41.343076499999995|1.701754|1
+1104089596156322736|Daniela Psicologia|Psychologist|Carrer de Guardiola|+34931006513|http://www.danielapsicologia.es/|5|12|41.3542449|1.7009155|1
+11223333498345018256|Lidia Llopart Lobato|Podiatrist|Av. Catalunya, 14|+34938199237|http://www.podologiallopart.com/|4.8|28|41.347409299999995|1.6913235999999998|1
+1142703110860353683|Clínica Veterinària Viladevet|Veterinarian|Carrer de Sant Julià, 30|+34938199917|http://www.viladevet.com/|4.9|215|41.3447373|1.6953724|1
+11860722861113879492|Clínica Dental Albert Rodriguez|Dentist;Cosmetic dentist;Dental clinic;Dental implants periodontist|Carrer d'Amàlia Soler, 20|+34693724573|https://www.clinicaalbert.com/|4.9|26|41.343298|1.7007360999999999|1
+12196962207601652838|Farmàcia Laura Rey|Pharmacy|Carrer d'Igualada, 48|+34938181581|https://www.farmacialaurareyfmas.com/|3.8|56|41.3489966|1.7039372|1
+12412514983485144642|Clinica Podologica Les Clotes|Podiatrist|Carrer de la Beneficència, 13|+34938920926||5|9|41.3485412|1.6974662999999999|1
+12453835150326704007|Òptica Universitària|Optician;Contact lenses supplier;Optometrist;Sunglasses store|Carrer de la Parellada, 6-8|+34938923963|https://www.opticauniversitaria.es/|4.4|32|41.3467197|1.6988183|1
+12574812926591692624|Vilafranca|Medical clinic|Carrer d'Amàlia Soler, 20|+34938915617||3.8|16|41.3434476|1.7006276999999999|0
+12760876150355688375|Anna Romeu - Psicología|Psychologist;Psychotherapist|Carrer del Migdia, 31, 1r C|+34607479988|http://www.annaromeu.com/|5|7|41.3441736|1.7002566|1
+12818192881233501654|Albert Pi - Psicòleg Vilafranca|Psychologist;Psychotherapist|Carrer del Migdia, 31||https://psicologiapi.com/|5|12|41.3441736|1.7002566|1
+12885455646876719194|Fisioterapia y Osteopatía - MIGUEL CAMPOS|Physical therapist;Osteopath;Physical therapy clinic|Carrer de la Parellada, 20|+34635671072|https://www.miguelcampos.es/|5|7|41.3463992|1.6993641|1
+12912775927244537194|Alba Jimeno Psicóloga|Psychologist|Carrer del Bisbe Morgades, 19|+34611008053|http://albajimenopsicologa.es/contactame/|4.2|5|41.342850299999995|1.6983766|0
+12971457749357172630|Òptica Vila Visió|Optician|Carrer dels Ferrers, 3|+34938923850|https://vilavisio.es/|4.4|16|41.3472124|1.698537|1
+13326178221841655419|Psicólogos Vilafranca - Centre Psiconscients|Psychologist;Child psychologist;Neuropsychologist;Psychopedagogy clinic|Carrer del Bisbe Morgades, 19|+34611725200|https://www.psiconscients.es/|4.9|71|41.3427637|1.6983632|1
+13818736372323483015|Òptica Roig Vilafranca|Optician;Optometrist|Rambla de Sant Francesc, 15|+34938922194||4.9|47|41.3456913|1.6979821|1
+13882407100762576864|Estética Dental Vila|Dentist;Cosmetic dentist;Dental hygienist;Dental implants periodontist|Carrer dels Ferrers, 60, 1er|+34938921544|https://esteticadentalvila.com/|4.9|176|41.3482905|1.6996475|1
+13987514536640208589|GIRAVET CENTRE VETERINARI|Veterinarian|Rambla de la Generalitat, 12|+34938199155|http://giravet.com/|4.7|182|41.337146|1.703757|1
+14105960871154126491|Clínica Origen Psicologia i Psiquiatria|Psychologist|Av. de Barcelona, 77||https://www.clinicasorigen.es/clinica-psicologica/clinica-psicologia-origen-en-vilafranca-del-penedes-barcelona/|5|32|41.3464551|1.7035422|1
+14354665317799613890|Sandra Giménez Montcusí - Psicòloga|Psychologist;Child psychologist;Marriage or relationship counselor;Psychosocial therapist|Rambla de Sant Francesc, 1, 2n 2a|+34622252154|http://www.sandragimenezmontcusi.com/|5|25|41.345599|1.6976816|1
+14815646488432351556|Clínica de Fisioteràpia Mònica Guilera|Physical therapist|Rambla de la Girada, 77|+34636166469||4.2|19|41.336233799999995|1.7022317|1
+14817796436941570028|Òptica Badia|Optician|Carrer dels Ferrers, 15|+34938181597|https://www.facebook.com/OpticaBadia/?ref=br_rs|4.8|26|41.3473629|1.6986504999999998|1
+1496650942917721470|Cristina Callao Psicologia-Sexologia|Psychologist|Carrer de Tossa de Mar, 11, 2º 2ª|+34627010639|http://www.cristinacallao.es/|5|40|41.3407342|1.696505|1
+14975565107884853021|Miostaf Clínica de Fisioteràpia|Physical therapist;Beauty salon;Gym;Osteopath|Av. de Barcelona, 35|+34938924449|http://www.miostaf.com/|4.8|94|41.3460883|1.7023308|1
+15041727136102052418|PODOLOGIA MÒNICA CAÑELLAS|Podiatrist|Carrer d'Oviedo, 4|+34679847401||4.4|7|41.3444036|1.6959364|0
+15074188394753894137|Podologia Alvar Francés|Podiatrist|Carrer d'Amàlia Soler, 104|+34644310620|https://www.podologiaalvarfrances.com/|4.9|50|41.3414223|1.6969359|1
+15363848056545447559|Farmàcia Amadó|Pharmacy|Carrer de Sant Pere, 2|+34938901239|http://www.farmaciaamado.com/|4.8|221|41.345478899999996|1.6972582999999999|1
+15512715609112253482|gafas.es Poble Nou|Optician;Contact lenses supplier;Eye care center;Optometrist|Carrer dels Boters, 2||https://marketing.net.gafas.es/ts/i4661476/tsc?amc=socialorg.brillende.501607.512285.55163&smc1=smc1=es-lp&rmd=3&trg=https://www.gafas.es/storepage/?store=23771|4.5|91|41.342296399999995|1.697358|1
+1584187748189337354|Clínica Dental Vitaldent|Dental clinic;Dental hygienist;Dental implants periodontist;Dentist|Av. de Barcelona, 1|+34931711203|https://clinicas.vitaldent.com/barcelona/clinica-dental-vitaldent-vilafranca-del-penedes-310/|4.7|293|41.3459869|1.7012671|1
+1591716168183707515|Clinica Podològica Centellas|Podiatrist;Medical clinic|Carrer de Sant Bernat, 7|+34938921321|http://www.clinicacentellas.com/|4.8|20|41.346538699999996|1.6968866|1
+16339258289613045307|Clínica Dental Penedès|Dental clinic;Cosmetic dentist;Dental implants periodontist;Dentist|Carrer de Cal Bolet, 1, 2º2ª|+34938901422||4.5|140|41.3445162|1.6997046999999998|1
+16393743796672716391|Farmàcia Nord Vilafranca|Pharmacy|Carrer Subirats, 16|+34932655153||4.2|97|41.3516159|1.7068504999999998|1
+16451838690267793369|MILENIUM MEDICAL|Medical Center|Carrer del General Prim, 9, 1° 5|+34938199020|http://www.mileniummedical.com/|4|50|41.3457217|1.6968356999999998|1
+16472833178657482260|Centre Psicoteràpia i Mindfulness Mercè Salat|Psychotherapist;Psychologist|Carrer de Menéndez y Pelayo, 20, Baixos|+34608437727||4.2|5|41.3407407|1.6990002|1
+16850213060936601573|Clínica Dental SMP|Dental clinic;Dental implants periodontist;Dentist;Endodontist|Carrer de Santa Digna, 27|+34695130927||4.4|30|41.343798|1.7019369|1
+16919759535693971306|ARASALUT|Psychologist|Plaça Josep Anselm Clavé, 10|+34616491032|http://www.arasalut.com/|5|25|41.347028|1.7008588999999998|1
+17030627756962757685|Centre de Fisioteràpia i Osteopatia Laura Ventosa|Physical therapy clinic;Osteopath;Physical therapist|de, Carrer de l'Espirall, 58, Local 4|+34682744604|https://osteopatialauraventosa.com/|4.9|11|41.3542825|1.7051185|1
+17103147010222672622|Anna Escobar Psicologia|Psychologist;Psychotherapist|Carrer del Carme, 3, número 3|+34694228360|https://www.encrisis.net/|5|18|41.347083399999995|1.7004409999999999|1
+177709394658138976|HOSPITAL VETERINARIO VILAFRANCA|Animal hospital;Ambulance service;Emergency veterinarian service;Veterinarian|Av. de Barcelona, 76|+34930163744||3.3|435|41.3481326|1.7128613|1
+17831439760052589521|Clínica Dental Adeslas|Dental clinic;Cosmetic dentist;Dental hygienist;Dental implants periodontist|Rambla de Nostra Senyora, 23|+34900229922|https://www.adeslasdental.es/clinicas/clinica-dental-adeslas-Vilafranca-del-Penedes|4.3|279|41.3453441|1.7008949|1
+17958543744912362273|Thais Casals Psicòloga a Vilafranca - Millora Autoestima, ansietat, dependència emocional, estres laboral,coaching|Psychologist;Coaching center;Psychotherapist|Avinguda de Tarragona, 62, baixos|+34693560183|http://www.thaiscasals.com/|5|5|41.3427728|1.6961247|1
+18059450050579355184|Òptica La Girada|Optician;Contact lenses supplier;Optometrist|Rambla de la Girada, 74|+34938922194||4|6|41.3364464|1.7016398|1
+18395284861746141445|Farmàcia Miralles Jonch|Pharmacy;Homeopathic pharmacy|Carrer de la Cort, 1|+34938920123||3.9|48|41.3469055|1.6984579|1
+1841768825337390039|Hospital Veterinari del Penedès - Vilafranca del Penedès|Animal hospital;Emergency veterinarian service;Hospital department;Laboratory|Av. de Barcelona, 12|+34938172261|https://www.hospitalveterinaripenedes.cat/|4.3|981|41.345902099999996|1.702478|1
+1873068653775235508|SIA Centro Psicológico|Psychologist;Medical Center|Carrer del Migdia, 31, 1b|+34628038855|http://www.psicologalourdesmartinez.com/|5|9|41.3441736|1.7002566|0
+215990192399939404|Farmàcia Avinguda Tarragona|Pharmacy|Avinguda de Tarragona, 61|+34938905645|http://farmaciaavtarragona.com/|4.4|54|41.3428519|1.6966048|1
+2210722955104391224|Somriu Penedès SCCL · Psicologia Vilafranca|Wellness center;Child psychologist;Neuropsychologist;Psychologist|Plaça dels Segadors, 2|+34722185096|http://somriupenedes.cat/|5|24|41.352254599999995|1.7012049|1
+2243173097342042596|EVA Psicologia|Psychologist|Avinguda de Tarragona, 1, 2n|+34690110958|https://evapsicologia.cat/|5|18|41.3440996|1.6984878|1
+2667319548766893055|Noelia Mora Psicologia|Psychologist|Carrer del Parlament, 30|+34633238742||5|50|41.3423669|1.6966295|1
+2856090748512315934|Unitat de la Mà SMP|Medical Center|Plaça de la Creu de Santa Digna, s/n|+34938172299|https://smp.cat/unitat-de-la-ma/|5|19|41.3429009|1.7016952|1
+3042068624177630880|Farmàcia Pedrerol|Pharmacy|Carrer de la Parellada, 39|+34938920591||4.6|34|41.346351|1.7000964|1
+3408705635883832933|Farmàcia Sant Julià|Pharmacy|Carrer de l'Arboç, 16|+34938901796|https://www.farmaciasantjulia.com/|4.6|107|41.3447178|1.6942239|1
+3460946202511465762|Fisioteràpia i Osteopatia Marta Tena|Physical therapist;Osteopath|Carrer de J. V. Foix, s/n|+34610840339||5|177|41.3377609|1.6958139|1
+3505342981370569010|Vital Salut (medicina tradicional xinesa)|Medical clinic;Acupuncture clinic|Rambla de la Girada, 30|+34938170046|http://www.vitalsalut.es/|4.8|40|41.338916|1.701649|1
+3766305733839637627|Lorena Pérez Psicòloga|Psychologist|Rambla de Sant Francesc, 1, 2n 4a|+34690618760|http://lorenaperezpsicologa.com/|5|28|41.345599|1.6976816|1
+4176192180750606982|Vila Dental|Dental clinic;Orthodontist;Pediatric dentist|Rambla de Nostra Senyora, 24|+34938260098|http://www.viladental.com/|4.8|161|41.3449469|1.6992461|1
+4336266215201400373|Térmens Clínica Podològica|Podiatrist|Av. de Barcelona, 23|+34938923685|http://www.clinicatermens.com/|4.9|22|41.3460001|1.701988|1
+4613325094476254349|Farmàcia Ortopèdia Olivé|Pharmacy;Orthopedic supply|Carrer de l'Espirall, 23-27|+34938922144|http://farmaciaolive.com/|4.5|103|41.3525484|1.7024968|1
+5106133836457587104|Psicòloga Gisela Ricciuto|Psychologist|Carrer de Tossa de Mar, 11, 2n 2a|+34660816651||4.8|16|41.3407339|1.6965053|1
+5330943969989381087|Clínica Dental Francadent|Dental clinic;Orthodontist|Passeig de Rafael Soler, 5|+34938170545|http://www.francadent.com/|4.8|88|41.3421968|1.7006253|1
+5980720757526667243|Centre Veterinari Poble Nou|Animal hospital;Veterinarian|Carrer d'Ignasi Iglesias, 26|+34938172058|https://centreveterinaripoblenou.com/|4.8|525|41.3400127|1.6979663|1
+6211756688277060407|De Cap a Peus|Podiatrist;Physical therapist|Carrer d'Ignasi Iglesias, 36|+34931384282||4.7|31|41.3395739|1.6971158|1
+6621412852524693368|SIQUA – Coworking de Salut|Physical therapist;Nutritionist;Psychologist|Carrer del Parlament, 30|+34688733911|https://www.siqua.cat/|5|25|41.3423669|1.6966295|1
+6660186808185056104|Anna Julià Garcia, psicòloga|Psychologist|Avinguda de Tarragona, 1, 2n|+34639409197||5|18|41.3440628|1.6985285|1
+6782360287776756736|Farmàcia M. Mercè Benedicto|Pharmacy|Carrer de la Cort, 37|+34938920176|https://farmaciabenedicto.com/|4.6|87|41.3460343|1.6978185|1
+7806413617115436147|Clínica Dental Garbí|Dental clinic|Carrer d'Hermenegild Clascar, 27|+34638779935|https://www.dentalgarbi.com/|4.8|150|41.3466374|1.6948981|1
+7846392573876839855|Roc Estrada, psicòleg|Psychologist|Carrer del Carme, 4|+34623024905|http://www.rocestrada.com/|5|14|41.3472562|1.6996679|1
+7895395130399332442|Fisioteràpia El Centre|Physical therapist;Osteopath;Nutritionist|Carrer Subirats, 8|+34722505258|http://www.fisioterapiaelcentre.cat/|4.9|149|41.3517327|1.7069516|1
+8061999788488419619|Farmàcia Puerto|Pharmacy|Carrer d'Amàlia Soler, 130|+34938903026||3.8|37|41.3407785|1.6958904|1
+8286475038827230527|El Queixal del Seny|Dentist|Carrer de Tossa de Mar, 22|+34938903372|https://elqueixaldelseny.cat/|4.3|17|41.3402285|1.6964981|1
+8349925959038893121|Simbòlics Psicoteràpia|Psychologist;Child psychologist|Avinguda de Tarragona, 1, 2n B|+34690697215|https://www.simbolics.cat/|5|8|41.3441069|1.6983847|1
+8376467843455749484|Idzi Dental|Dentist;Orthodontist|Carrer d'Amàlia Soler, 14|+34938915421|https://dentalidzi.es/|4.9|149|41.3435998|1.7009848|1
+8402068381658212467|Eurodent|Dental clinic|Carrer de la Font, 23|+34938181958|https://clinicaeurodent.es/|4.7|62|41.347374|1.699321|1
+8663166386393414180|Marta Bolea, psicòloga sanitària|Psychologist|Carrer del Migdia, 31, 1r C|+34638096860|https://martaboleapsicologia.com/|5|13|41.3441736|1.7002566|1
+8999833853411710505|Elna Fisioteràpia i Salut|Physical therapist;Osteopath|Carrer d'Oriol, 24|+34678554183|http://www.elna.cat/|5|12|41.3462765|1.6945208|1
+9181294836774719052|ASSEP – Centre de Recursos Psicològics|Psychologist;Speech therapist|Carrer de la Indústria, 14|+34938924161|https://asseponline.com/|4.6|11|41.3465372|1.6985078|1
+9206453056903241781|SDS Dental Clinic|Dental clinic;Orthodontist|Carrer de la Lluna, 4|+34676344959|https://sdsdental.es/|5|189|41.3473373|1.7009036|1
+9587939722343421061|Centre Veterinari del Penedès|Veterinarian|Carrer de Torrelles de Foix, 42|+34938902390|http://centreveterinaridelpenedes.es/|4.8|147|41.3498175|1.6957348|1
+9847171932425209042|Vistaòptica Vilafranca|Optician|Carrer de la Cort, 39|+34938180456|https://vistaoptica.es/|4.4|20|41.345934|1.6977617|1
