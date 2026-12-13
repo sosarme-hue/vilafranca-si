@@ -86,3 +86,38 @@
 9478120641703145523|La Flauta|Bar & grill;Spanish restaurant|Carrer de l'Espirall, 68|+34933803798||3.0|92|41.3561915|1.7063268|0
 9533862721720971191|Can Tina|Restaurant|Carrer del Coll, 7|+34747775304||4.5|265|41.3460174|1.6973701|1
 9892121793312224556|Taverna de l'Ateneu|Mediterranean restaurant;Wine bar|Carrer de l'Ateneu, 18|+34938900817||4.5|381|41.3428802|1.6988639|1
+4704178226016689578|Viena|Fast food restaurant|Avinguda de Tarragona, 143|+34938906268|http://www.viena.es/|3.9|3049|41.3353132|1.6857423|1
+7536385528765356313|Navarro's|Catalonian restaurant;Mediterranean restaurant;Tapas bar|Av. Ronda de Mar, 25|+34931694363|https://www.restaurantlosnavarros.com/|4.2|1654|41.3351435|1.6992978|1
+4986921510617447179|Restaurant Xinès Shanghai|Chinese restaurant|Passatge Camp dels Rolls, 15|+34938171789||4.2|1406|41.3442394|1.7026013|1
+15296662324276826082|El Caliu|Mediterranean restaurant|Carrer del Casal, 26|+34938915520|https://www.elcaliuvilafranca.com/|4.4|1399|41.343815|1.700988|1
+4037188450748663045|Restaurant Tresviso|Restaurant;Italian restaurant;Mediterranean restaurant|Rambla de la Girada, 38|+34668518684||4.5|1267|41.3383333|1.7016667|1
+17502643396010897175|Sushi He|Japanese restaurant;Sushi restaurant|Rambla de Sant Francesc, 21|+34938921259||3.9|1263|41.3455147|1.6983414|1
+11550712016916880085|Restaurant Can Bellés|Catalonian restaurant|Carrer d'Amàlia Soler, 179|+34938174363|http://canbelles.com/|4.4|1164|41.3390178|1.6931701|1
+7145107142412131525|Frankfurt Münster 2|Fast food restaurant;Snack bar|Rambla de la Girada, 105|+34936884580||4.1|988|41.3353142|1.7021601|1
+17470678411896764095|Mussonades|Mediterranean restaurant|Rambla de Nostra Senyora, 41|+34938915386||4.4|930|41.3449079|1.7001349|1
+5721946769140418693|Tu Pizzería Vilafranca|Pizza restaurant;Pizza takeaway|Rambla de la Girada, 82|+34933088892||3.7|915|41.3360057|1.7016045|1
+16517311382130491371|La Vinya del Mar|Rice restaurant;Mediterranean restaurant|Passatge Camp dels Rolls, 4|+34938175769|http://lavinyadelmar.com/|4.4|892|41.3436201|1.7019256|1
+12546531966701539205|La Fàbrica|Japanese restaurant;Asian restaurant;Mediterranean restaurant|Carrer Hermenegild Clascar, 4|+34938171538|http://www.restaurantlafabrica.com/|4.4|1997|41.3462156|1.6961189|1
+17814112851973169690|El Convent|Catalonian restaurant|Carrer de la Fruita, 12|+34931694384|http://www.elconvent.cat/|4.5|798|41.3476373|1.6984228|1
+9787584078750722301|Namaste Vilafranca|Indian restaurant|Carrer de Ramon Freixas, 35|+34935169672|https://namastecatlunya.es/vila-franca/|4.8|791|41.3405999|1.6982816|1
+12670353384622865010|La Trebbia|Pizza restaurant|Plaça de la Sardana, 3|+34938171399||4.3|711|41.3445528|1.6933227|1
+12745390259209230444|La Barraca del Delta|Mediterranean restaurant;Seafood restaurant|Carrer de Pere el Gran, 7|+34938199518||4.3|658|41.3421631|1.6945028|0
+3628793800478487544|Cal Joanet|Catalonian restaurant;Brewery;Mediterranean restaurant|Carrer del Comerç, 25|+34938902984|https://www.caljoanet.es/|4.3|627|41.3444592|1.7037962|1
+16182842509430311915|La Llar de la Vila|Pizza restaurant;Italian restaurant|Rambla de Nostra Senyora, 39|+34938900649|http://www.lallardelavila.com/|3.7|595|41.3449767|1.7002376|1
+11354860377288802965|The Spice|Indian restaurant|Rambla de la Girada, 94|+34938198295||4.0|558|41.3356873|1.7016266|1
+17900816844000552061|Fuji|Japanese restaurant;Sushi restaurant|Carrer de la Muralla de Sant Magí, 6|+34931245188||4.1|546|41.3466266|1.7012062|1
+6365210478373870988|Asia Oriental Taste|Japanese restaurant|Carrer de la Font, 4|+34656181427|http://asiarestaurants.es/|4.2|531|41.3469197|1.6989996|1
+15637231711788448496|Restaurant Vilagut|Catalonian restaurant|Carrer del Bisbe Estalella, 15|+34646405247|http://www.vilagutrestaurant.com/|4.7|526|41.3453607|1.7065378|1
+4497889562493497569|La Bota del Racó|Catalonian restaurant;Mediterranean restaurant|Plaça de l'Estació, 5|||4.0|495|41.3448482|1.702779|1
+17753430908809593556|Meraki|Mediterranean restaurant|Plaça de Jaume I, 15-17|+34938328708|http://merakivilafranca.es/|4.5|448|41.3469123|1.6958833|1
+6826207364989298708|Frankfurt Münster 1|Fast food restaurant|Carrer de Moja, 1|+34938902513||4.1|447|41.3409939|1.6943808|1
+1926583192099527985|La Ben Parida|Hamburger restaurant|Carrer del Dos de Maig, 4|+34722858248|http://www.benparida.com/|4.3|429|41.346764|1.7011872|1
+6586651731025215062|El Forat del Pany|Restaurant;Concert hall;Night club|Carrer del Pati del Gall, 11|+34938924236|https://elforatdelpany.cat/|4.4|427|41.3494469|1.7028334|1
+12972729967515661463|El Gaucho Italiano|Italian restaurant;Argentinian restaurant|Carrer del Parlament, 4|+34930199175||4.6|389|41.3434726|1.698617|1
+16576729338119675109|Frankfurt Vilafranca|Fast food restaurant;Sandwich shop|Carrer de la Muralla de Sant Magí, 2|+34930293221||4.2|375|41.3463707|1.7013011|0
+14223164570372189240|Antonio's Kebab Teteria|Kebab shop;Pakistani restaurant|Av. de Barcelona, 49|+34672880136||4.2|354|41.3461743|1.7026677|1
+13936260270939530256|Pati de l'Escorxador|Restaurant|Carrer de l'Escorxador, 19-21|+34622958732||4.0|341|41.3491843|1.6963637|1
+2513690979133393514|Bistrot|Kebab shop|Rambla de la Girada, 54-56|+34935389170||3.8|326|41.3377772|1.7016498|1
+12833495022699099453|Ali Baba Kebab & Pizzeria|Halal restaurant;Kebab shop|Avinguda de Tarragona, 74B|+34935344932||4.2|314|41.3423717|1.6955561|1
+13574742877219781828|Fiero Pizzeria|Pizza restaurant|Carrer de la Muralla de Sant Magí, 6|+34931312528|https://fieropizzeria.com/|4.6|268|41.3466266|1.7012062|1
+13948288704779553999|Tataki Sushi|Japanese restaurant;Sushi restaurant|Passatge Camp dels Rolls, 7|+34622636263||4.4|260|41.3437154|1.7022248|1

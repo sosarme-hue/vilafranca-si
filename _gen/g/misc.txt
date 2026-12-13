@@ -17,3 +17,17 @@
 7095217887847786886|Mercat Municipal de la Carn|Market|Plaça del Vall del Castell, 17|+34938920562||4.1|204|41.3478085|1.6963587|1|mercat
 11149207548963380798|Parking Saba Plaça del Penedès|Parking lot;Electric vehicle charging station|Plaça del Penedès|+34935575627|https://www.saba.es/|3.7|357|41.3447|1.6984|1|park
 12320795352928657675|Parking Saba Cal Rondina|Parking lot|Carrer del Cid, 40|+34935575627|https://www.saba.es/|3.4|102|41.3467034|1.7038291|1|park
+3768286512820568740|EsclatOil|Gas station|Ctra. Barcelona, 115-117|+34938181964|https://www.bonpreuesclat.cat/|4.3|1161|41.348041|1.710321|1
+6193822024925112782|Petromiralles Vilafranca|Gas station|Carrer de la Múnia, 19|+34938173040|https://www.petromiralles.com/|4.1|661|41.338981|1.687724|1
+1800910308188610888|Cinema Kubrick|Movie theater|Carrer del General Prim, 7|+34938902413|https://www.kubrickcinema.cat/|4.3|672|41.3456113|1.6971142|1|culture
+7416227815587234377|Casal Societat La Principal|Cultural association;Performing arts theater|Rambla de Nostra Senyora, 37|+34938900123|http://www.casal.org/|4.2|663|41.3451749|1.7003985|1|culture
+12297718243204413189|Can Bruna Escape Room|Escape room center|Carrer del General Zurbano, 24|+34626994824|https://canbruna.cat/|4.8|520|41.348175|1.70456|1|culture
+9735962078997865657|Auditori Maria Rosa Juncosa|Auditorium|Av. Catalunya, 15|+34938175329|https://espectacles.vilafranca.cat/|4.2|461|41.3485368|1.688446|1|culture
+1439874412880343043|Àrea d'autocaravanes|RV park|Carrer d'Eugeni d'Ors, 64|+34938181254|http://turismevilafranca.com/autocaravanes-vilafranca-del-penedes|4.0|461|41.3395834|1.6902933|1|park
+5648551666976883043|Consorci Sociosanitari de Vilafranca|Aged care|Avinguda del Garraf, 3|+34938905136|http://www.cssv.es/|3.9|407|41.339611|1.7044574|1|publ
+1924594667304422233|Repsol Av. de Barcelona|Gas station|Av. de Barcelona, 34-36|+34938901227|https://www.repsol.es/|4.0|401|41.3461743|1.7037526|1
+8117592365863627528|Moeve Cinc Ponts|Gas station|N-340, km 1213|+34938921452|https://www.moeve.es/|3.7|315|41.350126|1.720981|1
+2083346201371121928|Teatre Municipal Cal Bolet|Performing arts theater|Carrer de Cal Bolet, 3|+34938904133||4.3|363|41.3444444|1.7|1|culture
+3851834166915302210|Flipping Park|Theme park;Bowling|Avinguda de Tarragona, 131|+34937681101|https://www.flippingpark.com/|4.0|325|41.3373621|1.6893243|1|culture
+13790750993435058590|Oficina de Correos|Post office|Avinguda de Tarragona, 89|+34938903106|http://www.correos.es/|2.2|278|41.3419685|1.6957027|1|publ
+12194910533828337125|Parc del Tívoli|Park|Carrer del Bisbe Morgades, 8|||4.1|275|41.3426105|1.6978773|0|park

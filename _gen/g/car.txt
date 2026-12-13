@@ -40,3 +40,9 @@
 12192242737994011454|Metálicas Urbano|Millwork shop;Automation company;Door supplier;Garage door supplier|Carrer de Mossèn Coy, 5, Bajos|+34938921435|https://metalicasurbano.com/|4.6|54|41.351248999999996|1.702246|1
 10073383252386440231|Mudanzas REDEXA|Moving service;Car rental agency;Moving and storage service;Transportation service|Carrer dels Falcons de Vilafranca|+34631040482|https://linktr.ee/MudanzasRedexa|5|45|41.3348224|1.6999183999999998|1
 3270434314703318999|JEDO|Bathroom remodeler;Electrician;Kitchen remodeler;Painter|Carrer d'Eugeni d'Ors, 36, 2A|+34675848973|https://www.reformasvilafranca.com/|4.6|43|41.3429864|1.6917685999999998|1
+12206674616349084857|Concessionari Oficial Ford Nicolás|Ford dealer;Mechanic|Avinguda de Tarragona, 135|+34938901103|https://ford.grupnima.com/|4.2|579|41.3368663|1.6881713|1
+1853664412474072874|Renault Remm Guitart|Renault dealer|Avinguda de Tarragona, 141|+34938170102|https://www.remmguitart.com/|4.3|520|41.335605|1.6863576|1
+4273265090578047273|Flexicar Vilafranca|Used car dealer|Carrer de la Múnia, 37|+34935491476|https://www.flexicar.es/|4.4|455|41.3376386|1.6855702|1
+12659666188432754645|E-VANS Lloguer d'autocaravanes|RV rental agency|BV-2419, km 1|+34622849302|https://www.e-vans.es/|4.9|331|41.3319987|1.6992157|1
+6979917170608300910|Hyundai Augusta Car|Hyundai dealer|Avinguda de Tarragona, 137|+34938904957|http://www.augustacar.es/|4.6|287|41.3361775|1.6873828|1
+14907835338941132804|SB Racing (Kawasaki, Yamaha, Voge, Kymco)|Motorcycle dealer;Motorcycle repair shop|Carrer de la Múnia, 62|+34938906691|http://www.sbracing.es/|4.5|270|41.3380866|1.6854607|1

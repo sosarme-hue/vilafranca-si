@@ -79,3 +79,6 @@
 9206453056903241781|SDS Dental Clinic|Dental clinic;Orthodontist|Carrer de la Lluna, 4|+34676344959|https://sdsdental.es/|5|189|41.3473373|1.7009036|1
 9587939722343421061|Centre Veterinari del Penedès|Veterinarian|Carrer de Torrelles de Foix, 42|+34938902390|http://centreveterinaridelpenedes.es/|4.8|147|41.3498175|1.6957348|1
 9847171932425209042|Vistaòptica Vilafranca|Optician|Carrer de la Cort, 39|+34938180456|https://vistaoptica.es/|4.4|20|41.345934|1.6977617|1
+2177464336868368792|Salut Dental Penedès|Dental clinic|Carrer del General Prim, 7|+34938199110|http://www.salutdental.com/|4.9|611|41.3456554|1.6970337|1
+5559589171142041794|Cal Fregues Vilafranca|Physical therapy clinic|Carrer d'Eugeni d'Ors, 2|+34930044449|http://www.calfregues.com/|4.9|497|41.3453262|1.6931024|1
+10520874233960525107|Serveis Mèdics Penedès (SMP)|Medical Center|Plaça de la Creu de Santa Digna, 1|+34938172299|http://www.smp.cat/|2.4|523|41.3430765|1.701754|1

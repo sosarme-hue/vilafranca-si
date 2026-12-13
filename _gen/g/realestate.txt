@@ -13,3 +13,4 @@
 16700850721683846956|donpiso Vilafranca|Real estate agency|Carrer del General Prim, 8|+34931613903|http://www.donpiso.com/|4.7|43|41.3459458|1.6969855|1
 17229405579574026194|Immobiliària Totpenedès|Real estate agency|Av. de Catalunya, 18|+34938173920|https://totpenedes.com/|5|48|41.3477604|1.6906082|1
 4311526967550039391|Urbenorte|Real estate agency|Rambla de la Girada, 97|+34935389322|http://urbenorte.cat/|2.3|61|41.3355947|1.7022533|1
+4975912188857691439|Housfy Serra Immobiliària|Real estate agency|Avinguda de Tarragona, 8|+34938915591|https://serra.immo/|4.6|359|41.3440703|1.6978408|1

@@ -44,3 +44,8 @@
 15533636200004008576|Estètica Kea|Beauty salon|Carrer del Dos de Maig, 25|+34938923252|https://keaestetica.com/|4.6|110|41.3475565|1.7015268|1
 15604669318925686866|Perruqueria Mireia Caraltó Estilistes|Hair salon|Carrer de la Indústria, 13|+34938180299||4.6|74|41.3464106|1.6984949|1
 15651741242945167645|The Good Barber|Barber shop|Plaça del Vall del Castell, 1|+34634741485||4.5|13|41.3476619|1.6970603|0
+14016687110440836334|Druni|Perfume store;Cosmetics store|Carrer de la Parellada, 49|+34672071980|https://www.druni.es/|3.7|475|41.3462083|1.700416|1
+16062289821547012132|Random Street Tattoo-Piercing|Tattoo shop|Carrer de Francesc Macià, 16|+34640185272|https://www.tatuajesvilafranca.com/|4.9|459|41.3425402|1.6923438|1
+9686077212439227371|Dep i Més|Beauty salon;Nail salon|Carrer d'Amàlia Soler, 22|+34938920514|http://www.depimes.com/|4.4|309|41.3432969|1.7004401|1
+5113246323198706954|Centre d'Estètica Carla Nogués|Beauty salon;Weight loss service|Plaça Josep Anselm Clavé, 11|+34935386360|https://carlanogues.com/|4.7|321|41.3469265|1.7009431|1
+11296482202051772765|Nails Home Vietnamita|Nail salon|Carrer de la Font, 10|+34603090568||4.1|295|41.3471649|1.6992658|1

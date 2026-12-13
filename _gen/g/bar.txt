@@ -32,3 +32,18 @@
 17828250744713039304|Celler Taverna Sant Joan|Bar;Tavern|Plaça de Sant Joan, 10|+34617877721||3.8|277|41.3459958|1.6984741|1
 17897282071326722490|Bar Nova Parra|Bar|Rambla de Sant Francesc, 13|+34666295056||3.8|302|41.3457009|1.6979696|1
 18110931838199983420|Bar Torres|Bar|Carrer d'Igualada, 73|||4.1|59|41.3533464|1.7060139|0
+11743126461555447633|Barchelona|Tapas bar|Carrer dels Ferrers, 78|+34931150098||4.8|1706|41.3487365|1.6998767|1
+13889713859093684590|Tramuntana|Bar & grill|Carrer de l'Espirall, 60C|+34938180596||4.4|605|41.3553881|1.7055725|1
+10929693213121870328|Santagloria Coffee & Bakery|Coffee shop;Bakery|Carrer de la Parellada, 59|+34934201066|http://www.santagloria.com/|4.1|528|41.3461285|1.7008011|1
+4716017392789116310|Ivori Xocolateria|Cafe;Breakfast restaurant|Carrer dels Ferrers, 71|+34938921952||4.4|524|41.348877|1.6998789|0
+2745329045103946295|Bar Restaurant La Terra|Bar & grill|Carrer de Pere Alegret, 71|+34931066382||4.4|482|41.3516523|1.7070053|1
+6963114666394863079|Divinic Restaurant|Bar & grill|Rambla de la Girada, 100|+34931376062|https://www.divinicrestaurant.com/|4.0|472|41.3353111|1.7016735|1
+6287834801722039826|Bar Restaurant Rambla de la Girada|Tapas bar|Rambla de la Girada, 77|+34933525513||4.5|462|41.3364271|1.70206|1
+4513013304486477130|Bar Indalo|Bar & grill|Carrer de Torrelles de Foix, 21|+34935385578||3.8|405|41.3497941|1.6956746|0
+12083003109584770435|Makondo Coffee|Cafeteria;Coffee shop|Avinguda de Tarragona, 34|+34628027554|https://makondocoffee.com/|4.6|401|41.3434487|1.6969618|1
+3631245269088854026|Vivari|Coffee shop|Rambla de Sant Francesc, 41|+34931183891||3.1|362|41.3448118|1.6990141|1
+14163221504667309287|Bar Romaní|Wine bar;Bar|Carrer de la Palma, 10|+34931836720|http://www.romanivilafranca.com/|4.4|356|41.3458819|1.6998623|1
+2956933213725144272|El Bosc Encantat|Bar|Carrer Hermenegild Clascar, 10|+34654240004||4.3|312|41.3463176|1.6959428|1
+385889754395015337|La Parra|Bar|Rambla de Sant Francesc, 13|+34938015932||3.9|278|41.3457245|1.6979456|1
+9508873200535765680|Bar Únic|Bar;Cafe|Rambla de Sant Francesc, 33|+34938900257||3.9|276|41.3450641|1.6987305|0
+6877973967351633287|Ibericus|Bar|Carrer de la Parellada, 17|+34938924214|https://www.ibericus.eu/|4.2|272|41.3466515|1.6991636|1

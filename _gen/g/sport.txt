@@ -13,3 +13,11 @@
 2713242424985282057|Club Patí Vilafranca|Sports club;Roller hockey|Av. de Catalunya, s/n|+34938173131|http://cpvilafranca.cat/|4.4|38|41.3470756|1.6833044|0
 12136431145616168581|Pavelló Joan Marquès (S.E. Casal)|Sports club|Passatge d'Alcover, 6|||3.6|74|41.3449134|1.7005759|0
 8129782762597653712|Club Tennis Casino Vilafranca|Tennis club;Padel;Swimming pool|Barri Bordalet, s/n|+34938921091|http://www.ctcasinovilafranca.org/|4.5|153|41.3515524|1.7254523|0
+9502591703700781604|Catalonia Adventures|Adventure sports center|Carrer de Sarriera, 58|+34687409635|http://cataloniaadventures.com/|4.9|1110|41.3457728|1.7060765|1
+6696312562138911449|La Bauma Escola d'Escalada|Rock climbing gym|Carrer Avinyonet, 22|+34938180542|http://www.labauma.com/|4.7|383|41.3502696|1.7106245|1
+4072614624346411015|Pavelló Firal|Athletic field;Sports hall|Av. Catalunya, 20|||3.9|354|41.3482264|1.6875852|1
+4956054549620474907|Estil Fitness|Gym|Av. Ronda de Mar, 125|+34938174373|http://www.estilfitness.es/|4.9|299|41.338806|1.7069644|1
+16737858474361872334|Camp de futbol municipal de Vilafranca|Soccer field|Zona esportiva|+34938900721||3.9|297|41.3470779|1.6857667|0
+8562485042188312148|Camp de futbol municipal de l'Espirall|Soccer field|Carrer de Francesc Candel, 4|||3.9|294|41.3542417|1.6999643|0
+3993395905536438336|Pavelló Poliesportiu Nou|Sports complex|Zona esportiva|+34938170341||4.0|257|41.3472799|1.6869525|0
+17317114777446760373|Ecoturismo Penedès|Horse rental service|Granja Hort del Conot, Riera de l'Adoberia|+34609208795|https://ecoturismopenedes.com/|5.0|258|41.3408906|1.7148589|1

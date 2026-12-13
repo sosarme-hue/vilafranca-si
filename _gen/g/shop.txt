@@ -45,3 +45,25 @@
 1917129204265282908|Casa Indalesi|Clothing store|Plaça de la Constitució, 27|+34938922645|http://www.casaindalesi.com/|4.8|31|41.3473294|1.6977159|1
 2057737051341273444|Ferreteria Ustrell|Hardware store;Industrial supplies|Carrer de la Parellada, 51|+34938920109|https://www.ferreteriaustrell.info/ca/|4.3|270|41.3462154|1.7005104|1
 2084570078235373376|Klsat's|Shoe store|Carrer de la Palma, 14|+34938922265|https://www.klsats.com/|4.6|20|41.3457387|1.6997183|0
+9274899965646585891|Sprinter|Sporting goods store|Avinguda de Tarragona, 137|+34661778075|https://www.sprintersports.com/|3.9|1403|41.3350945|1.6859553|1
+11765980256529326730|Hiper Asia|Home goods store|Carrer de Lavern, 7|+34938181813||3.8|1043|41.348402|1.7089168|1
+10158125066960018417|FECA Ferret Casulleras|Building materials store;Hardware store|Ctra. Sant Martí Sarroca, 2|+34938170353|http://www.feca.cat/|4.4|922|41.3496746|1.6895721|1
+7229680057899953016|Bed's Vilafranca|Mattress store|Carrer del General Prim, 12|+34931706017|https://www.beds.es/|4.9|716|41.3459845|1.6968677|1
+13451755536185853918|Mega Asia|Home goods store|Avinguda de Tarragona, 104|+34938175277||3.8|715|41.3366079|1.6866459|0
+7095662133013615800|Action|Discount store;Home goods store|Carrer de la Riera Gran, 1|+34937817620|https://www.action.com/es-es/|4.1|634|41.3351517|1.6825228|1
+13959217200800813829|Mibazar|Home goods store|Avinguda de Tarragona, 94|+34938531168||4.1|628|41.3386535|1.6890724|1
+3763975768365526595|Clínica del Mòbil|Mobile phone repair shop|Carrer de Germanor, 6|+34647655398|http://www.clinicadelmobil.com/|4.6|564|41.341972|1.6963512|1
+7725205527879776366|Stradivarius|Women's clothing store|Carrer de la Parellada, 33|+34938921373|https://www.stradivarius.com/|3.8|495|41.346566|1.69987|1
+5169260436413656537|Abacus Cooperativa|Book store;Toy store|Carrer de la Parellada, 18|+34935103122|https://cooperativa.abacus.coop/|4.0|464|41.3465433|1.6991521|1
+4773362997327781226|Ferreteria Badia (Optimus)|Hardware store|Carrer Hermenegild Clascar, 12|+34938901644|http://www.ferreteriabadia.com/|4.4|444|41.3466224|1.6956585|1
+2411903872351892575|Petardos CM Vilafranca|Fireworks store|Avinguda de Barcelona, 60|+34900342034|https://www.petardoscm.com/|4.8|496|41.3474245|1.7092572|1
+10825611110629482774|Movistar|Cell phone store|Plaça de la Vila, 5|+34618382829|https://tiendas.movistar.es/|4.0|436|41.3462327|1.6980943|1
+10889150987984670521|Orange|Cell phone store|Carrer de la Cort, 19|+34938182628|https://www.orange.es/|4.3|425|41.3465962|1.6982027|1
+12976712099186374838|Informàtica i més|Computer repair service;Computer store|Carrer del Progrés, 61|+34938915336|https://informaticaimes.com/|4.8|535|41.3485603|1.6908572|1
+2408653430650397415|Merkal Calçats|Shoe store|Carrer de Sant Pere, 150|+34931429944|http://www.merkal.com/|3.7|374|41.3417607|1.6944822|1
+6618521644765090025|Outlet Basar per a la Llar|Appliance store;Furniture store|Carrer de Sant Pau, 23|+34667024092||4.6|301|41.3487256|1.6963049|1
+8549479814718885445|Alfil Metropolis|Paper store;Lottery retailer|Rambla de la Girada, 16|+34938905469||4.7|299|41.339417|1.7016239|1
+10399751310946351250|Tok Tok Música|Musical instrument store|Carrer d'Amàlia Soler, 41|+34938171864|https://www.toktok.cat/|4.6|298|41.3428685|1.6999978|1
+11191500104414647134|Euronics Vabenic|Appliance store|Plaça Josep Anselm Clavé, 10|+34693016786|https://www.mielectro.es/|4.9|287|41.347028|1.7008589|1
+6485148921189345444|Wafa Inu|Pet supply store|Rambla de la Girada, 89-91|+34931164812|http://wafainu.com/|4.8|276|41.3358555|1.7021446|1
+14667679566206324406|Vodafone|Cell phone store|Carrer de la Cort, 6|+34673919897|https://tiendas.vodafone.es/|3.5|267|41.346833|1.698231|1
