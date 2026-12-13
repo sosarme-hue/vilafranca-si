@@ -3,10 +3,10 @@ import json, os, html, math
 from vsite import *  # noqa
 E = html.escape
 IMG = {}
-for f, base in ((GEN + '/meta/img.json', '/img/'), (GEN + '/meta/img2.json', '/img/f/')):
+for f, base in ((GEN + '/meta/img.json', '/img/'), (GEN + '/meta/img2.json', '/img/f/'), (GEN + '/meta/img3.json', '/img/p/')):
     if os.path.exists(f):
         for k, v in json.load(open(f)).items():
-            kk = k if base == '/img/' else ('f-' + k)
+            kk = ('f-' + k) if base == '/img/f/' else k
             IMG[kk] = dict(v, src=base + k + '.jpg', key=kk)
 UNS = {
  'u-cava': ('Maria Petersson', 'https://unsplash.com/photos/NvPDn6LmMUc'),

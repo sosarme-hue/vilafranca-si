@@ -30,6 +30,7 @@ R = {  # clave -> (es, ca, en)
  'agenda': ('agenda', 'agenda', 'whats-on'),
  'directorio': ('directorio', 'directori', 'directory-list'),
  'historia': ('historia-y-curiosidades', 'historia-i-curiositats', 'history-and-curiosities'),
+ 'personajes': ('historia-y-curiosidades/personajes', 'historia-i-curiositats/personatges', 'history-and-curiosities/notable-people'),
  'acerca': ('acerca-de', 'qui-som', 'about'),
  'anade': ('anade-tu-negocio', 'afegeix-el-teu-negoci', 'add-your-business'),
  'voz': ('la-teva-veu', 'la-teva-veu', 'your-voice'),
@@ -67,6 +68,12 @@ UI = {
  'nav_vino': ('Vino y cava', 'Vi i cava', 'Wine & cava'),
  'nav_comprar': ('Comprar y servicios', 'Comprar i serveis', 'Shopping & services'),
  'nav_vivir': ('Vivir aquí', 'Viure-hi', 'Living here'),
+ 'sub_vivir': ('Vivir en Vilafranca', 'Viure a Vilafranca', 'Living in Vilafranca'), 'sub_salud': ('Salud', 'Salut', 'Health'),
+ 'sub_farmacia': ('Farmacia de guardia', 'Farmàcia de guàrdia', 'Duty pharmacy'), 'sub_transporte': ('Transporte', 'Transport', 'Transport'),
+ 'sub_aparcar': ('Aparcamientos', 'Aparcaments', 'Parking'), 'sub_deporte': ('Deporte', 'Esport', 'Sport'), 'sub_mercado': ('Mercados', 'Mercats', 'Markets'),
+ 'sub_vivienda': ('Vivienda', 'Habitatge', 'Housing'), 'sub_barrios': ('Barrios', 'Barris', 'Neighbourhoods'), 'sub_trabajo': ('Trabajo', 'Treball', 'Work'),
+ 'sub_ninos': ('Niños y jóvenes', 'Infants i joves', 'Children and young people'), 'sub_historia': ('Historia', 'Història', 'History'),
+ 'sub_personajes': ('Personajes ilustres', 'Personatges il·lustres', 'Notable people'),
  'nav_agenda': ('Agenda', 'Agenda', 'What\'s on'),
  'nav_historia': ('Historia', 'Història', 'History'),
  'nav_historia_more': (' y curiosidades', ' i curiositats', ' & curiosities'),
@@ -127,14 +134,18 @@ def lang_links(lang, alts, cls):
     return f'<nav class="{cls}" aria-label="Idioma"><ul>{"".join(li)}</ul></nav>'
 
 def header(lang, alts, active=None):
+    SUB = {'vivir': ['vivir', 'salud', 'farmacia', 'transporte', 'aparcar', 'deporte', 'mercado', 'vivienda', 'barrios', 'trabajo', 'ninos'],
+           'historia': ['historia', 'personajes']}
     items = [('visitar', 'nav_visitar'), ('dormir', 'nav_dormir'), ('comer', 'nav_comer'), ('vino', 'nav_vino'),
-             ('comprar', 'nav_comprar'), ('vivir', 'nav_vivir'), ('agenda', 'nav_agenda')]
+             ('comprar', 'nav_comprar'), ('vivir', 'nav_vivir'), ('agenda', 'nav_agenda'), ('historia', 'nav_historia')]
     lis = []
     for k, lab in items:
         cur = ' class="current-menu-item"' if k == active else ''
-        lis.append(f'<li{cur}><a href="{U(k, lang)}">{ui(lab, lang)}</a></li>')
-    cur = ' class="current-menu-item"' if active == 'historia' else ''
-    lis.append(f'<li{cur}><a href="{U("historia", lang)}">{ui("nav_historia", lang)}<span class="ssi-nav-more">{ui("nav_historia_more", lang)}</span></a></li>')
+        txt = ui(lab, lang) + (f'<span class="ssi-nav-more">{ui("nav_historia_more", lang)}</span>' if k == 'historia' else '')
+        sub = ''
+        if k in SUB:
+            sub = '<ul class="sub-menu">' + ''.join(f'<li><a href="{U(x, lang)}">{ui("sub_" + x, lang)}</a></li>' for x in SUB[k]) + '</ul>'
+        lis.append(f'<li{cur}><a href="{U(k, lang)}">{txt}</a>{sub}</li>')
     lis.append(f'<li class="ssi-menu-mobile"><a href="{U("acerca", lang)}">{ui("who", lang)}</a></li>')
     return f'''<a class="skip-link screen-reader-text scroll-ignore" href="#main">{ui('skip', lang)}</a>
 <header id="masthead" class="ssi-header" role="banner"><div class="ssi-wrap ssi-header__in">
@@ -159,7 +170,7 @@ def footer(lang, alts):
     return f'''<section class="gsi-gx" aria-label="{ui('gx_k', lang)}"><div class="gsi-gx__in"><div class="gsi-gx__txt"><p class="gsi-gx__k">{ui('gx_k', lang)}</p><p class="gsi-gx__h">{ui('gx_h', lang)}</p><p class="gsi-gx__p">{ui('gx_p', lang)}</p><p class="gsi-gx__o"><span>{ui('gx_o', lang)}</span> {pills}</p></div><a class="gsi-gx__btn" href="https://garraf.si/">{ui('gx_btn', lang)} &rarr;</a></div></section>
 <footer id="colophon" class="ssi-footer" role="contentinfo"><div class="ssi-wrap ssi-footer__in">
 <div class="ssi-footer__about"><span class="ssi-footer__name">Vilafranca Sí</span><p>{ui('f_about', lang)}</p><p class="ssi-footer__who" style="margin:-4px 0 6px"><a href="{U('acerca', lang)}" style="font-weight:600;text-decoration:underline;text-underline-offset:3px">{ui('who', lang)} →</a></p></div>
-{col(ui('f_guide', lang), g)}{col(ui('f_part', lang), p)}{col(ui('f_legal', lang), l)}
+{col(ui('f_guide', lang), g)}{col(ui('sub_vivir', lang), [(U(x, lang), ui('sub_' + x, lang)) for x in ('salud', 'farmacia', 'transporte', 'aparcar', 'deporte', 'mercado', 'personajes')])}{col(ui('f_part', lang), p)}{col(ui('f_legal', lang), l)}
 </div><div class="ssi-wrap ssi-footer__bar"><span>© 2026 Alejandro Rosàs · {ui('lic', lang)} <a href="https://creativecommons.org/licenses/by-nc/4.0/{cc}" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, {ui('lic2', lang)}</span><span class="ssi-footer__langs">{langs}</span><span class="ssi-footer__credit" style="flex-basis:100%;font-size:13px;opacity:.75">Vilafranca.si © 2026 — {ui('created', lang)} <a href="{U('acerca', lang)}">Alejandro Rosás Navarro</a></span></div></footer>'''
 
 def page(lang, alts, title, desc, main, active=None, body_cls='', canonical=None, extra_head='', og_img='/img/castells.jpg', scripts=''):
@@ -179,7 +190,7 @@ def page(lang, alts, title, desc, main, active=None, body_cls='', canonical=None
 <link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/assets/sitges-si.css"><link rel="stylesheet" href="/assets/global.min.css"><link rel="stylesheet" href="/assets/header.min.css"><link rel="stylesheet" href="/assets/content.min.css"><link rel="stylesheet" href="/assets/footer.min.css"><link rel="stylesheet" href="/assets/gfonts.css">
 <link rel="stylesheet" href="/assets/base-inline.css">
 <style>:root{{--ssi-sea:#7A1F3D;--ssi-sea-d:#561228;--ssi-sun:#E0A93B}}.ssi-btn--sea{{background:#7A1F3D}}</style>
-<link rel="stylesheet" href="/assets/vf.css">
+<link rel="stylesheet" href="/assets/vf.css?v=4">
 {extra_head}
 </head>
 <body class="wp-embed-responsive wp-theme-kadence ssi-site ssi-af2 {body_cls} footer-on-bottom link-style-standard content-title-style-hide content-width-fullwidth content-style-unboxed content-vertical-padding-hide non-transparent-header mobile-non-transparent-header">
@@ -191,7 +202,7 @@ def page(lang, alts, title, desc, main, active=None, body_cls='', canonical=None
 {footer(lang, alts)}
 </div>
 <script src="/assets/navigation.min.js" async></script>
-<script src="/assets/vf.js" defer></script>
+<script src="/assets/vf.js" defer></script><script src="/assets/search.js?v=1" defer></script>
 {scripts}
 </body></html>'''
 

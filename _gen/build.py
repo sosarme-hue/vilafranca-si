@@ -2,6 +2,16 @@
 import os, sys, re, json, shutil
 _G = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, _G); os.chdir(_G)
 from content3 import *  # noqa
+from content4 import *  # noqa
+_hist0, _dep0, _tra0, _apa0 = historia, deporte, transporte, aparcar
+def historia(lang):
+    t, d, m, a = _hist0(lang); return t, d, inject(m, historia_chapters(lang)), a
+def deporte(lang):
+    t, d, m, a = _dep0(lang); return t, d, inject(m, deporte_extra(lang)), a
+def transporte(lang):
+    t, d, m, a = _tra0(lang); return t, d, inject(m, transporte_extra(lang)), a
+def aparcar(lang):
+    t, d, m, a = _apa0(lang); return t, d, inject(m, aparcar_extra(lang)), a
 OUT = ROOT
 
 def write(path, html_):
@@ -119,8 +129,32 @@ def home(lang):
 PAGES = {'home': home, 'visitar': visitar, 'dormir': dormir, 'comer': comer, 'vino': vino, 'comprar': comprar, 'vivir': vivir, 'salud': salud,
          'vivienda': vivienda, 'barrios': barrios, 'trabajo': trabajo, 'transporte': transporte, 'ninos': ninos, 'deporte': deporte,
          'farmacia': farmacia, 'mercado': mercado, 'aparcar': aparcar, 'mapa': mapa, 'agenda': agenda, 'directorio': directorio,
-         'historia': historia, 'acerca': acerca, 'anade': anade, 'voz': voz, 'colabora': colabora, 'normas': normas, 'legal': legal,
+         'historia': historia, 'personajes': personajes, 'acerca': acerca, 'anade': anade, 'voz': voz, 'colabora': colabora, 'normas': normas, 'legal': legal,
          'privacidad': privacidad, 'cookies': cookies, 'servicios': servicios, 'creditos': creditos}
+
+def build_search():
+    import unicodedata
+    def nk(*xs):
+        t = ' '.join(x for x in xs if x)
+        return re.sub(r'\s+', ' ', unicodedata.normalize('NFD', t.lower()).encode('ascii', 'ignore').decode())
+    PL = {'es': 'Página', 'ca': 'Pàgina', 'en': 'Page'}
+    VL = {'es': 'Qué ver', 'ca': 'Què veure', 'en': 'What to see'}
+    PE = {'es': 'Personaje', 'ca': 'Personatge', 'en': 'Notable person'}
+    for lang in LANGS:
+        out = []
+        for key, fn in PAGES.items():
+            if key == 'home': continue
+            t = fn(lang)[0]
+            out.append([t.split(' · ')[0].split(' | ')[0], U(key, lang), PL[lang], '', nk(t, fn(lang)[1]), 3])
+        for sg in SIGHTS:
+            n = L3(sg['name'], lang)
+            out.append([n, sight_url(sg, lang), VL[lang], L3(sg['addr'], lang), nk(n, L3(sg['kind'], lang), L3(sg['lead'], lang)), 4])
+        for k, n, yrs, role, bio, born in P:
+            out.append([n, U('personajes', lang) + '#' + k, PE[lang], yrs, nk(n, L3(role, lang)), 2])
+        for x in F:
+            sl = sublab(x['sub'], lang)
+            out.append([x['name'], UF(x['slug'], lang), sl, x['street'], nk(x['name'], sl, x['street'], ' '.join(x['cats'])), 1])
+        open(f'{OUT}/assets/search-{lang}.json', 'w').write(json.dumps(out, ensure_ascii=False, separators=(',', ':')))
 
 def main(only=None, fichas_too=True):
     urls = []
@@ -132,6 +166,13 @@ def main(only=None, fichas_too=True):
             cls = 'home ssi-front ssi-is-home' if key == 'home' else ''
             write(U(key, lang), page(lang, alts, title, desc, m, active=active, body_cls=cls))
             urls.append(U(key, lang))
+    if not only or 'visitar' in only:
+        for sg in SIGHTS:
+            salts = {l: sight_url(sg, l) for l in LANGS}
+            for lang in LANGS:
+                title, desc, m, active = sight_page(sg, lang)
+                write(salts[lang], page(lang, salts, title, desc, m, active=active))
+                urls.append(salts[lang])
     if fichas_too:
         for x in F:
             for lang in LANGS:
@@ -148,4 +189,5 @@ if __name__ == '__main__':
         m404 = '<div class="site-container" style="padding:80px 20px;text-align:center"><h1>Página no encontrada · Pàgina no trobada · Page not found</h1><p><a href="/">Inicio</a> · <a href="/ca/">Inici</a> · <a href="/en/">Home</a> · <a href="/directorio/">Directorio</a></p></div>'
         open(OUT + '/404.html', 'w').write(page('es', {'es': '/', 'ca': '/ca/', 'en': '/en/'}, 'Página no encontrada', 'vilafranca.si', m404))
         open(OUT + '/robots.txt', 'w').write(f'User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n')
+        build_search()
     print('páginas', len(urls))

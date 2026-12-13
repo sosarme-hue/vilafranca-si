@@ -53,7 +53,8 @@ def visitar(lang):
          'Petita ermita romànica en un turó entre vinyes, amb vistes a Vilafranca i a Montserrat. Passeig curt a peu o en bici des del centre.',
          'A small Romanesque hermitage on a hill among vineyards, with views over Vilafranca and Montserrat. A short walk or bike ride from the centre.'), None),
     ]
-    imp = band(h2(T_('Imprescindibles', 'Imprescindibles', 'Must-sees'), 'imprescindibles') + sights(lang, S))
+    from content4 import sight_cards
+    imp = band(h2(T_('Imprescindibles: una ficha completa para cada lugar', 'Imprescindibles: una fitxa completa per a cada lloc', 'Must-sees: a full guide to each place'), 'imprescindibles') + sight_cards(lang))
     ruta = band(h2(T_('Una ruta a pie por el centro (2 horas)', 'Una ruta a peu pel centre (2 hores)', 'A walk through the centre (2 hours)'), 'ruta') +
         '<ol class="vf-tl">' + ''.join(f'<li><b>{a}</b>{b}</li>' for a, b in [
             (T_('Estación de tren', 'Estació de tren', 'Train station'), T_('Sal hacia la Rambla de Nostra Senyora; en cinco minutos estás en el centro.', 'Surt cap a la Rambla de Nostra Senyora; en cinc minuts ets al centre.', 'Head up to Rambla de Nostra Senyora; you will be in the centre in five minutes.')),
