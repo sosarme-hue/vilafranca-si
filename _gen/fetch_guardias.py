@@ -46,7 +46,13 @@ def main(out):
                      'adreca': re.sub(r'\b(De|La|Del|Les|Els|I)\b', lambda m: m.group(1).lower(), adr.title()) if adr.isupper() else re.sub(r'\b(De|La|Del)\b', lambda m: m.group(1).lower(), adr), 'tel': tel.replace(' ', ''), 'horari': hor.strip()})
     if len(dias) < 5: raise SystemExit(f'Solo {len(dias)} días encontrados')
     # Comprobación con Eix Diari (guardia de hoy)
-    hoy = datetime.date.today().isoformat()
+    # El turno va de 9:00 a 9:00: antes de las 9 (hora de Vilafranca) sigue de guardia la del día anterior
+    try:
+        from zoneinfo import ZoneInfo
+        ahora = datetime.datetime.now(ZoneInfo('Europe/Madrid'))
+    except Exception:
+        ahora = datetime.datetime.utcnow() + datetime.timedelta(hours=1)
+    hoy = (ahora - datetime.timedelta(hours=9)).date().isoformat()
     ok = None
     try:
         ex = text(get(CHECK))

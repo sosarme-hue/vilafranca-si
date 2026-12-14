@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13 20:51",
+ "fetched": "2026-12-14 05:55",
  "source": "https://www.farmacialagirada.com/guardies",
  "checked_with": "https://www.eixdiari.cat/serveis/farmacies-de-guardia.html",
  "dias": [
@@ -57,6 +57,13 @@
    "nom": "Farmàcia Bosch",
    "adreca": "C/ de la Parellada, 25",
    "tel": "938920173",
+   "horari": "9:00 a 9:00 del dia següent"
+  },
+  {
+   "fecha": "2026-12-21",
+   "nom": "Farmàcia Miralles",
+   "adreca": "C/ de la Cort, 1",
+   "tel": "938920123",
    "horari": "9:00 a 9:00 del dia següent"
   }
  ]
