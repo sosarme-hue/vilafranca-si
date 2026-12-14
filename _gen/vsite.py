@@ -70,6 +70,8 @@ UI = {
  'nav_dormir': ('Dormir', 'Dormir', 'Stay'),
  'nav_comer': ('Comer', 'Menjar', 'Eat & drink'),
  'nav_vino': ('Playas y ocio', 'Platges i lleure', 'Beaches & fun'),
+ 'nav_pa': ('PortAventura', 'PortAventura', 'PortAventura'), 'nav_plan': ('Planifica tu viaje', 'Planifica el viatge', 'Plan your trip'),
+ 'sub_pa': ('Todo sobre PortAventura', 'Tot sobre PortAventura', 'All about PortAventura'), 'sub_plan': ('Todas las guías', 'Totes les guies', 'All guides'),
  'nav_vs': ('Vila-seca y La Pineda', 'Vila-seca i la Pineda', 'Vila-seca & La Pineda'),
  'sub_vilaseca': ('Vila-seca y La Pineda', 'Vila-seca i la Pineda', 'Vila-seca & La Pineda'), 'sub_vs_poble': ('Vila-seca', 'Vila-seca', 'Vila-seca'), 'sub_vs_pineda': ('La Pineda', 'La Pineda', 'La Pineda'),
  'nav_comprar': ('Tiendas', 'Botigues', 'Shops'),
@@ -140,19 +142,34 @@ def lang_links(lang, alts, cls):
         li.append(f'<li><a href="{alts[l]}" hreflang="{names[l][2]}" lang="{l}"{cur} title="{names[l][1]}">{names[l][0]}</a></li>')
     return f'<nav class="{cls}" aria-label="Idioma"><ul>{"".join(li)}</ul></nav>'
 
+def _subu(x, lang):
+    if x.startswith(('pa_', 'pl_')):
+        import guides as GD
+        return GD.GU(next(g for g in GD.GUIDES if g['key'] == x[3:] and g['hub'] == ('pa' if x.startswith('pa_') else 'plan')), lang)
+    return U(x, lang)
+
+def _subl(x, lang):
+    if x.startswith(('pa_', 'pl_')):
+        import guides as GD
+        return GD.E(GD.L3(next(g for g in GD.GUIDES if g['key'] == x[3:] and g['hub'] == ('pa' if x.startswith('pa_') else 'plan'))['nav'], lang))
+    return ui("sub_" + x, lang)
+
 def header(lang, alts, active=None):
     SUB = {'vivir': ['vivir', 'salud', 'farmacia', 'transporte', 'aparcar', 'deporte', 'mercado', 'vivienda', 'barrios', 'trabajo', 'ninos'],
            'vilaseca': ['vilaseca', 'vs_poble', 'vs_pineda'],
-           'historia': ['historia', 'personajes']}
-    items = [('vilaseca', 'nav_vs'), ('visitar', 'nav_visitar'), ('vino', 'nav_vino'), ('dormir', 'nav_dormir'), ('comer', 'nav_comer'), ('comprar', 'nav_comprar'),
+           'historia': ['historia', 'personajes'],
+           'pa': ['pa', 'pa_park', 'pa_ferrari', 'pa_caribe', 'pa_hotels', 'pa_train', 'pa_calendar', 'pa_kids', 'pa_faq'],
+           'plan': ['plan', 'pl_day', 'pl_three', 'pl_pkids', 'pl_rain', 'pl_beaches', 'pl_stay', 'pl_bcn', 'pl_reus', 'pl_budget']}
+    items = [('pa', 'nav_pa'), ('plan', 'nav_plan'), ('vilaseca', 'nav_vs'), ('visitar', 'nav_visitar'), ('vino', 'nav_vino'), ('dormir', 'nav_dormir'), ('comer', 'nav_comer'), ('comprar', 'nav_comprar'),
              ('vivir', 'nav_vivir'), ('agenda', 'nav_agenda'), ('historia', 'nav_historia')]
     lis = []
     for k, lab in items:
-        cur = ' class="current-menu-item' + (' ssi-nav-vs' if k == 'vilaseca' else '') + '"' if k == active else (' class="ssi-nav-vs"' if k == 'vilaseca' else '')
+        hl = {'vilaseca': ' ssi-nav-vs', 'pa': ' ssi-nav-pa'}.get(k, '')
+        cur = ' class="current-menu-item' + hl + '"' if k == active else (f' class="{hl.strip()}"' if hl else '')
         txt = ui(lab, lang) + (f'<span class="ssi-nav-more">{ui("nav_historia_more", lang)}</span>' if k == 'historia' else '')
         sub = ''
         if k in SUB:
-            sub = '<ul class="sub-menu">' + ''.join(f'<li><a href="{U(x, lang)}">{ui("sub_" + x, lang)}</a></li>' for x in SUB[k]) + '</ul>'
+            sub = '<ul class="sub-menu">' + ''.join(f'<li><a href="{_subu(x, lang)}">{_subl(x, lang)}</a></li>' for x in SUB[k]) + '</ul>'
         lis.append(f'<li{cur}><a href="{U(k, lang)}">{txt}</a>{sub}</li>')
     lis.append(f'<li class="ssi-menu-mobile"><a href="{U("acerca", lang)}">{ui("who", lang)}</a></li>')
     return f'''<a class="skip-link screen-reader-text scroll-ignore" href="#main">{ui('skip', lang)}</a>
@@ -165,7 +182,7 @@ def header(lang, alts, active=None):
 </div></header>'''
 
 def footer(lang, alts):
-    g = [(U('vilaseca', lang), ui('nav_vs', lang)), (U('visitar', lang), ui('nav_visitar', lang)), (U('comer', lang), ui('nav_comer', lang)), (U('vino', lang), ui('nav_vino', lang)),
+    g = [(U('pa', lang), ui('nav_pa', lang)), (U('plan', lang), ui('nav_plan', lang)), (U('vilaseca', lang), ui('nav_vs', lang)), (U('visitar', lang), ui('nav_visitar', lang)), (U('comer', lang), ui('nav_comer', lang)), (U('vino', lang), ui('nav_vino', lang)),
          (U('comprar', lang), ui('nav_comprar_full', lang)), (U('salud', lang), ui('salud', lang)), (U('vivir', lang), ui('vivir_full', lang)),
          (U('agenda', lang), ui('nav_agenda', lang)), (U('historia', lang), ui('hist_full', lang)), (U('directorio', lang), ui('dir', lang))]
     p = [(U('voz', lang), ui('opinion', lang)), (U('anade', lang), ui('add', lang)), (U('servicios', lang), ui('servicios', lang)),
@@ -198,7 +215,7 @@ def page(lang, alts, title, desc, main, active=None, body_cls='', canonical=None
 <link rel="preload" href="/assets/fonts/bricolage-grotesque/3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvRvi-Molsg.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/assets/sitges-si.css"><link rel="stylesheet" href="/assets/global.min.css"><link rel="stylesheet" href="/assets/header.min.css"><link rel="stylesheet" href="/assets/content.min.css"><link rel="stylesheet" href="/assets/footer.min.css"><link rel="stylesheet" href="/assets/gfonts.css">
 <link rel="stylesheet" href="/assets/base-inline.css">
-<style>:root{{--ssi-sea:#0A5C8A;--ssi-sea-d:#073F60;--ssi-sun:#F2A541}}.ssi-btn--sea{{background:#0A5C8A}}.ssi-nav__list>li.ssi-nav-vs>a{{background:#F2A541;color:#0b2233!important;border-radius:999px;padding:.35em .85em}}</style>
+<style>:root{{--ssi-sea:#0A5C8A;--ssi-sea-d:#073F60;--ssi-sun:#F2A541}}.ssi-btn--sea{{background:#0A5C8A}}.ssi-nav__list>li.ssi-nav-vs>a{{background:#F2A541;color:#0b2233!important;border-radius:999px;padding:.35em .85em}}.ssi-nav__list>li.ssi-nav-pa>a{{background:#0A5C8A;color:#fff!important;border-radius:999px;padding:.35em .85em}}@media (min-width:1280px){{.ssi-header__in{{flex-wrap:wrap;row-gap:4px}}.ssi-header__panel{{display:contents}}.ssi-header__tools{{order:2;margin-left:auto}}.ssi-nav{{order:3;flex-basis:100%;border-top:1px solid #e3e9ee;padding-top:4px}}.ssi-nav__list{{flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:4px 12px}}.ssi-nav__list>li>a{{white-space:nowrap}}}}</style>
 <link rel="stylesheet" href="/assets/vf.css?v=8">
 {GR.CSS}{extra_head}
 </head>

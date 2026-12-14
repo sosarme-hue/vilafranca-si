@@ -3,6 +3,7 @@ import os, sys, re, json, shutil
 _G = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, _G); os.chdir(_G)
 from content3 import *  # noqa
 from content4 import *  # noqa
+import guides as GD
 _hist0, _dep0, _tra0, _apa0 = historia, deporte, transporte, aparcar
 def historia(lang):
     t, d, m, a = _hist0(lang); return t, d, inject(m, historia_chapters(lang)), a
@@ -136,13 +137,14 @@ def home(lang):
         u = mm.group(1)
         return f'href="{U(HOME_LINKS[u], lang)}"' if u in HOME_LINKS else mm.group(0)
     m = re.sub(r'href="(/[^"]*)"', rl, m)
+    m = m.replace('<section class="wp-block-group alignfull ssi-band ssi-vsband"', GD.home_bands(lang) + '<section class="wp-block-group alignfull ssi-band ssi-vsband"', 1)
     title = {'es': 'Salou Sí · La guía ciudadana de Salou, Vila-seca y La Pineda', 'ca': 'Salou Sí · La guia ciutadana de Salou, Vila-seca i la Pineda', 'en': 'Salou Sí · The citizens\' guide to Salou, Vila-seca and La Pineda'}[lang]
     desc = {'es': 'Guía ciudadana de Salou, Vila-seca y La Pineda: playas y calas, qué ver, dónde comer y dormir, PortAventura, salud, farmacias, agenda y directorio de negocios.',
             'ca': 'Guia ciutadana de Salou, Vila-seca i la Pineda: platges i cales, què veure, on menjar i dormir, PortAventura, salut, farmàcies, agenda i directori de negocis.',
             'en': 'Citizens\' guide to Salou, Vila-seca and La Pineda: beaches and coves, sights, where to eat and stay, PortAventura, health, pharmacies, events and business directory.'}[lang]
     return title, desc, m, None
 
-PAGES = {'home': home, 'vilaseca': vilaseca, 'vs_poble': vs_poble, 'vs_pineda': vs_pineda, 'visitar': visitar, 'dormir': dormir, 'comer': comer, 'vino': vino, 'comprar': comprar, 'vivir': vivir, 'salud': salud,
+PAGES = {'home': home, 'pa': GD.pa_hub, 'plan': GD.plan_hub, 'vilaseca': vilaseca, 'vs_poble': vs_poble, 'vs_pineda': vs_pineda, 'visitar': visitar, 'dormir': dormir, 'comer': comer, 'vino': vino, 'comprar': comprar, 'vivir': vivir, 'salud': salud,
          'vivienda': vivienda, 'barrios': barrios, 'trabajo': trabajo, 'transporte': transporte, 'ninos': ninos, 'deporte': deporte,
          'farmacia': farmacia, 'mercado': mercado, 'aparcar': aparcar, 'mapa': mapa, 'agenda': agenda, 'directorio': directorio,
          'historia': historia, 'personajes': personajes, 'acerca': acerca, 'anade': anade, 'voz': voz, 'colabora': colabora, 'normas': normas, 'legal': legal,
@@ -168,6 +170,9 @@ def build_search():
             if key in ('home', 'legal', 'privacidad', 'cookies', 'normas'): continue
             t, d = fn(lang)[:2]
             out.append([t.split(' · ')[0].split(' | ')[0], U(key, lang), 'page', '', nk(t, d), 4])
+        for g in GD.GUIDES:
+            n = GD.L3(g['nav'], lang)
+            out.append([n, GD.GU(g, lang), 'page', GD.L3(GD.HUBS[g['hub']]['name'], lang), nk(n, GD.L3(g['title'], lang), GD.L3(g['desc'], lang)), 4.5])
         from content5 import BARRIS, barri_url
         for b in BARRIS:
             n = L3(b['name'], lang)
@@ -197,6 +202,13 @@ def main(only=None, fichas_too=True):
                 title, desc, m, active = sight_page(sg, lang)
                 write(salts[lang], page(lang, salts, title, desc, m, active=active))
                 urls.append(salts[lang])
+    if not only or 'pa' in only or 'plan' in only:
+        for g in GD.GUIDES:
+            galts = {l: GD.GU(g, l) for l in LANGS}
+            for lang in LANGS:
+                title, desc, m, active = GD.guide(g, lang)
+                write(galts[lang], page(lang, galts, title, desc, m, active=active))
+                urls.append(galts[lang])
     if not only or 'barrios' in only:
         from content5 import BARRIS, barri_page, barri_url
         for b in BARRIS:
