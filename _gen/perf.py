@@ -13,6 +13,14 @@ def width(rel):
         except Exception: _w[rel] = 0
     return _w[rel]
 
+_h = {}
+def height(rel):
+    if rel not in _h:
+        p = os.path.join(ROOT, rel)
+        try: _h[rel] = Image.open(p).height if os.path.exists(p) else 0
+        except Exception: _h[rel] = 0
+    return _h[rel]
+
 def _srcset(base):
     out, seen = [], set()
     for suf in ('-640', '-960', ''):
@@ -39,8 +47,10 @@ def _bg(m):
     base, imp = m.group(2), m.group(3) or ''
     if not width(f'{base}.webp'): return m.group(0)
     one = f'/{base}-640.webp' if width(f'{base}-640.webp') else f'/{base}.webp'
+    w = width(f'{base}.webp'); h = height(f'{base}.webp')
+    ar = f';aspect-ratio:{w}/{h}' if w and h else ''
     return (f'background-image:url(/{base}.jpg){imp};'
-            f'background-image:image-set(url({one}) type("image/webp")){imp}')
+            f'background-image:image-set(url({one}) type("image/webp")){imp}{ar}')
 
 def optimize(html):
     if '/img/' not in html and 'img/' not in html: return html

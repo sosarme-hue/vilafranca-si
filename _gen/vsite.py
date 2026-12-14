@@ -200,7 +200,7 @@ def page(lang, alts, title, desc, main, active=None, body_cls='', canonical=None
 <link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/assets/sitges-si.css"><link rel="stylesheet" href="/assets/global.min.css"><link rel="stylesheet" href="/assets/header.min.css"><link rel="stylesheet" href="/assets/content.min.css"><link rel="stylesheet" href="/assets/footer.min.css"><link rel="stylesheet" href="/assets/gfonts.css">
 <link rel="stylesheet" href="/assets/base-inline.css">
 <style>:root{{--ssi-sea:#7A1F3D;--ssi-sea-d:#561228;--ssi-sun:#E0A93B}}.ssi-btn--sea{{background:#7A1F3D}}</style>
-<link rel="stylesheet" href="/assets/vf.css?v=11">
+<link rel="stylesheet" href="/assets/vf.css?v=13">
 {GR.CSS}{extra_head}
 </head>
 <body class="wp-embed-responsive wp-theme-kadence ssi-site ssi-af2 {body_cls} footer-on-bottom link-style-standard content-title-style-hide content-width-fullwidth content-style-unboxed content-vertical-padding-hide non-transparent-header mobile-non-transparent-header">
