@@ -4,6 +4,7 @@ import os as _os
 import guias_red as GR
 GEN=_os.path.dirname(_os.path.abspath(__file__)); ROOT=_os.environ.get('VF_OUT', _os.path.dirname(GEN))
 E = html.escape
+import consent as CONSENT
 LANGS = ['es', 'ca', 'en']
 PFX = {'es': '', 'ca': '/ca', 'en': '/en'}
 HTML_LANG = {'es': 'es-ES', 'ca': 'ca', 'en': 'en-GB'}
@@ -202,6 +203,7 @@ def page(lang, alts, title, desc, main, active=None, body_cls='', canonical=None
 <style>:root{{--ssi-sea:#7A1F3D;--ssi-sea-d:#561228;--ssi-sun:#E0A93B}}.ssi-btn--sea{{background:#7A1F3D}}</style>
 <link rel="stylesheet" href="/assets/vf.css?v=14">
 {GR.CSS}{extra_head}
+{CONSENT.head()}
 </head>
 <body class="wp-embed-responsive wp-theme-kadence ssi-site ssi-af2 {body_cls} footer-on-bottom link-style-standard content-title-style-hide content-width-fullwidth content-style-unboxed content-vertical-padding-hide non-transparent-header mobile-non-transparent-header">
 <div id="wrapper" class="site wp-site-blocks">
@@ -214,6 +216,7 @@ def page(lang, alts, title, desc, main, active=None, body_cls='', canonical=None
 <script>window.kadenceConfig={{screenReader:{{expand:"Abrir",expandOf:"Abrir",collapse:"Cerrar",collapseOf:"Cerrar"}},breakPoints:{{desktop:"1024",tablet:768}},scrollOffset:0}};</script><script src="/assets/navigation.min.js" async></script>
 <script src="/assets/vf.js?v=6" defer></script><script src="/assets/search.js?v=3" defer></script>
 {scripts}
+{CONSENT.banner(lang, U('cookies', lang))}
 </body></html>'''
 
 
