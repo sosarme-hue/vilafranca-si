@@ -72,3 +72,15 @@
 11056302264566911755|Photo Speed|Photo shop|Carrer de Barcelona, 45|||3.0|73|41.0795978|1.1309415|1
 16465226853475365085|Basar Nou Segle|Store|Carrer de Barcelona, 44|+34692841660||3.6|67|41.0803418|1.131166|1
 16273534035267134921|Mi Electro Electrohogar Gisbert|Household appliance store|Via Roma, 18, Loc 1|+34977354144|http://mielectro.es/|4.2|65|41.0791747|1.1342813|1
+5188095199280130401|Grupo La Mejor Opción|Furniture store|Carrer del Mas de l'Abat, 132, 43480 Vila-seca|+34977086331|http://www.grupolamejoropcion.com/|4.9|379|41.1162652|1.1491297|1
+15027884482811165051|Basar Asia Market Home|Store|Carrer del Pas del Rei, 2, 43480 Vila-seca|+34977396271||3.8|339|41.1079778|1.1523763|1
+16493610570644995713|Promociones Martín|Mattress store|Carrer de Vilafortuny, 23, Nau 11, 43480 Vila-seca|+34977469861|http://www.promocionesmartin.es/|5.0|269|41.11559|1.15582|1
+13634922438749052583|Centre Comercial Nou Port|Shopping mall|Av. Pere Molas, 36, 43480 Vila-seca||https://ccnouport.com/|3.0|216|41.0953238|1.1516073|1
+11408664945351711822|Llibreria Sant Jordi|Book store;Copy shop|Rambla de Catalunya, 6, 43480 Vila-seca|+34977390171||4.6|200|41.1094879|1.147916|1
+11646108536028258284|BEEP Informàtica Vila-seca|Computer store;Mobile phone repair shop|Av. de Ramon d'Olzina, 7, 43480 Vila-seca|+34614020423|https://www.beep.es/|4.3|161|41.108201|1.142787|1
+12307699839746414961|Uniformes Markbi|Work clothes store|Av. de l'Alcalde Pere Molas, 15, 43480 Vila-seca|+34672699272|https://www.uniformesmarkbi.com/|4.6|133|41.1053344|1.1503218|1
+12421462545307340178|Floristeria Artesaniaflorae|Florist;Flower delivery|Carrer Major, 24, 43480 Vila-seca|+34679885676|http://www.artesaniaflorae.com/tienda|4.9|122|41.1116092|1.1461675|1
+8467006397879972166|Administració de Loteria Sort Aventura|Lottery shop|Av. de Ramon d'Olzina, 47, 43480 Vila-seca|+34977394277|https://www.sortaventura.es/|4.6|110|41.1086112|1.1490457|1
+17941600019677555275|CajadeCarton.es|Packaging supply store|Carrer del Mas de l'Abat, 126, 43480 Vila-seca|+34646887054|https://www.cajadecarton.es/|4.6|106|41.1157831|1.148352|1
+17259234495687609458|Hiper China Vila-seca|Bazar|Carrer de la Riera, 86, 43480 Vila-seca|+34977432565||4.5|104|41.1122339|1.1422506|1
+12812802303150017445|Llibreria Vanessa|Book store|Av. de la Verge de Montserrat, 2, 43480 Vila-seca|+34977376045||4.5|87|41.1091993|1.1431967|1

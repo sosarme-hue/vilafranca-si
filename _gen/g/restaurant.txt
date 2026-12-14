@@ -192,3 +192,25 @@
 836220031792285258|Bon Appetit MJ|Restaurant|Carrer de la Ciutat de Reus, 1, Loc 8|+34661151569||4.7|72|41.0794581|1.1298591|1
 17583399826723530322|Restaurante Porto Mar|Restaurant|Carrer de Cambrils, 15|+34674400541||5.0|70|41.0777262|1.1261091|1
 189043627722285734|Pollastres a l'Ast Mag-Da|Chicken restaurant|Carrer de València, 58|+34877642874||4.0|66|41.0761872|1.125399|1
+4321394410007775659|Burger King Vila-seca|Fast food restaurant;Hamburger restaurant|Av. de la Vila del Comú, s/n, 43480 Vila-seca|+34630221925|https://www.burgerking.es/|3.6|2925|41.1140947|1.1561664|1
+15830982569071289019|McDonald's Vila-seca|Fast food restaurant|Raval de la Mar, esq. Via Màxima, 43480 Vila-seca|+34977393147|https://mcdonalds.es/|3.8|1851|41.1068377|1.1527951|1
+6199326547486195530|Delhi Kebab House|Restaurant;Doner kebab restaurant|Av. de Ramon d'Olzina, 83, Loc 4, 43480 Vila-seca|+34627331371||4.3|659|41.1094739|1.1523034|1
+4868389976612649284|Bar Restaurant La Nau|Bar & grill;Restaurant|Carrer del Mas de l'Abat, 35, Pol. Ind. Alba, 43480 Vila-seca|+34977396163||4.3|627|41.1173591|1.1504478|1
+385047080060561977|Bar Restaurant L'Alba|Bar & grill|Carrer de Barenys, 6, 43480 Vila-seca|+34977376333||4.3|615|41.1168233|1.1496152|1
+1107924818878911065|Pizzeria Metro Vila-seca|Pizza restaurant;Pizza delivery|Av. de l'Alcalde Pere Molas, 6, 43480 Vila-seca|+34977392771||3.9|430|41.1066462|1.14974|1
+4988437305012129497|PizzaExpress Vila-seca|Pizza restaurant|Av. de Ramon d'Olzina, 15B, 43480 Vila-seca|+34977394949|https://www.pizzavilaseca.com/|4.5|392|41.1081985|1.1437316|1
+8438690125301738420|Restaurante Pekin House|Chinese restaurant|Av. de la Verge de Montserrat, 7, 43480 Vila-seca|+34977393620||4.3|347|41.1093807|1.142961|1
+6951184593571219857|Ós Familia Vila-seca|Korean restaurant|Av. Pere Molas, 43480 Vila-seca|+34627665452||4.7|314|41.0962229|1.1510373|1
+6399786819133831261|Centru Café|Restaurant;Bar|Carrer del Comte de Sicart, 2, 43480 Vila-seca|+34621406091|https://www.centrucafe.com/|4.3|306|41.1117149|1.1464258|1
+9260705273320686752|Pollos Teresa Vila-seca|Chicken restaurant;Takeout restaurant|Av. de Ramon d'Olzina, 21, 43480 Vila-seca|+34977391339||4.6|281|41.1081883|1.1446354|1
+13146999790467427014|Bar La Gallega|Restaurant|Carrer de Santiago Rusiñol, 43480 Vila-seca|+34977095353||4.6|265|41.1109898|1.141162|1
+11761671283824694243|Oita Vila-seca|Japanese restaurant|Plaça dels Països Catalans, 1, 43480 Vila-seca|+34977645437||4.3|258|41.1076659|1.1480894|1
+11346082993828213083|El Club del Lomito Vila-seca|Sandwich shop;Delivery service|Carrer de Josep Anselm Clavé, 9, 43480 Vila-seca||https://elclubdellomito.last.shop/es/|4.4|213|41.1121654|1.1490574|1
+13826704317029748836|Rojo Pizza|Italian restaurant;Pizza restaurant|Av. de Ramon d'Olzina, 89, 43480 Vila-seca||https://restaurante.covermanager.com/rojo-pizza/|4.4|199|41.1097889|1.1534612|1
+4870893115118833669|Hanaki Sushi Vila-seca|Japanese restaurant|Plaça dels Països Catalans, 1, 43480 Vila-seca||http://hanakisushi.es/|3.7|179|41.107681|1.1480951|1
+15439546171660053593|El Mare Nostrum Vila-seca|Mediterranean restaurant|Carrer de Sir Esteve Morell Scott, 5, 43480 Vila-seca|+34676786029||4.3|164|41.1108261|1.1502925|1
+5378891051354147040|Pizza Taura Vila-seca|Pizza delivery;Pizza restaurant|Carrer de l'Onze de Setembre, 34, 43480 Vila-seca|+34977394984|https://www.pizzataura.com/|4.1|148|41.111702|1.1424028|1
+11955201480962010667|Pollos El Paseo|Chicken restaurant|Av. de Ramon d'Olzina, 30, 43480 Vila-seca|+34977392801|http://polloselpaseo.com/|4.6|141|41.1078622|1.1444518|1
+7815270001269399493|Restaurante Choto's|Tapas restaurant|Plaça dels Països Catalans, 2, 43480 Vila-seca|+34624539675||4.5|115|41.1074205|1.1484886|1
+4888764442780100900|Restaurante Mi Sushi|Japanese restaurant;Sushi restaurant|Av. de la Verge de Montserrat, 36, 43480 Vila-seca|+34977788619||4.0|111|41.1118648|1.1437926|1
+13256168031060832909|El Paraíso|Italian restaurant|Av. de Ramon d'Olzina, 89, local 10, 43480 Vila-seca|+34877215218||4.4|105|41.109729|1.1533827|1

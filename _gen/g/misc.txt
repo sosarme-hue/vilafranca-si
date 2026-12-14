@@ -42,3 +42,5 @@
 9342809190711347419|ZAS Ceramics|Pottery classes;Art center|Carrer de Ponent, 7|+34977663540|https://www.zasceramics.com/|4.9|165|41.07647|1.13098|1|oci
 3023714516150510062|Dunna Taller de Artesania|Handicraft workshop|Carrer de Ponent, 3|+34977002869|http://www.dunnasalou.com/|5.0|119|41.0765|1.13127|1|oci
 10969966678871344818|Atracción Láser Salou|Laser tag center|Carrer de Pere III el Gran, 10|+34650309272|http://www.atraccionsalou.es/|4.5|76|41.0779645|1.1342387|1|oci
+17401784971802525010|The Room Sala d'Esdeveniments|Function room facility|Carrer del Tenor Josep Forasté, 4, 43480 Vila-seca|+34604102452||5.0|163|41.1127764|1.1485558|1|oci
+9188849271759427610|Bela's Park|Children's amusement center;Indoor playground|Carrer del Mas Calvo, 26, 43480 Vila-seca|+34640747851|http://www.belaspark.com/|4.6|116|41.1101524|1.1403809|1|oci

@@ -2413,6 +2413,1633 @@
 "slug": "nueva-epoca"
 },
 {
+"cid": "3968834271643818496",
+"name": "McDonald's",
+"cats": [
+"Fast food restaurant"
+],
+"type": "Fast food restaurant",
+"street": "Passeig de Jaume I, 22",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977350200",
+"web": "https://mcdonalds.es/",
+"rating": 3.7,
+"votes": 8555,
+"lat": 41.0748,
+"lon": 1.13959,
+"sub": "fast",
+"sec": "comer",
+"slug": "mcdonald-s"
+},
+{
+"cid": "7782529704613877132",
+"name": "Restaurant Goretti Salou",
+"cats": [
+"Pizza restaurant",
+"Italian restaurant",
+"Mediterranean restaurant"
+],
+"type": "Pizza restaurant",
+"street": "Passeig de Jaume I, 14",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977380224",
+"web": "https://gorettisalou.com/",
+"rating": 4.4,
+"votes": 4564,
+"lat": 41.0749631,
+"lon": 1.1373652,
+"sub": "pizza",
+"sec": "comer",
+"slug": "restaurant-goretti-salou"
+},
+{
+"cid": "1385783274812065422",
+"name": "Pizza Sapri",
+"cats": [
+"Pizza restaurant",
+"Italian restaurant",
+"Pizza delivery"
+],
+"type": "Pizza restaurant",
+"street": "Carrer de Barcelona, 39",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977350404",
+"web": "https://www.pizzasaprisalou.com/",
+"rating": 4.2,
+"votes": 2908,
+"lat": 41.0787119,
+"lon": 1.13109,
+"sub": "pizza",
+"sec": "comer",
+"slug": "pizza-sapri"
+},
+{
+"cid": "12732565957216963603",
+"name": "Famous Daves",
+"cats": [
+"Hamburger restaurant",
+"Fast food restaurant"
+],
+"type": "Hamburger restaurant",
+"street": "Via Roma, 28",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977007751",
+"web": "http://www.roadhousegroup.es/",
+"rating": 4.8,
+"votes": 2696,
+"lat": 41.0796412,
+"lon": 1.1357454,
+"sub": "fast",
+"sec": "comer",
+"slug": "famous-daves"
+},
+{
+"cid": "6146385494585765958",
+"name": "Restaurant Hanaki Salou",
+"cats": [
+"Japanese restaurant"
+],
+"type": "Japanese restaurant",
+"street": "Carrer Major, 6",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34613261135",
+"web": "http://hanakisalou.com/",
+"rating": 4.2,
+"votes": 2002,
+"lat": 41.0761866,
+"lon": 1.1332142,
+"sub": "intl",
+"sec": "comer",
+"slug": "restaurant-hanaki-salou"
+},
+{
+"cid": "3826343066109025247",
+"name": "Zaza Pizza & Co",
+"cats": [
+"Pizza restaurant",
+"Italian restaurant"
+],
+"type": "Pizza restaurant",
+"street": "Carrer de Barcelona, 40",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34610033269",
+"web": "https://www.zazapizza.es/",
+"rating": 4.8,
+"votes": 1777,
+"lat": 41.0796151,
+"lon": 1.1313293,
+"sub": "pizza",
+"sec": "comer",
+"slug": "zaza-pizza-co"
+},
+{
+"cid": "9301368091243296207",
+"name": "d'Albert",
+"cats": [
+"Mediterranean restaurant",
+"Seafood restaurant",
+"Pizza restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Edificio Miramar Puerto, s/n",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977382767",
+"web": "http://www.dalbert.es/",
+"rating": 3.9,
+"votes": 1387,
+"lat": 41.0749726,
+"lon": 1.1321374,
+"sub": "pizza",
+"sec": "comer",
+"slug": "d-albert"
+},
+{
+"cid": "18439942972702543809",
+"name": "Austin's BBQ by Roadhouse",
+"cats": [
+"Barbecue restaurant"
+],
+"type": "Barbecue restaurant",
+"street": "Carrer de Josep Carner, 22",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977017806",
+"web": "https://www.roadhousegroup.es/",
+"rating": 4.9,
+"votes": 1341,
+"lat": 41.0760564,
+"lon": 1.1428968,
+"sub": "rest",
+"sec": "comer",
+"slug": "austin-s-bbq-by-roadhouse"
+},
+{
+"cid": "8048581259433964327",
+"name": "Sofia Brunch & Còctel",
+"cats": [
+"Brunch restaurant",
+"Espresso bar",
+"Vegetarian restaurant"
+],
+"type": "Brunch restaurant",
+"street": "Passeig de Miramar, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34605102655",
+"web": "https://instagram.com/sofiabrunch_",
+"rating": 4.7,
+"votes": 1247,
+"lat": 41.075555,
+"lon": 1.1297592,
+"sub": "rest",
+"sec": "comer",
+"slug": "sofia-brunch-coctel"
+},
+{
+"cid": "10179174039987660329",
+"name": "Pizzeria La Dolce Vita",
+"cats": [
+"Pizza restaurant"
+],
+"type": "Pizza restaurant",
+"street": "Carrer de Lleida, 14",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.8,
+"votes": 1224,
+"lat": 41.0773614,
+"lon": 1.1423823,
+"sub": "pizza",
+"sec": "comer",
+"slug": "pizzeria-la-dolce-vita"
+},
+{
+"cid": "9820643916553065639",
+"name": "Sisters Cafe",
+"cats": [
+"Eclectic restaurant",
+"Russian restaurant"
+],
+"type": "Eclectic restaurant",
+"street": "Carrer de Girona, 9",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877067420",
+"web": "https://www.facebook.com/SistersCafeRestaurant/",
+"rating": 4.8,
+"votes": 1205,
+"lat": 41.0756985,
+"lon": 1.1402771,
+"sub": "rest",
+"sec": "comer",
+"slug": "sisters-cafe"
+},
+{
+"cid": "15796927473495212850",
+"name": "Hollandalús",
+"cats": [
+"Spanish restaurant",
+"Mediterranean restaurant"
+],
+"type": "Spanish restaurant",
+"street": "Carrer de València, 100",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977381960",
+"web": "http://restaurantehollandaluz.eatbu.com/",
+"rating": 4.7,
+"votes": 1201,
+"lat": 41.0755111,
+"lon": 1.1208722,
+"sub": "cat",
+"sec": "comer",
+"slug": "hollandalus"
+},
+{
+"cid": "139144633971902011",
+"name": "Restaurant Las Brasas",
+"cats": [
+"Brasserie",
+"Grill",
+"Castilian restaurant"
+],
+"type": "Brasserie",
+"street": "Via Augusta, 32",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34671059696",
+"web": "http://www.lasbrasassalou.com/",
+"rating": 4.5,
+"votes": 1184,
+"lat": 41.0799155,
+"lon": 1.1350283,
+"sub": "rest",
+"sec": "comer",
+"slug": "restaurant-las-brasas"
+},
+{
+"cid": "3118542295664372597",
+"name": "Restaurant Palermo 1962",
+"cats": [
+"Mediterranean restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Passeig de Jaume I, 32",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977380006",
+"web": "https://palermo-1962.es/",
+"rating": 4.3,
+"votes": 1213,
+"lat": 41.0738798,
+"lon": 1.1430368,
+"sub": "cat",
+"sec": "comer",
+"slug": "restaurant-palermo-1962"
+},
+{
+"cid": "17766495864415266241",
+"name": "La Gresca",
+"cats": [
+"Hamburger restaurant",
+"Tapas bar"
+],
+"type": "Hamburger restaurant",
+"street": "Carrer del Camí Reial, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977075866",
+"web": "https://www.facebook.com/LaGrescaFoodDrinks/",
+"rating": 4.6,
+"votes": 1110,
+"lat": 41.07985,
+"lon": 1.13685,
+"sub": "fast",
+"sec": "comer",
+"slug": "la-gresca"
+},
+{
+"cid": "10873626906085734706",
+"name": "Hokusai Sushi Buffet Libre (Hanaki II)",
+"cats": [
+"Japanese restaurant"
+],
+"type": "Japanese restaurant",
+"street": "Carrer del Carrilet, 9",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34622015996",
+"web": "http://hokusaisalou.com/",
+"rating": 4.5,
+"votes": 1108,
+"lat": 41.08278,
+"lon": 1.13261,
+"sub": "intl",
+"sec": "comer",
+"slug": "hokusai-sushi-buffet-libre-hanaki-ii"
+},
+{
+"cid": "6095740640359481645",
+"name": "Pizzeria Restaurant Cheers",
+"cats": [
+"Pizza restaurant",
+"Italian restaurant"
+],
+"type": "Pizza restaurant",
+"street": "Carrer del Carrilet, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877216664",
+"web": "",
+"rating": 4.3,
+"votes": 1075,
+"lat": 41.08334,
+"lon": 1.13249,
+"sub": "pizza",
+"sec": "comer",
+"slug": "pizzeria-restaurant-cheers"
+},
+{
+"cid": "3257505319790722117",
+"name": "Restaurant Capri",
+"cats": [
+"Mediterranean restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Passeig de Jaume I, 27",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977380019",
+"web": "",
+"rating": 3.9,
+"votes": 1063,
+"lat": 41.07452,
+"lon": 1.14082,
+"sub": "cat",
+"sec": "comer",
+"slug": "restaurant-capri"
+},
+{
+"cid": "8950921596113101463",
+"name": "Bar Restaurant El Galeón",
+"cats": [
+"Bar & grill",
+"Rice restaurant",
+"Seafood restaurant"
+],
+"type": "Bar & grill",
+"street": "Via Roma, 26",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877006935",
+"web": "",
+"rating": 4.7,
+"votes": 994,
+"lat": 41.07962,
+"lon": 1.13583,
+"sub": "rest",
+"sec": "comer",
+"slug": "bar-restaurant-el-galeon"
+},
+{
+"cid": "8364059301354030350",
+"name": "Restaurante El Toro",
+"cats": [
+"Steak house",
+"Hamburger restaurant"
+],
+"type": "Steak house",
+"street": "Passeig de Jaume I, 24",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977007628",
+"web": "https://eltorosalou.com/",
+"rating": 4.0,
+"votes": 964,
+"lat": 41.07459,
+"lon": 1.14017,
+"sub": "fast",
+"sec": "comer",
+"slug": "restaurante-el-toro"
+},
+{
+"cid": "7462618453476355599",
+"name": "La Taberna del Áncora",
+"cats": [
+"Mediterranean restaurant",
+"Rice restaurant",
+"Tapas bar"
+],
+"type": "Mediterranean restaurant",
+"street": "Autovia de Salou a Reus, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34683170942",
+"web": "https://www.latabernadelancora.com/",
+"rating": 4.4,
+"votes": 925,
+"lat": 41.07757,
+"lon": 1.14177,
+"sub": "tapas",
+"sec": "comer",
+"slug": "la-taberna-del-ancora"
+},
+{
+"cid": "17506409118283875792",
+"name": "4R Casablanca Restaurant",
+"cats": [
+"Mediterranean restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Passeig de Miramar, 12",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977380009",
+"web": "http://www.4rcasablancarestaurant.com/",
+"rating": 4.5,
+"votes": 904,
+"lat": 41.07566,
+"lon": 1.12921,
+"sub": "cat",
+"sec": "comer",
+"slug": "4r-casablanca-restaurant"
+},
+{
+"cid": "9239103353006261479",
+"name": "Arena Restaurant",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Passeig de Jaume I",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977384000",
+"web": "http://www.arenarestaurant.com/",
+"rating": 4.3,
+"votes": 900,
+"lat": 41.07583,
+"lon": 1.13514,
+"sub": "rest",
+"sec": "comer",
+"slug": "arena-restaurant"
+},
+{
+"cid": "17940036203734905298",
+"name": "Restaurant La Morera",
+"cats": [
+"Mediterranean restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Carrer de Berenguer de Palou, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977385763",
+"web": "",
+"rating": 4.8,
+"votes": 886,
+"lat": 41.08061,
+"lon": 1.13219,
+"sub": "cat",
+"sec": "comer",
+"slug": "restaurant-la-morera"
+},
+{
+"cid": "11954483143670667173",
+"name": "La Parrilla de Salou",
+"cats": [
+"Grill"
+],
+"type": "Grill",
+"street": "Carrer de Lleida, 15",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34614201748",
+"web": "https://linktr.ee/laparrilladesalou",
+"rating": 4.8,
+"votes": 822,
+"lat": 41.07562,
+"lon": 1.14116,
+"sub": "rest",
+"sec": "comer",
+"slug": "la-parrilla-de-salou"
+},
+{
+"cid": "17210735641931481429",
+"name": "New Kebab House",
+"cats": [
+"Kebab shop",
+"Fast food restaurant"
+],
+"type": "Kebab shop",
+"street": "Via Roma, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977351374",
+"web": "",
+"rating": 4.2,
+"votes": 821,
+"lat": 41.07881,
+"lon": 1.13032,
+"sub": "intl",
+"sec": "comer",
+"slug": "new-kebab-house"
+},
+{
+"cid": "17130254070805630371",
+"name": "Sunset St.",
+"cats": [
+"Restaurant",
+"Hamburger restaurant",
+"Mexican restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer de Barcelona, 49",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34640535134",
+"web": "https://beacons.ai/s.st",
+"rating": 4.5,
+"votes": 755,
+"lat": 41.08013,
+"lon": 1.13084,
+"sub": "intl",
+"sec": "comer",
+"slug": "sunset-st"
+},
+{
+"cid": "882061421999965095",
+"name": "Restaurante La Pasión",
+"cats": [
+"Restaurant",
+"Mediterranean restaurant"
+],
+"type": "Restaurant",
+"street": "Via Roma, 13",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34666102314",
+"web": "",
+"rating": 4.4,
+"votes": 735,
+"lat": 41.0792,
+"lon": 1.13259,
+"sub": "cat",
+"sec": "comer",
+"slug": "restaurante-la-pasion"
+},
+{
+"cid": "6481268779185778265",
+"name": "Deliranto",
+"cats": [
+"Fine dining restaurant",
+"Mediterranean restaurant"
+],
+"type": "Fine dining restaurant",
+"street": "Carrer de Llevant, 7",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977380942",
+"web": "http://www.deliranto.com/",
+"rating": 4.7,
+"votes": 721,
+"lat": 41.07678,
+"lon": 1.13268,
+"sub": "cat",
+"sec": "comer",
+"slug": "deliranto"
+},
+{
+"cid": "12815820265561837852",
+"name": "Bar Napoli",
+"cats": [
+"Restaurant",
+"Tapas bar"
+],
+"type": "Restaurant",
+"street": "Carrer de Guillem de Montcada, 25",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34697206527",
+"web": "https://www.facebook.com/barnapolisalou",
+"rating": 4.0,
+"votes": 717,
+"lat": 41.07705,
+"lon": 1.12507,
+"sub": "tapas",
+"sec": "comer",
+"slug": "bar-napoli"
+},
+{
+"cid": "1231407013117302381",
+"name": "Mrkt Showcooking Restaurant",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer del Francolí, 8",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34608513689",
+"web": "http://www.gastrobarmrkt.com/",
+"rating": 4.8,
+"votes": 704,
+"lat": 41.08053,
+"lon": 1.13262,
+"sub": "rest",
+"sec": "comer",
+"slug": "mrkt-showcooking-restaurant"
+},
+{
+"cid": "10633664914587613438",
+"name": "Ruby Tuesdays",
+"cats": [
+"American restaurant"
+],
+"type": "American restaurant",
+"street": "Carrer de Lleida, 6",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34619637795",
+"web": "http://www.rubysalou.com/",
+"rating": 4.4,
+"votes": 650,
+"lat": 41.07701,
+"lon": 1.14296,
+"sub": "rest",
+"sec": "comer",
+"slug": "ruby-tuesdays"
+},
+{
+"cid": "13047784270374639296",
+"name": "Naioh Cafè & Brunch",
+"cats": [
+"Brunch restaurant"
+],
+"type": "Brunch restaurant",
+"street": "Plaça del Carrilet",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.8,
+"votes": 642,
+"lat": 41.07843,
+"lon": 1.13025,
+"sub": "rest",
+"sec": "comer",
+"slug": "naioh-cafe-brunch"
+},
+{
+"cid": "17174072036561810429",
+"name": "L'Estació Braseria",
+"cats": [
+"Restaurant",
+"Grill"
+],
+"type": "Restaurant",
+"street": "Carrer d'Aragó, 7",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977352031",
+"web": "https://lestaciobraseria.com/",
+"rating": 4.4,
+"votes": 641,
+"lat": 41.07818,
+"lon": 1.13034,
+"sub": "rest",
+"sec": "comer",
+"slug": "l-estacio-braseria"
+},
+{
+"cid": "11473604470888830620",
+"name": "Restaurant VistaMar Salou",
+"cats": [
+"Restaurant",
+"Mediterranean restaurant"
+],
+"type": "Restaurant",
+"street": "Passeig de Miramar, 16",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877070099",
+"web": "",
+"rating": 4.6,
+"votes": 639,
+"lat": 41.07566,
+"lon": 1.12799,
+"sub": "cat",
+"sec": "comer",
+"slug": "restaurant-vistamar-salou"
+},
+{
+"cid": "16406331611956789691",
+"name": "Fu Lin Chinese Restaurant",
+"cats": [
+"Chinese restaurant"
+],
+"type": "Chinese restaurant",
+"street": "Carrer de Barcelona, 29",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977124661",
+"web": "",
+"rating": 3.9,
+"votes": 624,
+"lat": 41.07802,
+"lon": 1.13119,
+"sub": "rest",
+"sec": "comer",
+"slug": "fu-lin-chinese-restaurant"
+},
+{
+"cid": "10629790194176901215",
+"name": "Zelva Salou",
+"cats": [
+"Fusion restaurant"
+],
+"type": "Fusion restaurant",
+"street": "Via Roma, 24",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34634892384",
+"web": "https://zelvasalou.wixsite.com/zelva-salou",
+"rating": 4.9,
+"votes": 494,
+"lat": 41.07929,
+"lon": 1.13494,
+"sub": "rest",
+"sec": "comer",
+"slug": "zelva-salou"
+},
+{
+"cid": "2233068595308563690",
+"name": "Altaglio Pizza al Tall",
+"cats": [
+"Italian restaurant",
+"Pizza restaurant"
+],
+"type": "Italian restaurant",
+"street": "Carrer de Ponent, 4",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977351636",
+"web": "http://www.altagliopizza.com/",
+"rating": 4.5,
+"votes": 458,
+"lat": 41.0767,
+"lon": 1.1315,
+"sub": "pizza",
+"sec": "comer",
+"slug": "altaglio-pizza-al-tall"
+},
+{
+"cid": "7043757137841094634",
+"name": "Restaurant Club Nàutic Salou",
+"cats": [
+"Mediterranean restaurant",
+"Wedding venue"
+],
+"type": "Mediterranean restaurant",
+"street": "Espigó del Moll, s/n",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977382168",
+"web": "https://www.restauranteclubnauticosalou.com/",
+"rating": 4.4,
+"votes": 451,
+"lat": 41.07495,
+"lon": 1.13114,
+"sub": "cat",
+"sec": "comer",
+"slug": "restaurant-club-nautic-salou"
+},
+{
+"cid": "18332096381651033778",
+"name": "Hamburg",
+"cats": [
+"Hot dog restaurant"
+],
+"type": "Hot dog restaurant",
+"street": "Via Roma, 26",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34603676435",
+"web": "",
+"rating": 4.3,
+"votes": 445,
+"lat": 41.07955,
+"lon": 1.13567,
+"sub": "rest",
+"sec": "comer",
+"slug": "hamburg"
+},
+{
+"cid": "11322479817869625655",
+"name": "Olio Restaurante Salou",
+"cats": [
+"Italian restaurant",
+"Mediterranean restaurant"
+],
+"type": "Italian restaurant",
+"street": "Carrer de Barcelona, 40",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34675188234",
+"web": "https://restauranteolio.es/",
+"rating": 4.4,
+"votes": 419,
+"lat": 41.07962,
+"lon": 1.13133,
+"sub": "pizza",
+"sec": "comer",
+"slug": "olio-restaurante-salou"
+},
+{
+"cid": "13234967987481943923",
+"name": "Restaurant Rigoletto",
+"cats": [
+"Mediterranean restaurant",
+"Pizza restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Passeig de Jaume I, 18",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.1,
+"votes": 392,
+"lat": 41.07488,
+"lon": 1.13853,
+"sub": "pizza",
+"sec": "comer",
+"slug": "restaurant-rigoletto"
+},
+{
+"cid": "10784031871026028768",
+"name": "L'Estrella",
+"cats": [
+"Family restaurant"
+],
+"type": "Family restaurant",
+"street": "Carrer de Joan Miró, 4",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.6,
+"votes": 391,
+"lat": 41.07618,
+"lon": 1.13079,
+"sub": "rest",
+"sec": "comer",
+"slug": "l-estrella"
+},
+{
+"cid": "13161140415808650845",
+"name": "Al Mediterraneo",
+"cats": [
+"Pizza restaurant"
+],
+"type": "Pizza restaurant",
+"street": "Carrer de Ramon Berenguer IV, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977109621",
+"web": "",
+"rating": 4.8,
+"votes": 355,
+"lat": 41.07654,
+"lon": 1.14001,
+"sub": "pizza",
+"sec": "comer",
+"slug": "al-mediterraneo"
+},
+{
+"cid": "11192811521555976988",
+"name": "Hamburguesería Classic's",
+"cats": [
+"Hamburger restaurant",
+"American restaurant"
+],
+"type": "Hamburger restaurant",
+"street": "Via Augusta, 11",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34698439877",
+"web": "",
+"rating": 4.5,
+"votes": 348,
+"lat": 41.07966,
+"lon": 1.13185,
+"sub": "fast",
+"sec": "comer",
+"slug": "hamburgueseria-classic-s"
+},
+{
+"cid": "13436364859571211116",
+"name": "Taste of India Salou",
+"cats": [
+"North Indian restaurant"
+],
+"type": "North Indian restaurant",
+"street": "Carrer de Josep Carner, 17",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34642146555",
+"web": "",
+"rating": 4.6,
+"votes": 347,
+"lat": 41.07609,
+"lon": 1.14251,
+"sub": "rest",
+"sec": "comer",
+"slug": "taste-of-india-salou"
+},
+{
+"cid": "28238934206568479",
+"name": "Tajine House",
+"cats": [
+"Moroccan restaurant"
+],
+"type": "Moroccan restaurant",
+"street": "Via Aurèlia, 4",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34654798564",
+"web": "http://tajinehouse.es/",
+"rating": 4.4,
+"votes": 345,
+"lat": 41.07839,
+"lon": 1.12941,
+"sub": "intl",
+"sec": "comer",
+"slug": "tajine-house"
+},
+{
+"cid": "8994904669528483508",
+"name": "Ararat Salou",
+"cats": [
+"Turkish restaurant"
+],
+"type": "Turkish restaurant",
+"street": "Carrer de Barcelona, 39",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34634844259",
+"web": "",
+"rating": 4.4,
+"votes": 315,
+"lat": 41.07864,
+"lon": 1.13103,
+"sub": "rest",
+"sec": "comer",
+"slug": "ararat-salou"
+},
+{
+"cid": "11653126212133215399",
+"name": "Mintxo Restaurant",
+"cats": [
+"Navarraise restaurant",
+"Mediterranean restaurant"
+],
+"type": "Navarraise restaurant",
+"street": "Via Augusta, 17",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977350110",
+"web": "http://www.mintxorestaurant.com/",
+"rating": 4.7,
+"votes": 312,
+"lat": 41.07971,
+"lon": 1.13245,
+"sub": "cat",
+"sec": "comer",
+"slug": "mintxo-restaurant"
+},
+{
+"cid": "6241444818098696195",
+"name": "Restaurante Oriental",
+"cats": [
+"Asian restaurant",
+"Chinese restaurant"
+],
+"type": "Asian restaurant",
+"street": "Plaça d'Europa, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977350912",
+"web": "http://www.restauranteorientalsalou.es/",
+"rating": 4.3,
+"votes": 298,
+"lat": 41.07636,
+"lon": 1.14377,
+"sub": "rest",
+"sec": "comer",
+"slug": "restaurante-oriental"
+},
+{
+"cid": "9064788820962459888",
+"name": "Sushi Kai Salou",
+"cats": [
+"Sushi restaurant",
+"Japanese restaurant"
+],
+"type": "Sushi restaurant",
+"street": "Carrer de València, 4",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977354298",
+"web": "",
+"rating": 4.3,
+"votes": 295,
+"lat": 41.07707,
+"lon": 1.13122,
+"sub": "intl",
+"sec": "comer",
+"slug": "sushi-kai-salou"
+},
+{
+"cid": "2281822997533797369",
+"name": "El Morro",
+"cats": [
+"Mediterranean restaurant",
+"Cuban restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Via Roma, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977036783",
+"web": "https://tucarta.wixsite.com/elmorro",
+"rating": 4.6,
+"votes": 271,
+"lat": 41.07887,
+"lon": 1.13055,
+"sub": "cat",
+"sec": "comer",
+"slug": "el-morro"
+},
+{
+"cid": "15371026399252430290",
+"name": "Bocatería Panino",
+"cats": [
+"Sandwich shop"
+],
+"type": "Sandwich shop",
+"street": "Passeig de Miramar",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977382417",
+"web": "",
+"rating": 4.3,
+"votes": 262,
+"lat": 41.07542,
+"lon": 1.13127,
+"sub": "fast",
+"sec": "comer",
+"slug": "bocateria-panino"
+},
+{
+"cid": "5835233851357882011",
+"name": "El Racó de Nico",
+"cats": [
+"Mediterranean restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Via Augusta, 19",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34616039043",
+"web": "https://www.instagram.com/racodenicorestaurante",
+"rating": 4.8,
+"votes": 255,
+"lat": 41.07984,
+"lon": 1.13287,
+"sub": "cat",
+"sec": "comer",
+"slug": "el-raco-de-nico"
+},
+{
+"cid": "13866998579013301762",
+"name": "La Pizzeria Salou",
+"cats": [
+"Pizza restaurant"
+],
+"type": "Pizza restaurant",
+"street": "Carrer de Girona, 7",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34603272179",
+"web": "",
+"rating": 4.5,
+"votes": 205,
+"lat": 41.07564,
+"lon": 1.14021,
+"sub": "pizza",
+"sec": "comer",
+"slug": "la-pizzeria-salou"
+},
+{
+"cid": "12911914286247778853",
+"name": "Pizzeria L'Autentica Salou",
+"cats": [
+"Pizza restaurant"
+],
+"type": "Pizza restaurant",
+"street": "Carrer de la Ciutat de Reus, 8",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34655934231",
+"web": "https://pizzeriaautentica.eatbu.com/",
+"rating": 4.1,
+"votes": 192,
+"lat": 41.08037,
+"lon": 1.13039,
+"sub": "pizza",
+"sec": "comer",
+"slug": "pizzeria-l-autentica-salou"
+},
+{
+"cid": "688124002507204521",
+"name": "Mabel Restaurante Pizzeria Lounge",
+"cats": [
+"Mediterranean restaurant",
+"Pizza restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Carrer de París, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34659284324",
+"web": "",
+"rating": 4.7,
+"votes": 191,
+"lat": 41.07565,
+"lon": 1.13652,
+"sub": "pizza",
+"sec": "comer",
+"slug": "mabel-restaurante-pizzeria-lounge"
+},
+{
+"cid": "809917196644612533",
+"name": "Costa Blava",
+"cats": [
+"Family restaurant",
+"Cafe"
+],
+"type": "Family restaurant",
+"street": "Carrer de Barcelona, 58",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977382626",
+"web": "",
+"rating": 4.3,
+"votes": 184,
+"lat": 41.08208,
+"lon": 1.13175,
+"sub": "rest",
+"sec": "comer",
+"slug": "costa-blava"
+},
+{
+"cid": "1345766713959577108",
+"name": "Mario's Salou",
+"cats": [
+"Argentinian restaurant"
+],
+"type": "Argentinian restaurant",
+"street": "Carrer de la Ciutat de Reus, 19",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34601860102",
+"web": "",
+"rating": 4.8,
+"votes": 182,
+"lat": 41.08303,
+"lon": 1.12999,
+"sub": "intl",
+"sec": "comer",
+"slug": "mario-s-salou"
+},
+{
+"cid": "3598628060692899414",
+"name": "Shinkō",
+"cats": [
+"Japanese restaurant",
+"Ramen restaurant"
+],
+"type": "Japanese restaurant",
+"street": "Carrer de la Ciutat de Reus, 28",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977597958",
+"web": "",
+"rating": 4.9,
+"votes": 180,
+"lat": 41.08221,
+"lon": 1.13029,
+"sub": "intl",
+"sec": "comer",
+"slug": "shinko"
+},
+{
+"cid": "11944332203127690755",
+"name": "Pizza 11",
+"cats": [
+"Pizza takeaway"
+],
+"type": "Pizza takeaway",
+"street": "Av. de Pau Casals, 11",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34625696205",
+"web": "",
+"rating": 4.9,
+"votes": 176,
+"lat": 41.08238,
+"lon": 1.12635,
+"sub": "pizza",
+"sec": "comer",
+"slug": "pizza-11"
+},
+{
+"cid": "12837804703552063995",
+"name": "Creps & Nata",
+"cats": [
+"Creperie"
+],
+"type": "Creperie",
+"street": "Carrer de València, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34672448638",
+"web": "",
+"rating": 4.4,
+"votes": 175,
+"lat": 41.07703,
+"lon": 1.13097,
+"sub": "rest",
+"sec": "comer",
+"slug": "creps-nata"
+},
+{
+"cid": "2895504135539987637",
+"name": "Pollastres Àngel",
+"cats": [
+"Chicken restaurant"
+],
+"type": "Chicken restaurant",
+"street": "Carrer del Carrilet, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34638718918",
+"web": "",
+"rating": 4.7,
+"votes": 168,
+"lat": 41.08326,
+"lon": 1.13255,
+"sub": "rest",
+"sec": "comer",
+"slug": "pollastres-angel"
+},
+{
+"cid": "16170313055829453979",
+"name": "Pizzas Da Gino",
+"cats": [
+"Pizza restaurant",
+"Pizza takeaway"
+],
+"type": "Pizza restaurant",
+"street": "Carrer de València, 39",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977383003",
+"web": "http://www.pizzasdagino.es/",
+"rating": 4.6,
+"votes": 140,
+"lat": 41.0763,
+"lon": 1.1271,
+"sub": "pizza",
+"sec": "comer",
+"slug": "pizzas-da-gino"
+},
+{
+"cid": "3125375439235622277",
+"name": "Pollos Maya Via Roma",
+"cats": [
+"Chicken restaurant"
+],
+"type": "Chicken restaurant",
+"street": "Via Roma, 8",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977385794",
+"web": "http://www.pollosmaya.com/",
+"rating": 3.7,
+"votes": 139,
+"lat": 41.07878,
+"lon": 1.13161,
+"sub": "rest",
+"sec": "comer",
+"slug": "pollos-maya-via-roma"
+},
+{
+"cid": "4104256368720087930",
+"name": "Let's Eat",
+"cats": [
+"Bar & grill"
+],
+"type": "Bar & grill",
+"street": "Carrer de l'Església",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34643536645",
+"web": "",
+"rating": 4.4,
+"votes": 129,
+"lat": 41.07623,
+"lon": 1.13142,
+"sub": "rest",
+"sec": "comer",
+"slug": "let-s-eat"
+},
+{
+"cid": "17024850979992954708",
+"name": "Bar Caminito",
+"cats": [
+"Restaurant",
+"Bar",
+"Pizza restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer de la Ciutat de Reus, 19",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.3,
+"votes": 123,
+"lat": 41.08308,
+"lon": 1.13,
+"sub": "pizza",
+"sec": "comer",
+"slug": "bar-caminito"
+},
+{
+"cid": "14620251641994183948",
+"name": "Pakistani Restaurante",
+"cats": [
+"Halal restaurant"
+],
+"type": "Halal restaurant",
+"street": "Via Aurèlia, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34602027170",
+"web": "",
+"rating": 4.6,
+"votes": 113,
+"lat": 41.07818,
+"lon": 1.12972,
+"sub": "intl",
+"sec": "comer",
+"slug": "pakistani-restaurante"
+},
+{
+"cid": "1533811805988169219",
+"name": "Hello Salou Kebab & Pizzeria",
+"cats": [
+"Kebab shop",
+"Pizza restaurant"
+],
+"type": "Kebab shop",
+"street": "Carrer de Josep Carner, 17",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877643682",
+"web": "",
+"rating": 4.6,
+"votes": 108,
+"lat": 41.07606,
+"lon": 1.14253,
+"sub": "pizza",
+"sec": "comer",
+"slug": "hello-salou-kebab-pizzeria"
+},
+{
+"cid": "12576048901798068840",
+"name": "Low Cost Bar Kebab & Curry House",
+"cats": [
+"Doner kebab restaurant"
+],
+"type": "Doner kebab restaurant",
+"street": "Carrer de Barcelona, 40",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34632459970",
+"web": "",
+"rating": 4.2,
+"votes": 102,
+"lat": 41.07976,
+"lon": 1.13122,
+"sub": "intl",
+"sec": "comer",
+"slug": "low-cost-bar-kebab-curry-house"
+},
+{
+"cid": "11030311578121531621",
+"name": "Casa Ramon",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer de València, 14A",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.4,
+"votes": 99,
+"lat": 41.07702,
+"lon": 1.13076,
+"sub": "rest",
+"sec": "comer",
+"slug": "casa-ramon"
+},
+{
+"cid": "4561099019144772295",
+"name": "+bo",
+"cats": [
+"Restaurant",
+"Tapas restaurant"
+],
+"type": "Restaurant",
+"street": "Passeig de Miramar",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34622557296",
+"web": "",
+"rating": 3.7,
+"votes": 99,
+"lat": 41.07469,
+"lon": 1.13256,
+"sub": "tapas",
+"sec": "comer",
+"slug": "bo"
+},
+{
+"cid": "6335982731648056169",
+"name": "Asador Arnedo",
+"cats": [
+"Carvery"
+],
+"type": "Carvery",
+"street": "Carrer Major, 61",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877011686",
+"web": "",
+"rating": 4.7,
+"votes": 89,
+"lat": 41.07547,
+"lon": 1.14316,
+"sub": "rest",
+"sec": "comer",
+"slug": "asador-arnedo"
+},
+{
+"cid": "14581734451804821705",
+"name": "Break Tacos Halal HFC",
+"cats": [
+"Halal restaurant"
+],
+"type": "Halal restaurant",
+"street": "Carrer de València, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977045857",
+"web": "",
+"rating": 3.5,
+"votes": 80,
+"lat": 41.07703,
+"lon": 1.13097,
+"sub": "intl",
+"sec": "comer",
+"slug": "break-tacos-halal-hfc"
+},
+{
+"cid": "9467353919066325188",
+"name": "Sunday's",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Passeig de Jaume I, 14",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 3.6,
+"votes": 79,
+"lat": 41.0739065,
+"lon": 1.1371962,
+"sub": "rest",
+"sec": "comer",
+"slug": "sunday-s"
+},
+{
+"cid": "1492103339251506006",
+"name": "Roadhouse Delivery",
+"cats": [
+"Fast food restaurant",
+"American restaurant"
+],
+"type": "Fast food restaurant",
+"street": "Via Roma, 28",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34662125203",
+"web": "http://www.rh-menus.es/",
+"rating": 4.0,
+"votes": 76,
+"lat": 41.079629,
+"lon": 1.1357537,
+"sub": "fast",
+"sec": "comer",
+"slug": "roadhouse-delivery"
+},
+{
+"cid": "836220031792285258",
+"name": "Bon Appetit MJ",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer de la Ciutat de Reus, 1, Loc 8",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34661151569",
+"web": "",
+"rating": 4.7,
+"votes": 72,
+"lat": 41.0794581,
+"lon": 1.1298591,
+"sub": "rest",
+"sec": "comer",
+"slug": "bon-appetit-mj"
+},
+{
+"cid": "17583399826723530322",
+"name": "Restaurante Porto Mar",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer de Cambrils, 15",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34674400541",
+"web": "",
+"rating": 5.0,
+"votes": 70,
+"lat": 41.0777262,
+"lon": 1.1261091,
+"sub": "rest",
+"sec": "comer",
+"slug": "restaurante-porto-mar"
+},
+{
+"cid": "189043627722285734",
+"name": "Pollastres a l'Ast Mag-Da",
+"cats": [
+"Chicken restaurant"
+],
+"type": "Chicken restaurant",
+"street": "Carrer de València, 58",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877642874",
+"web": "",
+"rating": 4.0,
+"votes": 66,
+"lat": 41.0761872,
+"lon": 1.125399,
+"sub": "rest",
+"sec": "comer",
+"slug": "pollastres-a-l-ast-mag-da"
+},
+{
 "cid": "8229311838242309258",
 "name": "Bamboo Salou",
 "cats": [
@@ -3083,6 +4710,1238 @@
 "sub": "tapas",
 "sec": "comer",
 "slug": "bar-cafeteria-del-duende"
+},
+{
+"cid": "8821337439136814438",
+"name": "Petit Bar",
+"cats": [
+"Tapas bar"
+],
+"type": "Tapas bar",
+"street": "Plaça d'Europa, 6",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34669968709",
+"web": "",
+"rating": 4.6,
+"votes": 2012,
+"lat": 41.0771765,
+"lon": 1.1426848,
+"sub": "tapas",
+"sec": "comer",
+"slug": "petit-bar"
+},
+{
+"cid": "4873993630542384114",
+"name": "El Tapeo de Pepe",
+"cats": [
+"Tapas bar"
+],
+"type": "Tapas bar",
+"street": "Carrer de Berenguer de Palou, 6",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34675798196",
+"web": "",
+"rating": 4.6,
+"votes": 780,
+"lat": 41.07992,
+"lon": 1.13221,
+"sub": "tapas",
+"sec": "comer",
+"slug": "el-tapeo-de-pepe"
+},
+{
+"cid": "14636216286841556468",
+"name": "No Pasa Nada Cocktail Bar",
+"cats": [
+"Lounge bar"
+],
+"type": "Lounge bar",
+"street": "Carrer de Rodríguez Pomatta",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34667250716",
+"web": "",
+"rating": 4.9,
+"votes": 707,
+"lat": 41.07505,
+"lon": 1.14337,
+"sub": "bar",
+"sec": "comer",
+"slug": "no-pasa-nada-cocktail-bar"
+},
+{
+"cid": "99162830734316809",
+"name": "La Palmera de Salou",
+"cats": [
+"Bar & grill",
+"Tapas restaurant"
+],
+"type": "Bar & grill",
+"street": "Carrer de Berenguer de Palou, 8",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34643059428",
+"web": "",
+"rating": 4.4,
+"votes": 686,
+"lat": 41.08009,
+"lon": 1.13216,
+"sub": "tapas",
+"sec": "comer",
+"slug": "la-palmera-de-salou"
+},
+{
+"cid": "11778830072469535904",
+"name": "Xiringuito Elektra",
+"cats": [
+"Snack bar"
+],
+"type": "Snack bar",
+"street": "Passeig de Miramar, 40",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34656498111",
+"web": "https://xiringuitoelektra.com/",
+"rating": 4.3,
+"votes": 672,
+"lat": 41.07501,
+"lon": 1.12442,
+"sub": "bar",
+"sec": "comer",
+"slug": "xiringuito-elektra"
+},
+{
+"cid": "16795956098352514965",
+"name": "Circus Beach",
+"cats": [
+"Bar & grill"
+],
+"type": "Bar & grill",
+"street": "Carrer Major, 7",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977942653",
+"web": "https://circusbeachsalou.es/",
+"rating": 4.4,
+"votes": 650,
+"lat": 41.07665,
+"lon": 1.13373,
+"sub": "bar",
+"sec": "comer",
+"slug": "circus-beach"
+},
+{
+"cid": "14903016529166088129",
+"name": "Belvedere",
+"cats": [
+"Cocktail bar"
+],
+"type": "Cocktail bar",
+"street": "Passeig de Jaume I, 33",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977383935",
+"web": "",
+"rating": 4.3,
+"votes": 509,
+"lat": 41.07341,
+"lon": 1.14262,
+"sub": "bar",
+"sec": "comer",
+"slug": "belvedere"
+},
+{
+"cid": "729083810131444756",
+"name": "Heladería Hi Cream",
+"cats": [
+"Ice cream shop"
+],
+"type": "Ice cream shop",
+"street": "Passeig de Jaume I, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34640990145",
+"web": "https://www.hicream.net/",
+"rating": 4.4,
+"votes": 473,
+"lat": 41.07525,
+"lon": 1.13577,
+"sub": "cafe",
+"sec": "comer",
+"slug": "heladeria-hi-cream"
+},
+{
+"cid": "1486312326001559144",
+"name": "Yayo Morabito",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Passeig de Miramar, 38",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.2,
+"votes": 435,
+"lat": 41.0755,
+"lon": 1.12662,
+"sub": "bar",
+"sec": "comer",
+"slug": "yayo-morabito"
+},
+{
+"cid": "4380012512509891531",
+"name": "Bar Parada Tapas",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de Barcelona, 45",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34630627068",
+"web": "",
+"rating": 4.5,
+"votes": 433,
+"lat": 41.0797,
+"lon": 1.13089,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-parada-tapas"
+},
+{
+"cid": "7168623807423702609",
+"name": "La Industrial Salou",
+"cats": [
+"Bar & grill"
+],
+"type": "Bar & grill",
+"street": "Via Roma, 22-24",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34653095469",
+"web": "http://laindustrialsalou.com/",
+"rating": 4.6,
+"votes": 432,
+"lat": 41.07933,
+"lon": 1.13518,
+"sub": "bar",
+"sec": "comer",
+"slug": "la-industrial-salou"
+},
+{
+"cid": "11911282471095668020",
+"name": "Cafetería Lo Ioguret",
+"cats": [
+"Cafe"
+],
+"type": "Cafe",
+"street": "Plaça del Carrilet",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.3,
+"votes": 390,
+"lat": 41.0783,
+"lon": 1.13028,
+"sub": "cafe",
+"sec": "comer",
+"slug": "cafeteria-lo-ioguret"
+},
+{
+"cid": "14244437576474198891",
+"name": "Oasis Lounge Heladería",
+"cats": [
+"Ice cream shop",
+"Cafeteria"
+],
+"type": "Ice cream shop",
+"street": "Passeig de Miramar, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34611802618",
+"web": "",
+"rating": 4.4,
+"votes": 343,
+"lat": 41.07557,
+"lon": 1.12961,
+"sub": "cafe",
+"sec": "comer",
+"slug": "oasis-lounge-heladeria"
+},
+{
+"cid": "12972735141961349058",
+"name": "Can Vicenç",
+"cats": [
+"Coffee shop"
+],
+"type": "Coffee shop",
+"street": "Carrer de Barcelona, 8",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977384443",
+"web": "https://canvicenc.com/",
+"rating": 3.7,
+"votes": 307,
+"lat": 41.07674,
+"lon": 1.13189,
+"sub": "cafe",
+"sec": "comer",
+"slug": "can-vicenc"
+},
+{
+"cid": "11567610490849935595",
+"name": "Cafè Capuccino",
+"cats": [
+"Coffee shop",
+"Cafe"
+],
+"type": "Coffee shop",
+"street": "Via Roma, 5",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34677802134",
+"web": "",
+"rating": 4.6,
+"votes": 306,
+"lat": 41.07902,
+"lon": 1.13099,
+"sub": "cafe",
+"sec": "comer",
+"slug": "cafe-capuccino"
+},
+{
+"cid": "2228754992102893662",
+"name": "Cafè Tip-Top",
+"cats": [
+"Cafe"
+],
+"type": "Cafe",
+"street": "Carrer Major, 41",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 3.6,
+"votes": 300,
+"lat": 41.07625,
+"lon": 1.13978,
+"sub": "cafe",
+"sec": "comer",
+"slug": "cafe-tip-top"
+},
+{
+"cid": "926097731295070781",
+"name": "Gelateria Gelatium",
+"cats": [
+"Ice cream shop"
+],
+"type": "Ice cream shop",
+"street": "Passeig de Miramar, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.4,
+"votes": 289,
+"lat": 41.07545,
+"lon": 1.13163,
+"sub": "cafe",
+"sec": "comer",
+"slug": "gelateria-gelatium"
+},
+{
+"cid": "4514055048500783355",
+"name": "Sala de Festes El Jardín de las Delicias",
+"cats": [
+"Dance hall"
+],
+"type": "Dance hall",
+"street": "Carrer de Barcelona, 41",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977352320",
+"web": "",
+"rating": 3.9,
+"votes": 283,
+"lat": 41.07908,
+"lon": 1.13105,
+"sub": "bar",
+"sec": "comer",
+"slug": "sala-de-festes-el-jardin-de-las-delicias"
+},
+{
+"cid": "15553837865382278170",
+"name": "La Ibense Chic!",
+"cats": [
+"Ice cream shop",
+"Espresso bar"
+],
+"type": "Ice cream shop",
+"street": "Passeig de Jaume I, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34656319385",
+"web": "http://www.laibense.es/",
+"rating": 4.1,
+"votes": 276,
+"lat": 41.07499,
+"lon": 1.13255,
+"sub": "cafe",
+"sec": "comer",
+"slug": "la-ibense-chic"
+},
+{
+"cid": "2658483964903624599",
+"name": "Bar Mallorca",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de Barcelona, 70",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34607333204",
+"web": "",
+"rating": 4.6,
+"votes": 268,
+"lat": 41.08371,
+"lon": 1.13244,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-mallorca"
+},
+{
+"cid": "10498593167657975960",
+"name": "365 Obrador Salou",
+"cats": [
+"Espresso bar",
+"Bakery"
+],
+"type": "Espresso bar",
+"street": "Carrer de Barcelona, 50",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34677808179",
+"web": "https://365obrador.com/",
+"rating": 4.1,
+"votes": 262,
+"lat": 41.08104,
+"lon": 1.13145,
+"sub": "bar",
+"sec": "comer",
+"slug": "365-obrador-salou"
+},
+{
+"cid": "9944835050305933975",
+"name": "Huma Cafeteria",
+"cats": [
+"Espresso bar",
+"Sandwich shop"
+],
+"type": "Espresso bar",
+"street": "Carrer de Barcelona, 62",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977384177",
+"web": "http://www.cafeteriahuma.es/",
+"rating": 4.7,
+"votes": 259,
+"lat": 41.08287,
+"lon": 1.13213,
+"sub": "fast",
+"sec": "comer",
+"slug": "huma-cafeteria"
+},
+{
+"cid": "12593755426364319148",
+"name": "Dark Rhum Way Café",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de París, 9",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.9,
+"votes": 256,
+"lat": 41.07602,
+"lon": 1.13617,
+"sub": "bar",
+"sec": "comer",
+"slug": "dark-rhum-way-cafe"
+},
+{
+"cid": "816566448298302465",
+"name": "M7 Lounge",
+"cats": [
+"Cocktail bar",
+"Lounge bar"
+],
+"type": "Cocktail bar",
+"street": "Carrer Major, 7",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34682078809",
+"web": "",
+"rating": 4.7,
+"votes": 243,
+"lat": 41.07643,
+"lon": 1.13362,
+"sub": "bar",
+"sec": "comer",
+"slug": "m7-lounge"
+},
+{
+"cid": "15404723212491132566",
+"name": "Charo Cafetería Argentina",
+"cats": [
+"Espresso bar"
+],
+"type": "Espresso bar",
+"street": "Via Augusta, 16",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34667823204",
+"web": "",
+"rating": 5.0,
+"votes": 241,
+"lat": 41.07956,
+"lon": 1.13259,
+"sub": "bar",
+"sec": "comer",
+"slug": "charo-cafeteria-argentina"
+},
+{
+"cid": "15150035646715720975",
+"name": "L'amour Cafe",
+"cats": [
+"Bar",
+"Cocktail bar"
+],
+"type": "Bar",
+"street": "Passeig de Jaume I, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34665327371",
+"web": "",
+"rating": 3.6,
+"votes": 221,
+"lat": 41.07488,
+"lon": 1.13236,
+"sub": "bar",
+"sec": "comer",
+"slug": "l-amour-cafe"
+},
+{
+"cid": "16871402148696147176",
+"name": "Cafè Sol",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de la Ciutat de Reus, 4",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.0,
+"votes": 220,
+"lat": 41.07945,
+"lon": 1.13024,
+"sub": "bar",
+"sec": "comer",
+"slug": "cafe-sol"
+},
+{
+"cid": "7876411066989645123",
+"name": "Pasión & Nata",
+"cats": [
+"Ice cream shop"
+],
+"type": "Ice cream shop",
+"street": "Passeig de Jaume I",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34696287349",
+"web": "",
+"rating": 4.6,
+"votes": 218,
+"lat": 41.07493,
+"lon": 1.13847,
+"sub": "cafe",
+"sec": "comer",
+"slug": "pasion-nata"
+},
+{
+"cid": "14032673175605069265",
+"name": "Cafetería Rai Salou",
+"cats": [
+"Espresso bar"
+],
+"type": "Espresso bar",
+"street": "Passeig de Jaume I, 18",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34678804671",
+"web": "",
+"rating": 4.3,
+"votes": 217,
+"lat": 41.07495,
+"lon": 1.13832,
+"sub": "bar",
+"sec": "comer",
+"slug": "cafeteria-rai-salou"
+},
+{
+"cid": "16549295055355285397",
+"name": "Elite Bar",
+"cats": [
+"Cafe"
+],
+"type": "Cafe",
+"street": "Av. de Pau Casals, 11",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34646059588",
+"web": "",
+"rating": 4.5,
+"votes": 213,
+"lat": 41.08227,
+"lon": 1.1264,
+"sub": "cafe",
+"sec": "comer",
+"slug": "elite-bar"
+},
+{
+"cid": "4741459579032609377",
+"name": "44 Beach Club",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Passeig de Miramar, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34627156875",
+"web": "",
+"rating": 3.8,
+"votes": 212,
+"lat": 41.07556,
+"lon": 1.12949,
+"sub": "bar",
+"sec": "comer",
+"slug": "44-beach-club"
+},
+{
+"cid": "7304373549477351782",
+"name": "Morabito Beach",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Passeig de Miramar, 20",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.0,
+"votes": 212,
+"lat": 41.07529,
+"lon": 1.12947,
+"sub": "bar",
+"sec": "comer",
+"slug": "morabito-beach"
+},
+{
+"cid": "4425761859207773118",
+"name": "Bar Juanjo",
+"cats": [
+"Tapas bar"
+],
+"type": "Tapas bar",
+"street": "Plaça del Carrilet",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.3,
+"votes": 209,
+"lat": 41.07853,
+"lon": 1.13023,
+"sub": "tapas",
+"sec": "comer",
+"slug": "bar-juanjo"
+},
+{
+"cid": "16311492334513658312",
+"name": "Heladería Jordimar",
+"cats": [
+"Ice cream shop"
+],
+"type": "Ice cream shop",
+"street": "Passeig de Jaume I, 20",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 3.4,
+"votes": 206,
+"lat": 41.07482,
+"lon": 1.13905,
+"sub": "cafe",
+"sec": "comer",
+"slug": "heladeria-jordimar"
+},
+{
+"cid": "16850352253598099604",
+"name": "Ciano Coffee Roasters",
+"cats": [
+"Espresso bar",
+"Coffee store"
+],
+"type": "Espresso bar",
+"street": "Via Roma, 32",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34697558017",
+"web": "http://ciano.coffee/",
+"rating": 4.6,
+"votes": 196,
+"lat": 41.08036,
+"lon": 1.13659,
+"sub": "bar",
+"sec": "comer",
+"slug": "ciano-coffee-roasters"
+},
+{
+"cid": "9500735456566165107",
+"name": "Jijonenca",
+"cats": [
+"Ice cream shop"
+],
+"type": "Ice cream shop",
+"street": "Carrer de València, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 3.7,
+"votes": 188,
+"lat": 41.07709,
+"lon": 1.13141,
+"sub": "cafe",
+"sec": "comer",
+"slug": "jijonenca"
+},
+{
+"cid": "831960542213134740",
+"name": "Guingueta Fornés",
+"cats": [
+"Stand bar"
+],
+"type": "Stand bar",
+"street": "Platja de Llevant, Espigó del Moll",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34696509678",
+"web": "https://majubeachsalou.com/",
+"rating": 4.2,
+"votes": 176,
+"lat": 41.07379,
+"lon": 1.13317,
+"sub": "bar",
+"sec": "comer",
+"slug": "guingueta-fornes"
+},
+{
+"cid": "10853448464059994862",
+"name": "Vermutería New Mos",
+"cats": [
+"Cafe"
+],
+"type": "Cafe",
+"street": "Carrer de Cambrils, 23",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34652059622",
+"web": "",
+"rating": 4.4,
+"votes": 173,
+"lat": 41.07748,
+"lon": 1.12495,
+"sub": "cafe",
+"sec": "comer",
+"slug": "vermuteria-new-mos"
+},
+{
+"cid": "13964238962795490581",
+"name": "Bar Pascual",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de Barcelona, 27",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34660316127",
+"web": "",
+"rating": 4.3,
+"votes": 167,
+"lat": 41.07794,
+"lon": 1.13119,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-pascual"
+},
+{
+"cid": "11611881599515293830",
+"name": "Niko's Beach Restaurant & Cocktails",
+"cats": [
+"Stand bar",
+"Mediterranean restaurant"
+],
+"type": "Stand bar",
+"street": "Platja de Llevant, Passeig de Jaume I",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34722406626",
+"web": "",
+"rating": 4.1,
+"votes": 162,
+"lat": 41.07399,
+"lon": 1.13447,
+"sub": "cat",
+"sec": "comer",
+"slug": "niko-s-beach-restaurant-cocktails"
+},
+{
+"cid": "14349553548462839827",
+"name": "The Rose and Crown",
+"cats": [
+"Pub"
+],
+"type": "Pub",
+"street": "Carrer Major, 55",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.7,
+"votes": 150,
+"lat": 41.07588,
+"lon": 1.14182,
+"sub": "bar",
+"sec": "comer",
+"slug": "the-rose-and-crown"
+},
+{
+"cid": "11541280631304047968",
+"name": "Bar La Romareda",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Via Aurèlia, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34657450879",
+"web": "",
+"rating": 4.1,
+"votes": 148,
+"lat": 41.0782,
+"lon": 1.12949,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-la-romareda"
+},
+{
+"cid": "6243078436807465738",
+"name": "Ducksurfer Salou",
+"cats": [
+"Stand bar",
+"Cocktail bar"
+],
+"type": "Stand bar",
+"street": "Passeig de Jaume I",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34722843628",
+"web": "",
+"rating": 4.4,
+"votes": 133,
+"lat": 41.0739,
+"lon": 1.13768,
+"sub": "bar",
+"sec": "comer",
+"slug": "ducksurfer-salou"
+},
+{
+"cid": "1929530454682317753",
+"name": "El Rinconcito del Teide",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer del Francolí, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977277105",
+"web": "",
+"rating": 4.5,
+"votes": 132,
+"lat": 41.08129,
+"lon": 1.13174,
+"sub": "bar",
+"sec": "comer",
+"slug": "el-rinconcito-del-teide"
+},
+{
+"cid": "18126284855641964882",
+"name": "Bar Rembrandt",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer Major, 52",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.0,
+"votes": 130,
+"lat": 41.07561,
+"lon": 1.14151,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-rembrandt"
+},
+{
+"cid": "10997959859362617516",
+"name": "Bar La Tapa",
+"cats": [
+"Tapas bar"
+],
+"type": "Tapas bar",
+"street": "Carrer de València, 5",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977382921",
+"web": "",
+"rating": 3.7,
+"votes": 128,
+"lat": 41.07693,
+"lon": 1.13117,
+"sub": "tapas",
+"sec": "comer",
+"slug": "bar-la-tapa"
+},
+{
+"cid": "506372885433153239",
+"name": "Cafeteria Bar 56",
+"cats": [
+"Cafe"
+],
+"type": "Cafe",
+"street": "Carrer Major, 56",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.0,
+"votes": 128,
+"lat": 41.07535,
+"lon": 1.14264,
+"sub": "cafe",
+"sec": "comer",
+"slug": "cafeteria-bar-56"
+},
+{
+"cid": "8802160566511265361",
+"name": "Bar Patch",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de Joan Miró, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.3,
+"votes": 127,
+"lat": 41.07628,
+"lon": 1.13073,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-patch"
+},
+{
+"cid": "3259507012892543307",
+"name": "Tiquismiquis",
+"cats": [
+"Espresso bar",
+"Brunch restaurant"
+],
+"type": "Espresso bar",
+"street": "Carrer de València, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34626936616",
+"web": "",
+"rating": 4.3,
+"votes": 124,
+"lat": 41.07709,
+"lon": 1.13141,
+"sub": "bar",
+"sec": "comer",
+"slug": "tiquismiquis"
+},
+{
+"cid": "15398566224192719340",
+"name": "Bar Frankfurt Manuel",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de Carles Riba, 5",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.4,
+"votes": 118,
+"lat": 41.07664,
+"lon": 1.14093,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-frankfurt-manuel"
+},
+{
+"cid": "8015028199339251564",
+"name": "Marino Beach",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Passeig de Miramar, 46",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34619744476",
+"web": "",
+"rating": 4.2,
+"votes": 114,
+"lat": 41.07516,
+"lon": 1.12348,
+"sub": "bar",
+"sec": "comer",
+"slug": "marino-beach"
+},
+{
+"cid": "11576243073740397739",
+"name": "Cafetería Guay Salou",
+"cats": [
+"Cafeteria"
+],
+"type": "Cafeteria",
+"street": "Carrer del Carrilet, 7",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34636108539",
+"web": "",
+"rating": 4.3,
+"votes": 108,
+"lat": 41.0828,
+"lon": 1.13257,
+"sub": "cafe",
+"sec": "comer",
+"slug": "cafeteria-guay-salou"
+},
+{
+"cid": "17823331888793123561",
+"name": "El Rocío",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de Berenguer de Palou, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.1,
+"votes": 103,
+"lat": 41.07932,
+"lon": 1.13204,
+"sub": "bar",
+"sec": "comer",
+"slug": "el-rocio"
+},
+{
+"cid": "11230258485600442284",
+"name": "Pepe's Bar",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de Colón, 11",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 3.0,
+"votes": 101,
+"lat": 41.07308,
+"lon": 1.14136,
+"sub": "bar",
+"sec": "comer",
+"slug": "pepe-s-bar"
+},
+{
+"cid": "2998612207139594994",
+"name": "Saoko Beach",
+"cats": [
+"Stand bar"
+],
+"type": "Stand bar",
+"street": "Passeig de Miramar, 18",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.4,
+"votes": 100,
+"lat": 41.07534,
+"lon": 1.12948,
+"sub": "bar",
+"sec": "comer",
+"slug": "saoko-beach"
+},
+{
+"cid": "2916649732324469435",
+"name": "El Patio Latino",
+"cats": [
+"Bar & grill"
+],
+"type": "Bar & grill",
+"street": "Carrer Major, 61",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34623253006",
+"web": "",
+"rating": 3.6,
+"votes": 97,
+"lat": 41.07548,
+"lon": 1.14312,
+"sub": "bar",
+"sec": "comer",
+"slug": "el-patio-latino"
+},
+{
+"cid": "5165638830469967262",
+"name": "Costa '95",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de Montserrat",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34635641561",
+"web": "",
+"rating": 4.3,
+"votes": 94,
+"lat": 41.07941,
+"lon": 1.12955,
+"sub": "bar",
+"sec": "comer",
+"slug": "costa-95"
+},
+{
+"cid": "16499494929459434568",
+"name": "Triskel",
+"cats": [
+"Cafe"
+],
+"type": "Cafe",
+"street": "Carrer de Barcelona, 61",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "http://triskelsalou.es/",
+"rating": 4.7,
+"votes": 92,
+"lat": 41.08138,
+"lon": 1.13117,
+"sub": "cafe",
+"sec": "comer",
+"slug": "triskel"
+},
+{
+"cid": "11848586540458928865",
+"name": "Drink Paradise",
+"cats": [
+"Bar & grill"
+],
+"type": "Bar & grill",
+"street": "Carrer de la Ciutat de Reus, 4",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34638510421",
+"web": "",
+"rating": 4.4,
+"votes": 88,
+"lat": 41.07996,
+"lon": 1.12984,
+"sub": "bar",
+"sec": "comer",
+"slug": "drink-paradise"
+},
+{
+"cid": "13006271368635390959",
+"name": "Sweet & Beach",
+"cats": [
+"Ice cream shop"
+],
+"type": "Ice cream shop",
+"street": "Passeig de Jaume I, 15",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34696699036",
+"web": "",
+"rating": 4.3,
+"votes": 87,
+"lat": 41.07501,
+"lon": 1.13763,
+"sub": "cafe",
+"sec": "comer",
+"slug": "sweet-beach"
+},
+{
+"cid": "1161135777885918005",
+"name": "Q Quality Soft by Marc Piqué",
+"cats": [
+"Ice cream shop"
+],
+"type": "Ice cream shop",
+"street": "Carrer de Barcelona, 13",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.0,
+"votes": 66,
+"lat": 41.07698,
+"lon": 1.1315205,
+"sub": "cafe",
+"sec": "comer",
+"slug": "q-quality-soft-by-marc-pique"
 },
 {
 "cid": "6379348626674743346",
@@ -4342,6 +7201,369 @@
 "slug": "hotel-raval-de-la-mar"
 },
 {
+"cid": "81410431835199415",
+"name": "Planas Hotel",
+"cats": [
+"Hotel"
+],
+"type": "Hotel",
+"street": "Plaça de Bonet, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977380108",
+"web": "https://hotelplanas.net/",
+"rating": 3.8,
+"votes": 867,
+"lat": 41.07588,
+"lon": 1.13158,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "planas-hotel"
+},
+{
+"cid": "14735136760853174891",
+"name": "Terra Àurea Aparthotel",
+"cats": [
+"Hotel"
+],
+"type": "Hotel",
+"street": "Carrer de Ponent, 24",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34650588487",
+"web": "https://www.aparthotelterraaurea.com/",
+"rating": 4.9,
+"votes": 681,
+"lat": 41.07627,
+"lon": 1.12891,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "terra-aurea-aparthotel"
+},
+{
+"cid": "3799760604428206843",
+"name": "Hotel Tolosa",
+"cats": [
+"Hotel"
+],
+"type": "Hotel",
+"street": "Via Augusta, 18",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977381407",
+"web": "http://www.hoteltolosa.com/",
+"rating": 4.0,
+"votes": 573,
+"lat": 41.07964,
+"lon": 1.13315,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "hotel-tolosa"
+},
+{
+"cid": "14477293866778760155",
+"name": "Hotel President",
+"cats": [
+"Hotel"
+],
+"type": "Hotel",
+"street": "Carrer de Ponent, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977351114",
+"web": "http://www.hotelpresidentsalou.com/",
+"rating": 3.9,
+"votes": 421,
+"lat": 41.07653,
+"lon": 1.13149,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "hotel-president"
+},
+{
+"cid": "16322388561738091885",
+"name": "Áncora Salou La Siesta Apartments",
+"cats": [
+"Holiday apartment rental"
+],
+"type": "Holiday apartment rental",
+"street": "Autovia de Salou a Reus, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977351199",
+"web": "https://www.ancorasalou.com/",
+"rating": 4.4,
+"votes": 308,
+"lat": 41.07756,
+"lon": 1.14174,
+"sub": "rural",
+"sec": "dormir",
+"slug": "ancora-salou-la-siesta-apartments"
+},
+{
+"cid": "6936426737916959156",
+"name": "Ona Club Novelty",
+"cats": [
+"Holiday apartment rental"
+],
+"type": "Holiday apartment rental",
+"street": "Carrer de Berlín, 5",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "https://noveltysalou.com/",
+"rating": 4.2,
+"votes": 267,
+"lat": 41.07535,
+"lon": 1.13714,
+"sub": "rural",
+"sec": "dormir",
+"slug": "ona-club-novelty"
+},
+{
+"cid": "7151367563853544118",
+"name": "La Dorada Club Riviera",
+"cats": [
+"Hotel"
+],
+"type": "Hotel",
+"street": "Autovia de Salou a Reus, 4",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34640566094",
+"web": "",
+"rating": 3.8,
+"votes": 215,
+"lat": 41.07884,
+"lon": 1.14072,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "la-dorada-club-riviera"
+},
+{
+"cid": "13620887673516581202",
+"name": "Apartamentos Best Michelangelo",
+"cats": [
+"Furnished apartment building",
+"Hotel"
+],
+"type": "Furnished apartment building",
+"street": "Carrer de Lleida, 16",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977385214",
+"web": "https://www.besthotels.es/",
+"rating": 4.0,
+"votes": 211,
+"lat": 41.07607,
+"lon": 1.14181,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "apartamentos-best-michelangelo"
+},
+{
+"cid": "8613514896021544320",
+"name": "Hostal Montsant",
+"cats": [
+"Hotel"
+],
+"type": "Hotel",
+"street": "Carrer de Barcelona, 33",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977384713",
+"web": "http://www.hostalsalou.es/",
+"rating": 3.4,
+"votes": 201,
+"lat": 41.07821,
+"lon": 1.13111,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "hostal-montsant"
+},
+{
+"cid": "5525813688033657203",
+"name": "Apartamentos Córcega",
+"cats": [
+"Hotel",
+"Holiday apartment rental"
+],
+"type": "Hotel",
+"street": "Carrer Major, 31",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977380201",
+"web": "http://www.fincaspalmyra.com/",
+"rating": 3.4,
+"votes": 172,
+"lat": 41.07659,
+"lon": 1.13826,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "apartamentos-corcega"
+},
+{
+"cid": "14789269454160272546",
+"name": "Hotel Niza Salou",
+"cats": [
+"Hotel"
+],
+"type": "Hotel",
+"street": "Carrer de Barcelona, 23",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977381391",
+"web": "http://www.hotelnizasalou.com/",
+"rating": 3.3,
+"votes": 162,
+"lat": 41.07743,
+"lon": 1.13143,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "hotel-niza-salou"
+},
+{
+"cid": "10793132482397896987",
+"name": "Apartamentos Imperial",
+"cats": [
+"Holiday apartment"
+],
+"type": "Holiday apartment",
+"street": "Via Augusta, 28",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977382214",
+"web": "https://www.apartmentsimperial.com/",
+"rating": 4.2,
+"votes": 148,
+"lat": 41.07976,
+"lon": 1.13422,
+"sub": "rural",
+"sec": "dormir",
+"slug": "apartamentos-imperial"
+},
+{
+"cid": "13135011026908918379",
+"name": "Rentalmar Alboran Apartaments",
+"cats": [
+"Holiday apartment rental"
+],
+"type": "Holiday apartment rental",
+"street": "Carrer de Josep Carner, 18",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977350315",
+"web": "https://rentalmar.com/",
+"rating": 3.7,
+"votes": 107,
+"lat": 41.07608,
+"lon": 1.14284,
+"sub": "rural",
+"sec": "dormir",
+"slug": "rentalmar-alboran-apartaments"
+},
+{
+"cid": "15720421990905035440",
+"name": "Ona Suites Salou",
+"cats": [
+"Hotel"
+],
+"type": "Hotel",
+"street": "Carrer de Berlín, 11",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34932029611",
+"web": "https://www.onahotels.com/es/apart-hotel-suites-salou/",
+"rating": 4.2,
+"votes": 100,
+"lat": 41.07614,
+"lon": 1.13699,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "ona-suites-salou"
+},
+{
+"cid": "18107827739216268713",
+"name": "Apartamentos Salou Center",
+"cats": [
+"Holiday apartment"
+],
+"type": "Holiday apartment",
+"street": "Passatge de Brumar, 8",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977350055",
+"web": "",
+"rating": 3.9,
+"votes": 91,
+"lat": 41.07861,
+"lon": 1.13349,
+"sub": "rural",
+"sec": "dormir",
+"slug": "apartamentos-salou-center"
+},
+{
+"cid": "13929090595047005887",
+"name": "Vora Salou Apartaments turístics",
+"cats": [
+"Holiday apartment"
+],
+"type": "Holiday apartment",
+"street": "Carrer de València, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34650588487",
+"web": "https://www.booking.com/hotel/es/vora-salou.es.html",
+"rating": 4.9,
+"votes": 78,
+"lat": 41.0769878,
+"lon": 1.131415,
+"sub": "rural",
+"sec": "dormir",
+"slug": "vora-salou-apartaments-turistics"
+},
+{
+"cid": "15049669688752880601",
+"name": "Apartamentos Indasol",
+"cats": [
+"Apartment complex"
+],
+"type": "Apartment complex",
+"street": "Carrer de la Ciutat de Reus, 4",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977382286",
+"web": "http://www.apartamentosindasol.com/",
+"rating": 3.9,
+"votes": 78,
+"lat": 41.0797452,
+"lon": 1.1302249,
+"sub": "rural",
+"sec": "dormir",
+"slug": "apartamentos-indasol"
+},
+{
+"cid": "11153030568849614839",
+"name": "Apartbeach Costa Dorada",
+"cats": [
+"Holiday apartment",
+"Apartment rental agency"
+],
+"type": "Holiday apartment",
+"street": "Carrer del Nord, 4",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34640960567",
+"web": "https://apartbeach.com/",
+"rating": 4.2,
+"votes": 75,
+"lat": 41.0771003,
+"lon": 1.1320744,
+"sub": "rural",
+"sec": "dormir",
+"slug": "apartbeach-costa-dorada"
+},
+{
 "cid": "17919633225935224856",
 "name": "Supermercat Michelangelo",
 "cats": [
@@ -4829,6 +8051,248 @@
 "sub": "food",
 "sec": "comprar",
 "slug": "alcampo-salou-amposta"
+},
+{
+"cid": "13236249710148845986",
+"name": "Supermercats Michelangelo II",
+"cats": [
+"Supermarket",
+"Bakery"
+],
+"type": "Supermarket",
+"street": "Carrer Major, 29",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977352642",
+"web": "",
+"rating": 4.0,
+"votes": 409,
+"lat": 41.07637,
+"lon": 1.13873,
+"sub": "food",
+"sec": "comprar",
+"slug": "supermercats-michelangelo-ii"
+},
+{
+"cid": "9234006171965917183",
+"name": "Spar Pau Casals",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Av. de Pau Casals, 7",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34689484544",
+"web": "http://www.fragadis.es/",
+"rating": 3.9,
+"votes": 399,
+"lat": 41.08123,
+"lon": 1.12676,
+"sub": "food",
+"sec": "comprar",
+"slug": "spar-pau-casals"
+},
+{
+"cid": "17696040215583934838",
+"name": "Spar Ponent",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Carrer de Ponent, 11",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34648979359",
+"web": "http://www.fragadis.es/",
+"rating": 3.8,
+"votes": 270,
+"lat": 41.07638,
+"lon": 1.1302,
+"sub": "food",
+"sec": "comprar",
+"slug": "spar-ponent"
+},
+{
+"cid": "7764673245111731456",
+"name": "Supermercats Michelangelo XVIII",
+"cats": [
+"Supermarket",
+"Bakery"
+],
+"type": "Supermarket",
+"street": "Passeig de Jaume I, 14",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977384598",
+"web": "",
+"rating": 3.6,
+"votes": 174,
+"lat": 41.07542,
+"lon": 1.13668,
+"sub": "food",
+"sec": "comprar",
+"slug": "supermercats-michelangelo-xviii"
+},
+{
+"cid": "5481710902939738993",
+"name": "Slavic Dom",
+"cats": [
+"Russian grocery store"
+],
+"type": "Russian grocery store",
+"street": "Via Roma, 15",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977272815",
+"web": "",
+"rating": 4.4,
+"votes": 138,
+"lat": 41.07925,
+"lon": 1.13293,
+"sub": "food",
+"sec": "comprar",
+"slug": "slavic-dom"
+},
+{
+"cid": "15310851911738391297",
+"name": "Alimentació L'Inna Botiga de l'Est",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Carrer de Berenguer de Palou, 6",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34604958548",
+"web": "",
+"rating": 4.5,
+"votes": 128,
+"lat": 41.07979,
+"lon": 1.13221,
+"sub": "food",
+"sec": "comprar",
+"slug": "alimentacio-l-inna-botiga-de-l-est"
+},
+{
+"cid": "15903593835869935376",
+"name": "Carnicería Halal Salou",
+"cats": [
+"Butcher shop"
+],
+"type": "Butcher shop",
+"street": "Carrer Major, 9",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34639917585",
+"web": "",
+"rating": 4.1,
+"votes": 123,
+"lat": 41.07661,
+"lon": 1.1339,
+"sub": "food",
+"sec": "comprar",
+"slug": "carniceria-halal-salou"
+},
+{
+"cid": "4800892413548793799",
+"name": "Peix i Marisc Ataulfo",
+"cats": [
+"Fish store"
+],
+"type": "Fish store",
+"street": "Mercat Municipal, Via Roma, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977383870",
+"web": "",
+"rating": 4.4,
+"votes": 113,
+"lat": 41.0788,
+"lon": 1.13236,
+"sub": "food",
+"sec": "comprar",
+"slug": "peix-i-marisc-ataulfo"
+},
+{
+"cid": "2086518187124681157",
+"name": "Boucherie Halal Salou Madrid",
+"cats": [
+"Butcher shop"
+],
+"type": "Butcher shop",
+"street": "Carrer de Madrid, 16",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34661054554",
+"web": "",
+"rating": 4.2,
+"votes": 80,
+"lat": 41.07668,
+"lon": 1.13942,
+"sub": "food",
+"sec": "comprar",
+"slug": "boucherie-halal-salou-madrid"
+},
+{
+"cid": "14682162841652944378",
+"name": "Val Mar Salou Aliments Bulgària",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Via Roma, 16",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34605823350",
+"web": "https://www.facebook.com/valmarsalou",
+"rating": 4.7,
+"votes": 74,
+"lat": 41.0788008,
+"lon": 1.1341742,
+"sub": "food",
+"sec": "comprar",
+"slug": "val-mar-salou-aliments-bulgaria"
+},
+{
+"cid": "10020604769990971608",
+"name": "Caprabo Ciutat de Reus",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Carrer de la Ciutat de Reus, 8",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34932616060",
+"web": "https://www.caprabo.com/",
+"rating": 3.8,
+"votes": 69,
+"lat": 41.080372,
+"lon": 1.130392,
+"sub": "food",
+"sec": "comprar",
+"slug": "caprabo-ciutat-de-reus"
+},
+{
+"cid": "13791212970431208799",
+"name": "Carnisseria Lo Boté",
+"cats": [
+"Butcher shop"
+],
+"type": "Butcher shop",
+"street": "Carrer de València, 58",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977352091",
+"web": "",
+"rating": 4.8,
+"votes": 65,
+"lat": 41.0762482,
+"lon": 1.1255209,
+"sub": "food",
+"sec": "comprar",
+"slug": "carnisseria-lo-bote"
 },
 {
 "cid": "11686850352004838568",
@@ -5469,6 +8933,68 @@
 "slug": "centro-de-psicologia-tandem"
 },
 {
+"cid": "6624682990878510872",
+"name": "Residència Colisée Salou",
+"cats": [
+"Retirement home",
+"Senior citizen center"
+],
+"type": "Retirement home",
+"street": "Av. de Pau Casals, 4",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977385403",
+"web": "https://colisee.es/centros/tarragona/residencia-colisee-salou/",
+"rating": 4.0,
+"votes": 74,
+"lat": 41.0805932,
+"lon": 1.1277283,
+"sub": "clinic",
+"sec": "salud",
+"slug": "residencia-colisee-salou"
+},
+{
+"cid": "15732881714740001859",
+"name": "Clínica Dorsia Salou",
+"cats": [
+"Plastic surgery clinic",
+"Nutritionist"
+],
+"type": "Plastic surgery clinic",
+"street": "Carrer de Barcelona, 72",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977385497",
+"web": "https://www.dorsia.es/clinicas-dorsia/salou/",
+"rating": 4.1,
+"votes": 73,
+"lat": 41.0837858,
+"lon": 1.1325154,
+"sub": "clinic",
+"sec": "salud",
+"slug": "clinica-dorsia-salou"
+},
+{
+"cid": "11334951555876674867",
+"name": "Farmàcia Jordi Besora Mallafré",
+"cats": [
+"Pharmacy"
+],
+"type": "Pharmacy",
+"street": "Plaça de Bonet, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977380343",
+"web": "http://www.farmaciabesora.com/",
+"rating": 4.0,
+"votes": 68,
+"lat": 41.0754658,
+"lon": 1.1317722,
+"sub": "farm",
+"sec": "salud",
+"slug": "farmacia-jordi-besora-mallafre"
+},
+{
 "cid": "2241564459628077187",
 "name": "Barbería & Peluquería Salou",
 "cats": [
@@ -5734,6 +9260,922 @@
 "sub": "bell",
 "sec": "comprar",
 "slug": "barberia-seven-eleven-salou"
+},
+{
+"cid": "14507384448248801978",
+"name": "Kilauea Tattoo",
+"cats": [
+"Tattoo shop"
+],
+"type": "Tattoo shop",
+"street": "Carrer del Nord, 60",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34665824624",
+"web": "https://www.kilaueatattoosalou.com/",
+"rating": 5.0,
+"votes": 974,
+"lat": 41.07701,
+"lon": 1.1414,
+"sub": "bell",
+"sec": "comprar",
+"slug": "kilauea-tattoo"
+},
+{
+"cid": "15591168951134009654",
+"name": "Salou Mono Tattoo",
+"cats": [
+"Tattoo shop"
+],
+"type": "Tattoo shop",
+"street": "Carrer de l'Església, 26",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34642737537",
+"web": "https://instagram.com/salou.monotattoo",
+"rating": 4.8,
+"votes": 919,
+"lat": 41.07585,
+"lon": 1.12941,
+"sub": "bell",
+"sec": "comprar",
+"slug": "salou-mono-tattoo"
+},
+{
+"cid": "10177234612619437310",
+"name": "Massatges Salou Massagium",
+"cats": [
+"Massage therapist"
+],
+"type": "Massage therapist",
+"street": "Carrer de Madrid, 17",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34644567057",
+"web": "http://www.massagiumsalou.com/",
+"rating": 4.8,
+"votes": 535,
+"lat": 41.07702,
+"lon": 1.13911,
+"sub": "bell",
+"sec": "comprar",
+"slug": "massatges-salou-massagium"
+},
+{
+"cid": "8629474083733121917",
+"name": "Volt Tattoo Salou",
+"cats": [
+"Tattoo shop",
+"Body piercing shop"
+],
+"type": "Tattoo shop",
+"street": "Carrer Major, 59",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34669315490",
+"web": "https://voltgallerytattoo.com/",
+"rating": 4.9,
+"votes": 221,
+"lat": 41.07556,
+"lon": 1.1428,
+"sub": "bell",
+"sec": "comprar",
+"slug": "volt-tattoo-salou"
+},
+{
+"cid": "17135574317854645404",
+"name": "Druni Perfumerías Salou",
+"cats": [
+"Perfume store",
+"Cosmetics store"
+],
+"type": "Perfume store",
+"street": "Carrer de Barcelona, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34666416092",
+"web": "https://www.druni.es/",
+"rating": 3.7,
+"votes": 211,
+"lat": 41.07659,
+"lon": 1.13188,
+"sub": "bell",
+"sec": "comprar",
+"slug": "druni-perfumerias-salou"
+},
+{
+"cid": "17683191078220466878",
+"name": "Perruqueria Testa",
+"cats": [
+"Hairdresser"
+],
+"type": "Hairdresser",
+"street": "Carrer de Rafael Casanova, 5",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977381631",
+"web": "http://www.peluqueriatesta.es/",
+"rating": 4.6,
+"votes": 188,
+"lat": 41.07677,
+"lon": 1.13092,
+"sub": "bell",
+"sec": "comprar",
+"slug": "perruqueria-testa"
+},
+{
+"cid": "14626938792230992566",
+"name": "Salou Spa Masajes y Bronceado",
+"cats": [
+"Spa",
+"Massage therapist"
+],
+"type": "Spa",
+"street": "Carrer de Berenguer de Palou, 5",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34611441779",
+"web": "",
+"rating": 5.0,
+"votes": 166,
+"lat": 41.07957,
+"lon": 1.13199,
+"sub": "bell",
+"sec": "comprar",
+"slug": "salou-spa-masajes-y-bronceado"
+},
+{
+"cid": "7811973972786631950",
+"name": "MaestroS Beauty Salon",
+"cats": [
+"Hair salon",
+"Beauty salon"
+],
+"type": "Hair salon",
+"street": "Via Augusta, 16",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34618946899",
+"web": "",
+"rating": 4.5,
+"votes": 155,
+"lat": 41.07958,
+"lon": 1.13271,
+"sub": "bell",
+"sec": "comprar",
+"slug": "maestros-beauty-salon"
+},
+{
+"cid": "1549055350959555519",
+"name": "Yobe Micropigmentación Salou",
+"cats": [
+"Facial spa"
+],
+"type": "Facial spa",
+"street": "Carrer de Berenguer de Palou, 5",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34633694962",
+"web": "https://yobemicropigmentacion.es/",
+"rating": 5.0,
+"votes": 152,
+"lat": 41.0798,
+"lon": 1.13196,
+"sub": "bell",
+"sec": "comprar",
+"slug": "yobe-micropigmentacion-salou"
+},
+{
+"cid": "5879892779295085905",
+"name": "Pretty Nails 2",
+"cats": [
+"Beauty salon",
+"Nail salon"
+],
+"type": "Beauty salon",
+"street": "Carrer de Ponent, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34691465541",
+"web": "",
+"rating": 3.5,
+"votes": 144,
+"lat": 41.07652,
+"lon": 1.13149,
+"sub": "bell",
+"sec": "comprar",
+"slug": "pretty-nails-2"
+},
+{
+"cid": "8645793003477603972",
+"name": "Maily Latin Beauty",
+"cats": [
+"Beauty salon"
+],
+"type": "Beauty salon",
+"street": "Via Roma, 24",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34634260169",
+"web": "",
+"rating": 5.0,
+"votes": 139,
+"lat": 41.07929,
+"lon": 1.13494,
+"sub": "bell",
+"sec": "comprar",
+"slug": "maily-latin-beauty"
+},
+{
+"cid": "10571279796377727252",
+"name": "Duet Perruqueria",
+"cats": [
+"Hairdresser"
+],
+"type": "Hairdresser",
+"street": "Via Roma, 21",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977383465",
+"web": "",
+"rating": 4.8,
+"votes": 137,
+"lat": 41.07934,
+"lon": 1.13373,
+"sub": "bell",
+"sec": "comprar",
+"slug": "duet-perruqueria"
+},
+{
+"cid": "3947517135243705173",
+"name": "Stigma Tattoo",
+"cats": [
+"Tattoo shop"
+],
+"type": "Tattoo shop",
+"street": "Carrer de Girona, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34631790551",
+"web": "",
+"rating": 4.1,
+"votes": 132,
+"lat": 41.07506,
+"lon": 1.14003,
+"sub": "bell",
+"sec": "comprar",
+"slug": "stigma-tattoo"
+},
+{
+"cid": "2980649411716893794",
+"name": "Guillén Perruqueria",
+"cats": [
+"Hair salon"
+],
+"type": "Hair salon",
+"street": "Via Roma, 9",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977380524",
+"web": "",
+"rating": 4.7,
+"votes": 130,
+"lat": 41.07909,
+"lon": 1.13182,
+"sub": "bell",
+"sec": "comprar",
+"slug": "guillen-perruqueria"
+},
+{
+"cid": "8072723226519583805",
+"name": "Joel Stylo Barbershop",
+"cats": [
+"Hairdresser",
+"Barber shop"
+],
+"type": "Hairdresser",
+"street": "Plaça d'Europa, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34687327130",
+"web": "",
+"rating": 4.7,
+"votes": 123,
+"lat": 41.07655,
+"lon": 1.14371,
+"sub": "bell",
+"sec": "comprar",
+"slug": "joel-stylo-barbershop"
+},
+{
+"cid": "9725068441397543311",
+"name": "Barber Shop London València",
+"cats": [
+"Hair salon"
+],
+"type": "Hair salon",
+"street": "Carrer de València, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34632522377",
+"web": "",
+"rating": 4.5,
+"votes": 123,
+"lat": 41.07697,
+"lon": 1.13125,
+"sub": "bell",
+"sec": "comprar",
+"slug": "barber-shop-london-valencia"
+},
+{
+"cid": "2483683866603200776",
+"name": "Arkade Tattoo Salou",
+"cats": [
+"Tattoo shop"
+],
+"type": "Tattoo shop",
+"street": "Carrer de Ponent, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34613155583",
+"web": "",
+"rating": 5.0,
+"votes": 122,
+"lat": 41.07658,
+"lon": 1.13107,
+"sub": "bell",
+"sec": "comprar",
+"slug": "arkade-tattoo-salou"
+},
+{
+"cid": "46951026454147078",
+"name": "Barber Shop London Major",
+"cats": [
+"Barber shop"
+],
+"type": "Barber shop",
+"street": "Carrer Major, 57",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34614380903",
+"web": "",
+"rating": 4.8,
+"votes": 119,
+"lat": 41.07553,
+"lon": 1.14265,
+"sub": "bell",
+"sec": "comprar",
+"slug": "barber-shop-london-major"
+},
+{
+"cid": "17923553344902748969",
+"name": "AA Nails Studio Ana Marin",
+"cats": [
+"Nail salon"
+],
+"type": "Nail salon",
+"street": "Carrer de Barcelona, 62",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34622452815",
+"web": "",
+"rating": 4.5,
+"votes": 117,
+"lat": 41.08271,
+"lon": 1.13207,
+"sub": "bell",
+"sec": "comprar",
+"slug": "aa-nails-studio-ana-marin"
+},
+{
+"cid": "3874293232290777293",
+"name": "Fernan's Perfumeria",
+"cats": [
+"Perfume store"
+],
+"type": "Perfume store",
+"street": "Carrer de Barcelona, 17",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977380147",
+"web": "https://www.fernans.es/",
+"rating": 4.1,
+"votes": 117,
+"lat": 41.07721,
+"lon": 1.13148,
+"sub": "bell",
+"sec": "comprar",
+"slug": "fernan-s-perfumeria"
+},
+{
+"cid": "12894695504420340933",
+"name": "Fanny Nails & Barber Shop",
+"cats": [
+"Nail salon",
+"Barber shop"
+],
+"type": "Nail salon",
+"street": "Carrer de Ponent, 7",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34672049011",
+"web": "",
+"rating": 3.9,
+"votes": 116,
+"lat": 41.07646,
+"lon": 1.13093,
+"sub": "bell",
+"sec": "comprar",
+"slug": "fanny-nails-barber-shop"
+},
+{
+"cid": "3254013265744317996",
+"name": "Inkgravity Tattoo Salou",
+"cats": [
+"Tattoo shop"
+],
+"type": "Tattoo shop",
+"street": "Carrer Major, 56",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34678874016",
+"web": "",
+"rating": 4.9,
+"votes": 109,
+"lat": 41.07536,
+"lon": 1.14259,
+"sub": "bell",
+"sec": "comprar",
+"slug": "inkgravity-tattoo-salou"
+},
+{
+"cid": "657927022822514138",
+"name": "Studio 4",
+"cats": [
+"Hairdresser",
+"Beauty salon"
+],
+"type": "Hairdresser",
+"street": "Carrer de Milà, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977382885",
+"web": "",
+"rating": 4.8,
+"votes": 109,
+"lat": 41.08222,
+"lon": 1.13193,
+"sub": "bell",
+"sec": "comprar",
+"slug": "studio-4"
+},
+{
+"cid": "1072180476938987475",
+"name": "Salou Thai Massage",
+"cats": [
+"Thai massage therapist"
+],
+"type": "Thai massage therapist",
+"street": "Carrer Major, 7",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34687171880",
+"web": "http://salouthaimassage.es/",
+"rating": 4.8,
+"votes": 108,
+"lat": 41.0766,
+"lon": 1.13368,
+"sub": "bell",
+"sec": "comprar",
+"slug": "salou-thai-massage"
+},
+{
+"cid": "6917559576566748821",
+"name": "Kaos Nails Estética Salou",
+"cats": [
+"Beauty salon",
+"Nail salon"
+],
+"type": "Beauty salon",
+"street": "Carrer de Girona, 6",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877079490",
+"web": "",
+"rating": 4.6,
+"votes": 108,
+"lat": 41.07511,
+"lon": 1.14026,
+"sub": "bell",
+"sec": "comprar",
+"slug": "kaos-nails-estetica-salou"
+},
+{
+"cid": "9762664438118898602",
+"name": "Salón Revive",
+"cats": [
+"Hairdresser",
+"Nail salon"
+],
+"type": "Hairdresser",
+"street": "Carrer d'Escaladei, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34611744744",
+"web": "",
+"rating": 4.9,
+"votes": 106,
+"lat": 41.08095,
+"lon": 1.13051,
+"sub": "bell",
+"sec": "comprar",
+"slug": "salon-revive"
+},
+{
+"cid": "15368062961225836447",
+"name": "Estética Avanty by Rosane",
+"cats": [
+"Beauty salon",
+"Laser hair removal service"
+],
+"type": "Beauty salon",
+"street": "Carrer de Barcelona, 49",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34633139811",
+"web": "",
+"rating": 4.6,
+"votes": 103,
+"lat": 41.07999,
+"lon": 1.13086,
+"sub": "bell",
+"sec": "comprar",
+"slug": "estetica-avanty-by-rosane"
+},
+{
+"cid": "10302602407445201908",
+"name": "One World Barbershop",
+"cats": [
+"Barber shop"
+],
+"type": "Barber shop",
+"street": "Carrer de Girona, 5",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34641964958",
+"web": "",
+"rating": 4.9,
+"votes": 102,
+"lat": 41.07518,
+"lon": 1.14006,
+"sub": "bell",
+"sec": "comprar",
+"slug": "one-world-barbershop"
+},
+{
+"cid": "15459651806741641509",
+"name": "Kreative Coiffure",
+"cats": [
+"Hair salon"
+],
+"type": "Hair salon",
+"street": "Carrer de Barcelona, 40",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977382808",
+"web": "",
+"rating": 4.8,
+"votes": 101,
+"lat": 41.0797,
+"lon": 1.13122,
+"sub": "bell",
+"sec": "comprar",
+"slug": "kreative-coiffure"
+},
+{
+"cid": "13790601000573221214",
+"name": "Trasquilón Salou",
+"cats": [
+"Hair salon"
+],
+"type": "Hair salon",
+"street": "Carrer de Barcelona, 63",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977091030",
+"web": "http://www.trasquilon.com/",
+"rating": 5.0,
+"votes": 92,
+"lat": 41.08166,
+"lon": 1.13127,
+"sub": "bell",
+"sec": "comprar",
+"slug": "trasquilon-salou"
+},
+{
+"cid": "7875246015084467426",
+"name": "Yaneris Perruqueria i Estètica",
+"cats": [
+"Hairdresser",
+"Massage therapist"
+],
+"type": "Hairdresser",
+"street": "Carrer de Ramon Berenguer IV, 4",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34626590104",
+"web": "",
+"rating": 4.5,
+"votes": 91,
+"lat": 41.07659,
+"lon": 1.14029,
+"sub": "bell",
+"sec": "comprar",
+"slug": "yaneris-perruqueria-i-estetica"
+},
+{
+"cid": "13835617957818833128",
+"name": "Inkger Tattoo",
+"cats": [
+"Tattoo shop"
+],
+"type": "Tattoo shop",
+"street": "Carrer de Madrid, 13",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34666375024",
+"web": "http://www.inkgertattoo.com/",
+"rating": 5.0,
+"votes": 89,
+"lat": 41.07667,
+"lon": 1.13907,
+"sub": "bell",
+"sec": "comprar",
+"slug": "inkger-tattoo"
+},
+{
+"cid": "3354804018015514247",
+"name": "Brull Perruquers",
+"cats": [
+"Hairdresser"
+],
+"type": "Hairdresser",
+"street": "Via Roma, 22",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977353535",
+"web": "http://www.brullperruquers.com/",
+"rating": 4.5,
+"votes": 89,
+"lat": 41.07933,
+"lon": 1.13507,
+"sub": "bell",
+"sec": "comprar",
+"slug": "brull-perruquers"
+},
+{
+"cid": "14994524919798195254",
+"name": "Peluquería Europa",
+"cats": [
+"Hairdresser"
+],
+"type": "Hairdresser",
+"street": "Plaça d'Europa, 6",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977385315",
+"web": "",
+"rating": 4.6,
+"votes": 85,
+"lat": 41.07731,
+"lon": 1.14265,
+"sub": "bell",
+"sec": "comprar",
+"slug": "peluqueria-europa"
+},
+{
+"cid": "9852088514115598988",
+"name": "Brooklyn Barber Shop",
+"cats": [
+"Barber shop"
+],
+"type": "Barber shop",
+"street": "Carrer de Barcelona, 28",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34622050876",
+"web": "",
+"rating": 4.6,
+"votes": 83,
+"lat": 41.07846,
+"lon": 1.13164,
+"sub": "bell",
+"sec": "comprar",
+"slug": "brooklyn-barber-shop"
+},
+{
+"cid": "8743306481801466478",
+"name": "Barbershop Berlin",
+"cats": [
+"Barber shop"
+],
+"type": "Barber shop",
+"street": "Carrer del Francolí, 8",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34742052101",
+"web": "",
+"rating": 5.0,
+"votes": 81,
+"lat": 41.08067,
+"lon": 1.1324,
+"sub": "bell",
+"sec": "comprar",
+"slug": "barbershop-berlin"
+},
+{
+"cid": "13458734984208646998",
+"name": "Centro Diodo Depilación Láser",
+"cats": [
+"Laser hair removal service"
+],
+"type": "Laser hair removal service",
+"street": "Carrer de la Ciutat de Reus, 14",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34623314472",
+"web": "",
+"rating": 5.0,
+"votes": 80,
+"lat": 41.08112,
+"lon": 1.13008,
+"sub": "bell",
+"sec": "comprar",
+"slug": "centro-diodo-depilacion-laser"
+},
+{
+"cid": "11398910745344722460",
+"name": "Belle Allure Salou",
+"cats": [
+"Nail salon"
+],
+"type": "Nail salon",
+"street": "Carrer de Barcelona, 24, Loc 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34611478465",
+"web": "",
+"rating": 4.5,
+"votes": 79,
+"lat": 41.0781558,
+"lon": 1.1316666,
+"sub": "bell",
+"sec": "comprar",
+"slug": "belle-allure-salou"
+},
+{
+"cid": "5357844318098481583",
+"name": "Perruqueria Prestige",
+"cats": [
+"Hair salon",
+"Beauty salon"
+],
+"type": "Hair salon",
+"street": "Carrer de Barcelona, 37",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977351274",
+"web": "http://www.peluqueriaprestige.com/",
+"rating": 4.5,
+"votes": 72,
+"lat": 41.0784749,
+"lon": 1.1309008,
+"sub": "bell",
+"sec": "comprar",
+"slug": "perruqueria-prestige"
+},
+{
+"cid": "18205332771521561511",
+"name": "High Quality",
+"cats": [
+"Hairdresser"
+],
+"type": "Hairdresser",
+"street": "Via Aurèlia, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34674012750",
+"web": "",
+"rating": 5.0,
+"votes": 71,
+"lat": 41.0784521,
+"lon": 1.1296015,
+"sub": "bell",
+"sec": "comprar",
+"slug": "high-quality"
+},
+{
+"cid": "3228457805993360522",
+"name": "Centre d'Estètica Imatge Salou",
+"cats": [
+"Beauty salon",
+"Laser hair removal service"
+],
+"type": "Beauty salon",
+"street": "Carrer de la Ciutat de Reus, 13",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34678649850",
+"web": "https://www.esteticasalou.com/",
+"rating": 4.7,
+"votes": 68,
+"lat": 41.0818854,
+"lon": 1.1299263,
+"sub": "bell",
+"sec": "comprar",
+"slug": "centre-d-estetica-imatge-salou"
+},
+{
+"cid": "11711017552933581489",
+"name": "Salón de Gala",
+"cats": [
+"Beautician"
+],
+"type": "Beautician",
+"street": "Carrer de Barcelona, 63, Loc 2 A",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34677572518",
+"web": "",
+"rating": 5.0,
+"votes": 66,
+"lat": 41.0816089,
+"lon": 1.1312386,
+"sub": "bell",
+"sec": "comprar",
+"slug": "salon-de-gala"
+},
+{
+"cid": "3571688339151192333",
+"name": "Pretty Nails Estètica i Massatges",
+"cats": [
+"Beauty salon",
+"Nail salon"
+],
+"type": "Beauty salon",
+"street": "Carrer de València, 7",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34691465541",
+"web": "",
+"rating": 3.4,
+"votes": 66,
+"lat": 41.0769174,
+"lon": 1.1310308,
+"sub": "bell",
+"sec": "comprar",
+"slug": "pretty-nails-estetica-i-massatges"
+},
+{
+"cid": "4337795069099029896",
+"name": "Perruqueria Salou Azahara Gijón",
+"cats": [
+"Hairdresser",
+"Beauty salon"
+],
+"type": "Hairdresser",
+"street": "Av. de Pau Casals, 1, Loc 4-5",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34662112169",
+"web": "",
+"rating": 4.7,
+"votes": 66,
+"lat": 41.0795322,
+"lon": 1.1272451,
+"sub": "bell",
+"sec": "comprar",
+"slug": "perruqueria-salou-azahara-gijon"
+},
+{
+"cid": "2305089189573012936",
+"name": "Barberia Abdrauf",
+"cats": [
+"Barber shop"
+],
+"type": "Barber shop",
+"street": "",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34666517129",
+"web": "",
+"rating": 4.3,
+"votes": 65,
+"lat": 41.0777465,
+"lon": 1.1315926,
+"sub": "bell",
+"sec": "comprar",
+"slug": "barberia-abdrauf"
 },
 {
 "cid": "645914230426017966",
@@ -6767,6 +11209,471 @@
 "slug": "cotton-botiga-roba-de-llar"
 },
 {
+"cid": "17578512928030354731",
+"name": "Ale-Hop Salou",
+"cats": [
+"Novelty store"
+],
+"type": "Novelty store",
+"street": "Carrer de Barcelona, 14",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34966477347",
+"web": "http://www.ale-hop.org/",
+"rating": 4.4,
+"votes": 1159,
+"lat": 41.07703,
+"lon": 1.13187,
+"sub": "llar",
+"sec": "comprar",
+"slug": "ale-hop-salou"
+},
+{
+"cid": "6238962108767585503",
+"name": "Maslife Telefonia i Mòbils",
+"cats": [
+"Cell phone store",
+"Mobile phone repair shop"
+],
+"type": "Cell phone store",
+"street": "Via Roma, 5",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34633338930",
+"web": "https://tiendasneksus.es/",
+"rating": 5.0,
+"votes": 486,
+"lat": 41.07893,
+"lon": 1.13088,
+"sub": "tec",
+"sec": "comprar",
+"slug": "maslife-telefonia-i-mobils"
+},
+{
+"cid": "12889139373674512702",
+"name": "Salauris Bookstore",
+"cats": [
+"Paper store",
+"Copy shop"
+],
+"type": "Paper store",
+"street": "Carrer del Francolí, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977383158",
+"web": "http://www.salauris.com/",
+"rating": 4.5,
+"votes": 374,
+"lat": 41.08027,
+"lon": 1.13301,
+"sub": "llar",
+"sec": "comprar",
+"slug": "salauris-bookstore"
+},
+{
+"cid": "14098129381429738399",
+"name": "Administració de Loteries Doña Pilar",
+"cats": [
+"Lottery shop"
+],
+"type": "Lottery shop",
+"street": "Carrer de Barcelona, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34695681930",
+"web": "http://www.loteriadesalou.com/",
+"rating": 4.3,
+"votes": 304,
+"lat": 41.07687,
+"lon": 1.13187,
+"sub": "llar",
+"sec": "comprar",
+"slug": "administracio-de-loteries-dona-pilar"
+},
+{
+"cid": "4494273225203711038",
+"name": "Pokemillon",
+"cats": [
+"Trading card store",
+"Hobby store"
+],
+"type": "Trading card store",
+"street": "Carrer Salauris, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34631569550",
+"web": "http://pokemillon.com/",
+"rating": 4.4,
+"votes": 292,
+"lat": 41.07943,
+"lon": 1.1361,
+"sub": "llar",
+"sec": "comprar",
+"slug": "pokemillon"
+},
+{
+"cid": "5438003397239481352",
+"name": "Tienda Movistar Salou",
+"cats": [
+"Cell phone store"
+],
+"type": "Cell phone store",
+"street": "Via Roma, 8",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977385344",
+"web": "https://tiendas.movistar.es/tarragona/salou/tienda-movistar-salou",
+"rating": 4.3,
+"votes": 246,
+"lat": 41.07918,
+"lon": 1.13034,
+"sub": "tec",
+"sec": "comprar",
+"slug": "tienda-movistar-salou"
+},
+{
+"cid": "7586541358808160303",
+"name": "Mobile Shop Salou",
+"cats": [
+"Phone repair service"
+],
+"type": "Phone repair service",
+"street": "Carrer de Barcelona, 46-48",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34642890492",
+"web": "",
+"rating": 4.8,
+"votes": 230,
+"lat": 41.08053,
+"lon": 1.13112,
+"sub": "llar",
+"sec": "comprar",
+"slug": "mobile-shop-salou"
+},
+{
+"cid": "14953798313572945327",
+"name": "Hiper China Pau Casals",
+"cats": [
+"Bazar"
+],
+"type": "Bazar",
+"street": "Av. de Pau Casals, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.2,
+"votes": 184,
+"lat": 41.08042,
+"lon": 1.12695,
+"sub": "llar",
+"sec": "comprar",
+"slug": "hiper-china-pau-casals"
+},
+{
+"cid": "12276349644653972368",
+"name": "Mobi Salou",
+"cats": [
+"Phone repair service"
+],
+"type": "Phone repair service",
+"street": "Carrer de Girona, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34611234502",
+"web": "",
+"rating": 5.0,
+"votes": 172,
+"lat": 41.07467,
+"lon": 1.14012,
+"sub": "llar",
+"sec": "comprar",
+"slug": "mobi-salou"
+},
+{
+"cid": "7686944598414742550",
+"name": "Bazar Xinès Plaça de Catalunya",
+"cats": [
+"Bazar"
+],
+"type": "Bazar",
+"street": "Plaça de Catalunya, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34638234156",
+"web": "",
+"rating": 3.6,
+"votes": 153,
+"lat": 41.07596,
+"lon": 1.13987,
+"sub": "llar",
+"sec": "comprar",
+"slug": "bazar-xines-placa-de-catalunya"
+},
+{
+"cid": "6280901918932272020",
+"name": "Infocoste Salou",
+"cats": [
+"Computer store",
+"Phone repair service"
+],
+"type": "Computer store",
+"street": "Carrer de Barcelona, 72",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34603272566",
+"web": "http://www.infocostesalou.com/",
+"rating": 4.7,
+"votes": 150,
+"lat": 41.08374,
+"lon": 1.13246,
+"sub": "tec",
+"sec": "comprar",
+"slug": "infocoste-salou"
+},
+{
+"cid": "2702283617734357792",
+"name": "Thalassa Mascotas",
+"cats": [
+"Pet supply store"
+],
+"type": "Pet supply store",
+"street": "Carrer del Francolí, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34667750607",
+"web": "http://www.mascotasthalassa.com/",
+"rating": 4.7,
+"votes": 137,
+"lat": 41.08032,
+"lon": 1.13294,
+"sub": "llar",
+"sec": "comprar",
+"slug": "thalassa-mascotas"
+},
+{
+"cid": "517366139857019595",
+"name": "Electric Dreams Sex Shop",
+"cats": [
+"Adult entertainment store"
+],
+"type": "Adult entertainment store",
+"street": "Via Augusta, 15",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977352569",
+"web": "http://www.electricbluesexshop.com/",
+"rating": 4.9,
+"votes": 127,
+"lat": 41.0797,
+"lon": 1.13235,
+"sub": "llar",
+"sec": "comprar",
+"slug": "electric-dreams-sex-shop"
+},
+{
+"cid": "8259676049419549231",
+"name": "Mobile Repair Shop Salou",
+"cats": [
+"Mobile phone repair shop"
+],
+"type": "Mobile phone repair shop",
+"street": "Via Roma, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34632615437",
+"web": "http://www.reparacionmovilesalou.com/",
+"rating": 4.7,
+"votes": 119,
+"lat": 41.07888,
+"lon": 1.13055,
+"sub": "llar",
+"sec": "comprar",
+"slug": "mobile-repair-shop-salou"
+},
+{
+"cid": "8500693807273298834",
+"name": "Marial",
+"cats": [
+"Fishing store",
+"Fireworks store"
+],
+"type": "Fishing store",
+"street": "Carrer de Barcelona, 20",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977352727",
+"web": "",
+"rating": 4.0,
+"votes": 111,
+"lat": 41.07745,
+"lon": 1.13174,
+"sub": "llar",
+"sec": "comprar",
+"slug": "marial"
+},
+{
+"cid": "2519135830871890557",
+"name": "Expenedoria Carrer de Barcelona",
+"cats": [
+"Tobacco shop"
+],
+"type": "Tobacco shop",
+"street": "Carrer de Barcelona, 16",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 3.5,
+"votes": 109,
+"lat": 41.07715,
+"lon": 1.13173,
+"sub": "estanc",
+"sec": "comprar",
+"slug": "expenedoria-carrer-de-barcelona"
+},
+{
+"cid": "1509631772693022098",
+"name": "Locutori Salou",
+"cats": [
+"Call shop"
+],
+"type": "Call shop",
+"street": "Via Augusta, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977384624",
+"web": "",
+"rating": 4.3,
+"votes": 107,
+"lat": 41.07945,
+"lon": 1.13045,
+"sub": "llar",
+"sec": "comprar",
+"slug": "locutori-salou"
+},
+{
+"cid": "9947175809247712957",
+"name": "Electrodomèstics Saiz Tena",
+"cats": [
+"Appliance store"
+],
+"type": "Appliance store",
+"street": "Carrer de Ramon Berenguer IV, 16",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977384489",
+"web": "",
+"rating": 4.7,
+"votes": 105,
+"lat": 41.07668,
+"lon": 1.14003,
+"sub": "llar",
+"sec": "comprar",
+"slug": "electrodomestics-saiz-tena"
+},
+{
+"cid": "8376866982418776944",
+"name": "La Familia CBD Salou",
+"cats": [
+"Cannabis store"
+],
+"type": "Cannabis store",
+"street": "Carrer de Madrid, 11",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34630314595",
+"web": "http://www.lafamiliacbd.com/",
+"rating": 4.5,
+"votes": 97,
+"lat": 41.07649,
+"lon": 1.13904,
+"sub": "llar",
+"sec": "comprar",
+"slug": "la-familia-cbd-salou"
+},
+{
+"cid": "5787340896369487370",
+"name": "Administració de Loteries Ginés",
+"cats": [
+"Lottery shop"
+],
+"type": "Lottery shop",
+"street": "Carrer de Barcelona, 46",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977382456",
+"web": "https://loteriagines.com/",
+"rating": 4.6,
+"votes": 95,
+"lat": 41.0806,
+"lon": 1.13128,
+"sub": "llar",
+"sec": "comprar",
+"slug": "administracio-de-loteries-gines"
+},
+{
+"cid": "11056302264566911755",
+"name": "Photo Speed",
+"cats": [
+"Photo shop"
+],
+"type": "Photo shop",
+"street": "Carrer de Barcelona, 45",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 3.0,
+"votes": 73,
+"lat": 41.0795978,
+"lon": 1.1309415,
+"sub": "llar",
+"sec": "comprar",
+"slug": "photo-speed"
+},
+{
+"cid": "16465226853475365085",
+"name": "Basar Nou Segle",
+"cats": [
+"Store"
+],
+"type": "Store",
+"street": "Carrer de Barcelona, 44",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34692841660",
+"web": "",
+"rating": 3.6,
+"votes": 67,
+"lat": 41.0803418,
+"lon": 1.131166,
+"sub": "llar",
+"sec": "comprar",
+"slug": "basar-nou-segle"
+},
+{
+"cid": "16273534035267134921",
+"name": "Mi Electro Electrohogar Gisbert",
+"cats": [
+"Household appliance store"
+],
+"type": "Household appliance store",
+"street": "Via Roma, 18, Loc 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977354144",
+"web": "http://mielectro.es/",
+"rating": 4.2,
+"votes": 65,
+"lat": 41.0791747,
+"lon": 1.1342813,
+"sub": "llar",
+"sec": "comprar",
+"slug": "mi-electro-electrohogar-gisbert"
+},
+{
 "cid": "5559214335638464441",
 "name": "Club Tennis Salou",
 "cats": [
@@ -6849,6 +11756,68 @@
 "slug": "gym-for-life"
 },
 {
+"cid": "3305787388704568490",
+"name": "Valhalla Gym Club Salou",
+"cats": [
+"Gym"
+],
+"type": "Gym",
+"street": "Carrer del Nord, 12",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977035032",
+"web": "https://valhallagymclub.com/",
+"rating": 4.9,
+"votes": 479,
+"lat": 41.07707,
+"lon": 1.133,
+"sub": "esport",
+"sec": "comprar",
+"slug": "valhalla-gym-club-salou"
+},
+{
+"cid": "13320321114879954450",
+"name": "Salou Pilates Studio",
+"cats": [
+"Pilates studio",
+"Yoga studio"
+],
+"type": "Pilates studio",
+"street": "Carrer d'Escaladei, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34640779489",
+"web": "",
+"rating": 4.9,
+"votes": 75,
+"lat": 41.0809741,
+"lon": 1.1304418,
+"sub": "esport",
+"sec": "comprar",
+"slug": "salou-pilates-studio"
+},
+{
+"cid": "13401834826351166385",
+"name": "Bodycam Sports Salou",
+"cats": [
+"Personal trainer",
+"Gymnastics center"
+],
+"type": "Personal trainer",
+"street": "Via Roma, 18",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34669790506",
+"web": "http://www.bodycamsports.com/",
+"rating": 5.0,
+"votes": 67,
+"lat": 41.0790757,
+"lon": 1.1346621,
+"sub": "esport",
+"sec": "comprar",
+"slug": "bodycam-sports-salou"
+},
+{
 "cid": "198945615038272822",
 "name": "Escola Innova",
 "cats": [
@@ -6910,6 +11879,26 @@
 "slug": "autoescola-fran"
 },
 {
+"cid": "13464694504892873730",
+"name": "Els Nuvolets Salou",
+"cats": [
+"Day care center"
+],
+"type": "Day care center",
+"street": "Carrer del Montsià, 2B",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34685392706",
+"web": "",
+"rating": 4.9,
+"votes": 84,
+"lat": 41.08433,
+"lon": 1.13206,
+"sub": "edu",
+"sec": "comprar",
+"slug": "els-nuvolets-salou"
+},
+{
 "cid": "4508018158480293347",
 "name": "Mapfre Vila-seca",
 "cats": [
@@ -6928,6 +11917,372 @@
 "sub": "pro",
 "sec": "comprar",
 "slug": "mapfre-vila-seca"
+},
+{
+"cid": "12544899488179984637",
+"name": "RO Asesoría Financiera",
+"cats": [
+"Financial advisor"
+],
+"type": "Financial advisor",
+"street": "Carrer del Carril, 6",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34640658198",
+"web": "https://www.roafinan.com/",
+"rating": 5.0,
+"votes": 307,
+"lat": 41.07727,
+"lon": 1.1303,
+"sub": "pro",
+"sec": "comprar",
+"slug": "ro-asesoria-financiera"
+},
+{
+"cid": "5314625315013585266",
+"name": "Oficina Endesa Instal·lacions Parera",
+"cats": [
+"Electric utility company"
+],
+"type": "Electric utility company",
+"street": "Via Roma, 18",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977384135",
+"web": "",
+"rating": 4.6,
+"votes": 239,
+"lat": 41.07917,
+"lon": 1.13414,
+"sub": "pro",
+"sec": "comprar",
+"slug": "oficina-endesa-installacions-parera"
+},
+{
+"cid": "8494318693227951908",
+"name": "Mare Nostrum Cup",
+"cats": [
+"Event management company"
+],
+"type": "Event management company",
+"street": "Carrer de Berlín, 20",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34698926108",
+"web": "http://www.marenostrumcup.com/",
+"rating": 4.0,
+"votes": 228,
+"lat": 41.07749,
+"lon": 1.13709,
+"sub": "pro",
+"sec": "comprar",
+"slug": "mare-nostrum-cup"
+},
+{
+"cid": "13978776919814304717",
+"name": "Bugaderia Autoservei",
+"cats": [
+"Laundromat"
+],
+"type": "Laundromat",
+"street": "Carrer Major, 24",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34605232097",
+"web": "",
+"rating": 4.4,
+"votes": 203,
+"lat": 41.0764,
+"lon": 1.13571,
+"sub": "pro",
+"sec": "comprar",
+"slug": "bugaderia-autoservei"
+},
+{
+"cid": "4297399256951498333",
+"name": "Hernández Cerrajeros Salou 24/7",
+"cats": [
+"Locksmith"
+],
+"type": "Locksmith",
+"street": "Salou",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34613557333",
+"web": "https://hernandez-cerrajeros-salou.localo.site/",
+"rating": 5.0,
+"votes": 169,
+"lat": 41.0762,
+"lon": 1.13483,
+"sub": "pro",
+"sec": "comprar",
+"slug": "hernandez-cerrajeros-salou-24-7"
+},
+{
+"cid": "9224317085327709056",
+"name": "Seguros Ocaso Salou",
+"cats": [
+"Insurance agency"
+],
+"type": "Insurance agency",
+"street": "Plaça del Carrilet, 9",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977082305",
+"web": "https://www.ocaso.es/",
+"rating": 5.0,
+"votes": 153,
+"lat": 41.07782,
+"lon": 1.13028,
+"sub": "pro",
+"sec": "comprar",
+"slug": "seguros-ocaso-salou"
+},
+{
+"cid": "6897908483360333503",
+"name": "Rápido Gil",
+"cats": [
+"Key duplication service",
+"Locksmith"
+],
+"type": "Key duplication service",
+"street": "Via Roma, 12",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34640388565",
+"web": "http://rapidogil.es/",
+"rating": 4.6,
+"votes": 123,
+"lat": 41.07905,
+"lon": 1.13343,
+"sub": "pro",
+"sec": "comprar",
+"slug": "rapido-gil"
+},
+{
+"cid": "6867796009747518046",
+"name": "Alcolor Fotografía & Vídeo",
+"cats": [
+"Wedding photographer"
+],
+"type": "Wedding photographer",
+"street": "Via Roma, 12-14",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34637485132",
+"web": "http://www.alcolor35.com/",
+"rating": 4.6,
+"votes": 107,
+"lat": 41.07903,
+"lon": 1.13338,
+"sub": "pro",
+"sec": "comprar",
+"slug": "alcolor-fotografia-video"
+},
+{
+"cid": "4670575393748274947",
+"name": "BBVA Salou",
+"cats": [
+"Bank"
+],
+"type": "Bank",
+"street": "Via Roma, 23",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977383113",
+"web": "https://www.bbva.es/",
+"rating": 2.4,
+"votes": 102,
+"lat": 41.07939,
+"lon": 1.13397,
+"sub": "pro",
+"sec": "comprar",
+"slug": "bbva-salou"
+},
+{
+"cid": "2942549826243527230",
+"name": "Ecobiocen Control de Plagas",
+"cats": [
+"Pest control service"
+],
+"type": "Pest control service",
+"street": "Carrer del Nord, 6",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "http://www.ecobiocen.es/",
+"rating": 4.8,
+"votes": 101,
+"lat": 41.07711,
+"lon": 1.13219,
+"sub": "pro",
+"sec": "comprar",
+"slug": "ecobiocen-control-de-plagas"
+},
+{
+"cid": "7780389409990106745",
+"name": "CaixaBank Store Salou",
+"cats": [
+"Bank"
+],
+"type": "Bank",
+"street": "Via Roma, 9",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34600404090",
+"web": "https://www.caixabank.es/",
+"rating": 1.7,
+"votes": 101,
+"lat": 41.07896,
+"lon": 1.13173,
+"sub": "pro",
+"sec": "comprar",
+"slug": "caixabank-store-salou"
+},
+{
+"cid": "9766764564018879086",
+"name": "Gestoría Gestram",
+"cats": [
+"Legal services",
+"Tax consultant"
+],
+"type": "Legal services",
+"street": "Autovia de Salou a Reus, 4",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977388369",
+"web": "https://www.gestram.org/",
+"rating": 4.7,
+"votes": 101,
+"lat": 41.07878,
+"lon": 1.14096,
+"sub": "pro",
+"sec": "comprar",
+"slug": "gestoria-gestram"
+},
+{
+"cid": "9347240512939504050",
+"name": "SegurCaixa Adeslas Salou",
+"cats": [
+"Insurance agency"
+],
+"type": "Insurance agency",
+"street": "Carrer del Francolí, 5",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877662318",
+"web": "https://oficinas.segurcaixaadeslas.es/",
+"rating": 5.0,
+"votes": 98,
+"lat": 41.08121,
+"lon": 1.13185,
+"sub": "pro",
+"sec": "comprar",
+"slug": "segurcaixa-adeslas-salou"
+},
+{
+"cid": "11893236098938829947",
+"name": "Instal·lacions i Reformes Bermejo",
+"cats": [
+"Remodeler",
+"Electrician",
+"Plumber"
+],
+"type": "Remodeler",
+"street": "Carrer de Guillem de Montcada, 19",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34636710080",
+"web": "https://instalacionesyreformasbermejo.com/",
+"rating": 4.5,
+"votes": 94,
+"lat": 41.07709,
+"lon": 1.12573,
+"sub": "pro",
+"sec": "comprar",
+"slug": "installacions-i-reformes-bermejo"
+},
+{
+"cid": "1637695850470671676",
+"name": "Clean Master Bugaderies Autoservei",
+"cats": [
+"Laundry"
+],
+"type": "Laundry",
+"street": "Carrer de la Ciutat de Reus, 28",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34933397625",
+"web": "http://www.cleanmas.com/",
+"rating": 4.4,
+"votes": 78,
+"lat": 41.0820371,
+"lon": 1.1302939,
+"sub": "pro",
+"sec": "comprar",
+"slug": "clean-master-bugaderies-autoservei"
+},
+{
+"cid": "327629626727165615",
+"name": "Karina Tours",
+"cats": [
+"Tour operator"
+],
+"type": "Tour operator",
+"street": "Passeig de Jaume I, 10, Piso 601-602",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34680848459",
+"web": "http://www.karinatours.com/es/",
+"rating": 4.6,
+"votes": 74,
+"lat": 41.0753057,
+"lon": 1.1357446,
+"sub": "pro",
+"sec": "comprar",
+"slug": "karina-tours"
+},
+{
+"cid": "5603804122554471504",
+"name": "Mr Perkins Limpiezas",
+"cats": [
+"Cleaners",
+"House cleaning service"
+],
+"type": "Cleaners",
+"street": "Carrer de València, 19",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34613638229",
+"web": "https://mrperkins.es/",
+"rating": 4.7,
+"votes": 71,
+"lat": 41.0764536,
+"lon": 1.1292174,
+"sub": "pro",
+"sec": "comprar",
+"slug": "mr-perkins-limpiezas"
+},
+{
+"cid": "1909531939875201414",
+"name": "BusPlana",
+"cats": [
+"Bus tour agency",
+"Bus company"
+],
+"type": "Bus tour agency",
+"street": "Carrer de la Ciutat de Reus, 6",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977553680",
+"web": "http://www.busplana.com/",
+"rating": 3.2,
+"votes": 66,
+"lat": 41.0798804,
+"lon": 1.1302056,
+"sub": "pro",
+"sec": "comprar",
+"slug": "busplana"
 },
 {
 "cid": "5693152712803768972",
@@ -7272,6 +12627,126 @@
 "slug": "donpiso-salou"
 },
 {
+"cid": "7601046605348230431",
+"name": "Costa Daurada Apartaments",
+"cats": [
+"Real estate rental agency"
+],
+"type": "Real estate rental agency",
+"street": "Carrer Major, 15",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977942493",
+"web": "http://www.costadauradaapartaments.com/",
+"rating": 4.1,
+"votes": 235,
+"lat": 41.07669,
+"lon": 1.13529,
+"sub": "immo",
+"sec": "comprar",
+"slug": "costa-daurada-apartaments"
+},
+{
+"cid": "617129892761971131",
+"name": "Directinmo",
+"cats": [
+"Real estate agent"
+],
+"type": "Real estate agent",
+"street": "Via Roma, 29",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977300376",
+"web": "https://www.directinmo.eu/",
+"rating": 4.7,
+"votes": 117,
+"lat": 41.07959,
+"lon": 1.13509,
+"sub": "immo",
+"sec": "comprar",
+"slug": "directinmo"
+},
+{
+"cid": "10377203568392587305",
+"name": "Domuum Holidays",
+"cats": [
+"Apartment rental agency"
+],
+"type": "Apartment rental agency",
+"street": "Via Aurèlia, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977071247",
+"web": "http://www.grupodomuum.com/",
+"rating": 4.9,
+"votes": 90,
+"lat": 41.07845,
+"lon": 1.1296,
+"sub": "immo",
+"sec": "comprar",
+"slug": "domuum-holidays"
+},
+{
+"cid": "5239303248901905105",
+"name": "Saloutrip.com Rent Apartments",
+"cats": [
+"Vacation home rental agency"
+],
+"type": "Vacation home rental agency",
+"street": "",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34654312277",
+"web": "https://www.saloutrip.com/",
+"rating": 4.9,
+"votes": 76,
+"lat": 41.0762018,
+"lon": 1.1348333,
+"sub": "immo",
+"sec": "comprar",
+"slug": "saloutrip-com-rent-apartments"
+},
+{
+"cid": "4512328065294059226",
+"name": "For A Stay Holidays",
+"cats": [
+"Vacation home rental agency"
+],
+"type": "Vacation home rental agency",
+"street": "Carrer Major, 3, B",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877266336",
+"web": "http://www.forastay.com/",
+"rating": 3.9,
+"votes": 67,
+"lat": 41.0763545,
+"lon": 1.1327896,
+"sub": "immo",
+"sec": "comprar",
+"slug": "for-a-stay-holidays"
+},
+{
+"cid": "2127497863462325296",
+"name": "InmoBooking",
+"cats": [
+"Real estate agency"
+],
+"type": "Real estate agency",
+"street": "Carrer Major, 15, Local 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34605947089",
+"web": "https://inmobooking.com/",
+"rating": 4.0,
+"votes": 65,
+"lat": 41.0767031,
+"lon": 1.1353395,
+"sub": "immo",
+"sec": "comprar",
+"slug": "inmobooking"
+},
+{
 "cid": "12878941306711870287",
 "name": "Olimpia Rent a Car Salou",
 "cats": [
@@ -7392,6 +12867,67 @@
 "sub": "motor",
 "sec": "comprar",
 "slug": "europcar-salou"
+},
+{
+"cid": "14947130484139566523",
+"name": "Taxis Salou Oficial",
+"cats": [
+"Taxi service"
+],
+"type": "Taxi service",
+"street": "Carrer de Louis Braille, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977385050",
+"web": "http://www.saloutaxi.es/",
+"rating": 3.3,
+"votes": 553,
+"lat": 41.07868,
+"lon": 1.14157,
+"sub": "motor",
+"sec": "comprar",
+"slug": "taxis-salou-oficial"
+},
+{
+"cid": "11913946647366918723",
+"name": "BusPlana",
+"cats": [
+"Bus tour agency",
+"Bus company"
+],
+"type": "Bus tour agency",
+"street": "Carrer del Nord, 82",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977553680",
+"web": "https://www.busplana.com/",
+"rating": 3.1,
+"votes": 248,
+"lat": 41.07673,
+"lon": 1.14322,
+"sub": "motor",
+"sec": "comprar",
+"slug": "busplana-2"
+},
+{
+"cid": "4777812132665631344",
+"name": "Transfers VIP Luxe",
+"cats": [
+"Taxi service"
+],
+"type": "Taxi service",
+"street": "Av. de Pau Casals, 11",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34623587488",
+"web": "https://transfersvipluxe.com/",
+"rating": 4.9,
+"votes": 246,
+"lat": 41.08227,
+"lon": 1.1264,
+"sub": "motor",
+"sec": "comprar",
+"slug": "transfers-vip-luxe"
 },
 {
 "cid": "11424375192704865613",
@@ -8049,5 +13585,249 @@
 "sub": "cult",
 "sec": "visitar",
 "slug": "parroquia-de-santa-maria-del-mar"
+},
+{
+"cid": "1235130041021279440",
+"name": "Jet Ski Tours",
+"cats": [
+"Boat rental service"
+],
+"type": "Boat rental service",
+"street": "Club Nàutic Salou, Passeig de Miramar, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34685549374",
+"web": "https://jetskitours.es/",
+"rating": 4.7,
+"votes": 3424,
+"lat": 41.0746527,
+"lon": 1.1308423,
+"sub": "nautic",
+"sec": "vino",
+"slug": "jet-ski-tours"
+},
+{
+"cid": "7559482708427521368",
+"name": "Bet Park Salou",
+"cats": [
+"Gambling house",
+"Amusement center"
+],
+"type": "Gambling house",
+"street": "Passeig de Jaume I, 14",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977383868",
+"web": "http://www.betparksalou.es/",
+"rating": 4.7,
+"votes": 921,
+"lat": 41.0751,
+"lon": 1.13705,
+"sub": "oci",
+"sec": "vino",
+"slug": "bet-park-salou"
+},
+{
+"cid": "8944355695437132947",
+"name": "Central Games",
+"cats": [
+"Video arcade",
+"Amusement center"
+],
+"type": "Video arcade",
+"street": "Passeig de Jaume I, 18",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977383380",
+"web": "http://soirsa.com/central-games/",
+"rating": 4.9,
+"votes": 518,
+"lat": 41.07477,
+"lon": 1.1387,
+"sub": "oci",
+"sec": "vino",
+"slug": "central-games"
+},
+{
+"cid": "10408085793798199785",
+"name": "Bingo del Club Nàutic",
+"cats": [
+"Bingo hall"
+],
+"type": "Bingo hall",
+"street": "Passeig de Miramar, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 3.3,
+"votes": 442,
+"lat": 41.07539,
+"lon": 1.13119,
+"sub": "oci",
+"sec": "vino",
+"slug": "bingo-del-club-nautic"
+},
+{
+"cid": "9135701757319808263",
+"name": "Cap Salou Fishing",
+"cats": [
+"Fishing charter"
+],
+"type": "Fishing charter",
+"street": "Port Esportiu de Salou",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34626501214",
+"web": "https://capsaloufishing.com/",
+"rating": 5.0,
+"votes": 427,
+"lat": 41.07409,
+"lon": 1.13122,
+"sub": "oci",
+"sec": "vino",
+"slug": "cap-salou-fishing"
+},
+{
+"cid": "10206170093238301207",
+"name": "In & Out Escape Room",
+"cats": [
+"Escape room center"
+],
+"type": "Escape room center",
+"street": "Carrer de València, 16",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34658678037",
+"web": "http://www.inoutescape.com/",
+"rating": 4.8,
+"votes": 403,
+"lat": 41.07702,
+"lon": 1.1306,
+"sub": "oci",
+"sec": "vino",
+"slug": "in-out-escape-room"
+},
+{
+"cid": "11727209423117764154",
+"name": "Salou Rent a Boat",
+"cats": [
+"Boat rental service"
+],
+"type": "Boat rental service",
+"street": "Port Esportiu de Salou",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34674117148",
+"web": "https://rentaboatsalou.com/",
+"rating": 4.5,
+"votes": 307,
+"lat": 41.07312,
+"lon": 1.13183,
+"sub": "nautic",
+"sec": "vino",
+"slug": "salou-rent-a-boat"
+},
+{
+"cid": "12785533352537083020",
+"name": "Elvin K-Travel",
+"cats": [
+"Sightseeing tour agency",
+"Airport shuttle service"
+],
+"type": "Sightseeing tour agency",
+"street": "Carrer de Ramon Berenguer IV, 5",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34629305099",
+"web": "https://elvinktravel.com/",
+"rating": 4.9,
+"votes": 205,
+"lat": 41.07683,
+"lon": 1.14005,
+"sub": "oci",
+"sec": "vino",
+"slug": "elvin-k-travel"
+},
+{
+"cid": "6112409108758089694",
+"name": "Reprisse Motomar",
+"cats": [
+"Boat rental service"
+],
+"type": "Boat rental service",
+"street": "Espigó del Port, Platja de Llevant",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34639757011",
+"web": "",
+"rating": 4.7,
+"votes": 205,
+"lat": 41.07379,
+"lon": 1.13289,
+"sub": "nautic",
+"sec": "vino",
+"slug": "reprisse-motomar"
+},
+{
+"cid": "9342809190711347419",
+"name": "ZAS Ceramics",
+"cats": [
+"Pottery classes",
+"Art center"
+],
+"type": "Pottery classes",
+"street": "Carrer de Ponent, 7",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977663540",
+"web": "https://www.zasceramics.com/",
+"rating": 4.9,
+"votes": 165,
+"lat": 41.07647,
+"lon": 1.13098,
+"sub": "oci",
+"sec": "vino",
+"slug": "zas-ceramics"
+},
+{
+"cid": "3023714516150510062",
+"name": "Dunna Taller de Artesania",
+"cats": [
+"Handicraft workshop"
+],
+"type": "Handicraft workshop",
+"street": "Carrer de Ponent, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977002869",
+"web": "http://www.dunnasalou.com/",
+"rating": 5.0,
+"votes": 119,
+"lat": 41.0765,
+"lon": 1.13127,
+"sub": "oci",
+"sec": "vino",
+"slug": "dunna-taller-de-artesania"
+},
+{
+"cid": "10969966678871344818",
+"name": "Atracción Láser Salou",
+"cats": [
+"Laser tag center"
+],
+"type": "Laser tag center",
+"street": "Carrer de Pere III el Gran, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34650309272",
+"web": "http://www.atraccionsalou.es/",
+"rating": 4.5,
+"votes": 76,
+"lat": 41.0779645,
+"lon": 1.1342387,
+"sub": "oci",
+"sec": "vino",
+"slug": "atraccion-laser-salou"
 }
 ]

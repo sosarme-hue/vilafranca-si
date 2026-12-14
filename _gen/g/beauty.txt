@@ -56,3 +56,18 @@
 3571688339151192333|Pretty Nails Estètica i Massatges|Beauty salon;Nail salon|Carrer de València, 7|+34691465541||3.4|66|41.0769174|1.1310308|1
 4337795069099029896|Perruqueria Salou Azahara Gijón|Hairdresser;Beauty salon|Av. de Pau Casals, 1, Loc 4-5|+34662112169||4.7|66|41.0795322|1.1272451|1
 2305089189573012936|Barberia Abdrauf|Barber shop||+34666517129||4.3|65|41.0777465|1.1315926|1
+16505761482451398704|Idi Centre Mèdic Estètic|Beauty salon;Facial spa|Av. de Ramon d'Olzina, 44, 43480 Vila-seca|+34977075816|http://idi-estetic.com/|4.9|305|41.10783|1.1461925|1
+13108561101627262287|Druni Perfumerías Vila-seca|Perfume store;Cosmetics store|Av. de Ramon d'Olzina, 32, 43480 Vila-seca|+34663031570|https://www.druni.es/|4.3|281|41.1078663|1.144727|1
+12967904384662702230|Consilium Tattoo|Tattoo shop|Carrer de Sant Jordi, 19, 43480 Vila-seca|+34977376224|http://consiliumtattoo.com/|4.9|179|41.1109938|1.1422262|1
+17860011934866148395|Juan Gómez Barber Shop|Barber shop|Av. de Ramon d'Olzina, 44, 43480 Vila-seca|+34695946122|http://juangomez.net/|4.9|148|41.1078748|1.1462112|1
+15320832714702340759|Acttitude Perruqueria|Hairdresser|Carrer de la Riera, 61, 43480 Vila-seca|+34675437422|https://www.acttitudepeluqueria.com/|5.0|143|41.1112436|1.1430261|1
+3454301872459451429|Vanity Estilistes|Hair salon|Av. de l'Alcalde Pere Molas, 9, Local 2, 43480 Vila-seca|+34877211259||4.7|143|41.1058631|1.1500755|1
+15003613595817687587|MUV Tattoo Studio|Tattoo shop;Body piercing shop|Av. de Ramon d'Olzina, 21, 43480 Vila-seca|+34692199170||4.6|114|41.1082236|1.1445341|1
+8166878926308482436|Revolution Hairdressing Salon|Hair salon|Carrer de Tarragona, 4, 43480 Vila-seca|+34977376231||4.9|108|41.1097676|1.1474564|1
+15783643687754532073|Estètica Martina Wellness|Beautician;Massage therapist|Carrer de Josep M. Folch i Torres, 6, 43480 Vila-seca|+34651678758||5.0|105|41.1063911|1.14879|1
+17319367330801375929|Alba Micropigmentación|Beauty salon|Carrer del Vent, 10, 43480 Vila-seca|+34603173511||4.9|103|41.1095325|1.1406989|1
+10382161920764413076|Saez Estilistes|Hairdresser;Beautician|Carrer de Joan Fuster i Ortells, 1, 43480 Vila-seca|+34658337876|https://www.saezestilistes.com/|4.9|99|41.1078071|1.1418821|1
+10224203988805267788|Kôsmon Wellness|Spa;Massage therapist|Av. Pere Molas, 36, Loc 7, 43480 Vila-seca|+34620629709|https://neonsportclub.com/wellness|5.0|94|41.0969198|1.1514758|1
+9038103942803801602|EDA Hair Studio|Hair salon|Carrer d'Àngel Guimerà, 5, 43480 Vila-seca|+34977914805|https://edahairstudio.es/|5.0|90|41.10897|1.1422|1
+16865231307641903831|Tremendas Perruqueries Vila-seca|Hair salon;Nail salon|Av. de Ramon d'Olzina, 40, 43480 Vila-seca|+34977395005|http://tremendaspeluquerias.com/|4.3|88|41.1077982|1.1456067|1
+12493497389996602801|Va de Pelos by Andrea|Hair salon|Carrer de Ramon Llull, 11, 43480 Vila-seca|||4.3|87|41.1053327|1.1485699|1

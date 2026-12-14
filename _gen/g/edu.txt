@@ -2,3 +2,6 @@
 4981371512317248049|Studium Academy Idiomas|Language school|Via Augusta, 10|+34977384037|https://www.studiumacademy.com/|5.0|82|41.0794505|1.1317191|1
 17157818457854391119|Autoescola Fran|Driving school|Carrer de Barcelona, 35|+34977017165|https://autoescolafransalou.es/|4.9|53|41.0784008|1.1310763|1
 13464694504892873730|Els Nuvolets Salou|Day care center|Carrer del Montsià, 2B|+34685392706||4.9|84|41.08433|1.13206|1
+8111827776197825426|Novatècnica Centre de Formació|Training center|Av. de la Vila del Comú, 10, 43480 Vila-seca|+34977556031|https://www.novatecnica.es/|4.9|162|41.1172584|1.1515701|1
+11921508017059230613|Always Makeup Escola de Maquillatge|Make-up artist;School|Pol. Ind. Alba, Carrer de la Vila dels Olzina, 2, Nau 6, 43480 Vila-seca|+34689712033|https://alwaysmakeup.es/|5.0|122|41.1146581|1.1490903|1
+14101984742542849508|Autoescola Montaña Vila-seca|Driving school|Av. de Ramon d'Olzina, 7, 43480 Vila-seca|+34977376424||4.9|118|41.1082416|1.142705|1

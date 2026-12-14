@@ -17,3 +17,12 @@
 327629626727165615|Karina Tours|Tour operator|Passeig de Jaume I, 10, Piso 601-602|+34680848459|http://www.karinatours.com/es/|4.6|74|41.0753057|1.1357446|1
 5603804122554471504|Mr Perkins Limpiezas|Cleaners;House cleaning service|Carrer de València, 19|+34613638229|https://mrperkins.es/|4.7|71|41.0764536|1.1292174|1
 1909531939875201414|BusPlana|Bus tour agency;Bus company|Carrer de la Ciutat de Reus, 6|+34977553680|http://www.busplana.com/|3.2|66|41.0798804|1.1302056|1
+15574695365806893189|Hiproteca|Mortgage broker;Financial advisor|Av. de Ramon d'Olzina, 14, 43480 Vila-seca|+34613321033|https://hiproteca.com/|4.8|358|41.1078489|1.1429986|1
+17796995450781978017|Mudanzas Speedy Tarragona|Moving and storage service|Carrer de Barenys, 4, Nau 5, 43480 Vila-seca|+34622334924|http://mudanzasspeedy.com/|4.6|249|41.1162015|1.1507833|1
+16597378608936252797|Clima23 Instaladores|HVAC contractor;Air conditioning contractor|Av. de la Verge de Montserrat, 24, 43480 Vila-seca|+34607279473|https://www.aireacondicionadoclima23.com/|4.9|237|41.111026|1.143233|1
+8746064115033651860|La Wash Vila-seca|Laundromat|Av. de l'Alcalde Pere Molas, 9, 43480 Vila-seca|+34666242460|https://lawash.es/|4.2|207|41.1058845|1.1499716|1
+17806009135200477311|Allianz Seguros Agent Javier Laguna|Insurance agency|Carrer de l'Heura, 2, 43480 Vila-seca|+34977390900|https://www.allianz.es/|4.9|156|41.1082012|1.1462267|1
+5391915977318370167|Dani Legaz Fotògraf|Photographer|Carrer del Tenor Josep Forasté, 7, 43480 Vila-seca|+34977393713|https://danilegazfotografo.com/|4.8|135|41.1124142|1.1492515|1
+12545879769299179039|Grupo Garin|Cleaners|Pol. Ind. Alba, Carrer de Barenys, 6, Nau 4, 43480 Vila-seca|+34673359123|http://www.grupogarin.es/|5.0|125|41.1157603|1.1497645|1
+9154247658817259414|Huellitas Perruqueria Canina|Pet groomer|Carrer de Josep Vicenç Foix, 7, 43480 Vila-seca|+34640975883||5.0|98|41.105439|1.1489192|1
+733623089360090515|Khalid Multiserveis|Consultant;Legal services|Carrer de la Riera, 37, 43480 Vila-seca|+34640646524|https://sjuridicokym.com/|4.3|88|41.110298|1.1441867|1

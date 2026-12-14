@@ -34,3 +34,17 @@
 14682162841652944378|Val Mar Salou Aliments Bulgària|Supermarket|Via Roma, 16|+34605823350|https://www.facebook.com/valmarsalou|4.7|74|41.0788008|1.1341742|1
 10020604769990971608|Caprabo Ciutat de Reus|Supermarket|Carrer de la Ciutat de Reus, 8|+34932616060|https://www.caprabo.com/|3.8|69|41.080372|1.130392|1
 13791212970431208799|Carnisseria Lo Boté|Butcher shop|Carrer de València, 58|+34977352091||4.8|65|41.0762482|1.1255209|1
+14229304751561523571|Fleca Pastisseria Carbonell|Bakery;Cafe|Pol. Ind. Alba, Carrer de les Comes, 46, 43480 Vila-seca|+34977396921||4.1|946|41.1191381|1.150226|1
+13331484833172032831|Consum Vila-seca|Supermarket|Av. de Ramon d'Olzina, 18, 43480 Vila-seca|+34977393536|https://www.consum.es/supermercados/vila-seca/|4.1|374|41.107876|1.143982|1
+4772945757931360472|Forn Sans Pastisseria|Bakery|Carrer de la Verge de la Pineda, 2, 43480 Vila-seca|+34977390620||4.4|341|41.1108748|1.1453499|1
+9272276725857096411|Tesi Fresc Vila-seca|Butcher shop|Av. de Ramon d'Olzina, 66, 43480 Vila-seca||http://www.tesifresc.com/|4.5|243|41.1090272|1.1528226|1
+870252824866039246|bonÀrea Vila-seca|Supermarket;Butcher shop|Carrer del Requet de Fèlix, 20, 43480 Vila-seca|+34977394615|http://www.bonarea.com/|4.3|230|41.1118917|1.1477576|1
+14600646387990531166|La Fàbrica BN|Bakery;Pastry shop;Cafe|Carrer de les Comes, 21, 43480 Vila-seca|+34606575465|https://lafabricabn.com/|4.3|204|41.1179462|1.1483985|1
+14682634437570151067|Spar Vila-seca|Supermarket|Av. de la Verge de Montserrat, 16, 43480 Vila-seca|+34689366750|http://www.fragadis.es/|4.2|179|41.1103782|1.143046|1
+4403529357033333293|La Pepa Chuches|Candy store|Carrer de la Riera, 86, 43480 Vila-seca|+34653491782|http://www.lapepachuches.com/|4.5|177|41.1122691|1.1423043|1
+6453819411348748979|Wine Palace|Wine store|CC Port Halley, Av. Pere Molas, s/n, 43480 Vila-seca|+34977325680|https://winepalace.es/|4.4|127|41.0961111|1.1507886|1
+7258770453861582921|Spar Anselm Clavé|Supermarket|Carrer de Josep Anselm Clavé, 5, 43480 Vila-seca|+34649515276|http://www.fragadis.es/|4.1|116|41.1119276|1.1487243|1
+18372388872700236108|Més Que Bo Càtering|Caterer|Carrer de l'Onze de Setembre, 21-23, 43480 Vila-seca|+34977383840|http://www.mesquebocatering.cat/|4.5|101|41.1109159|1.1414388|1
+8160591358263140244|Vinyes del Terrer|Winery;Wine store|Camí del Terrer, s/n, 43480 Vila-seca|+34696477583|http://www.vinyesdelterrer.com/|4.8|100|41.0951798|1.1478249|1
+15205868689763892787|La Violeta Càtering & Events|Caterer|Carrer de la Riera, 86, 43480 Vila-seca|+34618643555|http://www.lavioletaevents.com/es/|4.1|94|41.1122691|1.1423043|1
+456886838559026852|Panaderia Mármol|Bakery|Carrer de Tarragona, 10, 43480 Vila-seca|+34977395032||4.8|88|41.1105259|1.1484143|1

@@ -7,3 +7,20 @@
 14947130484139566523|Taxis Salou Oficial|Taxi service|Carrer de Louis Braille, 1|+34977385050|http://www.saloutaxi.es/|3.3|553|41.07868|1.14157|1
 11913946647366918723|BusPlana|Bus tour agency;Bus company|Carrer del Nord, 82|+34977553680|https://www.busplana.com/|3.1|248|41.07673|1.14322|1
 4777812132665631344|Transfers VIP Luxe|Taxi service|Av. de Pau Casals, 11|+34623587488|https://transfersvipluxe.com/|4.9|246|41.08227|1.1264|1
+11057812482091167737|Alas Vila-seca|Gas station|C/ Franqueses - C/ Matalassers, Pol. Ind. Alba, 43480 Vila-seca|+34977392449|http://alasestaciones.com/|4.3|418|41.1185381|1.1555457|1
+13044405718453860465|Goyamoto Vila-seca|Motorcycle shop|Av. de Ramon d'Olzina, 35, 43480 Vila-seca|+34877055307|http://www.goyamoto.online/|4.5|270|41.1082274|1.1467406|1
+6784061829224323929|Euromaster Pneumàtics Ransanz|Auto repair shop;Tire shop|Av. de la Generalitat, 67, 43480 Vila-seca|+34977376399|https://www.euromaster-neumaticos.es/|4.7|270|41.11909|1.15125|1
+13166656449950361622|Seroil Energy Express|Gas station|Via Màxima, 14, 43480 Vila-seca||http://www.seroilenergy.com/|4.1|261|41.1070797|1.1528191|1
+3991952209135073189|Rentador Vila-seca|Self service car wash|Raval de la Mar, s/n, 43480 Vila-seca|+34623453527|http://www.rentadorvilaseca.com/|4.2|258|41.1071974|1.1521585|1
+17808548954576108667|Estació de Servei Vilalta Quatre Carreteres|Gas station|Camí de Cambrils, 340, 43480 Vila-seca|+34977390121|https://www.vilaltacorp.com/|3.9|377|41.1033558|1.1296478|1
+215597686463014997|Bosch Car Service Vidauto|Auto repair shop|Av. de Francesc Macià, 26, 43480 Vila-seca|+34977390770|https://www.vidauto.com/|4.7|204|41.1084838|1.1417001|1
+7699251372144614719|Top Quality Car|Auto body shop|Av. de la Generalitat, nau F-70, 43480 Vila-seca|+34977781332||4.9|187|41.119364|1.1516775|1
+9801513240698176385|Grues Vila-seca|Towing service|Av. de Ramon d'Olzina, 56, 43480 Vila-seca|+34977392269||3.8|143|41.1082683|1.1501402|1
+10198559692222894180|Auto Marlop|Auto repair shop|Carrer del Mas Calvo, 30, 43480 Vila-seca|+34977393422||4.1|140|41.1102389|1.1401072|1
+1726099889749284586|Automòbils Gracicar|Car dealer;Auto repair shop|Av. de Ramon d'Olzina, 58, 43480 Vila-seca|+34977392414|http://gracicar.com/|4.4|139|41.1084164|1.1508592|1
+16726742554319398441|Motor i Caixa Desguaces J.M. Balaguer|Auto parts store|Carrer del Mas de l'Abat, 131, 43480 Vila-seca|+34977395350|http://www.motorycaja.es/|4.4|120|41.1160382|1.149154|1
+11359311763216954968|RPM Vila-seca Garage|Mechanic|Carrer de Masricard, 4, 43480 Vila-seca|+34605670887||4.8|117|41.1129875|1.1540547|1
+13882309553404729953|AM Automoció|Used car dealer|Carrer de la Riera, 88, 43480 Vila-seca|+34722885701|http://www.amautomocio.com/|5.0|112|41.1124514|1.1421195|1
+5108282009695171199|YBX Performance|Car accessories store|Carrer de Vilafortuny, 23, Nau 6, 43480 Vila-seca|+34674371563|http://www.yourboxe.eu/|4.7|94|41.1150394|1.1564035|1
+15994787284529580445|Taller Xapa i Pintura Vidauto|Auto body shop|Pol. Ind. Alba, Av. de la Generalitat, Nau F-63, 43480 Vila-seca|+34727700800|https://www.chapaypintura.org/|4.9|90|41.1188702|1.1506026|1
+16081209525816182481|Oasis del Coche|Car wash|Av. de Ramon d'Olzina, 4, 43480 Vila-seca|+34637980393|https://oasisdelcoche.es/|4.9|90|41.1078106|1.1423935|1

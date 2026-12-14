@@ -21,3 +21,5 @@
 5239303248901905105|Saloutrip.com Rent Apartments|Vacation home rental agency||+34654312277|https://www.saloutrip.com/|4.9|76|41.0762018|1.1348333|1
 4512328065294059226|For A Stay Holidays|Vacation home rental agency|Carrer Major, 3, B|+34877266336|http://www.forastay.com/|3.9|67|41.0763545|1.1327896|1
 2127497863462325296|InmoBooking|Real estate agency|Carrer Major, 15, Local 1|+34605947089|https://inmobooking.com/|4.0|65|41.0767031|1.1353395|1
+17383054169978154933|ServiGestio Vila-seca|Real estate agent|Av. de Ramon d'Olzina, 42, 43480 Vila-seca|+34977376006|http://www.servigestio.com/|4.9|189|41.1078759|1.145706|1
+5925056587129207066|Gestió Luceño|Real estate agency|Carrer de la Riera, 65, 43480 Vila-seca|+34652230588|http://gestioluceno.com/|4.9|159|41.1116551|1.1425224|1

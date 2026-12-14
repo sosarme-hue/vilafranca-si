@@ -91,3 +91,24 @@
 11848586540458928865|Drink Paradise|Bar & grill|Carrer de la Ciutat de Reus, 4|+34638510421||4.4|88|41.07996|1.12984|1
 13006271368635390959|Sweet & Beach|Ice cream shop|Passeig de Jaume I, 15|+34696699036||4.3|87|41.07501|1.13763|1
 1161135777885918005|Q Quality Soft by Marc Piqué|Ice cream shop|Carrer de Barcelona, 13|||4.0|66|41.07698|1.1315205|1
+16450656505711735497|Cafeteria La Formiga|Coffee shop|Carrer de la Riera, 84, Local 1, 43480 Vila-seca|+34977097372||4.2|348|41.1120111|1.1428387|1
+16340541307027880223|Raffaella Gastrobar|Tapas bar|Carrer de la Riera, 86, 43480 Vila-seca|+34877665442||4.7|318|41.1122691|1.1423043|1
+8167508365482270593|Bar Estació|Bar|Carrer del Comte de Sicart, 78, 43480 Vila-seca|||4.3|279|41.1131988|1.1486946|1
+14719480970494927637|Malavida|Coffee shop|Carrer de Ramon Llull, 9, 43480 Vila-seca|+34629917901||4.6|278|41.1056212|1.1484482|1
+6861875036190882451|Giorgio Gelato + Il Caffè di Giorgio|Ice cream shop;Cafeteria|Parc de la Riera, 3, 43480 Vila-seca|||4.5|243|41.1084982|1.1463932|1
+12018145298688576510|Cafè Restaurant El Arte|Tapas bar;Cafe|Av. de Ramon d'Olzina, 3, 43480 Vila-seca|||4.1|222|41.1081701|1.1424002|1
+4531311578139207082|Expréssaté|Cafe;Coffee shop|Plaça de l'Estudi, 43480 Vila-seca|+34698735233||4.3|203|41.1094705|1.1471119|1
+4745297929523025123|Coco Bongo Vila-seca|Cafeteria|Plaça Miquel Martí i Pol, 3, 43480 Vila-seca|||4.8|181|41.1069222|1.1448793|1
+17811283092536065456|Bar Cafeteria L'Aitada|Bar;Cafeteria|Carrer de la Riera, 82, 43480 Vila-seca|+34877068526||3.8|170|41.1118774|1.143129|1
+10696671952830204201|As de Copas|Bar|Carrer de Josep Anselm Clavé, 15, 43480 Vila-seca|+34643733599||4.0|156|41.1126007|1.149759|1
+10779034347692528509|Cafeteria Ainhoa Superlee|Tapas bar;Cafe|Carrer de Tarragona, 14, 43480 Vila-seca|+34625903842||4.4|155|41.1106998|1.1486939|1
+8463190397011092232|Bar La Vila|Bar tabac|Av. de Francesc Macià, 28, 43480 Vila-seca|+34669271344||4.3|125|41.1084557|1.1415317|1
+15585642657330725683|Bar Pancho|Bar|Av. de Ramon d'Olzina, 43480 Vila-seca|||4.8|122|41.1081929|1.1436148|1
+6741705072245636443|K-Nalla Cafeteria|Coffee shop;Cocktail bar|Av. de l'Alcalde Pere Molas, 7, 43480 Vila-seca|||4.4|122|41.1063801|1.1498298|1
+843630458118197383|Bar La Tapita|Bar|Carrer de la Riera, 84, 43480 Vila-seca|||4.2|118|41.1120335|1.1428056|1
+3441022217800214277|Cafeteria Choco-latte|Cafeteria|Carrer del Requet de Fèlix, 27, 43480 Vila-seca|+34663301976||4.7|112|41.1118104|1.148033|1
+14076141683232097240|Bar Cafeteria El Trébol|Cafe|Av. de Ramon d'Olzina, 83, 43480 Vila-seca|||4.1|111|41.1093821|1.1522472|1
+8381280289530299577|RO55|Bar|Av. de Ramon d'Olzina, 55, 43480 Vila-seca|||3.8|109|41.1087194|1.1500528|1
+12036375207771396042|Fleca & Cafè|Cafe;Bakery|Carrer del Requet de Fèlix, 34, 43480 Vila-seca|||4.5|108|41.1104522|1.1492638|1
+640342640143607861|Café Chineas|Espresso bar|Av. de l'Alcalde Pere Molas, 12, 43480 Vila-seca|+34643453133||4.4|98|41.1058682|1.1493711|1
+12446581361982940327|Oh! Que Bo Cafè Bar|Cafe|Plaça Parc de la Riera, 3, 43480 Vila-seca||https://cafeteriavilaseca.com/|4.6|90|41.1084367|1.1449238|1

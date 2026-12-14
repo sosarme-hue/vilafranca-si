@@ -32,3 +32,8 @@
 6624682990878510872|Residència Colisée Salou|Retirement home;Senior citizen center|Av. de Pau Casals, 4|+34977385403|https://colisee.es/centros/tarragona/residencia-colisee-salou/|4.0|74|41.0805932|1.1277283|1
 15732881714740001859|Clínica Dorsia Salou|Plastic surgery clinic;Nutritionist|Carrer de Barcelona, 72|+34977385497|https://www.dorsia.es/clinicas-dorsia/salou/|4.1|73|41.0837858|1.1325154|1
 11334951555876674867|Farmàcia Jordi Besora Mallafré|Pharmacy|Plaça de Bonet, 2|+34977380343|http://www.farmaciabesora.com/|4.0|68|41.0754658|1.1317722|1
+1370730402934659660|Clínic Artigas i Pifarré|Dental clinic;Orthodontist|Av. de Ramon d'Olzina, 19, 43480 Vila-seca|+34977070539||4.9|444|41.1081814|1.1442316|1
+15188190771183530198|Centre de Fisioteràpia Vila-Kinè|Physical therapy clinic|Passeig Ciutat de Melbourne, 7, 43480 Vila-seca|+34644310713|https://www.vila-kine.cat/|4.9|440|41.1062811|1.1434387|1
+2102889680313505119|Clínica Dental Dra. Sonia Ruiz Castillo|Dental clinic|Carrer de Francesc Martí Padró, 2, 43480 Vila-seca|+34977390200|http://www.dentalvilaseca.com/|4.8|174|41.1105439|1.149581|1
+5059452932101098423|Can Racó Clíniques Veterinàries|Animal hospital;Veterinarian|Av. de la Generalitat, 42, 43480 Vila-seca|+34977395149|https://www.vetscanraco.com/|4.4|125|41.1118711|1.1414926|1
+12374705041195920198|Farmàcia Domingo|Pharmacy|Av. de Ramon d'Olzina, 42, 43480 Vila-seca|+34977395086||4.6|90|41.1078304|1.1459789|1

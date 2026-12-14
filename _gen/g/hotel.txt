@@ -78,3 +78,4 @@
 13929090595047005887|Vora Salou Apartaments turístics|Holiday apartment|Carrer de València, 1|+34650588487|https://www.booking.com/hotel/es/vora-salou.es.html|4.9|78|41.0769878|1.131415|1
 15049669688752880601|Apartamentos Indasol|Apartment complex|Carrer de la Ciutat de Reus, 4|+34977382286|http://www.apartamentosindasol.com/|3.9|78|41.0797452|1.1302249|1
 11153030568849614839|Apartbeach Costa Dorada|Holiday apartment;Apartment rental agency|Carrer del Nord, 4|+34640960567|https://apartbeach.com/|4.2|75|41.0771003|1.1320744|1
+15338440230158489837|Hostal Salvadó|Hotel|Plaça de l'Església, 18, 43480 Vila-seca|+34977390921||3.6|112|41.111036|1.1454885|1
