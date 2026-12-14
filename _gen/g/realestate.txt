@@ -6,3 +6,5 @@
 6804362123827163412|Merkapiso Calafell|Real estate agency|Ctra. de Barcelona, 99, 43882 Segur de Calafell|+34977161183|https://www.merkapisocalafell.es/|4.5|96|41.1937946|1.6083717|1
 882140490769756960|Immosegur Calafell|Real estate agency|Port de Segur, local D1, 43882 Segur de Calafell|+34653577101|https://www.immosegur.com/|4.9|92|41.1898579|1.6075128|1
 13453901276823527943|Finques Esteve Penedès|Real estate agency|Passeig Marítim de Sant Joan de Déu, 248, 43882 Segur de Calafell|+34977163822|http://www.finquesesteve.com/|4.2|91|41.190587|1.6086992|1
+6974698724644687092|Immobiliària Finques El Prat|Real estate agency|Av. Vilarenc, 9, 43820 Calafell|+34617903981|https://www.finqueselprat.com/|4.7|83|41.1927018|1.5707573|1
+9149358321532860793|Finques Serrano Calafell|Real estate agency|Ctra. Barcelona, 109, Loc L, 43882 Segur de Calafell|+34977045593|https://www.finquesserrano.com/|5.0|82|41.1941668|1.6091755|1

@@ -26,3 +26,13 @@
 15866795592851821162|Jessica Design Flowers|Florist|Carrer d'Antoni Almazor, 2, 43882 Segur de Calafell|+34650298823|http://www.designflowers.es/|4.3|42|41.1906041|1.6078148|1
 7995578443585504112|La Xaveta Bicicletes|Bicycle store|Carrer de Sant Pere, 36, 43820 Calafell|+34977693668|http://www.xaveta.com/|4.8|159|41.188122|1.569547|1
 5043389283371546612|Cicle Sport|Bicycle store|Carrer d'Igualada, 4, 43820 Calafell|+34977691259||4.6|63|41.1877463|1.5677687|1
+12622914213415992116|Supermercats Charter|Supermarket|Ctra. Barcelona, 190, 43882 Segur de Calafell|+34977673067|https://www.consum.es/|4.0|480|41.194186|1.6143788|1
+418066215219361974|Supermercat Spar|Supermarket|Pg. Marítim de Sant Joan de Déu, 282, 43882 Segur de Calafell|+34649877280|http://www.fragadis.es/|4.2|468|41.1912479|1.6155181|1
+3651730563508248916|Condis Calafell Poble|Supermarket|Carrer Jesús, 103, 43820 Calafell|+34977692473|http://www.condis.es/|4.1|416|41.1965293|1.5698486|1
+13333036066107294140|Bondi Segur|Clothing store;Shoe store|Pg. Marítim, 284, 43882 Segur de Calafell|+34977162408|http://www.bondilife.es/|4.1|347|41.1912589|1.6163803|1
+2301745983226907059|Mar Blau|Supermarket|Pg. Marítim de Sant Joan de Déu, 259-261, 43882 Segur de Calafell|+34977163711||3.9|215|41.1908936|1.6119236|1
+4024144560095675254|Trady's Supermercats|Grocery store|Av. Espanya, 92, 43882 Segur de Calafell|+34977163377||4.2|164|41.1996196|1.5991911|1
+319129098819474212|Suma Supermercat|Supermarket|Carretera d'en Ralet, 39, 43820 Calafell|+34977694317||3.5|161|41.1881741|1.5665846|1
+10027711868287603578|Súper Susijan|Supermarket|Carrer Costa Daurada, 2, 43820 Calafell|+34977694902|https://www.susijan.com/|3.9|144|41.1877433|1.578272|1
+10944683964725281058|Suma Vedegust|Supermarket;Box lunch supplier|Ctra. Barcelona, 190, 43882 Segur de Calafell|+34977673067|https://vedegust.es/|4.0|126|41.1942285|1.6141992|1
+18287285370932144325|Condis Vilamar|Supermarket|Carrer de Vilamar, 87, 43820 Calafell|+34877062041|http://www.condis.es/|4.0|110|41.1881336|1.5748119|1

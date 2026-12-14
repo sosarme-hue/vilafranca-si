@@ -7,3 +7,16 @@
 10099688325649275187|Moon Bar|Bar|Av. Sant Joan de Déu, 24, 43820 Calafell|||4.3|654|41.1867125|1.5688646|1
 3305539035738303968|Restaurant Els Arcs|Bar & grill;Cafe|Av. de la Cossetània, 15, 43820 Calafell|+34977693955||4.1|647|41.1892069|1.5817833|1
 17082927958004163398|Bar Restaurant Pariente|Bar & grill|Carrer Brasil, 9, 43882 Segur de Calafell|||3.9|646|41.202494|1.603795|1
+1610652003419523731|Aquabar Vilarenc|Bar;Restaurant|Av. Vilarenc, 2-4, 43820 Calafell|+34665137217|https://www.facebook.com/aquabarvilarenc/|4.4|413|41.1931506|1.5708804|1
+2460634403558342494|La Goleta|Bar;Restaurant|Av. Sant Joan de Déu, 59, 43820 Calafell|+34977691894||3.8|413|41.1870501|1.5716884|1
+13785173456581443571|Bar Tapas Vincere|Bar & grill;Tapas bar|Ctra. Barcelona, 59, 43882 Segur de Calafell|+34977672382|https://www.facebook.com/BarVincere/|4.5|313|41.19286|1.6033885|1
+759839090350382874|Playeros Calafell|Bar & grill;Restaurant|Pg. Marítim de Sant Joan de Déu, 221, 43882 Segur de Calafell|||4.3|286|41.1889662|1.6034956|1
+17802029753689491992|Neptuno|Bar|Pg. Marítim de Sant Joan de Déu, 204, 43882 Segur de Calafell|||4.0|619|41.1897448|1.5996264|1
+5170865401873336686|Bar Franny|Bar & grill;Cafe|Av. Catalunya, 11, 43882 Segur de Calafell|+34977672895||4.2|587|41.1944638|1.6054418|1
+14268827252182830177|Don Corbatón|Cocktail bar;Pub|Carrer de Vilamar, 71, 43820 Calafell|+34610551515||4.5|529|41.1879631|1.5732363|1
+18039320876479574193|Sammy's|Pub|Carrer de Monturiol, 30, 43820 Calafell|+34646100009||4.6|437|41.1884564|1.5732551|1
+10726505347805162780|Sweet Karaoke Calafell|Video karaoke;Bar;Pub|Carrer d'Àngel Guimerà, 16, 43820 Calafell|+34635402770||4.5|377|41.1883271|1.5750448|1
+1775358820167248011|Glops Calafell|Bar;Brewpub|Carrer de Vilamar, 31, 43820 Calafell|+34652090460||4.4|377|41.1877606|1.570999|1
+14542992486147714368|Bar Edu|Bar|Pg. Marítim, 206-207, 43882 Segur de Calafell|+34622290331||4.1|366|41.1895972|1.6000185|1
+10608359474586971924|Bar Restaurant El 75|Bar|Rambla Mossèn Jaume Tobella, 96, 43820 Calafell|+34977692734||4.4|351|41.2013233|1.5658784|1
+3280956109804383140|Bar Coral|Bar|C/ Baixador, 4, 43882 Segur de Calafell||https://www.facebook.com/BarCoralSegur/|4.2|282|41.1923541|1.6035158|1

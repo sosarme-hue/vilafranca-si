@@ -13,3 +13,15 @@
 15727873706303275990|Condis Av. Catalunya|Supermarket|Av. de Catalunya, 9, 43882 Segur de Calafell|+34977538128|http://www.condis.es/|3.9|99|41.194246|1.6055581|1
 2807654575972701026|Carnisseria Xarcuteria Alsina|Butcher shop|Carrer de Pablo Neruda, 2, 43882 Segur de Calafell|+34977163963||4.6|45|41.1930978|1.6032579|1
 15825393537470339391|Passions, l'Origen del Pa (Platja)|Bakery|Carrer de Sant Pere, 46, 43820 Calafell|+34877667553|https://www.passionsorigen.com/|4.1|34|41.1885929|1.5695713|1
+14680460990773705179|La Piadina Calafell|Ice cream shop|Av. Sant Joan de Déu, 98, 43820 Calafell|+34679416623||3.8|551|41.1875014|1.5760822|1
+12633835386527777174|Pastisseria Rossana|Cake shop;Cafe|Av. Mossèn Jaume Soler, 39, 43820 Calafell|+34977690139||4.2|488|41.1891909|1.5750978|1
+1930849211771825827|El Refugi|Cafe;Coffee shop|Carrer de Vilamar, 17, 43820 Calafell|||4.5|435|41.187566|1.5703159|1
+2569306395711264715|Heladería L'Artesà Segur de Calafell|Ice cream shop;Creperie;Dessert shop|Port, local H3, 43882 Segur de Calafell||https://heladeriasegurdecalafell.com/|4.8|429|41.1894016|1.6052591|1
+16339114220714227796|Ruda Gastrobar Brunch & Coctelería|Cafeteria;Cocktail bar|Av. Sant Joan de Déu, 45, 43820 Calafell|||4.6|385|41.187055|1.5706102|1
+10561216442210798446|Cafeteria Pastisseria Palass|Cafe|Pg. Marítim de Sant Joan de Déu, 43882 Segur de Calafell|+34977162453||3.8|371|41.1897667|1.6001161|1
+11149729103913884582|Coffee & Bar 29|Cafe;Bar|C/ del Rin, 1, 43882 Segur de Calafell|||4.6|369|41.1903248|1.6044873|1
+11639066987981727686|Alma Celeste|Coffee shop|Pg. Marítim de Sant Joan de Déu, 245, 43882 Segur de Calafell|+34615677850||4.5|369|41.1904946|1.6079582|1
+17431761310796343198|El Racó de l'Ale, pastisseria i fleca|Cafe;Bakery|Plaça Mediterrani, 5, 43882 Segur de Calafell|||3.9|319|41.193752|1.60637|1
+11030462520395056447|Carnisseria La Pilarica|Butcher shop|Pg. Marítim de Sant Joan de Déu, 284, 43882 Segur de Calafell|+34977949010|http://www.carnicerialapilarica.es/|4.6|339|41.191294|1.6159246|1
+14417942737163976481|Petisu|Bakery|Carrer de Sant Pere, 24, 43820 Calafell|||3.8|80|41.1877203|1.5696358|1
+3437314661653340049|Pa a Diari|Bakery|Pg. Marítim de Sant Joan de Déu, 277, 43882 Segur de Calafell|+34600521599||4.6|48|41.1911055|1.6144925|1

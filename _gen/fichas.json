@@ -1101,6 +1101,966 @@
 "slug": "playa-magica"
 },
 {
+"cid": "16768329881263735748",
+"name": "Restaurant Pas de Mar",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer de Sant Pere, 9",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977692955",
+"web": "http://www.pasdemar.es/",
+"rating": 4.3,
+"votes": 620,
+"lat": 41.1871401,
+"lon": 1.5695156,
+"sub": "rest",
+"sec": "comer",
+"slug": "restaurant-pas-de-mar"
+},
+{
+"cid": "10293274950489961524",
+"name": "El Racó",
+"cats": [
+"Restaurant",
+"Mediterranean restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer de Sant Pere, 28",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977691604",
+"web": "",
+"rating": 4.0,
+"votes": 587,
+"lat": 41.1878288,
+"lon": 1.5695859,
+"sub": "cat",
+"sec": "comer",
+"slug": "el-raco"
+},
+{
+"cid": "9743935392376585581",
+"name": "La Gamba Blanca",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Pg. Marítim de Sant Joan de Déu, 253",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34977161048",
+"web": "",
+"rating": 4.0,
+"votes": 525,
+"lat": 41.1911434,
+"lon": 1.6149637,
+"sub": "rest",
+"sec": "comer",
+"slug": "la-gamba-blanca"
+},
+{
+"cid": "13300959684420060791",
+"name": "Bar Los Faroles",
+"cats": [
+"Restaurant",
+"Rice restaurant",
+"Tapas restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer Pablo Neruda, 9",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34633130195",
+"web": "http://www.losfarolessegurdecalafell.com/",
+"rating": 4.4,
+"votes": 523,
+"lat": 41.1934478,
+"lon": 1.6036992,
+"sub": "tapas",
+"sec": "comer",
+"slug": "bar-los-faroles"
+},
+{
+"cid": "13782262349008261988",
+"name": "Fakhama Live Lounge Bar",
+"cats": [
+"Restaurant",
+"Cocktail bar",
+"Live music bar"
+],
+"type": "Restaurant",
+"street": "Port, Local T1",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34624357153",
+"web": "",
+"rating": 4.8,
+"votes": 470,
+"lat": 41.1899056,
+"lon": 1.6078182,
+"sub": "rest",
+"sec": "comer",
+"slug": "fakhama-live-lounge-bar"
+},
+{
+"cid": "9187661971898494628",
+"name": "A Can Pilis",
+"cats": [
+"Mediterranean restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Carrer de Montserrat, 15",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977691315",
+"web": "",
+"rating": 4.3,
+"votes": 461,
+"lat": 41.1875779,
+"lon": 1.5723357,
+"sub": "cat",
+"sec": "comer",
+"slug": "a-can-pilis"
+},
+{
+"cid": "16260943997912795678",
+"name": "El Rei Pescador",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Av. Sant Joan de Déu, 105",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977694297",
+"web": "",
+"rating": 4.1,
+"votes": 446,
+"lat": 41.1876684,
+"lon": 1.5776651,
+"sub": "rest",
+"sec": "comer",
+"slug": "el-rei-pescador"
+},
+{
+"cid": "13626364884138491745",
+"name": "Bar Teixido Tapas",
+"cats": [
+"Restaurant",
+"Bar"
+],
+"type": "Restaurant",
+"street": "Carrer de Sant Pere, 34",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34611798456",
+"web": "",
+"rating": 4.2,
+"votes": 429,
+"lat": 41.1880827,
+"lon": 1.5695159,
+"sub": "rest",
+"sec": "comer",
+"slug": "bar-teixido-tapas"
+},
+{
+"cid": "10684230326306131668",
+"name": "Rachel's Bar",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Av. Sant Joan de Déu, 37",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34877069447",
+"web": "",
+"rating": 4.4,
+"votes": 426,
+"lat": 41.1868996,
+"lon": 1.5700651,
+"sub": "rest",
+"sec": "comer",
+"slug": "rachel-s-bar"
+},
+{
+"cid": "15387922383407788092",
+"name": "Meridiano",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Av. Sant Joan de Déu, 99",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34632104948",
+"web": "",
+"rating": 4.3,
+"votes": 404,
+"lat": 41.1875601,
+"lon": 1.5762432,
+"sub": "rest",
+"sec": "comer",
+"slug": "meridiano"
+},
+{
+"cid": "12705189256140375422",
+"name": "Karibu Food & Cocktail",
+"cats": [
+"Argentinian restaurant",
+"Cocktail bar"
+],
+"type": "Argentinian restaurant",
+"street": "Pg. Marítim de Sant Joan de Déu, 242, local C3",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34608996418",
+"web": "https://www.instagram.com/karibu.mood",
+"rating": 4.4,
+"votes": 390,
+"lat": 41.1897689,
+"lon": 1.6070173,
+"sub": "intl",
+"sec": "comer",
+"slug": "karibu-food-cocktail"
+},
+{
+"cid": "5636070419322561668",
+"name": "Calafell Tapes",
+"cats": [
+"Tapas bar",
+"Breakfast restaurant"
+],
+"type": "Tapas bar",
+"street": "Carrer Mallorca, 33",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34639934091",
+"web": "",
+"rating": 4.4,
+"votes": 383,
+"lat": 41.1880956,
+"lon": 1.5704831,
+"sub": "tapas",
+"sec": "comer",
+"slug": "calafell-tapes"
+},
+{
+"cid": "17062883269726944249",
+"name": "Mare Nostrum Restaurant Club Nàutic Calafell",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Pg. Marítim de Sant Joan de Déu, 126, Local 2",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977174799",
+"web": "",
+"rating": 4.0,
+"votes": 374,
+"lat": 41.1883575,
+"lon": 1.5830133,
+"sub": "rest",
+"sec": "comer",
+"slug": "mare-nostrum-restaurant-club-nautic-calafell"
+},
+{
+"cid": "6185773075225665946",
+"name": "Mesón Castellano",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Av. Espanya, 323",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34977162969",
+"web": "",
+"rating": 4.5,
+"votes": 365,
+"lat": 41.2017459,
+"lon": 1.6068029,
+"sub": "rest",
+"sec": "comer",
+"slug": "meson-castellano"
+},
+{
+"cid": "8478916127328529464",
+"name": "La Cartuja",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer de Vilamar, 46",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977673937",
+"web": "",
+"rating": 4.4,
+"votes": 356,
+"lat": 41.187853,
+"lon": 1.5730233,
+"sub": "rest",
+"sec": "comer",
+"slug": "la-cartuja"
+},
+{
+"cid": "13065809258336987302",
+"name": "La Dorada Bar Restaurante",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Av. Sant Joan de Déu, 43",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34877654144",
+"web": "",
+"rating": 4.0,
+"votes": 350,
+"lat": 41.1870033,
+"lon": 1.5704815,
+"sub": "rest",
+"sec": "comer",
+"slug": "la-dorada-bar-restaurante"
+},
+{
+"cid": "2134112073624692375",
+"name": "La Bona Cuina Sense",
+"cats": [
+"Rice restaurant",
+"Gluten-free restaurant",
+"Tapas restaurant"
+],
+"type": "Rice restaurant",
+"street": "Carrer Ribera d'Ebre, 6",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977696145",
+"web": "",
+"rating": 4.2,
+"votes": 319,
+"lat": 41.1904537,
+"lon": 1.5668996,
+"sub": "tapas",
+"sec": "comer",
+"slug": "la-bona-cuina-sense"
+},
+{
+"cid": "11645592170412741025",
+"name": "Restaurant El Bot, Cuina Catalana",
+"cats": [
+"Tapas bar",
+"Mediterranean restaurant"
+],
+"type": "Tapas bar",
+"street": "Carrer del Carme, 4",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977691220",
+"web": "https://www.facebook.com/botcalafell",
+"rating": 4.3,
+"votes": 305,
+"lat": 41.1872199,
+"lon": 1.5718269,
+"sub": "tapas",
+"sec": "comer",
+"slug": "restaurant-el-bot-cuina-catalana"
+},
+{
+"cid": "3997648180515040881",
+"name": "Lavash & Paella",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Pg. Marítim, 263",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34977339735",
+"web": "http://www.lavashpaella.com/",
+"rating": 4.8,
+"votes": 300,
+"lat": 41.1909552,
+"lon": 1.6129036,
+"sub": "rest",
+"sec": "comer",
+"slug": "lavash-paella"
+},
+{
+"cid": "18214956025676845008",
+"name": "Frankfurt Stars",
+"cats": [
+"Restaurant",
+"Hamburger restaurant"
+],
+"type": "Restaurant",
+"street": "C.C. Caprabo, Av. Barcelona, s/n",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34656677607",
+"web": "",
+"rating": 4.7,
+"votes": 299,
+"lat": 41.1916875,
+"lon": 1.5932742,
+"sub": "fast",
+"sec": "comer",
+"slug": "frankfurt-stars"
+},
+{
+"cid": "15136637294307542751",
+"name": "Xperience Pipol",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer d'Àngel Guimerà, 17",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977914616",
+"web": "",
+"rating": 4.5,
+"votes": 276,
+"lat": 41.1885351,
+"lon": 1.5748571,
+"sub": "rest",
+"sec": "comer",
+"slug": "xperience-pipol"
+},
+{
+"cid": "14677419689375105695",
+"name": "Taverna La Brisa",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Pg. Marítim de Sant Joan de Déu, 245",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34607737762",
+"web": "",
+"rating": 3.7,
+"votes": 272,
+"lat": 41.190481,
+"lon": 1.6078025,
+"sub": "rest",
+"sec": "comer",
+"slug": "taverna-la-brisa"
+},
+{
+"cid": "9023621589129537744",
+"name": "Nàutic Grup Restaurant",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Pg. Marítim de Sant Joan de Déu, 126",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977174799",
+"web": "",
+"rating": 4.5,
+"votes": 259,
+"lat": 41.1883671,
+"lon": 1.5830287,
+"sub": "rest",
+"sec": "comer",
+"slug": "nautic-grup-restaurant"
+},
+{
+"cid": "7385407919057645547",
+"name": "Cafès Elisa",
+"cats": [
+"Restaurant",
+"Cafeteria"
+],
+"type": "Restaurant",
+"street": "Carrer Jesús, 29-31",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977788028",
+"web": "",
+"rating": 4.4,
+"votes": 241,
+"lat": 41.1998538,
+"lon": 1.5704114,
+"sub": "rest",
+"sec": "comer",
+"slug": "cafes-elisa"
+},
+{
+"cid": "8416843274382983522",
+"name": "Frankfurts Calafell",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Passatge de Sant Antoni, 1",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34634720407",
+"web": "",
+"rating": 3.6,
+"votes": 229,
+"lat": 41.1876085,
+"lon": 1.5741858,
+"sub": "rest",
+"sec": "comer",
+"slug": "frankfurts-calafell"
+},
+{
+"cid": "13647804347554339286",
+"name": "Excentric",
+"cats": [
+"Restaurant",
+"Tapas bar"
+],
+"type": "Restaurant",
+"street": "Av. Sant Joan de Déu, 21",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34658373964",
+"web": "",
+"rating": 4.5,
+"votes": 193,
+"lat": 41.1868194,
+"lon": 1.5687365,
+"sub": "tapas",
+"sec": "comer",
+"slug": "excentric"
+},
+{
+"cid": "13062179198643277126",
+"name": "Nomada Gastrovermuteria",
+"cats": [
+"Restaurant",
+"Hamburger restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer de Monturiol, 21",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977690829",
+"web": "",
+"rating": 4.6,
+"votes": 178,
+"lat": 41.1883938,
+"lon": 1.5728073,
+"sub": "fast",
+"sec": "comer",
+"slug": "nomada-gastrovermuteria"
+},
+{
+"cid": "3847100958874836962",
+"name": "Bar Restaurant El Raconet",
+"cats": [
+"Restaurant",
+"Tapas restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer del Duero, 21",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34678608495",
+"web": "",
+"rating": 4.0,
+"votes": 163,
+"lat": 41.1926626,
+"lon": 1.6155123,
+"sub": "tapas",
+"sec": "comer",
+"slug": "bar-restaurant-el-raconet"
+},
+{
+"cid": "5763459839608000502",
+"name": "Boho Beach",
+"cats": [
+"Restaurant",
+"Cocktail bar"
+],
+"type": "Restaurant",
+"street": "Av. Sant Joan de Déu, 87",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34877019876",
+"web": "",
+"rating": 4.5,
+"votes": 123,
+"lat": 41.1872704,
+"lon": 1.5743466,
+"sub": "rest",
+"sec": "comer",
+"slug": "boho-beach"
+},
+{
+"cid": "6200972048306678695",
+"name": "Restaurante Bar Manolo",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Calafell Poble",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34693653450",
+"web": "",
+"rating": 4.8,
+"votes": 119,
+"lat": 41.1972556,
+"lon": 1.5692423,
+"sub": "rest",
+"sec": "comer",
+"slug": "restaurante-bar-manolo"
+},
+{
+"cid": "693445521595907358",
+"name": "Tetería Al Sultan",
+"cats": [
+"Halal restaurant"
+],
+"type": "Halal restaurant",
+"street": "Pg. Marítim de Sant Joan de Déu, 181-188, Local 1",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977160730",
+"web": "",
+"rating": 4.1,
+"votes": 111,
+"lat": 41.1893658,
+"lon": 1.5963686,
+"sub": "intl",
+"sec": "comer",
+"slug": "teteria-al-sultan"
+},
+{
+"cid": "10797044351935491028",
+"name": "Ethan Beach",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Av. Sant Joan de Déu, 37",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34600864837",
+"web": "",
+"rating": 4.5,
+"votes": 102,
+"lat": 41.1869052,
+"lon": 1.5700617,
+"sub": "rest",
+"sec": "comer",
+"slug": "ethan-beach"
+},
+{
+"cid": "2316939014744906940",
+"name": "Sol Doner Kebab",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer de Mar, 45",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34685579589",
+"web": "",
+"rating": 4.1,
+"votes": 102,
+"lat": 41.1972724,
+"lon": 1.5691764,
+"sub": "rest",
+"sec": "comer",
+"slug": "sol-doner-kebab"
+},
+{
+"cid": "10782688014309876630",
+"name": "Lukin Racó de Sandra & Juan",
+"cats": [
+"Restaurant",
+"Cafe"
+],
+"type": "Restaurant",
+"street": "Carrer del Po, 2",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34642503967",
+"web": "",
+"rating": 4.8,
+"votes": 91,
+"lat": 41.1912412,
+"lon": 1.615127,
+"sub": "rest",
+"sec": "comer",
+"slug": "lukin-raco-de-sandra-juan"
+},
+{
+"cid": "5776600677548024009",
+"name": "Boca Agua 66",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Av. Sant Joan de Déu, 84",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977692918",
+"web": "",
+"rating": 4.7,
+"votes": 90,
+"lat": 41.187282,
+"lon": 1.5741104,
+"sub": "rest",
+"sec": "comer",
+"slug": "boca-agua-66"
+},
+{
+"cid": "17257272612177493678",
+"name": "Vaya Tela Cervecería",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Pg. Marítim de Sant Joan de Déu, 271",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34614459331",
+"web": "",
+"rating": 4.5,
+"votes": 82,
+"lat": 41.1910132,
+"lon": 1.6135365,
+"sub": "rest",
+"sec": "comer",
+"slug": "vaya-tela-cerveceria"
+},
+{
+"cid": "9767129349535126051",
+"name": "Ocean Restaurant Lounge",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Port, local 2",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "",
+"web": "",
+"rating": 4.5,
+"votes": 76,
+"lat": 41.1891565,
+"lon": 1.6052331,
+"sub": "rest",
+"sec": "comer",
+"slug": "ocean-restaurant-lounge"
+},
+{
+"cid": "12517115179795963120",
+"name": "Sol i Mar",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "C/ del Rin, 1",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34977163556",
+"web": "",
+"rating": 3.6,
+"votes": 73,
+"lat": 41.1902273,
+"lon": 1.6044904,
+"sub": "rest",
+"sec": "comer",
+"slug": "sol-i-mar"
+},
+{
+"cid": "7534977369079304133",
+"name": "Restaurant Bona Vida",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Av. Sant Joan de Déu, 32",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34877251306",
+"web": "https://www.facebook.com/bonavidacalafell",
+"rating": 4.1,
+"votes": 69,
+"lat": 41.1868688,
+"lon": 1.569437,
+"sub": "rest",
+"sec": "comer",
+"slug": "restaurant-bona-vida"
+},
+{
+"cid": "17724024601602627681",
+"name": "Tapes Masia de la Platja",
+"cats": [
+"Catalonian restaurant"
+],
+"type": "Catalonian restaurant",
+"street": "Carrer de Vilamar, 69",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977695100",
+"web": "https://masiadelaplatja.com/tapes/",
+"rating": 4.2,
+"votes": 67,
+"lat": 41.187902,
+"lon": 1.5730986,
+"sub": "rest",
+"sec": "comer",
+"slug": "tapes-masia-de-la-platja"
+},
+{
+"cid": "13173830293787640306",
+"name": "Bar Hemu",
+"cats": [
+"Tapas bar",
+"Asian restaurant"
+],
+"type": "Tapas bar",
+"street": "Carrer Ribera d'Ebre, 6",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34877642092",
+"web": "",
+"rating": 4.4,
+"votes": 61,
+"lat": 41.1903986,
+"lon": 1.566955,
+"sub": "tapas",
+"sec": "comer",
+"slug": "bar-hemu"
+},
+{
+"cid": "4551349474006859924",
+"name": "Bar Restaurante Al Kasbah",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer del Po, 1, local 3",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34603208482",
+"web": "",
+"rating": 4.9,
+"votes": 60,
+"lat": 41.1911994,
+"lon": 1.6151164,
+"sub": "rest",
+"sec": "comer",
+"slug": "bar-restaurante-al-kasbah"
+},
+{
+"cid": "15438222790616122654",
+"name": "Poseidón",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "C/ del Rin",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34603177886",
+"web": "",
+"rating": 4.4,
+"votes": 50,
+"lat": 41.1907066,
+"lon": 1.6044155,
+"sub": "rest",
+"sec": "comer",
+"slug": "poseidon"
+},
+{
+"cid": "3932225882465658558",
+"name": "El Peixet",
+"cats": [
+"Tapas bar"
+],
+"type": "Tapas bar",
+"street": "Carrer del Carme, 9",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977694333",
+"web": "",
+"rating": 4.4,
+"votes": 589,
+"lat": 41.1873422,
+"lon": 1.5716473,
+"sub": "tapas",
+"sec": "comer",
+"slug": "el-peixet"
+},
+{
+"cid": "9942929589205445183",
+"name": "Don Corbaton Beach",
+"cats": [
+"Tapas bar",
+"Cocktail bar"
+],
+"type": "Tapas bar",
+"street": "Pg. Marítim Sant Joan de Déu, 87",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977693492",
+"web": "https://m.facebook.com/DonCorbatonBeach/",
+"rating": 4.1,
+"votes": 576,
+"lat": 41.1873,
+"lon": 1.5743414,
+"sub": "tapas",
+"sec": "comer",
+"slug": "don-corbaton-beach"
+},
+{
+"cid": "295857370307786606",
+"name": "El Romesco",
+"cats": [
+"Tapas bar"
+],
+"type": "Tapas bar",
+"street": "Carrer del Carme, 10",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34637024462",
+"web": "",
+"rating": 4.6,
+"votes": 417,
+"lat": 41.1874118,
+"lon": 1.5717264,
+"sub": "tapas",
+"sec": "comer",
+"slug": "el-romesco"
+},
+{
+"cid": "15189282496759829330",
+"name": "Plaça del Cava",
+"cats": [
+"Tapas bar"
+],
+"type": "Tapas bar",
+"street": "Plaça Espanya, 3",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34877216103",
+"web": "",
+"rating": 4.2,
+"votes": 334,
+"lat": 41.198588,
+"lon": 1.599125,
+"sub": "tapas",
+"sec": "comer",
+"slug": "placa-del-cava"
+},
+{
 "cid": "8563484062214059506",
 "name": "La Tabernita de la Neia",
 "cats": [
@@ -1280,6 +2240,275 @@
 "sub": "bar",
 "sec": "comer",
 "slug": "bar-restaurant-pariente"
+},
+{
+"cid": "1610652003419523731",
+"name": "Aquabar Vilarenc",
+"cats": [
+"Bar",
+"Restaurant"
+],
+"type": "Bar",
+"street": "Av. Vilarenc, 2-4",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34665137217",
+"web": "https://www.facebook.com/aquabarvilarenc/",
+"rating": 4.4,
+"votes": 413,
+"lat": 41.1931506,
+"lon": 1.5708804,
+"sub": "bar",
+"sec": "comer",
+"slug": "aquabar-vilarenc"
+},
+{
+"cid": "2460634403558342494",
+"name": "La Goleta",
+"cats": [
+"Bar",
+"Restaurant"
+],
+"type": "Bar",
+"street": "Av. Sant Joan de Déu, 59",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977691894",
+"web": "",
+"rating": 3.8,
+"votes": 413,
+"lat": 41.1870501,
+"lon": 1.5716884,
+"sub": "bar",
+"sec": "comer",
+"slug": "la-goleta"
+},
+{
+"cid": "13785173456581443571",
+"name": "Bar Tapas Vincere",
+"cats": [
+"Bar & grill",
+"Tapas bar"
+],
+"type": "Bar & grill",
+"street": "Ctra. Barcelona, 59",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34977672382",
+"web": "https://www.facebook.com/BarVincere/",
+"rating": 4.5,
+"votes": 313,
+"lat": 41.19286,
+"lon": 1.6033885,
+"sub": "tapas",
+"sec": "comer",
+"slug": "bar-tapas-vincere"
+},
+{
+"cid": "759839090350382874",
+"name": "Playeros Calafell",
+"cats": [
+"Bar & grill",
+"Restaurant"
+],
+"type": "Bar & grill",
+"street": "Pg. Marítim de Sant Joan de Déu, 221",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "",
+"web": "",
+"rating": 4.3,
+"votes": 286,
+"lat": 41.1889662,
+"lon": 1.6034956,
+"sub": "bar",
+"sec": "comer",
+"slug": "playeros-calafell"
+},
+{
+"cid": "17802029753689491992",
+"name": "Neptuno",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Pg. Marítim de Sant Joan de Déu, 204",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "",
+"web": "",
+"rating": 4.0,
+"votes": 619,
+"lat": 41.1897448,
+"lon": 1.5996264,
+"sub": "bar",
+"sec": "comer",
+"slug": "neptuno"
+},
+{
+"cid": "5170865401873336686",
+"name": "Bar Franny",
+"cats": [
+"Bar & grill",
+"Cafe"
+],
+"type": "Bar & grill",
+"street": "Av. Catalunya, 11",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34977672895",
+"web": "",
+"rating": 4.2,
+"votes": 587,
+"lat": 41.1944638,
+"lon": 1.6054418,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-franny"
+},
+{
+"cid": "14268827252182830177",
+"name": "Don Corbatón",
+"cats": [
+"Cocktail bar",
+"Pub"
+],
+"type": "Cocktail bar",
+"street": "Carrer de Vilamar, 71",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34610551515",
+"web": "",
+"rating": 4.5,
+"votes": 529,
+"lat": 41.1879631,
+"lon": 1.5732363,
+"sub": "bar",
+"sec": "comer",
+"slug": "don-corbaton"
+},
+{
+"cid": "18039320876479574193",
+"name": "Sammy's",
+"cats": [
+"Pub"
+],
+"type": "Pub",
+"street": "Carrer de Monturiol, 30",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34646100009",
+"web": "",
+"rating": 4.6,
+"votes": 437,
+"lat": 41.1884564,
+"lon": 1.5732551,
+"sub": "bar",
+"sec": "comer",
+"slug": "sammy-s"
+},
+{
+"cid": "10726505347805162780",
+"name": "Sweet Karaoke Calafell",
+"cats": [
+"Video karaoke",
+"Bar",
+"Pub"
+],
+"type": "Video karaoke",
+"street": "Carrer d'Àngel Guimerà, 16",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34635402770",
+"web": "",
+"rating": 4.5,
+"votes": 377,
+"lat": 41.1883271,
+"lon": 1.5750448,
+"sub": "bar",
+"sec": "comer",
+"slug": "sweet-karaoke-calafell"
+},
+{
+"cid": "1775358820167248011",
+"name": "Glops Calafell",
+"cats": [
+"Bar",
+"Brewpub"
+],
+"type": "Bar",
+"street": "Carrer de Vilamar, 31",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34652090460",
+"web": "",
+"rating": 4.4,
+"votes": 377,
+"lat": 41.1877606,
+"lon": 1.570999,
+"sub": "bar",
+"sec": "comer",
+"slug": "glops-calafell"
+},
+{
+"cid": "14542992486147714368",
+"name": "Bar Edu",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Pg. Marítim, 206-207",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34622290331",
+"web": "",
+"rating": 4.1,
+"votes": 366,
+"lat": 41.1895972,
+"lon": 1.6000185,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-edu"
+},
+{
+"cid": "10608359474586971924",
+"name": "Bar Restaurant El 75",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Rambla Mossèn Jaume Tobella, 96",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977692734",
+"web": "",
+"rating": 4.4,
+"votes": 351,
+"lat": 41.2013233,
+"lon": 1.5658784,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-restaurant-el-75"
+},
+{
+"cid": "3280956109804383140",
+"name": "Bar Coral",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "C/ Baixador, 4",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "",
+"web": "https://www.facebook.com/BarCoralSegur/",
+"rating": 4.2,
+"votes": 282,
+"lat": 41.1923541,
+"lon": 1.6035158,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-coral"
 },
 {
 "cid": "9960030920361798764",
@@ -1484,6 +2713,128 @@
 "sub": "hotel",
 "sec": "dormir",
 "slug": "hostal-lleida"
+},
+{
+"cid": "11401955296143054450",
+"name": "Hostal El Castell",
+"cats": [
+"Hotel"
+],
+"type": "Hotel",
+"street": "Carrer Baix Penedès, 24",
+"cp": "43820",
+"town": "Calafell",
+"tel": "",
+"web": "",
+"rating": 4.2,
+"votes": 297,
+"lat": 41.2024772,
+"lon": 1.566851,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "hostal-el-castell"
+},
+{
+"cid": "6258239709695757063",
+"name": "Apartamentos Escor 3000",
+"cats": [
+"Holiday apartment"
+],
+"type": "Holiday apartment",
+"street": "Carrer del Po, 9",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34976101332",
+"web": "https://www.apartamentos3000.com/",
+"rating": 3.0,
+"votes": 260,
+"lat": 41.1919172,
+"lon": 1.6148822,
+"sub": "rural",
+"sec": "dormir",
+"slug": "apartamentos-escor-3000"
+},
+{
+"cid": "13559367030651344108",
+"name": "Apartaments Sol i Mar Segur",
+"cats": [
+"Holiday apartment"
+],
+"type": "Holiday apartment",
+"street": "Pg. Marítim de Sant Joan de Déu, 240-241",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34977160178",
+"web": "https://www.apartamentos3000.com/",
+"rating": 3.0,
+"votes": 117,
+"lat": 41.1904525,
+"lon": 1.6069693,
+"sub": "rural",
+"sec": "dormir",
+"slug": "apartaments-sol-i-mar-segur"
+},
+{
+"cid": "18381961234306132331",
+"name": "Calafell Home Apartments",
+"cats": [
+"Hotel",
+"Holiday apartment"
+],
+"type": "Hotel",
+"street": "Carrer de Vilamar, 73",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34606932974",
+"web": "http://www.calafellhomeapartments.com/",
+"rating": 4.8,
+"votes": 78,
+"lat": 41.187951,
+"lon": 1.5735271,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "calafell-home-apartments"
+},
+{
+"cid": "2151032438363955654",
+"name": "Apartaments Costamar",
+"cats": [
+"Hotel",
+"Holiday apartment"
+],
+"type": "Hotel",
+"street": "Carrer de Vilamar, 94",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34659578135",
+"web": "https://costamarcalafell.com/",
+"rating": 4.2,
+"votes": 61,
+"lat": 41.188345,
+"lon": 1.578663,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "apartaments-costamar"
+},
+{
+"cid": "7978538736828204024",
+"name": "Mandala Apartments",
+"cats": [
+"Holiday apartment"
+],
+"type": "Holiday apartment",
+"street": "Carrer de Vilamar, 33",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34610713147",
+"web": "http://www.mandalapartments.com/",
+"rating": 4.8,
+"votes": 57,
+"lat": 41.1876707,
+"lon": 1.5711201,
+"sub": "rural",
+"sec": "dormir",
+"slug": "mandala-apartments"
 },
 {
 "cid": "2707271947749524985",
@@ -1788,6 +3139,253 @@
 "sub": "fornpa",
 "sec": "comprar",
 "slug": "passions-l-origen-del-pa-platja"
+},
+{
+"cid": "14680460990773705179",
+"name": "La Piadina Calafell",
+"cats": [
+"Ice cream shop"
+],
+"type": "Ice cream shop",
+"street": "Av. Sant Joan de Déu, 98",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34679416623",
+"web": "",
+"rating": 3.8,
+"votes": 551,
+"lat": 41.1875014,
+"lon": 1.5760822,
+"sub": "fornpa",
+"sec": "comprar",
+"slug": "la-piadina-calafell"
+},
+{
+"cid": "12633835386527777174",
+"name": "Pastisseria Rossana",
+"cats": [
+"Cake shop",
+"Cafe"
+],
+"type": "Cake shop",
+"street": "Av. Mossèn Jaume Soler, 39",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977690139",
+"web": "",
+"rating": 4.2,
+"votes": 488,
+"lat": 41.1891909,
+"lon": 1.5750978,
+"sub": "food",
+"sec": "comprar",
+"slug": "pastisseria-rossana"
+},
+{
+"cid": "1930849211771825827",
+"name": "El Refugi",
+"cats": [
+"Cafe",
+"Coffee shop"
+],
+"type": "Cafe",
+"street": "Carrer de Vilamar, 17",
+"cp": "43820",
+"town": "Calafell",
+"tel": "",
+"web": "",
+"rating": 4.5,
+"votes": 435,
+"lat": 41.187566,
+"lon": 1.5703159,
+"sub": "food",
+"sec": "comprar",
+"slug": "el-refugi"
+},
+{
+"cid": "2569306395711264715",
+"name": "Heladería L'Artesà Segur de Calafell",
+"cats": [
+"Ice cream shop",
+"Creperie",
+"Dessert shop"
+],
+"type": "Ice cream shop",
+"street": "Port, local H3",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "",
+"web": "https://heladeriasegurdecalafell.com/",
+"rating": 4.8,
+"votes": 429,
+"lat": 41.1894016,
+"lon": 1.6052591,
+"sub": "fornpa",
+"sec": "comprar",
+"slug": "heladeria-l-artesa-segur-de-calafell"
+},
+{
+"cid": "16339114220714227796",
+"name": "Ruda Gastrobar Brunch & Coctelería",
+"cats": [
+"Cafeteria",
+"Cocktail bar"
+],
+"type": "Cafeteria",
+"street": "Av. Sant Joan de Déu, 45",
+"cp": "43820",
+"town": "Calafell",
+"tel": "",
+"web": "",
+"rating": 4.6,
+"votes": 385,
+"lat": 41.187055,
+"lon": 1.5706102,
+"sub": "food",
+"sec": "comprar",
+"slug": "ruda-gastrobar-brunch-cocteleria"
+},
+{
+"cid": "10561216442210798446",
+"name": "Cafeteria Pastisseria Palass",
+"cats": [
+"Cafe"
+],
+"type": "Cafe",
+"street": "Pg. Marítim de Sant Joan de Déu",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34977162453",
+"web": "",
+"rating": 3.8,
+"votes": 371,
+"lat": 41.1897667,
+"lon": 1.6001161,
+"sub": "food",
+"sec": "comprar",
+"slug": "cafeteria-pastisseria-palass"
+},
+{
+"cid": "11149729103913884582",
+"name": "Coffee & Bar 29",
+"cats": [
+"Cafe",
+"Bar"
+],
+"type": "Cafe",
+"street": "C/ del Rin, 1",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "",
+"web": "",
+"rating": 4.6,
+"votes": 369,
+"lat": 41.1903248,
+"lon": 1.6044873,
+"sub": "food",
+"sec": "comprar",
+"slug": "coffee-bar-29"
+},
+{
+"cid": "11639066987981727686",
+"name": "Alma Celeste",
+"cats": [
+"Coffee shop"
+],
+"type": "Coffee shop",
+"street": "Pg. Marítim de Sant Joan de Déu, 245",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34615677850",
+"web": "",
+"rating": 4.5,
+"votes": 369,
+"lat": 41.1904946,
+"lon": 1.6079582,
+"sub": "food",
+"sec": "comprar",
+"slug": "alma-celeste"
+},
+{
+"cid": "17431761310796343198",
+"name": "El Racó de l'Ale, pastisseria i fleca",
+"cats": [
+"Cafe",
+"Bakery"
+],
+"type": "Cafe",
+"street": "Plaça Mediterrani, 5",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "",
+"web": "",
+"rating": 3.9,
+"votes": 319,
+"lat": 41.193752,
+"lon": 1.60637,
+"sub": "food",
+"sec": "comprar",
+"slug": "el-raco-de-l-ale-pastisseria-i-fleca"
+},
+{
+"cid": "11030462520395056447",
+"name": "Carnisseria La Pilarica",
+"cats": [
+"Butcher shop"
+],
+"type": "Butcher shop",
+"street": "Pg. Marítim de Sant Joan de Déu, 284",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34977949010",
+"web": "http://www.carnicerialapilarica.es/",
+"rating": 4.6,
+"votes": 339,
+"lat": 41.191294,
+"lon": 1.6159246,
+"sub": "food",
+"sec": "comprar",
+"slug": "carnisseria-la-pilarica"
+},
+{
+"cid": "14417942737163976481",
+"name": "Petisu",
+"cats": [
+"Bakery"
+],
+"type": "Bakery",
+"street": "Carrer de Sant Pere, 24",
+"cp": "43820",
+"town": "Calafell",
+"tel": "",
+"web": "",
+"rating": 3.8,
+"votes": 80,
+"lat": 41.1877203,
+"lon": 1.5696358,
+"sub": "fornpa",
+"sec": "comprar",
+"slug": "petisu"
+},
+{
+"cid": "3437314661653340049",
+"name": "Pa a Diari",
+"cats": [
+"Bakery"
+],
+"type": "Bakery",
+"street": "Pg. Marítim de Sant Joan de Déu, 277",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34600521599",
+"web": "",
+"rating": 4.6,
+"votes": 48,
+"lat": 41.1911055,
+"lon": 1.6144925,
+"sub": "fornpa",
+"sec": "comprar",
+"slug": "pa-a-diari"
 },
 {
 "cid": "1316169477893422633",
@@ -2770,6 +4368,87 @@
 "slug": "spira-pilates"
 },
 {
+"cid": "7886025142075293851",
+"name": "Lidia Rasero, Nutrició i Estètica",
+"cats": [
+"Nutritionist",
+"Beautician"
+],
+"type": "Nutritionist",
+"street": "Port, local A5",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34672081711",
+"web": "http://www.lidiarasero.com/",
+"rating": 4.7,
+"votes": 168,
+"lat": 41.1891736,
+"lon": 1.6074673,
+"sub": "bell",
+"sec": "comprar",
+"slug": "lidia-rasero-nutricio-i-estetica"
+},
+{
+"cid": "2565418110543085251",
+"name": "Achraf Barbería",
+"cats": [
+"Barber shop"
+],
+"type": "Barber shop",
+"street": "Carrer de Montserrat, 40",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34677376546",
+"web": "",
+"rating": 4.8,
+"votes": 79,
+"lat": 41.1884889,
+"lon": 1.5722703,
+"sub": "bell",
+"sec": "comprar",
+"slug": "achraf-barberia"
+},
+{
+"cid": "6814409096836925501",
+"name": "Centro de Estética y Spa Experience",
+"cats": [
+"Beauty salon"
+],
+"type": "Beauty salon",
+"street": "Carrer Mallorca, 44",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34669439702",
+"web": "",
+"rating": 4.7,
+"votes": 78,
+"lat": 41.1885056,
+"lon": 1.5707118,
+"sub": "bell",
+"sec": "comprar",
+"slug": "centro-de-estetica-y-spa-experience"
+},
+{
+"cid": "10263727926009281805",
+"name": "Perruqueria Unisex Yo & Lui",
+"cats": [
+"Hair salon"
+],
+"type": "Hair salon",
+"street": "Carrer Baix Penedès, 1",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977690125",
+"web": "",
+"rating": 4.9,
+"votes": 77,
+"lat": 41.2006241,
+"lon": 1.56707,
+"sub": "bell",
+"sec": "comprar",
+"slug": "perruqueria-unisex-yo-lui"
+},
+{
 "cid": "11611198232649952959",
 "name": "MediaMarkt Calafell",
 "cats": [
@@ -3340,6 +5019,208 @@
 "slug": "cicle-sport"
 },
 {
+"cid": "12622914213415992116",
+"name": "Supermercats Charter",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Ctra. Barcelona, 190",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34977673067",
+"web": "https://www.consum.es/",
+"rating": 4.0,
+"votes": 480,
+"lat": 41.194186,
+"lon": 1.6143788,
+"sub": "llar",
+"sec": "comprar",
+"slug": "supermercats-charter"
+},
+{
+"cid": "418066215219361974",
+"name": "Supermercat Spar",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Pg. Marítim de Sant Joan de Déu, 282",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34649877280",
+"web": "http://www.fragadis.es/",
+"rating": 4.2,
+"votes": 468,
+"lat": 41.1912479,
+"lon": 1.6155181,
+"sub": "llar",
+"sec": "comprar",
+"slug": "supermercat-spar"
+},
+{
+"cid": "3651730563508248916",
+"name": "Condis Calafell Poble",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Carrer Jesús, 103",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977692473",
+"web": "http://www.condis.es/",
+"rating": 4.1,
+"votes": 416,
+"lat": 41.1965293,
+"lon": 1.5698486,
+"sub": "llar",
+"sec": "comprar",
+"slug": "condis-calafell-poble"
+},
+{
+"cid": "13333036066107294140",
+"name": "Bondi Segur",
+"cats": [
+"Clothing store",
+"Shoe store"
+],
+"type": "Clothing store",
+"street": "Pg. Marítim, 284",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34977162408",
+"web": "http://www.bondilife.es/",
+"rating": 4.1,
+"votes": 347,
+"lat": 41.1912589,
+"lon": 1.6163803,
+"sub": "moda",
+"sec": "comprar",
+"slug": "bondi-segur"
+},
+{
+"cid": "2301745983226907059",
+"name": "Mar Blau",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Pg. Marítim de Sant Joan de Déu, 259-261",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34977163711",
+"web": "",
+"rating": 3.9,
+"votes": 215,
+"lat": 41.1908936,
+"lon": 1.6119236,
+"sub": "llar",
+"sec": "comprar",
+"slug": "mar-blau"
+},
+{
+"cid": "4024144560095675254",
+"name": "Trady's Supermercats",
+"cats": [
+"Grocery store"
+],
+"type": "Grocery store",
+"street": "Av. Espanya, 92",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34977163377",
+"web": "",
+"rating": 4.2,
+"votes": 164,
+"lat": 41.1996196,
+"lon": 1.5991911,
+"sub": "llar",
+"sec": "comprar",
+"slug": "trady-s-supermercats"
+},
+{
+"cid": "319129098819474212",
+"name": "Suma Supermercat",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Carretera d'en Ralet, 39",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977694317",
+"web": "",
+"rating": 3.5,
+"votes": 161,
+"lat": 41.1881741,
+"lon": 1.5665846,
+"sub": "llar",
+"sec": "comprar",
+"slug": "suma-supermercat"
+},
+{
+"cid": "10027711868287603578",
+"name": "Súper Susijan",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Carrer Costa Daurada, 2",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34977694902",
+"web": "https://www.susijan.com/",
+"rating": 3.9,
+"votes": 144,
+"lat": 41.1877433,
+"lon": 1.578272,
+"sub": "llar",
+"sec": "comprar",
+"slug": "super-susijan"
+},
+{
+"cid": "10944683964725281058",
+"name": "Suma Vedegust",
+"cats": [
+"Supermarket",
+"Box lunch supplier"
+],
+"type": "Supermarket",
+"street": "Ctra. Barcelona, 190",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34977673067",
+"web": "https://vedegust.es/",
+"rating": 4.0,
+"votes": 126,
+"lat": 41.1942285,
+"lon": 1.6141992,
+"sub": "llar",
+"sec": "comprar",
+"slug": "suma-vedegust"
+},
+{
+"cid": "18287285370932144325",
+"name": "Condis Vilamar",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Carrer de Vilamar, 87",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34877062041",
+"web": "http://www.condis.es/",
+"rating": 4.0,
+"votes": 110,
+"lat": 41.1881336,
+"lon": 1.5748119,
+"sub": "llar",
+"sec": "comprar",
+"slug": "condis-vilamar"
+},
+{
 "cid": "932230580030240564",
 "name": "VilarencAqua",
 "cats": [
@@ -3422,6 +5303,26 @@
 "sub": "esport",
 "sec": "comprar",
 "slug": "bursa-padel-vilarenc"
+},
+{
+"cid": "9853737427190196570",
+"name": "RD Fitness Gym",
+"cats": [
+"Gym"
+],
+"type": "Gym",
+"street": "C-31, 147",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34977916537",
+"web": "",
+"rating": 4.4,
+"votes": 209,
+"lat": 41.1944398,
+"lon": 1.6121411,
+"sub": "esport",
+"sec": "comprar",
+"slug": "rd-fitness-gym"
 },
 {
 "cid": "1004850488859414605",
@@ -3623,6 +5524,46 @@
 "sub": "immo",
 "sec": "comprar",
 "slug": "finques-esteve-penedes"
+},
+{
+"cid": "6974698724644687092",
+"name": "Immobiliària Finques El Prat",
+"cats": [
+"Real estate agency"
+],
+"type": "Real estate agency",
+"street": "Av. Vilarenc, 9",
+"cp": "43820",
+"town": "Calafell",
+"tel": "+34617903981",
+"web": "https://www.finqueselprat.com/",
+"rating": 4.7,
+"votes": 83,
+"lat": 41.1927018,
+"lon": 1.5707573,
+"sub": "immo",
+"sec": "comprar",
+"slug": "immobiliaria-finques-el-prat"
+},
+{
+"cid": "9149358321532860793",
+"name": "Finques Serrano Calafell",
+"cats": [
+"Real estate agency"
+],
+"type": "Real estate agency",
+"street": "Ctra. Barcelona, 109, Loc L",
+"cp": "43882",
+"town": "Segur de Calafell",
+"tel": "+34977045593",
+"web": "https://www.finquesserrano.com/",
+"rating": 5.0,
+"votes": 82,
+"lat": 41.1941668,
+"lon": 1.6091755,
+"sub": "immo",
+"sec": "comprar",
+"slug": "finques-serrano-calafell"
 },
 {
 "cid": "5383274626388652623",

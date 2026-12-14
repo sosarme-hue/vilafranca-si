@@ -8,3 +8,9 @@
 12421655870969745403|Apartaments Costa d'Or|Holiday apartment;Hotel|Carrer de Vilamar, 101, 43820 Calafell|+34977692100|http://www.hacostador.com/|4.1|210|41.1884231|1.5768375|1
 13456418457750585382|Star Bay Hotel|Hotel|Carrer de la Costa Daurada, 9, 43820 Calafell|+34645708090|https://hotelstarbay.com/|4.2|209|41.187339|1.565867|1
 12740237472992115027|Hostal Lleida|Hotel|Ctra. de Barcelona, 68, 43882 Segur de Calafell|+34977162177|http://www.hotellleidamam.com/|4.4|178|41.1922506|1.6027078|1
+11401955296143054450|Hostal El Castell|Hotel|Carrer Baix Penedès, 24, 43820 Calafell|||4.2|297|41.2024772|1.566851|1
+6258239709695757063|Apartamentos Escor 3000|Holiday apartment|Carrer del Po, 9, 43882 Segur de Calafell|+34976101332|https://www.apartamentos3000.com/|3.0|260|41.1919172|1.6148822|1
+13559367030651344108|Apartaments Sol i Mar Segur|Holiday apartment|Pg. Marítim de Sant Joan de Déu, 240-241, 43882 Segur de Calafell|+34977160178|https://www.apartamentos3000.com/|3.0|117|41.1904525|1.6069693|1
+18381961234306132331|Calafell Home Apartments|Hotel;Holiday apartment|Carrer de Vilamar, 73, 43820 Calafell|+34606932974|http://www.calafellhomeapartments.com/|4.8|78|41.187951|1.5735271|1
+2151032438363955654|Apartaments Costamar|Hotel;Holiday apartment|Carrer de Vilamar, 94, 43820 Calafell|+34659578135|https://costamarcalafell.com/|4.2|61|41.188345|1.578663|1
+7978538736828204024|Mandala Apartments|Holiday apartment|Carrer de Vilamar, 33, 43820 Calafell|+34610713147|http://www.mandalapartments.com/|4.8|57|41.1876707|1.5711201|1

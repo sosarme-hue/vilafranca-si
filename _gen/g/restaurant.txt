@@ -50,3 +50,50 @@
 14669937346048099347|Amazonia Restaurante|Restaurant;Steak house|Port de Segur, porta 9H, 43882 Segur de Calafell|+34977159022||4.3|639|41.189448|1.6049939|1
 6339199688754350524|Bella Mar Bar Restaurante|Restaurant;Mediterranean restaurant|Av. Sant Joan de Déu, 97, 43820 Calafell|+34977690719||4.4|635|41.1874476|1.5758826|1
 716053951057168687|Playa Mágica|Restaurant;Bar|Passeig Marítim de Sant Joan de Déu, 193, 43882 Segur de Calafell|+34623365357||4.0|635|41.1896349|1.5975838|1
+16768329881263735748|Restaurant Pas de Mar|Restaurant|Carrer de Sant Pere, 9, 43820 Calafell|+34977692955|http://www.pasdemar.es/|4.3|620|41.1871401|1.5695156|1
+10293274950489961524|El Racó|Restaurant;Mediterranean restaurant|Carrer de Sant Pere, 28, 43820 Calafell|+34977691604||4.0|587|41.1878288|1.5695859|1
+9743935392376585581|La Gamba Blanca|Restaurant|Pg. Marítim de Sant Joan de Déu, 253, 43882 Segur de Calafell|+34977161048||4.0|525|41.1911434|1.6149637|1
+13300959684420060791|Bar Los Faroles|Restaurant;Rice restaurant;Tapas restaurant|Carrer Pablo Neruda, 9, 43882 Segur de Calafell|+34633130195|http://www.losfarolessegurdecalafell.com/|4.4|523|41.1934478|1.6036992|1
+13782262349008261988|Fakhama Live Lounge Bar|Restaurant;Cocktail bar;Live music bar|Port, Local T1, 43882 Segur de Calafell|+34624357153||4.8|470|41.1899056|1.6078182|1
+9187661971898494628|A Can Pilis|Mediterranean restaurant|Carrer de Montserrat, 15, 43820 Calafell|+34977691315||4.3|461|41.1875779|1.5723357|1
+16260943997912795678|El Rei Pescador|Restaurant|Av. Sant Joan de Déu, 105, 43820 Calafell|+34977694297||4.1|446|41.1876684|1.5776651|1
+13626364884138491745|Bar Teixido Tapas|Restaurant;Bar|Carrer de Sant Pere, 34, 43820 Calafell|+34611798456||4.2|429|41.1880827|1.5695159|1
+10684230326306131668|Rachel's Bar|Restaurant|Av. Sant Joan de Déu, 37, 43820 Calafell|+34877069447||4.4|426|41.1868996|1.5700651|1
+15387922383407788092|Meridiano|Restaurant|Av. Sant Joan de Déu, 99, 43820 Calafell|+34632104948||4.3|404|41.1875601|1.5762432|1
+12705189256140375422|Karibu Food & Cocktail|Argentinian restaurant;Cocktail bar|Pg. Marítim de Sant Joan de Déu, 242, local C3, 43882 Segur de Calafell|+34608996418|https://www.instagram.com/karibu.mood|4.4|390|41.1897689|1.6070173|1
+5636070419322561668|Calafell Tapes|Tapas bar;Breakfast restaurant|Carrer Mallorca, 33, 43820 Calafell|+34639934091||4.4|383|41.1880956|1.5704831|1
+17062883269726944249|Mare Nostrum Restaurant Club Nàutic Calafell|Restaurant|Pg. Marítim de Sant Joan de Déu, 126, Local 2, 43820 Calafell|+34977174799||4.0|374|41.1883575|1.5830133|1
+6185773075225665946|Mesón Castellano|Restaurant|Av. Espanya, 323, 43882 Segur de Calafell|+34977162969||4.5|365|41.2017459|1.6068029|1
+8478916127328529464|La Cartuja|Restaurant|Carrer de Vilamar, 46, 43820 Calafell|+34977673937||4.4|356|41.187853|1.5730233|1
+13065809258336987302|La Dorada Bar Restaurante|Restaurant|Av. Sant Joan de Déu, 43, 43820 Calafell|+34877654144||4.0|350|41.1870033|1.5704815|1
+2134112073624692375|La Bona Cuina Sense|Rice restaurant;Gluten-free restaurant;Tapas restaurant|Carrer Ribera d'Ebre, 6, 43820 Calafell|+34977696145||4.2|319|41.1904537|1.5668996|1
+11645592170412741025|Restaurant El Bot, Cuina Catalana|Tapas bar;Mediterranean restaurant|Carrer del Carme, 4, 43820 Calafell|+34977691220|https://www.facebook.com/botcalafell|4.3|305|41.1872199|1.5718269|1
+3997648180515040881|Lavash & Paella|Restaurant|Pg. Marítim, 263, 43882 Segur de Calafell|+34977339735|http://www.lavashpaella.com/|4.8|300|41.1909552|1.6129036|1
+18214956025676845008|Frankfurt Stars|Restaurant;Hamburger restaurant|C.C. Caprabo, Av. Barcelona, s/n, 43820 Calafell|+34656677607||4.7|299|41.1916875|1.5932742|1
+15136637294307542751|Xperience Pipol|Restaurant|Carrer d'Àngel Guimerà, 17, 43820 Calafell|+34977914616||4.5|276|41.1885351|1.5748571|1
+14677419689375105695|Taverna La Brisa|Restaurant|Pg. Marítim de Sant Joan de Déu, 245, 43882 Segur de Calafell|+34607737762||3.7|272|41.190481|1.6078025|1
+9023621589129537744|Nàutic Grup Restaurant|Restaurant|Pg. Marítim de Sant Joan de Déu, 126, 43820 Calafell|+34977174799||4.5|259|41.1883671|1.5830287|1
+7385407919057645547|Cafès Elisa|Restaurant;Cafeteria|Carrer Jesús, 29-31, 43820 Calafell|+34977788028||4.4|241|41.1998538|1.5704114|1
+8416843274382983522|Frankfurts Calafell|Restaurant|Passatge de Sant Antoni, 1, 43820 Calafell|+34634720407||3.6|229|41.1876085|1.5741858|1
+13647804347554339286|Excentric|Restaurant;Tapas bar|Av. Sant Joan de Déu, 21, 43820 Calafell|+34658373964||4.5|193|41.1868194|1.5687365|1
+13062179198643277126|Nomada Gastrovermuteria|Restaurant;Hamburger restaurant|Carrer de Monturiol, 21, 43820 Calafell|+34977690829||4.6|178|41.1883938|1.5728073|1
+3847100958874836962|Bar Restaurant El Raconet|Restaurant;Tapas restaurant|Carrer del Duero, 21, 43882 Segur de Calafell|+34678608495||4.0|163|41.1926626|1.6155123|1
+5763459839608000502|Boho Beach|Restaurant;Cocktail bar|Av. Sant Joan de Déu, 87, 43820 Calafell|+34877019876||4.5|123|41.1872704|1.5743466|1
+6200972048306678695|Restaurante Bar Manolo|Restaurant|Calafell Poble, 43820 Calafell|+34693653450||4.8|119|41.1972556|1.5692423|1
+693445521595907358|Tetería Al Sultan|Halal restaurant|Pg. Marítim de Sant Joan de Déu, 181-188, Local 1, 43820 Calafell|+34977160730||4.1|111|41.1893658|1.5963686|1
+10797044351935491028|Ethan Beach|Restaurant|Av. Sant Joan de Déu, 37, 43820 Calafell|+34600864837||4.5|102|41.1869052|1.5700617|1
+2316939014744906940|Sol Doner Kebab|Restaurant|Carrer de Mar, 45, 43820 Calafell|+34685579589||4.1|102|41.1972724|1.5691764|1
+10782688014309876630|Lukin Racó de Sandra & Juan|Restaurant;Cafe|Carrer del Po, 2, 43882 Segur de Calafell|+34642503967||4.8|91|41.1912412|1.615127|1
+5776600677548024009|Boca Agua 66|Restaurant|Av. Sant Joan de Déu, 84, 43820 Calafell|+34977692918||4.7|90|41.187282|1.5741104|1
+17257272612177493678|Vaya Tela Cervecería|Restaurant|Pg. Marítim de Sant Joan de Déu, 271, 43882 Segur de Calafell|+34614459331||4.5|82|41.1910132|1.6135365|1
+9767129349535126051|Ocean Restaurant Lounge|Restaurant|Port, local 2, 43882 Segur de Calafell|||4.5|76|41.1891565|1.6052331|1
+12517115179795963120|Sol i Mar|Restaurant|C/ del Rin, 1, 43882 Segur de Calafell|+34977163556||3.6|73|41.1902273|1.6044904|1
+7534977369079304133|Restaurant Bona Vida|Restaurant|Av. Sant Joan de Déu, 32, 43820 Calafell|+34877251306|https://www.facebook.com/bonavidacalafell|4.1|69|41.1868688|1.569437|1
+17724024601602627681|Tapes Masia de la Platja|Catalonian restaurant|Carrer de Vilamar, 69, 43820 Calafell|+34977695100|https://masiadelaplatja.com/tapes/|4.2|67|41.187902|1.5730986|1
+13173830293787640306|Bar Hemu|Tapas bar;Asian restaurant|Carrer Ribera d'Ebre, 6, 43820 Calafell|+34877642092||4.4|61|41.1903986|1.566955|1
+4551349474006859924|Bar Restaurante Al Kasbah|Restaurant|Carrer del Po, 1, local 3, 43882 Segur de Calafell|+34603208482||4.9|60|41.1911994|1.6151164|1
+15438222790616122654|Poseidón|Restaurant|C/ del Rin, 43882 Segur de Calafell|+34603177886||4.4|50|41.1907066|1.6044155|1
+3932225882465658558|El Peixet|Tapas bar|Carrer del Carme, 9, 43820 Calafell|+34977694333||4.4|589|41.1873422|1.5716473|1
+9942929589205445183|Don Corbaton Beach|Tapas bar;Cocktail bar|Pg. Marítim Sant Joan de Déu, 87, 43820 Calafell|+34977693492|https://m.facebook.com/DonCorbatonBeach/|4.1|576|41.1873|1.5743414|1
+295857370307786606|El Romesco|Tapas bar|Carrer del Carme, 10, 43820 Calafell|+34637024462||4.6|417|41.1874118|1.5717264|1
+15189282496759829330|Plaça del Cava|Tapas bar|Plaça Espanya, 3, 43882 Segur de Calafell|+34877216103||4.2|334|41.198588|1.599125|1

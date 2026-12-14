@@ -18,3 +18,7 @@
 8184619190609861382|Karana Studio Pilates i Ioga|Yoga studio;Pilates studio|Carrer Mallorca, 25, 43820 Calafell|+34653191933|https://karanayogastudio.com/|5.0|22|41.187882|1.5703987|1
 5110191655606427516|Espai Sauca|Yoga studio;Massage therapist|Carrer Major, 4B, 43820 Calafell|+34607488907|http://espaisauca.com/|5.0|16|41.2016856|1.5689858|1
 9189349470230412832|Spira Pilates|Pilates studio|Av. Mossèn Jaume Soler, 57, 43820 Calafell|+34621030990|https://spira-pilates.es/|5.0|10|41.1897467|1.5815498|1
+7886025142075293851|Lidia Rasero, Nutrició i Estètica|Nutritionist;Beautician|Port, local A5, 43882 Segur de Calafell|+34672081711|http://www.lidiarasero.com/|4.7|168|41.1891736|1.6074673|1
+2565418110543085251|Achraf Barbería|Barber shop|Carrer de Montserrat, 40, 43820 Calafell|+34677376546||4.8|79|41.1884889|1.5722703|1
+6814409096836925501|Centro de Estética y Spa Experience|Beauty salon|Carrer Mallorca, 44, 43820 Calafell|+34669439702||4.7|78|41.1885056|1.5707118|1
+10263727926009281805|Perruqueria Unisex Yo & Lui|Hair salon|Carrer Baix Penedès, 1, 43820 Calafell|+34977690125||4.9|77|41.2006241|1.56707|1

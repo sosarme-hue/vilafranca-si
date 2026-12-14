@@ -2,3 +2,4 @@
 4245402017271589163|Dojo Arazola Karate|Sports school;Gym|Carrer de Manuel Soler, 27, 43820 Calafell|+34695263628|http://www.arazolakarate.es/|5.0|90|41.1968329|1.5716144|1
 6409506580656111169|Club Esportiu Mescha|Sports complex;Sports club|Passeig Marítim, s/n, 43882 Segur de Calafell|+34977162669|https://meschacalafell.com/|4.3|96|41.1903741|1.595933|1
 8133197744593417805|Bursa Pàdel Vilarenc|Sports club;Padel court|Av. Vilarenc, 6, 43820 Calafell|+34650603903|http://www.bursapadel.com/|4.6|12|41.1929513|1.5704007|1
+9853737427190196570|RD Fitness Gym|Gym|C-31, 147, 43882 Segur de Calafell|+34977916537||4.4|209|41.1944398|1.6121411|1
