@@ -1,0 +1,13 @@
+2241564459628077187|Barbería & Peluquería Salou|Barber shop;Hairdresser|Carrer Major, 50|+34640936799||4.7|463|41.0756223|1.141163|1
+4379490940247066112|Barbería North & West Salou|Barber shop|Carrer de Ponent, 6|+34691034903||4.9|310|41.076622|1.131351|1
+16164294088534338579|Anastasia Beauty Boutique|Nail salon;Beautician|Carrer de Barcelona, 61|+34677227373||4.9|304|41.0814248|1.1311465|1
+11234401350353466874|Barbería Ibrahim|Barber shop|Carrer de La Rioja, 5|+34631604176||4.7|260|41.07572|1.1453081|1
+6683374065041568689|Milano Cosmetics Hairdressers|Hair salon|Carrer de Berenguer de Palou, 7|+34877074078||4.0|248|41.0802731|1.1318941|1
+1202563872841500844|Twins Estilistes|Hairdresser;Beauty salon|Carrer de la Ciutat de Reus, 19|+34977071893|http://www.twinsestilistes.com/|4.7|223|41.0830139|1.1299555|1
+6980510868777486610|Barber Shop Monaco|Barber shop|Carrer Major, 37|+34604871855||4.7|191|41.0763542|1.1389189|0
+11493477253736531357|Anna Beauty Salon|Nail salon;Eyelash salon|Carrer de Salauris, 1|+34677201914||4.9|190|41.0797669|1.1363804|1
+16852761858066888180|Dídac Perruquers|Hair salon;Beauty salon|Via Roma, 25|+34607389877||4.9|187|41.079463|1.134596|1
+18181418384738730988|Flow Coconut Estilistes|Hairdresser;Beauty salon|Carrer del Carrilet, 7|+34977539018||4.7|162|41.0829694|1.1324321|1
+12451729077115843211|Beti Martí Estètica Holística|Beauty salon|Via Augusta, 16|+34679216992|https://www.betimarti.com/|4.9|160|41.0795581|1.1325825|1
+5744394112387461180|Aloha Beauty Center|Nail salon;Beauty salon|Carrer de Barcelona, 65|+34977350986||4.6|149|41.081803|1.1313005|1
+6703925783979929641|Barbería Seven Eleven Salou|Barber shop|Carrer Major, 15|+34666589472||4.8|141|41.0767818|1.1353395|1

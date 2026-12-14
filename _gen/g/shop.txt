@@ -1,0 +1,5 @@
+645914230426017966|Barça Botiga Salou|Sporting goods store;Gift shop|Passeig de Jaume I, 35|+34647473359|http://fcbarcelona.cat/|4.1|553|41.0735058|1.1440522|1
+4772073721857890364|Inside Salou|Clothing store;Shoe store|Carrer de Barcelona, 11|+34977352899|https://inside-shops.com/|4.0|253|41.0768989|1.1315533|1
+17630994951154223277|Las Mil y Una Flor|Florist;Gift shop|Carrer Major, 60|+34977351230||4.6|240|41.0751755|1.1432128|1
+9716993382809708638|Llibreria i Papereria Cap Salou|Book store|Carrer de Barcelona, 49|+34977383752||4.3|210|41.0801273|1.1308398|1
+11133618261774076625|Decathlon Vila-seca|Sporting goods store|Av. Pere Molas, 36, 43480 Vila-seca|+34977325565|https://www.decathlon.es/|4.3|7334|41.096417|1.151419|1

@@ -1,0 +1,6 @@
+12878941306711870287|Olimpia Rent a Car Salou|Car rental agency|Plaça d'Europa, 11|+34977785555|http://olimpiarent.com/|4.9|596|41.0769731|1.1451405|1
+1109308792234555388|Excellence Rent a Car Salou|Car rental agency|Plaça d'Europa, 11|+34977353325|https://www.excellencerent.com/|4.9|581|41.0770085|1.1447929|1
+7478943738366273805|Drac Beach Rent|Bicycle rental service;Scooter rental service|Plaça d'Europa, 11|+34977352424|http://www.dracbeach.com/|4.4|537|41.07708|1.1450105|1
+6586172727349357545|Bike Rent Salou|Bicycle rental service|Passeig de Jaume I, 14|+34603306953|https://bikerentsalou.com/|4.0|179|41.0750028|1.1368668|1
+14113538697212322211|Amigo24 Salou|Bicycle rental service;Scooter rental service|Carrer de València, 110|+34977300505|https://amigo24salou-cambrils.es/|4.3|112|41.0751113|1.1189826|1
+5263157065415695196|Europcar Salou|Car rental agency|Hotel Belvedere, Carrer del Terrer, 7|+34654297681|https://www.europcar.es/|4.1|108|41.078962|1.145169|1

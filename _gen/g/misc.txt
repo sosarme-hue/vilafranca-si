@@ -1,0 +1,32 @@
+11424375192704865613|Boat Party Salou|Boat tour agency;Event management company|Carrer de Madrid, 11|+34644028645|http://www.boatpartysalou.com/|4.4|268|41.076636|1.1390246|1|oci
+2289311861596123729|Infinitum Beach Club|Beach club;Swimming facility|Av. del Pla de Maset|+34977129070|https://www.infinitumliving.com/es/beach-club|4.2|1140|41.0659361|1.157266|1|oci
+7372409033278875439|House of Illusion|Dinner theater;Bar|Espigó del Moll, s/n|+34977380940|http://www.houseofillusion.com/|4.4|2468|41.0748844|1.1323664|1|oci
+554443841936607138|Aquopolis Costa Daurada|Water park;Tourist attraction|Passeig de Pau Casals, 65, 43481 La Pineda|+34977371640|http://costa-dorada.aquopolis.es/|3.9|14531|41.0728946|1.1791504|1|oci
+13472446573989703749|Aquum Spa & Wellness|Spa;Massage therapist|Passeig de Pau Casals, 55, 43481 La Pineda|+34977358061|https://www.aquum.es/|4.4|4051|41.0699848|1.1764097|1|oci
+17738920784065086129|OCINE Vila-seca|Movie theater|Av. del Batlle Pere Molas, 36, 43480 Vila-seca||http://www.ocinevilaseca.es/|4.1|2832|41.0957584|1.1514378|1|oci
+4386066164042113663|Castell del Comte de Sicart|Castle;Museum|Carrer del Castell, 38, 43480 Vila-seca|+34977376300|https://castellvila-seca.cat/|4.5|1169|41.114658|1.147522|1|culture
+17770707823075566511|Bowling Diverland Vila-seca|Bowling alley|CC Port Halley, Av. Pere Molas, s/n, 43480 Vila-seca|+34977325555|http://bowlingdiverland.es/|3.7|741|41.0963984|1.1511082|1|oci
+4577485387498699621|Electric Karting Salou|Go-karting venue|Carrer de Mercè Rodoreda, 2|+34977269405|https://kartingelectricsalou.com/|4.2|593|41.0933494|1.1513274|1|oci
+14110758106178239552|Piscines Vila-seca|Fitness center;Swimming pool|Av. de l'Alcalde Pere Molas, 26, 43480 Vila-seca|+34977395609|http://www.piscinesvila-seca.com/|4.0|455|41.101986|1.148142|1|sport
+10558338819641635745|Repsol Vila-seca|Gas station|Av. de la Vila del Comú, 2, 43480 Vila-seca|+34977395361|https://www.repsol.es/|4.0|618|41.1142559|1.15582|1|car
+6468342548091452426|Club Nàutic Salou|Boat club;Marina|Port Esportiu de Salou|+34977382166|https://clubnauticsalou.com/|4.2|1855|41.074926|1.1315074|1|oci
+5282579022712286832|Salou Events|Event planner;Boat tour agency|Carrer de Madrid, 11|+34675903240|http://www.salouevents.com/|4.7|599|41.076636|1.1390246|1|oci
+7191896587934707293|Jet Ski Salou|Water sports equipment rental service|Passeig de Jaume I|+34685856482|https://sportsnauticssalou.com/|4.7|455|41.0735323|1.138023|1|oci
+16543112918630558617|Nàutic Parc|Tour agency;Diving center|Plaça de les Comunitats Autònomes, s/n|+34977353592|https://www.nauticparc.com/|4.0|240|41.0740217|1.1399768|1|oci
+11417315356765113049|Jetboard Experience|Water sports equipment rental service;Boat tour agency|Port de Salou|+34611724725|http://surfsalou.com/|5.0|236|41.0731878|1.1302372|1|oci
+9772304118592340681|Creuers Costa Daurada|Boat tour agency|Passeig de Miramar, 3B|+34977362669|https://www.creuerscostadaurada.com/es|4.1|200|41.0733084|1.1320462|0|oci
+88803347128584241|Stand Up Salou|Water sports equipment rental service|Carrer de la Gavina, 2|+34690262078|http://www.standupsalou.com/|4.7|82|41.0689188|1.1499414|1|oci
+6681878092383513232|Charter Salou|Boat rental service;Boat tour agency|Club Nàutic Salou|+34604464248|https://cys-chartersalou.com/|4.9|81|41.073056|1.1315384|1|oci
+6078359303995173072|PortAventura World|Amusement park;Theme park|Av. Pere Molas, s/n, 43480 Vila-seca|+34977779090|https://www.portaventuraworld.com/|4.2|120963|41.0879066|1.1573705|1|oci
+11218495996453639718|PortAventura Park|Amusement park;Theme park|Av. de l'Alcalde Pere Molas, s/n, 43480 Vila-seca|+34977779090|https://www.portaventuraworld.com/|4.1|35234|41.0872134|1.1533633|1|oci
+5589855102199667758|Ferrari Land|Theme park;Amusement park|Av. de l'Alcalde Pere Molas, s/n, 43480 Vila-seca|+34977779090|https://www.portaventuraworld.com/ferrari-land|3.8|27479|41.0848559|1.1518315|1|oci
+6068249332642950326|Caribe Aquatic Park|Water park|Av. de l'Alcalde Pere Molas, s/n, 43480 Vila-seca|+34977779090|https://www.portaventuraworld.com/aquatic-park|3.6|11568|41.0876253|1.1533443|1|oci
+9736799106905591923|Karting Salou|Go-karting venue|C-14, km 0,196|+34977385317|http://www.kartingsalou.com/|4.5|3783|41.092111|1.1296976|1|oci
+1173876549481607983|Bosc Aventura Salou|Adventure sports center;Miniature golf course|Carrer de Barbastre, 15|+34682848784|http://www.boscaventurasalou.com/|4.3|1316|41.073936|1.147455|1|oci
+644102921076469170|Escape Salou|Escape room center|Carrer de València, 100|+34666691163|http://www.escapesalou.com/|4.9|725|41.0755111|1.1208722|1|oci
+14790390147015240468|Mercat Municipal de Salou|Market|Via Roma, 10|+34977380289|https://www.salou.cat/|3.8|1027|41.0787496|1.132318|1|mercat
+17417203648172740180|Mercat Municipal de Vila-seca|Market|Carrer de Josep Anselm Clavé, 2, 43480 Vila-seca|+34977390154||3.6|408|41.1113548|1.1486857|1|mercat
+4460369728337367573|Ajuntament de Salou|City hall|Passeig del 30 d'Octubre, 4|+34977309200|https://www.salou.cat/|3.5|401|41.0817284|1.1351033|0|publ
+2186836446996173496|Celler de Vila-seca|Museum|Carrer dels Castillejos, 21, 43480 Vila-seca|+34977309326|https://celler.vila-seca.cat/|4.7|367|41.1134109|1.1477346|1|culture
+3286754064098925690|Torre Vella de Salou|Cultural center;Historical landmark|Via Aurèlia, s/n|+34977383235|https://www.salou.cat/|4.3|366|41.0781143|1.1288003|0|culture
+8431183980350541992|Parròquia de Santa Maria del Mar|Church|Carrer de l'Església, 22|+34977380173|http://smaria.salou.arqtgn.cat/|4.4|473|41.0760679|1.1298489|1|culture

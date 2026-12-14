@@ -1,0 +1,13 @@
+ErrorDocument 404 /site/404.html
+RedirectMatch 301 ^/(site/)?directory/?$ /directorio/
+RedirectMatch 301 ^/(site/)?(ca|en)/directory/?$ /$2/
+Options -Indexes
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/jpeg "access plus 30 days"
+ExpiresByType text/css "access plus 7 days"
+</IfModule>
+
+# Generador: no accesible desde la web
+RedirectMatch 404 ^/_gen(/|$)
+RedirectMatch 404 ^/\.git
