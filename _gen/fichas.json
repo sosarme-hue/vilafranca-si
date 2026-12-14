@@ -4040,6 +4040,456 @@
 "slug": "pollastres-a-l-ast-mag-da"
 },
 {
+"cid": "4321394410007775659",
+"name": "Burger King Vila-seca",
+"cats": [
+"Fast food restaurant",
+"Hamburger restaurant"
+],
+"type": "Fast food restaurant",
+"street": "Av. de la Vila del Comú, s/n",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34630221925",
+"web": "https://www.burgerking.es/",
+"rating": 3.6,
+"votes": 2925,
+"lat": 41.1140947,
+"lon": 1.1561664,
+"sub": "fast",
+"sec": "comer",
+"slug": "burger-king-vila-seca"
+},
+{
+"cid": "15830982569071289019",
+"name": "McDonald's Vila-seca",
+"cats": [
+"Fast food restaurant"
+],
+"type": "Fast food restaurant",
+"street": "Raval de la Mar, esq. Via Màxima",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977393147",
+"web": "https://mcdonalds.es/",
+"rating": 3.8,
+"votes": 1851,
+"lat": 41.1068377,
+"lon": 1.1527951,
+"sub": "fast",
+"sec": "comer",
+"slug": "mcdonald-s-vila-seca"
+},
+{
+"cid": "6199326547486195530",
+"name": "Delhi Kebab House",
+"cats": [
+"Restaurant",
+"Doner kebab restaurant"
+],
+"type": "Restaurant",
+"street": "Av. de Ramon d'Olzina, 83, Loc 4",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34627331371",
+"web": "",
+"rating": 4.3,
+"votes": 659,
+"lat": 41.1094739,
+"lon": 1.1523034,
+"sub": "intl",
+"sec": "comer",
+"slug": "delhi-kebab-house"
+},
+{
+"cid": "4868389976612649284",
+"name": "Bar Restaurant La Nau",
+"cats": [
+"Bar & grill",
+"Restaurant"
+],
+"type": "Bar & grill",
+"street": "Carrer del Mas de l'Abat, 35, Pol. Ind. Alba",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977396163",
+"web": "",
+"rating": 4.3,
+"votes": 627,
+"lat": 41.1173591,
+"lon": 1.1504478,
+"sub": "rest",
+"sec": "comer",
+"slug": "bar-restaurant-la-nau"
+},
+{
+"cid": "385047080060561977",
+"name": "Bar Restaurant L'Alba",
+"cats": [
+"Bar & grill"
+],
+"type": "Bar & grill",
+"street": "Carrer de Barenys, 6",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977376333",
+"web": "",
+"rating": 4.3,
+"votes": 615,
+"lat": 41.1168233,
+"lon": 1.1496152,
+"sub": "rest",
+"sec": "comer",
+"slug": "bar-restaurant-l-alba"
+},
+{
+"cid": "1107924818878911065",
+"name": "Pizzeria Metro Vila-seca",
+"cats": [
+"Pizza restaurant",
+"Pizza delivery"
+],
+"type": "Pizza restaurant",
+"street": "Av. de l'Alcalde Pere Molas, 6",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977392771",
+"web": "",
+"rating": 3.9,
+"votes": 430,
+"lat": 41.1066462,
+"lon": 1.14974,
+"sub": "pizza",
+"sec": "comer",
+"slug": "pizzeria-metro-vila-seca"
+},
+{
+"cid": "4988437305012129497",
+"name": "PizzaExpress Vila-seca",
+"cats": [
+"Pizza restaurant"
+],
+"type": "Pizza restaurant",
+"street": "Av. de Ramon d'Olzina, 15B",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977394949",
+"web": "https://www.pizzavilaseca.com/",
+"rating": 4.5,
+"votes": 392,
+"lat": 41.1081985,
+"lon": 1.1437316,
+"sub": "pizza",
+"sec": "comer",
+"slug": "pizzaexpress-vila-seca"
+},
+{
+"cid": "8438690125301738420",
+"name": "Restaurante Pekin House",
+"cats": [
+"Chinese restaurant"
+],
+"type": "Chinese restaurant",
+"street": "Av. de la Verge de Montserrat, 7",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977393620",
+"web": "",
+"rating": 4.3,
+"votes": 347,
+"lat": 41.1093807,
+"lon": 1.142961,
+"sub": "rest",
+"sec": "comer",
+"slug": "restaurante-pekin-house"
+},
+{
+"cid": "6951184593571219857",
+"name": "Ós Familia Vila-seca",
+"cats": [
+"Korean restaurant"
+],
+"type": "Korean restaurant",
+"street": "Av. Pere Molas",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34627665452",
+"web": "",
+"rating": 4.7,
+"votes": 314,
+"lat": 41.0962229,
+"lon": 1.1510373,
+"sub": "rest",
+"sec": "comer",
+"slug": "os-familia-vila-seca"
+},
+{
+"cid": "6399786819133831261",
+"name": "Centru Café",
+"cats": [
+"Restaurant",
+"Bar"
+],
+"type": "Restaurant",
+"street": "Carrer del Comte de Sicart, 2",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34621406091",
+"web": "https://www.centrucafe.com/",
+"rating": 4.3,
+"votes": 306,
+"lat": 41.1117149,
+"lon": 1.1464258,
+"sub": "rest",
+"sec": "comer",
+"slug": "centru-cafe"
+},
+{
+"cid": "9260705273320686752",
+"name": "Pollos Teresa Vila-seca",
+"cats": [
+"Chicken restaurant",
+"Takeout restaurant"
+],
+"type": "Chicken restaurant",
+"street": "Av. de Ramon d'Olzina, 21",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977391339",
+"web": "",
+"rating": 4.6,
+"votes": 281,
+"lat": 41.1081883,
+"lon": 1.1446354,
+"sub": "fast",
+"sec": "comer",
+"slug": "pollos-teresa-vila-seca"
+},
+{
+"cid": "13146999790467427014",
+"name": "Bar La Gallega",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer de Santiago Rusiñol",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977095353",
+"web": "",
+"rating": 4.6,
+"votes": 265,
+"lat": 41.1109898,
+"lon": 1.141162,
+"sub": "rest",
+"sec": "comer",
+"slug": "bar-la-gallega"
+},
+{
+"cid": "11761671283824694243",
+"name": "Oita Vila-seca",
+"cats": [
+"Japanese restaurant"
+],
+"type": "Japanese restaurant",
+"street": "Plaça dels Països Catalans, 1",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977645437",
+"web": "",
+"rating": 4.3,
+"votes": 258,
+"lat": 41.1076659,
+"lon": 1.1480894,
+"sub": "intl",
+"sec": "comer",
+"slug": "oita-vila-seca"
+},
+{
+"cid": "11346082993828213083",
+"name": "El Club del Lomito Vila-seca",
+"cats": [
+"Sandwich shop",
+"Delivery service"
+],
+"type": "Sandwich shop",
+"street": "Carrer de Josep Anselm Clavé, 9",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "https://elclubdellomito.last.shop/es/",
+"rating": 4.4,
+"votes": 213,
+"lat": 41.1121654,
+"lon": 1.1490574,
+"sub": "fast",
+"sec": "comer",
+"slug": "el-club-del-lomito-vila-seca"
+},
+{
+"cid": "13826704317029748836",
+"name": "Rojo Pizza",
+"cats": [
+"Italian restaurant",
+"Pizza restaurant"
+],
+"type": "Italian restaurant",
+"street": "Av. de Ramon d'Olzina, 89",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "https://restaurante.covermanager.com/rojo-pizza/",
+"rating": 4.4,
+"votes": 199,
+"lat": 41.1097889,
+"lon": 1.1534612,
+"sub": "pizza",
+"sec": "comer",
+"slug": "rojo-pizza"
+},
+{
+"cid": "4870893115118833669",
+"name": "Hanaki Sushi Vila-seca",
+"cats": [
+"Japanese restaurant"
+],
+"type": "Japanese restaurant",
+"street": "Plaça dels Països Catalans, 1",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "http://hanakisushi.es/",
+"rating": 3.7,
+"votes": 179,
+"lat": 41.107681,
+"lon": 1.1480951,
+"sub": "intl",
+"sec": "comer",
+"slug": "hanaki-sushi-vila-seca"
+},
+{
+"cid": "15439546171660053593",
+"name": "El Mare Nostrum Vila-seca",
+"cats": [
+"Mediterranean restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Carrer de Sir Esteve Morell Scott, 5",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34676786029",
+"web": "",
+"rating": 4.3,
+"votes": 164,
+"lat": 41.1108261,
+"lon": 1.1502925,
+"sub": "cat",
+"sec": "comer",
+"slug": "el-mare-nostrum-vila-seca"
+},
+{
+"cid": "5378891051354147040",
+"name": "Pizza Taura Vila-seca",
+"cats": [
+"Pizza delivery",
+"Pizza restaurant"
+],
+"type": "Pizza delivery",
+"street": "Carrer de l'Onze de Setembre, 34",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977394984",
+"web": "https://www.pizzataura.com/",
+"rating": 4.1,
+"votes": 148,
+"lat": 41.111702,
+"lon": 1.1424028,
+"sub": "pizza",
+"sec": "comer",
+"slug": "pizza-taura-vila-seca"
+},
+{
+"cid": "11955201480962010667",
+"name": "Pollos El Paseo",
+"cats": [
+"Chicken restaurant"
+],
+"type": "Chicken restaurant",
+"street": "Av. de Ramon d'Olzina, 30",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977392801",
+"web": "http://polloselpaseo.com/",
+"rating": 4.6,
+"votes": 141,
+"lat": 41.1078622,
+"lon": 1.1444518,
+"sub": "rest",
+"sec": "comer",
+"slug": "pollos-el-paseo"
+},
+{
+"cid": "7815270001269399493",
+"name": "Restaurante Choto's",
+"cats": [
+"Tapas restaurant"
+],
+"type": "Tapas restaurant",
+"street": "Plaça dels Països Catalans, 2",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34624539675",
+"web": "",
+"rating": 4.5,
+"votes": 115,
+"lat": 41.1074205,
+"lon": 1.1484886,
+"sub": "tapas",
+"sec": "comer",
+"slug": "restaurante-choto-s"
+},
+{
+"cid": "4888764442780100900",
+"name": "Restaurante Mi Sushi",
+"cats": [
+"Japanese restaurant",
+"Sushi restaurant"
+],
+"type": "Japanese restaurant",
+"street": "Av. de la Verge de Montserrat, 36",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977788619",
+"web": "",
+"rating": 4.0,
+"votes": 111,
+"lat": 41.1118648,
+"lon": 1.1437926,
+"sub": "intl",
+"sec": "comer",
+"slug": "restaurante-mi-sushi"
+},
+{
+"cid": "13256168031060832909",
+"name": "El Paraíso",
+"cats": [
+"Italian restaurant"
+],
+"type": "Italian restaurant",
+"street": "Av. de Ramon d'Olzina, 89, local 10",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34877215218",
+"web": "",
+"rating": 4.4,
+"votes": 105,
+"lat": 41.109729,
+"lon": 1.1533827,
+"sub": "pizza",
+"sec": "comer",
+"slug": "el-paraiso"
+},
+{
 "cid": "8229311838242309258",
 "name": "Bamboo Salou",
 "cats": [
@@ -5944,6 +6394,433 @@
 "slug": "q-quality-soft-by-marc-pique"
 },
 {
+"cid": "16450656505711735497",
+"name": "Cafeteria La Formiga",
+"cats": [
+"Coffee shop"
+],
+"type": "Coffee shop",
+"street": "Carrer de la Riera, 84, Local 1",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977097372",
+"web": "",
+"rating": 4.2,
+"votes": 348,
+"lat": 41.1120111,
+"lon": 1.1428387,
+"sub": "cafe",
+"sec": "comer",
+"slug": "cafeteria-la-formiga"
+},
+{
+"cid": "16340541307027880223",
+"name": "Raffaella Gastrobar",
+"cats": [
+"Tapas bar"
+],
+"type": "Tapas bar",
+"street": "Carrer de la Riera, 86",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34877665442",
+"web": "",
+"rating": 4.7,
+"votes": 318,
+"lat": 41.1122691,
+"lon": 1.1423043,
+"sub": "tapas",
+"sec": "comer",
+"slug": "raffaella-gastrobar"
+},
+{
+"cid": "8167508365482270593",
+"name": "Bar Estació",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer del Comte de Sicart, 78",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "",
+"rating": 4.3,
+"votes": 279,
+"lat": 41.1131988,
+"lon": 1.1486946,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-estacio"
+},
+{
+"cid": "14719480970494927637",
+"name": "Malavida",
+"cats": [
+"Coffee shop"
+],
+"type": "Coffee shop",
+"street": "Carrer de Ramon Llull, 9",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34629917901",
+"web": "",
+"rating": 4.6,
+"votes": 278,
+"lat": 41.1056212,
+"lon": 1.1484482,
+"sub": "cafe",
+"sec": "comer",
+"slug": "malavida"
+},
+{
+"cid": "6861875036190882451",
+"name": "Giorgio Gelato + Il Caffè di Giorgio",
+"cats": [
+"Ice cream shop",
+"Cafeteria"
+],
+"type": "Ice cream shop",
+"street": "Parc de la Riera, 3",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "",
+"rating": 4.5,
+"votes": 243,
+"lat": 41.1084982,
+"lon": 1.1463932,
+"sub": "cafe",
+"sec": "comer",
+"slug": "giorgio-gelato-il-caffe-di-giorgio"
+},
+{
+"cid": "12018145298688576510",
+"name": "Cafè Restaurant El Arte",
+"cats": [
+"Tapas bar",
+"Cafe"
+],
+"type": "Tapas bar",
+"street": "Av. de Ramon d'Olzina, 3",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "",
+"rating": 4.1,
+"votes": 222,
+"lat": 41.1081701,
+"lon": 1.1424002,
+"sub": "tapas",
+"sec": "comer",
+"slug": "cafe-restaurant-el-arte"
+},
+{
+"cid": "4531311578139207082",
+"name": "Expréssaté",
+"cats": [
+"Cafe",
+"Coffee shop"
+],
+"type": "Cafe",
+"street": "Plaça de l'Estudi",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34698735233",
+"web": "",
+"rating": 4.3,
+"votes": 203,
+"lat": 41.1094705,
+"lon": 1.1471119,
+"sub": "cafe",
+"sec": "comer",
+"slug": "expressate"
+},
+{
+"cid": "4745297929523025123",
+"name": "Coco Bongo Vila-seca",
+"cats": [
+"Cafeteria"
+],
+"type": "Cafeteria",
+"street": "Plaça Miquel Martí i Pol, 3",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "",
+"rating": 4.8,
+"votes": 181,
+"lat": 41.1069222,
+"lon": 1.1448793,
+"sub": "cafe",
+"sec": "comer",
+"slug": "coco-bongo-vila-seca"
+},
+{
+"cid": "17811283092536065456",
+"name": "Bar Cafeteria L'Aitada",
+"cats": [
+"Bar",
+"Cafeteria"
+],
+"type": "Bar",
+"street": "Carrer de la Riera, 82",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34877068526",
+"web": "",
+"rating": 3.8,
+"votes": 170,
+"lat": 41.1118774,
+"lon": 1.143129,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-cafeteria-l-aitada"
+},
+{
+"cid": "10696671952830204201",
+"name": "As de Copas",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de Josep Anselm Clavé, 15",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34643733599",
+"web": "",
+"rating": 4.0,
+"votes": 156,
+"lat": 41.1126007,
+"lon": 1.149759,
+"sub": "bar",
+"sec": "comer",
+"slug": "as-de-copas"
+},
+{
+"cid": "10779034347692528509",
+"name": "Cafeteria Ainhoa Superlee",
+"cats": [
+"Tapas bar",
+"Cafe"
+],
+"type": "Tapas bar",
+"street": "Carrer de Tarragona, 14",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34625903842",
+"web": "",
+"rating": 4.4,
+"votes": 155,
+"lat": 41.1106998,
+"lon": 1.1486939,
+"sub": "tapas",
+"sec": "comer",
+"slug": "cafeteria-ainhoa-superlee"
+},
+{
+"cid": "8463190397011092232",
+"name": "Bar La Vila",
+"cats": [
+"Bar tabac"
+],
+"type": "Bar tabac",
+"street": "Av. de Francesc Macià, 28",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34669271344",
+"web": "",
+"rating": 4.3,
+"votes": 125,
+"lat": 41.1084557,
+"lon": 1.1415317,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-la-vila"
+},
+{
+"cid": "15585642657330725683",
+"name": "Bar Pancho",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Av. de Ramon d'Olzina",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "",
+"rating": 4.8,
+"votes": 122,
+"lat": 41.1081929,
+"lon": 1.1436148,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-pancho"
+},
+{
+"cid": "6741705072245636443",
+"name": "K-Nalla Cafeteria",
+"cats": [
+"Coffee shop",
+"Cocktail bar"
+],
+"type": "Coffee shop",
+"street": "Av. de l'Alcalde Pere Molas, 7",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "",
+"rating": 4.4,
+"votes": 122,
+"lat": 41.1063801,
+"lon": 1.1498298,
+"sub": "cafe",
+"sec": "comer",
+"slug": "k-nalla-cafeteria"
+},
+{
+"cid": "843630458118197383",
+"name": "Bar La Tapita",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de la Riera, 84",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "",
+"rating": 4.2,
+"votes": 118,
+"lat": 41.1120335,
+"lon": 1.1428056,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-la-tapita"
+},
+{
+"cid": "3441022217800214277",
+"name": "Cafeteria Choco-latte",
+"cats": [
+"Cafeteria"
+],
+"type": "Cafeteria",
+"street": "Carrer del Requet de Fèlix, 27",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34663301976",
+"web": "",
+"rating": 4.7,
+"votes": 112,
+"lat": 41.1118104,
+"lon": 1.148033,
+"sub": "cafe",
+"sec": "comer",
+"slug": "cafeteria-choco-latte"
+},
+{
+"cid": "14076141683232097240",
+"name": "Bar Cafeteria El Trébol",
+"cats": [
+"Cafe"
+],
+"type": "Cafe",
+"street": "Av. de Ramon d'Olzina, 83",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "",
+"rating": 4.1,
+"votes": 111,
+"lat": 41.1093821,
+"lon": 1.1522472,
+"sub": "cafe",
+"sec": "comer",
+"slug": "bar-cafeteria-el-trebol"
+},
+{
+"cid": "8381280289530299577",
+"name": "RO55",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Av. de Ramon d'Olzina, 55",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "",
+"rating": 3.8,
+"votes": 109,
+"lat": 41.1087194,
+"lon": 1.1500528,
+"sub": "bar",
+"sec": "comer",
+"slug": "ro55"
+},
+{
+"cid": "12036375207771396042",
+"name": "Fleca & Cafè",
+"cats": [
+"Cafe",
+"Bakery"
+],
+"type": "Cafe",
+"street": "Carrer del Requet de Fèlix, 34",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "",
+"rating": 4.5,
+"votes": 108,
+"lat": 41.1104522,
+"lon": 1.1492638,
+"sub": "cafe",
+"sec": "comer",
+"slug": "fleca-cafe"
+},
+{
+"cid": "640342640143607861",
+"name": "Café Chineas",
+"cats": [
+"Espresso bar"
+],
+"type": "Espresso bar",
+"street": "Av. de l'Alcalde Pere Molas, 12",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34643453133",
+"web": "",
+"rating": 4.4,
+"votes": 98,
+"lat": 41.1058682,
+"lon": 1.1493711,
+"sub": "bar",
+"sec": "comer",
+"slug": "cafe-chineas"
+},
+{
+"cid": "12446581361982940327",
+"name": "Oh! Que Bo Cafè Bar",
+"cats": [
+"Cafe"
+],
+"type": "Cafe",
+"street": "Plaça Parc de la Riera, 3",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "https://cafeteriavilaseca.com/",
+"rating": 4.6,
+"votes": 90,
+"lat": 41.1084367,
+"lon": 1.1449238,
+"sub": "cafe",
+"sec": "comer",
+"slug": "oh-que-bo-cafe-bar"
+},
+{
 "cid": "6379348626674743346",
 "name": "PortAventura Hotel Gold River",
 "cats": [
@@ -7564,6 +8441,26 @@
 "slug": "apartbeach-costa-dorada"
 },
 {
+"cid": "15338440230158489837",
+"name": "Hostal Salvadó",
+"cats": [
+"Hotel"
+],
+"type": "Hotel",
+"street": "Plaça de l'Església, 18",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977390921",
+"web": "",
+"rating": 3.6,
+"votes": 112,
+"lat": 41.111036,
+"lon": 1.1454885,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "hostal-salvado"
+},
+{
 "cid": "17919633225935224856",
 "name": "Supermercat Michelangelo",
 "cats": [
@@ -8295,6 +9192,291 @@
 "slug": "carnisseria-lo-bote"
 },
 {
+"cid": "14229304751561523571",
+"name": "Fleca Pastisseria Carbonell",
+"cats": [
+"Bakery",
+"Cafe"
+],
+"type": "Bakery",
+"street": "Pol. Ind. Alba, Carrer de les Comes, 46",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977396921",
+"web": "",
+"rating": 4.1,
+"votes": 946,
+"lat": 41.1191381,
+"lon": 1.150226,
+"sub": "fornpa",
+"sec": "comprar",
+"slug": "fleca-pastisseria-carbonell"
+},
+{
+"cid": "13331484833172032831",
+"name": "Consum Vila-seca",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Av. de Ramon d'Olzina, 18",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977393536",
+"web": "https://www.consum.es/supermercados/vila-seca/",
+"rating": 4.1,
+"votes": 374,
+"lat": 41.107876,
+"lon": 1.143982,
+"sub": "food",
+"sec": "comprar",
+"slug": "consum-vila-seca"
+},
+{
+"cid": "4772945757931360472",
+"name": "Forn Sans Pastisseria",
+"cats": [
+"Bakery"
+],
+"type": "Bakery",
+"street": "Carrer de la Verge de la Pineda, 2",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977390620",
+"web": "",
+"rating": 4.4,
+"votes": 341,
+"lat": 41.1108748,
+"lon": 1.1453499,
+"sub": "fornpa",
+"sec": "comprar",
+"slug": "forn-sans-pastisseria"
+},
+{
+"cid": "9272276725857096411",
+"name": "Tesi Fresc Vila-seca",
+"cats": [
+"Butcher shop"
+],
+"type": "Butcher shop",
+"street": "Av. de Ramon d'Olzina, 66",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "http://www.tesifresc.com/",
+"rating": 4.5,
+"votes": 243,
+"lat": 41.1090272,
+"lon": 1.1528226,
+"sub": "food",
+"sec": "comprar",
+"slug": "tesi-fresc-vila-seca"
+},
+{
+"cid": "870252824866039246",
+"name": "bonÀrea Vila-seca",
+"cats": [
+"Supermarket",
+"Butcher shop"
+],
+"type": "Supermarket",
+"street": "Carrer del Requet de Fèlix, 20",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977394615",
+"web": "http://www.bonarea.com/",
+"rating": 4.3,
+"votes": 230,
+"lat": 41.1118917,
+"lon": 1.1477576,
+"sub": "food",
+"sec": "comprar",
+"slug": "bonarea-vila-seca"
+},
+{
+"cid": "14600646387990531166",
+"name": "La Fàbrica BN",
+"cats": [
+"Bakery",
+"Pastry shop",
+"Cafe"
+],
+"type": "Bakery",
+"street": "Carrer de les Comes, 21",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34606575465",
+"web": "https://lafabricabn.com/",
+"rating": 4.3,
+"votes": 204,
+"lat": 41.1179462,
+"lon": 1.1483985,
+"sub": "fornpa",
+"sec": "comprar",
+"slug": "la-fabrica-bn"
+},
+{
+"cid": "14682634437570151067",
+"name": "Spar Vila-seca",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Av. de la Verge de Montserrat, 16",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34689366750",
+"web": "http://www.fragadis.es/",
+"rating": 4.2,
+"votes": 179,
+"lat": 41.1103782,
+"lon": 1.143046,
+"sub": "food",
+"sec": "comprar",
+"slug": "spar-vila-seca"
+},
+{
+"cid": "4403529357033333293",
+"name": "La Pepa Chuches",
+"cats": [
+"Candy store"
+],
+"type": "Candy store",
+"street": "Carrer de la Riera, 86",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34653491782",
+"web": "http://www.lapepachuches.com/",
+"rating": 4.5,
+"votes": 177,
+"lat": 41.1122691,
+"lon": 1.1423043,
+"sub": "food",
+"sec": "comprar",
+"slug": "la-pepa-chuches"
+},
+{
+"cid": "6453819411348748979",
+"name": "Wine Palace",
+"cats": [
+"Wine store"
+],
+"type": "Wine store",
+"street": "CC Port Halley, Av. Pere Molas, s/n",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977325680",
+"web": "https://winepalace.es/",
+"rating": 4.4,
+"votes": 127,
+"lat": 41.0961111,
+"lon": 1.1507886,
+"sub": "food",
+"sec": "comprar",
+"slug": "wine-palace"
+},
+{
+"cid": "7258770453861582921",
+"name": "Spar Anselm Clavé",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Carrer de Josep Anselm Clavé, 5",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34649515276",
+"web": "http://www.fragadis.es/",
+"rating": 4.1,
+"votes": 116,
+"lat": 41.1119276,
+"lon": 1.1487243,
+"sub": "food",
+"sec": "comprar",
+"slug": "spar-anselm-clave"
+},
+{
+"cid": "18372388872700236108",
+"name": "Més Que Bo Càtering",
+"cats": [
+"Caterer"
+],
+"type": "Caterer",
+"street": "Carrer de l'Onze de Setembre, 21-23",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977383840",
+"web": "http://www.mesquebocatering.cat/",
+"rating": 4.5,
+"votes": 101,
+"lat": 41.1109159,
+"lon": 1.1414388,
+"sub": "food",
+"sec": "comprar",
+"slug": "mes-que-bo-catering"
+},
+{
+"cid": "8160591358263140244",
+"name": "Vinyes del Terrer",
+"cats": [
+"Winery",
+"Wine store"
+],
+"type": "Winery",
+"street": "Camí del Terrer, s/n",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34696477583",
+"web": "http://www.vinyesdelterrer.com/",
+"rating": 4.8,
+"votes": 100,
+"lat": 41.0951798,
+"lon": 1.1478249,
+"sub": "food",
+"sec": "comprar",
+"slug": "vinyes-del-terrer"
+},
+{
+"cid": "15205868689763892787",
+"name": "La Violeta Càtering & Events",
+"cats": [
+"Caterer"
+],
+"type": "Caterer",
+"street": "Carrer de la Riera, 86",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34618643555",
+"web": "http://www.lavioletaevents.com/es/",
+"rating": 4.1,
+"votes": 94,
+"lat": 41.1122691,
+"lon": 1.1423043,
+"sub": "food",
+"sec": "comprar",
+"slug": "la-violeta-catering-events"
+},
+{
+"cid": "456886838559026852",
+"name": "Panaderia Mármol",
+"cats": [
+"Bakery"
+],
+"type": "Bakery",
+"street": "Carrer de Tarragona, 10",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977395032",
+"web": "",
+"rating": 4.8,
+"votes": 88,
+"lat": 41.1105259,
+"lon": 1.1484143,
+"sub": "fornpa",
+"sec": "comprar",
+"slug": "panaderia-marmol"
+},
+{
 "cid": "11686850352004838568",
 "name": "Clínica Dental San Pedro Salou",
 "cats": [
@@ -8993,6 +10175,108 @@
 "sub": "farm",
 "sec": "salud",
 "slug": "farmacia-jordi-besora-mallafre"
+},
+{
+"cid": "1370730402934659660",
+"name": "Clínic Artigas i Pifarré",
+"cats": [
+"Dental clinic",
+"Orthodontist"
+],
+"type": "Dental clinic",
+"street": "Av. de Ramon d'Olzina, 19",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977070539",
+"web": "",
+"rating": 4.9,
+"votes": 444,
+"lat": 41.1081814,
+"lon": 1.1442316,
+"sub": "dent",
+"sec": "salud",
+"slug": "clinic-artigas-i-pifarre"
+},
+{
+"cid": "15188190771183530198",
+"name": "Centre de Fisioteràpia Vila-Kinè",
+"cats": [
+"Physical therapy clinic"
+],
+"type": "Physical therapy clinic",
+"street": "Passeig Ciutat de Melbourne, 7",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34644310713",
+"web": "https://www.vila-kine.cat/",
+"rating": 4.9,
+"votes": 440,
+"lat": 41.1062811,
+"lon": 1.1434387,
+"sub": "fisio",
+"sec": "salud",
+"slug": "centre-de-fisioterapia-vila-kine"
+},
+{
+"cid": "2102889680313505119",
+"name": "Clínica Dental Dra. Sonia Ruiz Castillo",
+"cats": [
+"Dental clinic"
+],
+"type": "Dental clinic",
+"street": "Carrer de Francesc Martí Padró, 2",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977390200",
+"web": "http://www.dentalvilaseca.com/",
+"rating": 4.8,
+"votes": 174,
+"lat": 41.1105439,
+"lon": 1.149581,
+"sub": "dent",
+"sec": "salud",
+"slug": "clinica-dental-dra-sonia-ruiz-castillo"
+},
+{
+"cid": "5059452932101098423",
+"name": "Can Racó Clíniques Veterinàries",
+"cats": [
+"Animal hospital",
+"Veterinarian"
+],
+"type": "Animal hospital",
+"street": "Av. de la Generalitat, 42",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977395149",
+"web": "https://www.vetscanraco.com/",
+"rating": 4.4,
+"votes": 125,
+"lat": 41.1118711,
+"lon": 1.1414926,
+"sub": "vet",
+"sec": "salud",
+"slug": "can-raco-cliniques-veterinaries"
+},
+{
+"cid": "12374705041195920198",
+"name": "Farmàcia Domingo",
+"cats": [
+"Pharmacy"
+],
+"type": "Pharmacy",
+"street": "Av. de Ramon d'Olzina, 42",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977395086",
+"web": "",
+"rating": 4.6,
+"votes": 90,
+"lat": 41.1078304,
+"lon": 1.1459789,
+"sub": "farm",
+"sec": "salud",
+"slug": "farmacia-domingo"
 },
 {
 "cid": "2241564459628077187",
@@ -10176,6 +11460,313 @@
 "sub": "bell",
 "sec": "comprar",
 "slug": "barberia-abdrauf"
+},
+{
+"cid": "16505761482451398704",
+"name": "Idi Centre Mèdic Estètic",
+"cats": [
+"Beauty salon",
+"Facial spa"
+],
+"type": "Beauty salon",
+"street": "Av. de Ramon d'Olzina, 44",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977075816",
+"web": "http://idi-estetic.com/",
+"rating": 4.9,
+"votes": 305,
+"lat": 41.10783,
+"lon": 1.1461925,
+"sub": "bell",
+"sec": "comprar",
+"slug": "idi-centre-medic-estetic"
+},
+{
+"cid": "13108561101627262287",
+"name": "Druni Perfumerías Vila-seca",
+"cats": [
+"Perfume store",
+"Cosmetics store"
+],
+"type": "Perfume store",
+"street": "Av. de Ramon d'Olzina, 32",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34663031570",
+"web": "https://www.druni.es/",
+"rating": 4.3,
+"votes": 281,
+"lat": 41.1078663,
+"lon": 1.144727,
+"sub": "bell",
+"sec": "comprar",
+"slug": "druni-perfumerias-vila-seca"
+},
+{
+"cid": "12967904384662702230",
+"name": "Consilium Tattoo",
+"cats": [
+"Tattoo shop"
+],
+"type": "Tattoo shop",
+"street": "Carrer de Sant Jordi, 19",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977376224",
+"web": "http://consiliumtattoo.com/",
+"rating": 4.9,
+"votes": 179,
+"lat": 41.1109938,
+"lon": 1.1422262,
+"sub": "bell",
+"sec": "comprar",
+"slug": "consilium-tattoo"
+},
+{
+"cid": "17860011934866148395",
+"name": "Juan Gómez Barber Shop",
+"cats": [
+"Barber shop"
+],
+"type": "Barber shop",
+"street": "Av. de Ramon d'Olzina, 44",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34695946122",
+"web": "http://juangomez.net/",
+"rating": 4.9,
+"votes": 148,
+"lat": 41.1078748,
+"lon": 1.1462112,
+"sub": "bell",
+"sec": "comprar",
+"slug": "juan-gomez-barber-shop"
+},
+{
+"cid": "15320832714702340759",
+"name": "Acttitude Perruqueria",
+"cats": [
+"Hairdresser"
+],
+"type": "Hairdresser",
+"street": "Carrer de la Riera, 61",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34675437422",
+"web": "https://www.acttitudepeluqueria.com/",
+"rating": 5.0,
+"votes": 143,
+"lat": 41.1112436,
+"lon": 1.1430261,
+"sub": "bell",
+"sec": "comprar",
+"slug": "acttitude-perruqueria"
+},
+{
+"cid": "3454301872459451429",
+"name": "Vanity Estilistes",
+"cats": [
+"Hair salon"
+],
+"type": "Hair salon",
+"street": "Av. de l'Alcalde Pere Molas, 9, Local 2",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34877211259",
+"web": "",
+"rating": 4.7,
+"votes": 143,
+"lat": 41.1058631,
+"lon": 1.1500755,
+"sub": "bell",
+"sec": "comprar",
+"slug": "vanity-estilistes"
+},
+{
+"cid": "15003613595817687587",
+"name": "MUV Tattoo Studio",
+"cats": [
+"Tattoo shop",
+"Body piercing shop"
+],
+"type": "Tattoo shop",
+"street": "Av. de Ramon d'Olzina, 21",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34692199170",
+"web": "",
+"rating": 4.6,
+"votes": 114,
+"lat": 41.1082236,
+"lon": 1.1445341,
+"sub": "bell",
+"sec": "comprar",
+"slug": "muv-tattoo-studio"
+},
+{
+"cid": "8166878926308482436",
+"name": "Revolution Hairdressing Salon",
+"cats": [
+"Hair salon"
+],
+"type": "Hair salon",
+"street": "Carrer de Tarragona, 4",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977376231",
+"web": "",
+"rating": 4.9,
+"votes": 108,
+"lat": 41.1097676,
+"lon": 1.1474564,
+"sub": "bell",
+"sec": "comprar",
+"slug": "revolution-hairdressing-salon"
+},
+{
+"cid": "15783643687754532073",
+"name": "Estètica Martina Wellness",
+"cats": [
+"Beautician",
+"Massage therapist"
+],
+"type": "Beautician",
+"street": "Carrer de Josep M. Folch i Torres, 6",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34651678758",
+"web": "",
+"rating": 5.0,
+"votes": 105,
+"lat": 41.1063911,
+"lon": 1.14879,
+"sub": "bell",
+"sec": "comprar",
+"slug": "estetica-martina-wellness"
+},
+{
+"cid": "17319367330801375929",
+"name": "Alba Micropigmentación",
+"cats": [
+"Beauty salon"
+],
+"type": "Beauty salon",
+"street": "Carrer del Vent, 10",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34603173511",
+"web": "",
+"rating": 4.9,
+"votes": 103,
+"lat": 41.1095325,
+"lon": 1.1406989,
+"sub": "bell",
+"sec": "comprar",
+"slug": "alba-micropigmentacion"
+},
+{
+"cid": "10382161920764413076",
+"name": "Saez Estilistes",
+"cats": [
+"Hairdresser",
+"Beautician"
+],
+"type": "Hairdresser",
+"street": "Carrer de Joan Fuster i Ortells, 1",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34658337876",
+"web": "https://www.saezestilistes.com/",
+"rating": 4.9,
+"votes": 99,
+"lat": 41.1078071,
+"lon": 1.1418821,
+"sub": "bell",
+"sec": "comprar",
+"slug": "saez-estilistes"
+},
+{
+"cid": "10224203988805267788",
+"name": "Kôsmon Wellness",
+"cats": [
+"Spa",
+"Massage therapist"
+],
+"type": "Spa",
+"street": "Av. Pere Molas, 36, Loc 7",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34620629709",
+"web": "https://neonsportclub.com/wellness",
+"rating": 5.0,
+"votes": 94,
+"lat": 41.0969198,
+"lon": 1.1514758,
+"sub": "bell",
+"sec": "comprar",
+"slug": "kosmon-wellness"
+},
+{
+"cid": "9038103942803801602",
+"name": "EDA Hair Studio",
+"cats": [
+"Hair salon"
+],
+"type": "Hair salon",
+"street": "Carrer d'Àngel Guimerà, 5",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977914805",
+"web": "https://edahairstudio.es/",
+"rating": 5.0,
+"votes": 90,
+"lat": 41.10897,
+"lon": 1.1422,
+"sub": "bell",
+"sec": "comprar",
+"slug": "eda-hair-studio"
+},
+{
+"cid": "16865231307641903831",
+"name": "Tremendas Perruqueries Vila-seca",
+"cats": [
+"Hair salon",
+"Nail salon"
+],
+"type": "Hair salon",
+"street": "Av. de Ramon d'Olzina, 40",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977395005",
+"web": "http://tremendaspeluquerias.com/",
+"rating": 4.3,
+"votes": 88,
+"lat": 41.1077982,
+"lon": 1.1456067,
+"sub": "bell",
+"sec": "comprar",
+"slug": "tremendas-perruqueries-vila-seca"
+},
+{
+"cid": "12493497389996602801",
+"name": "Va de Pelos by Andrea",
+"cats": [
+"Hair salon"
+],
+"type": "Hair salon",
+"street": "Carrer de Ramon Llull, 11",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "",
+"rating": 4.3,
+"votes": 87,
+"lat": 41.1053327,
+"lon": 1.1485699,
+"sub": "bell",
+"sec": "comprar",
+"slug": "va-de-pelos-by-andrea"
 },
 {
 "cid": "645914230426017966",
@@ -11674,6 +13265,249 @@
 "slug": "mi-electro-electrohogar-gisbert"
 },
 {
+"cid": "5188095199280130401",
+"name": "Grupo La Mejor Opción",
+"cats": [
+"Furniture store"
+],
+"type": "Furniture store",
+"street": "Carrer del Mas de l'Abat, 132",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977086331",
+"web": "http://www.grupolamejoropcion.com/",
+"rating": 4.9,
+"votes": 379,
+"lat": 41.1162652,
+"lon": 1.1491297,
+"sub": "llar",
+"sec": "comprar",
+"slug": "grupo-la-mejor-opcion"
+},
+{
+"cid": "15027884482811165051",
+"name": "Basar Asia Market Home",
+"cats": [
+"Store"
+],
+"type": "Store",
+"street": "Carrer del Pas del Rei, 2",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977396271",
+"web": "",
+"rating": 3.8,
+"votes": 339,
+"lat": 41.1079778,
+"lon": 1.1523763,
+"sub": "llar",
+"sec": "comprar",
+"slug": "basar-asia-market-home"
+},
+{
+"cid": "16493610570644995713",
+"name": "Promociones Martín",
+"cats": [
+"Mattress store"
+],
+"type": "Mattress store",
+"street": "Carrer de Vilafortuny, 23, Nau 11",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977469861",
+"web": "http://www.promocionesmartin.es/",
+"rating": 5.0,
+"votes": 269,
+"lat": 41.11559,
+"lon": 1.15582,
+"sub": "llar",
+"sec": "comprar",
+"slug": "promociones-martin"
+},
+{
+"cid": "13634922438749052583",
+"name": "Centre Comercial Nou Port",
+"cats": [
+"Shopping mall"
+],
+"type": "Shopping mall",
+"street": "Av. Pere Molas, 36",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "https://ccnouport.com/",
+"rating": 3.0,
+"votes": 216,
+"lat": 41.0953238,
+"lon": 1.1516073,
+"sub": "llar",
+"sec": "comprar",
+"slug": "centre-comercial-nou-port"
+},
+{
+"cid": "11408664945351711822",
+"name": "Llibreria Sant Jordi",
+"cats": [
+"Book store",
+"Copy shop"
+],
+"type": "Book store",
+"street": "Rambla de Catalunya, 6",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977390171",
+"web": "",
+"rating": 4.6,
+"votes": 200,
+"lat": 41.1094879,
+"lon": 1.147916,
+"sub": "regal",
+"sec": "comprar",
+"slug": "llibreria-sant-jordi"
+},
+{
+"cid": "11646108536028258284",
+"name": "BEEP Informàtica Vila-seca",
+"cats": [
+"Computer store",
+"Mobile phone repair shop"
+],
+"type": "Computer store",
+"street": "Av. de Ramon d'Olzina, 7",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34614020423",
+"web": "https://www.beep.es/",
+"rating": 4.3,
+"votes": 161,
+"lat": 41.108201,
+"lon": 1.142787,
+"sub": "tec",
+"sec": "comprar",
+"slug": "beep-informatica-vila-seca"
+},
+{
+"cid": "12307699839746414961",
+"name": "Uniformes Markbi",
+"cats": [
+"Work clothes store"
+],
+"type": "Work clothes store",
+"street": "Av. de l'Alcalde Pere Molas, 15",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34672699272",
+"web": "https://www.uniformesmarkbi.com/",
+"rating": 4.6,
+"votes": 133,
+"lat": 41.1053344,
+"lon": 1.1503218,
+"sub": "llar",
+"sec": "comprar",
+"slug": "uniformes-markbi"
+},
+{
+"cid": "12421462545307340178",
+"name": "Floristeria Artesaniaflorae",
+"cats": [
+"Florist",
+"Flower delivery"
+],
+"type": "Florist",
+"street": "Carrer Major, 24",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34679885676",
+"web": "http://www.artesaniaflorae.com/tienda",
+"rating": 4.9,
+"votes": 122,
+"lat": 41.1116092,
+"lon": 1.1461675,
+"sub": "regal",
+"sec": "comprar",
+"slug": "floristeria-artesaniaflorae"
+},
+{
+"cid": "8467006397879972166",
+"name": "Administració de Loteria Sort Aventura",
+"cats": [
+"Lottery shop"
+],
+"type": "Lottery shop",
+"street": "Av. de Ramon d'Olzina, 47",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977394277",
+"web": "https://www.sortaventura.es/",
+"rating": 4.6,
+"votes": 110,
+"lat": 41.1086112,
+"lon": 1.1490457,
+"sub": "llar",
+"sec": "comprar",
+"slug": "administracio-de-loteria-sort-aventura"
+},
+{
+"cid": "17941600019677555275",
+"name": "CajadeCarton.es",
+"cats": [
+"Packaging supply store"
+],
+"type": "Packaging supply store",
+"street": "Carrer del Mas de l'Abat, 126",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34646887054",
+"web": "https://www.cajadecarton.es/",
+"rating": 4.6,
+"votes": 106,
+"lat": 41.1157831,
+"lon": 1.148352,
+"sub": "llar",
+"sec": "comprar",
+"slug": "cajadecarton-es"
+},
+{
+"cid": "17259234495687609458",
+"name": "Hiper China Vila-seca",
+"cats": [
+"Bazar"
+],
+"type": "Bazar",
+"street": "Carrer de la Riera, 86",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977432565",
+"web": "",
+"rating": 4.5,
+"votes": 104,
+"lat": 41.1122339,
+"lon": 1.1422506,
+"sub": "llar",
+"sec": "comprar",
+"slug": "hiper-china-vila-seca"
+},
+{
+"cid": "12812802303150017445",
+"name": "Llibreria Vanessa",
+"cats": [
+"Book store"
+],
+"type": "Book store",
+"street": "Av. de la Verge de Montserrat, 2",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977376045",
+"web": "",
+"rating": 4.5,
+"votes": 87,
+"lat": 41.1091993,
+"lon": 1.1431967,
+"sub": "regal",
+"sec": "comprar",
+"slug": "llibreria-vanessa"
+},
+{
 "cid": "5559214335638464441",
 "name": "Club Tennis Salou",
 "cats": [
@@ -11818,6 +13652,66 @@
 "slug": "bodycam-sports-salou"
 },
 {
+"cid": "4155317565456929609",
+"name": "Vila-seca CrossFit",
+"cats": [
+"Fitness center"
+],
+"type": "Fitness center",
+"street": "Av. de la Generalitat, 88",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34618434374",
+"web": "https://www.vilasecacrossfit.com/",
+"rating": 4.9,
+"votes": 224,
+"lat": 41.1167782,
+"lon": 1.148747,
+"sub": "esport",
+"sec": "comprar",
+"slug": "vila-seca-crossfit"
+},
+{
+"cid": "2136136233116780917",
+"name": "Fit Gym Vila-seca",
+"cats": [
+"Gym"
+],
+"type": "Gym",
+"street": "Carrer del Mas de l'Abat, 124F",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34633974099",
+"web": "http://fitgymvilaseca.com/",
+"rating": 4.6,
+"votes": 196,
+"lat": 41.1177341,
+"lon": 1.1510673,
+"sub": "esport",
+"sec": "comprar",
+"slug": "fit-gym-vila-seca"
+},
+{
+"cid": "2006987165342220356",
+"name": "CrossFit Costa Daurada",
+"cats": [
+"Gym"
+],
+"type": "Gym",
+"street": "Carrer de les Comes, 5F",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34638035014",
+"web": "",
+"rating": 4.8,
+"votes": 103,
+"lat": 41.1174156,
+"lon": 1.1472005,
+"sub": "esport",
+"sec": "comprar",
+"slug": "crossfit-costa-daurada"
+},
+{
 "cid": "198945615038272822",
 "name": "Escola Innova",
 "cats": [
@@ -11897,6 +13791,67 @@
 "sub": "edu",
 "sec": "comprar",
 "slug": "els-nuvolets-salou"
+},
+{
+"cid": "8111827776197825426",
+"name": "Novatècnica Centre de Formació",
+"cats": [
+"Training center"
+],
+"type": "Training center",
+"street": "Av. de la Vila del Comú, 10",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977556031",
+"web": "https://www.novatecnica.es/",
+"rating": 4.9,
+"votes": 162,
+"lat": 41.1172584,
+"lon": 1.1515701,
+"sub": "edu",
+"sec": "comprar",
+"slug": "novatecnica-centre-de-formacio"
+},
+{
+"cid": "11921508017059230613",
+"name": "Always Makeup Escola de Maquillatge",
+"cats": [
+"Make-up artist",
+"School"
+],
+"type": "Make-up artist",
+"street": "Pol. Ind. Alba, Carrer de la Vila dels Olzina, 2, Nau 6",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34689712033",
+"web": "https://alwaysmakeup.es/",
+"rating": 5.0,
+"votes": 122,
+"lat": 41.1146581,
+"lon": 1.1490903,
+"sub": "edu",
+"sec": "comprar",
+"slug": "always-makeup-escola-de-maquillatge"
+},
+{
+"cid": "14101984742542849508",
+"name": "Autoescola Montaña Vila-seca",
+"cats": [
+"Driving school"
+],
+"type": "Driving school",
+"street": "Av. de Ramon d'Olzina, 7",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977376424",
+"web": "",
+"rating": 4.9,
+"votes": 118,
+"lat": 41.1082416,
+"lon": 1.142705,
+"sub": "edu",
+"sec": "comprar",
+"slug": "autoescola-montana-vila-seca"
 },
 {
 "cid": "4508018158480293347",
@@ -12283,6 +14238,189 @@
 "sub": "pro",
 "sec": "comprar",
 "slug": "busplana"
+},
+{
+"cid": "15574695365806893189",
+"name": "Hiproteca",
+"cats": [
+"Mortgage broker",
+"Financial advisor"
+],
+"type": "Mortgage broker",
+"street": "Av. de Ramon d'Olzina, 14",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34613321033",
+"web": "https://hiproteca.com/",
+"rating": 4.8,
+"votes": 358,
+"lat": 41.1078489,
+"lon": 1.1429986,
+"sub": "pro",
+"sec": "comprar",
+"slug": "hiproteca"
+},
+{
+"cid": "17796995450781978017",
+"name": "Mudanzas Speedy Tarragona",
+"cats": [
+"Moving and storage service"
+],
+"type": "Moving and storage service",
+"street": "Carrer de Barenys, 4, Nau 5",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34622334924",
+"web": "http://mudanzasspeedy.com/",
+"rating": 4.6,
+"votes": 249,
+"lat": 41.1162015,
+"lon": 1.1507833,
+"sub": "pro",
+"sec": "comprar",
+"slug": "mudanzas-speedy-tarragona"
+},
+{
+"cid": "16597378608936252797",
+"name": "Clima23 Instaladores",
+"cats": [
+"HVAC contractor",
+"Air conditioning contractor"
+],
+"type": "HVAC contractor",
+"street": "Av. de la Verge de Montserrat, 24",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34607279473",
+"web": "https://www.aireacondicionadoclima23.com/",
+"rating": 4.9,
+"votes": 237,
+"lat": 41.111026,
+"lon": 1.143233,
+"sub": "pro",
+"sec": "comprar",
+"slug": "clima23-instaladores"
+},
+{
+"cid": "8746064115033651860",
+"name": "La Wash Vila-seca",
+"cats": [
+"Laundromat"
+],
+"type": "Laundromat",
+"street": "Av. de l'Alcalde Pere Molas, 9",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34666242460",
+"web": "https://lawash.es/",
+"rating": 4.2,
+"votes": 207,
+"lat": 41.1058845,
+"lon": 1.1499716,
+"sub": "pro",
+"sec": "comprar",
+"slug": "la-wash-vila-seca"
+},
+{
+"cid": "17806009135200477311",
+"name": "Allianz Seguros Agent Javier Laguna",
+"cats": [
+"Insurance agency"
+],
+"type": "Insurance agency",
+"street": "Carrer de l'Heura, 2",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977390900",
+"web": "https://www.allianz.es/",
+"rating": 4.9,
+"votes": 156,
+"lat": 41.1082012,
+"lon": 1.1462267,
+"sub": "pro",
+"sec": "comprar",
+"slug": "allianz-seguros-agent-javier-laguna"
+},
+{
+"cid": "5391915977318370167",
+"name": "Dani Legaz Fotògraf",
+"cats": [
+"Photographer"
+],
+"type": "Photographer",
+"street": "Carrer del Tenor Josep Forasté, 7",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977393713",
+"web": "https://danilegazfotografo.com/",
+"rating": 4.8,
+"votes": 135,
+"lat": 41.1124142,
+"lon": 1.1492515,
+"sub": "pro",
+"sec": "comprar",
+"slug": "dani-legaz-fotograf"
+},
+{
+"cid": "12545879769299179039",
+"name": "Grupo Garin",
+"cats": [
+"Cleaners"
+],
+"type": "Cleaners",
+"street": "Pol. Ind. Alba, Carrer de Barenys, 6, Nau 4",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34673359123",
+"web": "http://www.grupogarin.es/",
+"rating": 5.0,
+"votes": 125,
+"lat": 41.1157603,
+"lon": 1.1497645,
+"sub": "pro",
+"sec": "comprar",
+"slug": "grupo-garin"
+},
+{
+"cid": "9154247658817259414",
+"name": "Huellitas Perruqueria Canina",
+"cats": [
+"Pet groomer"
+],
+"type": "Pet groomer",
+"street": "Carrer de Josep Vicenç Foix, 7",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34640975883",
+"web": "",
+"rating": 5.0,
+"votes": 98,
+"lat": 41.105439,
+"lon": 1.1489192,
+"sub": "pro",
+"sec": "comprar",
+"slug": "huellitas-perruqueria-canina"
+},
+{
+"cid": "733623089360090515",
+"name": "Khalid Multiserveis",
+"cats": [
+"Consultant",
+"Legal services"
+],
+"type": "Consultant",
+"street": "Carrer de la Riera, 37",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34640646524",
+"web": "https://sjuridicokym.com/",
+"rating": 4.3,
+"votes": 88,
+"lat": 41.110298,
+"lon": 1.1441867,
+"sub": "pro",
+"sec": "comprar",
+"slug": "khalid-multiserveis"
 },
 {
 "cid": "5693152712803768972",
@@ -12747,6 +14885,46 @@
 "slug": "inmobooking"
 },
 {
+"cid": "17383054169978154933",
+"name": "ServiGestio Vila-seca",
+"cats": [
+"Real estate agent"
+],
+"type": "Real estate agent",
+"street": "Av. de Ramon d'Olzina, 42",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977376006",
+"web": "http://www.servigestio.com/",
+"rating": 4.9,
+"votes": 189,
+"lat": 41.1078759,
+"lon": 1.145706,
+"sub": "immo",
+"sec": "comprar",
+"slug": "servigestio-vila-seca"
+},
+{
+"cid": "5925056587129207066",
+"name": "Gestió Luceño",
+"cats": [
+"Real estate agency"
+],
+"type": "Real estate agency",
+"street": "Carrer de la Riera, 65",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34652230588",
+"web": "http://gestioluceno.com/",
+"rating": 4.9,
+"votes": 159,
+"lat": 41.1116551,
+"lon": 1.1425224,
+"sub": "immo",
+"sec": "comprar",
+"slug": "gestio-luceno"
+},
+{
 "cid": "12878941306711870287",
 "name": "Olimpia Rent a Car Salou",
 "cats": [
@@ -12928,6 +15106,348 @@
 "sub": "motor",
 "sec": "comprar",
 "slug": "transfers-vip-luxe"
+},
+{
+"cid": "11057812482091167737",
+"name": "Alas Vila-seca",
+"cats": [
+"Gas station"
+],
+"type": "Gas station",
+"street": "C/ Franqueses - C/ Matalassers, Pol. Ind. Alba",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977392449",
+"web": "http://alasestaciones.com/",
+"rating": 4.3,
+"votes": 418,
+"lat": 41.1185381,
+"lon": 1.1555457,
+"sub": "motor",
+"sec": "comprar",
+"slug": "alas-vila-seca"
+},
+{
+"cid": "13044405718453860465",
+"name": "Goyamoto Vila-seca",
+"cats": [
+"Motorcycle shop"
+],
+"type": "Motorcycle shop",
+"street": "Av. de Ramon d'Olzina, 35",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34877055307",
+"web": "http://www.goyamoto.online/",
+"rating": 4.5,
+"votes": 270,
+"lat": 41.1082274,
+"lon": 1.1467406,
+"sub": "motor",
+"sec": "comprar",
+"slug": "goyamoto-vila-seca"
+},
+{
+"cid": "6784061829224323929",
+"name": "Euromaster Pneumàtics Ransanz",
+"cats": [
+"Auto repair shop",
+"Tire shop"
+],
+"type": "Auto repair shop",
+"street": "Av. de la Generalitat, 67",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977376399",
+"web": "https://www.euromaster-neumaticos.es/",
+"rating": 4.7,
+"votes": 270,
+"lat": 41.11909,
+"lon": 1.15125,
+"sub": "motor",
+"sec": "comprar",
+"slug": "euromaster-pneumatics-ransanz"
+},
+{
+"cid": "13166656449950361622",
+"name": "Seroil Energy Express",
+"cats": [
+"Gas station"
+],
+"type": "Gas station",
+"street": "Via Màxima, 14",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "",
+"web": "http://www.seroilenergy.com/",
+"rating": 4.1,
+"votes": 261,
+"lat": 41.1070797,
+"lon": 1.1528191,
+"sub": "motor",
+"sec": "comprar",
+"slug": "seroil-energy-express"
+},
+{
+"cid": "3991952209135073189",
+"name": "Rentador Vila-seca",
+"cats": [
+"Self service car wash"
+],
+"type": "Self service car wash",
+"street": "Raval de la Mar, s/n",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34623453527",
+"web": "http://www.rentadorvilaseca.com/",
+"rating": 4.2,
+"votes": 258,
+"lat": 41.1071974,
+"lon": 1.1521585,
+"sub": "motor",
+"sec": "comprar",
+"slug": "rentador-vila-seca"
+},
+{
+"cid": "17808548954576108667",
+"name": "Estació de Servei Vilalta Quatre Carreteres",
+"cats": [
+"Gas station"
+],
+"type": "Gas station",
+"street": "Camí de Cambrils, 340",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977390121",
+"web": "https://www.vilaltacorp.com/",
+"rating": 3.9,
+"votes": 377,
+"lat": 41.1033558,
+"lon": 1.1296478,
+"sub": "motor",
+"sec": "comprar",
+"slug": "estacio-de-servei-vilalta-quatre-carreteres"
+},
+{
+"cid": "215597686463014997",
+"name": "Bosch Car Service Vidauto",
+"cats": [
+"Auto repair shop"
+],
+"type": "Auto repair shop",
+"street": "Av. de Francesc Macià, 26",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977390770",
+"web": "https://www.vidauto.com/",
+"rating": 4.7,
+"votes": 204,
+"lat": 41.1084838,
+"lon": 1.1417001,
+"sub": "motor",
+"sec": "comprar",
+"slug": "bosch-car-service-vidauto"
+},
+{
+"cid": "7699251372144614719",
+"name": "Top Quality Car",
+"cats": [
+"Auto body shop"
+],
+"type": "Auto body shop",
+"street": "Av. de la Generalitat, nau F-70",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977781332",
+"web": "",
+"rating": 4.9,
+"votes": 187,
+"lat": 41.119364,
+"lon": 1.1516775,
+"sub": "motor",
+"sec": "comprar",
+"slug": "top-quality-car"
+},
+{
+"cid": "9801513240698176385",
+"name": "Grues Vila-seca",
+"cats": [
+"Towing service"
+],
+"type": "Towing service",
+"street": "Av. de Ramon d'Olzina, 56",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977392269",
+"web": "",
+"rating": 3.8,
+"votes": 143,
+"lat": 41.1082683,
+"lon": 1.1501402,
+"sub": "motor",
+"sec": "comprar",
+"slug": "grues-vila-seca"
+},
+{
+"cid": "10198559692222894180",
+"name": "Auto Marlop",
+"cats": [
+"Auto repair shop"
+],
+"type": "Auto repair shop",
+"street": "Carrer del Mas Calvo, 30",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977393422",
+"web": "",
+"rating": 4.1,
+"votes": 140,
+"lat": 41.1102389,
+"lon": 1.1401072,
+"sub": "motor",
+"sec": "comprar",
+"slug": "auto-marlop"
+},
+{
+"cid": "1726099889749284586",
+"name": "Automòbils Gracicar",
+"cats": [
+"Car dealer",
+"Auto repair shop"
+],
+"type": "Car dealer",
+"street": "Av. de Ramon d'Olzina, 58",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977392414",
+"web": "http://gracicar.com/",
+"rating": 4.4,
+"votes": 139,
+"lat": 41.1084164,
+"lon": 1.1508592,
+"sub": "motor",
+"sec": "comprar",
+"slug": "automobils-gracicar"
+},
+{
+"cid": "16726742554319398441",
+"name": "Motor i Caixa Desguaces J.M. Balaguer",
+"cats": [
+"Auto parts store"
+],
+"type": "Auto parts store",
+"street": "Carrer del Mas de l'Abat, 131",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977395350",
+"web": "http://www.motorycaja.es/",
+"rating": 4.4,
+"votes": 120,
+"lat": 41.1160382,
+"lon": 1.149154,
+"sub": "motor",
+"sec": "comprar",
+"slug": "motor-i-caixa-desguaces-j-m-balaguer"
+},
+{
+"cid": "11359311763216954968",
+"name": "RPM Vila-seca Garage",
+"cats": [
+"Mechanic"
+],
+"type": "Mechanic",
+"street": "Carrer de Masricard, 4",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34605670887",
+"web": "",
+"rating": 4.8,
+"votes": 117,
+"lat": 41.1129875,
+"lon": 1.1540547,
+"sub": "motor",
+"sec": "comprar",
+"slug": "rpm-vila-seca-garage"
+},
+{
+"cid": "13882309553404729953",
+"name": "AM Automoció",
+"cats": [
+"Used car dealer"
+],
+"type": "Used car dealer",
+"street": "Carrer de la Riera, 88",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34722885701",
+"web": "http://www.amautomocio.com/",
+"rating": 5.0,
+"votes": 112,
+"lat": 41.1124514,
+"lon": 1.1421195,
+"sub": "motor",
+"sec": "comprar",
+"slug": "am-automocio"
+},
+{
+"cid": "5108282009695171199",
+"name": "YBX Performance",
+"cats": [
+"Car accessories store"
+],
+"type": "Car accessories store",
+"street": "Carrer de Vilafortuny, 23, Nau 6",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34674371563",
+"web": "http://www.yourboxe.eu/",
+"rating": 4.7,
+"votes": 94,
+"lat": 41.1150394,
+"lon": 1.1564035,
+"sub": "motor",
+"sec": "comprar",
+"slug": "ybx-performance"
+},
+{
+"cid": "15994787284529580445",
+"name": "Taller Xapa i Pintura Vidauto",
+"cats": [
+"Auto body shop"
+],
+"type": "Auto body shop",
+"street": "Pol. Ind. Alba, Av. de la Generalitat, Nau F-63",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34727700800",
+"web": "https://www.chapaypintura.org/",
+"rating": 4.9,
+"votes": 90,
+"lat": 41.1188702,
+"lon": 1.1506026,
+"sub": "motor",
+"sec": "comprar",
+"slug": "taller-xapa-i-pintura-vidauto"
+},
+{
+"cid": "16081209525816182481",
+"name": "Oasis del Coche",
+"cats": [
+"Car wash"
+],
+"type": "Car wash",
+"street": "Av. de Ramon d'Olzina, 4",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34637980393",
+"web": "https://oasisdelcoche.es/",
+"rating": 4.9,
+"votes": 90,
+"lat": 41.1078106,
+"lon": 1.1423935,
+"sub": "motor",
+"sec": "comprar",
+"slug": "oasis-del-coche"
 },
 {
 "cid": "11424375192704865613",
@@ -13829,5 +16349,46 @@
 "sub": "oci",
 "sec": "vino",
 "slug": "atraccion-laser-salou"
+},
+{
+"cid": "17401784971802525010",
+"name": "The Room Sala d'Esdeveniments",
+"cats": [
+"Function room facility"
+],
+"type": "Function room facility",
+"street": "Carrer del Tenor Josep Forasté, 4",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34604102452",
+"web": "",
+"rating": 5.0,
+"votes": 163,
+"lat": 41.1127764,
+"lon": 1.1485558,
+"sub": "oci",
+"sec": "vino",
+"slug": "the-room-sala-d-esdeveniments"
+},
+{
+"cid": "9188849271759427610",
+"name": "Bela's Park",
+"cats": [
+"Children's amusement center",
+"Indoor playground"
+],
+"type": "Children's amusement center",
+"street": "Carrer del Mas Calvo, 26",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34640747851",
+"web": "http://www.belaspark.com/",
+"rating": 4.6,
+"votes": 116,
+"lat": 41.1101524,
+"lon": 1.1403809,
+"sub": "oci",
+"sec": "vino",
+"slug": "bela-s-park"
 }
 ]
