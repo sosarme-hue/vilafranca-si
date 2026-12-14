@@ -14,6 +14,31 @@ def aparcar(lang):
     t, d, m, a = _apa0(lang); return t, d, inject(m, aparcar_extra(lang)), a
 OUT = ROOT
 
+import agenda_live as AL
+AL.BASE = {l: U('agenda', l) for l in LANGS}
+
+CATS = {'Exposicions': ('Exposiciones', 'Exhibitions'), 'Festes': ('Fiestas', 'Festivals'), 'Cinema i teatre': ('Cine y teatro', 'Film & theatre'),
+        'Concerts, dansa i espectacles': ('Conciertos, danza y espectáculos', 'Concerts, dance & shows'), 'Rutes i visites guiades': ('Rutas y visitas guiadas', 'Routes & guided tours'),
+        'Esports': ('Deportes', 'Sport'), 'Fires i mercats': ('Ferias y mercados', 'Fairs & markets'), 'Xerrades i conferències': ('Charlas y conferencias', 'Talks'), 'Tallers': ('Talleres', 'Workshops'), 'Infantil': ('Infantil', 'Children')}
+def catl(c, lang):
+    if not c or lang == 'ca': return c
+    return CATS.get(c, (c, c))[0 if lang == 'es' else 1]
+
+def event_page(e, lang):
+    T_ = lambda es, ca, en: {'es': es, 'ca': ca, 'en': en}[lang]
+    A = ui('nav_agenda', lang); t = AL.title(e, lang); a = AL.abstract(e, lang)
+    head = pagehead(lang, [(A, U('agenda', lang)), (t, None)], catl(e.get('cat'), lang) or A, t, AL.when(e, lang))
+    im = f'<figure class="ssi-pagephoto"><img src="{E(e["img"])}" alt="{E(t)}" loading="eager" referrerpolicy="no-referrer"></figure>' if e.get('img') else ''
+    rows = [(T_('Cuándo', 'Quan', 'When'), AL.when(e, lang))]
+    if e.get('place'): rows.append((T_('Dónde', 'On', 'Where'), E(e['place']) + ', Calafell'))
+    if e.get('cat'): rows.append((T_('Tipo', 'Tipus', 'Type'), E(catl(e['cat'], lang))))
+    dl = ''.join(f'<p><b>{k}:</b> {v}</p>' for k, v in rows)
+    body = band('<div class="vf-prose">' + im + (f'<p class="ssi-lead">{E(a)}</p>' if a else '') + dl +
+        f'<p><a class="wp-block-button__link wp-element-button" href="{E(e["url"])}" rel="noopener">' + AL.SRC[lang] + ' ↗</a></p>' +
+        '<p class="vf-src">' + T_('Información del Ayuntamiento de Calafell, traducida por Calafell Sí. Confirma horarios y entradas en la fuente oficial.', 'Informació de l\'Ajuntament de Calafell. Confirma horaris i entrades a la font oficial.', 'Information from Calafell Town Council, translated by Calafell Sí. Check times and tickets at the official source.') + '</p>' +
+        f'<p><a href="{U("agenda", lang)}">← ' + T_('Toda la agenda', 'Tota l\'agenda', 'All events') + '</a></p></div>')
+    return t + ' · ' + A + ' | Calafell Sí', (a or t)[:155], head + body, 'agenda'
+
 def write(path, html_):
     p = OUT + path
     if p.endswith('/'): p += 'index.html'
@@ -101,7 +126,7 @@ def home(lang):
             if k in seen: continue
             seen.add(k); L6.append(e)
             if len(L6) == 6: break
-        evh = ''.join(f'<article class="ssi-event"><span class="ssi-badge ssi-badge--{badge[i % 3]}" aria-hidden="true"><span>{AL.MON[lang][int(e["start"][5:7])-1]}</span><b>{int(e["start"][8:10])}</b></span><div><p class="ssi-kicker">{E(e["place"][:40])}</p><h3><a href="{E(e["url"])}" rel="noopener">{E(e["title_ca"])}</a></h3><p class="ssi-meta">{AL.when(e, lang)}</p></div></article>' for i, e in enumerate(L6))
+        evh = ''.join(f'<article class="ssi-event"><span class="ssi-badge ssi-badge--{badge[i % 3]}" aria-hidden="true"><span>{AL.MON[lang][int(e["start"][5:7])-1]}</span><b>{int(e["start"][8:10])}</b></span><div><p class="ssi-kicker">{E(e["place"][:40])}</p><h3><a href="{E(AL.link(e, lang))}">{E(AL.title(e, lang))}</a></h3><p class="ssi-meta">{AL.when(e, lang)}</p></div></article>' for i, e in enumerate(L6))
         pass
     m = re.sub(r'<p class="ssi-lead-mute wp-block-paragraph">[^<]*</p><section class="ssi-finde"><div class="ssi-events">.*?</div></section>',
                lambda _: f'<section class="ssi-finde"><div class="ssi-events">{evh}</div></section>', m, count=1, flags=re.S)
@@ -207,6 +232,14 @@ def main(only=None, fichas_too=True):
                 title, desc, m, active = barri_page(b, lang)
                 write(balts[lang], page(lang, balts, title, desc, m, active=active))
                 urls.append(balts[lang])
+    if not only or 'agenda' in only:
+        _f, live = AL.load()
+        for e in live:
+            ealts = {l: AL.link(e, l) for l in LANGS}
+            for lang in LANGS:
+                title, desc, m, active = event_page(e, lang)
+                write(ealts[lang], page(lang, ealts, title, desc, m, active=active))
+                urls.append(ealts[lang])
     if fichas_too:
         for x in F:
             for lang in LANGS:
