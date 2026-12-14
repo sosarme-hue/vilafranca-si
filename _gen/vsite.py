@@ -119,7 +119,7 @@ UI = {
 def ui(k, lang):
     return UI[k][LI[lang]]
 
-ICON = '<svg aria-hidden="true" width="38" height="38" viewBox="0 0 36 36" fill="none" stroke="#0A5C8A" stroke-width="2.4" stroke-linecap="round"><circle cx="18" cy="13" r="6.5" fill="#F2A541" stroke="none"/><path d="M4 23c3.5-3 6.5-3 10 0s6.5 3 10 0 6.5-3 8 -1"/><path d="M4 30c3.5-3 6.5-3 10 0s6.5 3 10 0 6.5-3 8 -1"/></svg>'
+ICON = '<svg aria-hidden="true" width="38" height="38" viewBox="0 0 36 36"><rect width="36" height="36" rx="9" fill="#0A5C8A"/><path d="M11.5 9h3v2.2h2V9h3v2.2h2V9h3v5.5l-1.5 1.5V27h-10V16l-1.5-1.5z" fill="#fff"/><path d="M16 27v-4.2a2 2 0 0 1 4 0V27z" fill="#F2A541"/><rect x="16.6" y="16.5" width="2.8" height="3.2" rx="1.4" fill="#0A5C8A"/><path d="M4 29.5c2.4-1.8 4.6-1.8 7 0s4.6 1.8 7 0 4.6-1.8 7 0 4.6 1.8 7 0" stroke="#F2A541" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>'
 
 # CSS en línea tomado de la cabecera de la portada aprobada (estilos de bloques, red de guías, tiempo…)
 _P = open(GEN + '/portada-es.html', encoding='utf-8').read()
