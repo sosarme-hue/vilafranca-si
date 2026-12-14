@@ -184,3 +184,6 @@ img.vf-zoom{cursor:zoom-in}
 .ssi-chips--row{flex-wrap:wrap!important}
 .ssi-chips--row .wp-block-button{flex:0 0 auto!important}
 .ssi-chips--row .wp-block-button__link{white-space:nowrap}
+/* Menú superior más separado */
+@media(min-width:1025px){#masthead .ssi-nav__list.ssi-nav__list{column-gap:18px}}
+@media(min-width:1025px) and (max-width:1240px){#masthead .ssi-nav__list.ssi-nav__list{column-gap:12px}}
