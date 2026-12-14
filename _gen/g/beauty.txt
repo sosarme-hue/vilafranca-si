@@ -71,3 +71,8 @@
 9038103942803801602|EDA Hair Studio|Hair salon|Carrer d'Àngel Guimerà, 5, 43480 Vila-seca|+34977914805|https://edahairstudio.es/|5.0|90|41.10897|1.1422|1
 16865231307641903831|Tremendas Perruqueries Vila-seca|Hair salon;Nail salon|Av. de Ramon d'Olzina, 40, 43480 Vila-seca|+34977395005|http://tremendaspeluquerias.com/|4.3|88|41.1077982|1.1456067|1
 12493497389996602801|Va de Pelos by Andrea|Hair salon|Carrer de Ramon Llull, 11, 43480 Vila-seca|||4.3|87|41.1053327|1.1485699|1
+15186705122605074597|SPAlas|Spa;Massage therapist|Carrer de la Sèquia Major, 5, 43481 La Pineda|+34977374256|http://www.spalas.es/|4.1|774|41.0663148|1.1763926|1
+6746759514452710575|Meili Concept by Jenny|Nail salon;Beautician|Passeig de Pau Casals, 85, 43481 La Pineda|+34648106181||4.3|201|41.0762722|1.1810898|1
+14206503728292301277|Guillén Perruquers|Hairdresser|Carrer de Montserrat Caballé, local 3, 43481 La Pineda|+34977371264|https://peluqueriaguillen.es/|4.6|181|41.0773549|1.1808276|1
+1367352832188473231|Angela Troyano Perruqueria|Hairdresser|Passeig de Pau Casals, 76, 43481 La Pineda|+34977370214||4.8|175|41.0753953|1.1812469|1
+5133290281727763610|Kris Perruqueria|Hair salon;Beauty salon|Carrer d'Enrico Caruso, 20, 43481 La Pineda|+34977372626||4.8|111|41.077951|1.1785955|1

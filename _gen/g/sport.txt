@@ -8,3 +8,6 @@
 4155317565456929609|Vila-seca CrossFit|Fitness center|Av. de la Generalitat, 88, 43480 Vila-seca|+34618434374|https://www.vilasecacrossfit.com/|4.9|224|41.1167782|1.148747|1
 2136136233116780917|Fit Gym Vila-seca|Gym|Carrer del Mas de l'Abat, 124F, 43480 Vila-seca|+34633974099|http://fitgymvilaseca.com/|4.6|196|41.1177341|1.1510673|1
 2006987165342220356|CrossFit Costa Daurada|Gym|Carrer de les Comes, 5F, 43480 Vila-seca|+34638035014||4.8|103|41.1174156|1.1472005|1
+15927814467633156904|Club EuroSport|Fitness center;Sports club|Carrer del Camí del Racó, 15, 43481 La Pineda|+34977370410|http://clubeurosport.cat/|4.4|338|41.069884|1.1758675|1
+2049055501944748038|Infinitum Golf Hills|Golf course;Golf club|Carrer del Camí del Racó, s/n, 43481 La Pineda|+34977129070|https://www.infinitumliving.com/es/golf/campos-golf/hills|4.5|296|41.07643|1.1603313|1
+14217088480058954093|Infinitum Golf Lakes|Golf course;Golf club|Carrer del Camí del Racó, s/n, 43481 La Pineda|+34977129070|https://www.infinitumliving.com/es/golf/campos-golf/lakes|4.5|771|41.0830862|1.1728888|1

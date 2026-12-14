@@ -4490,6 +4490,724 @@
 "slug": "el-paraiso"
 },
 {
+"cid": "4670378809488272001",
+"name": "Restaurante Porto Alegre",
+"cats": [
+"Restaurant",
+"Mediterranean restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer d'Alfredo Kraus, 7",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977370114",
+"web": "",
+"rating": 4.0,
+"votes": 728,
+"lat": 41.0785507,
+"lon": 1.180978,
+"sub": "cat",
+"sec": "comer",
+"slug": "restaurante-porto-alegre"
+},
+{
+"cid": "2762652241953830805",
+"name": "Restaurant Blau La Pineda",
+"cats": [
+"Mediterranean restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Passeig de Pau Casals, 45",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977370475",
+"web": "https://www.restaurantblaulapineda.com/",
+"rating": 3.9,
+"votes": 646,
+"lat": 41.0689301,
+"lon": 1.177385,
+"sub": "cat",
+"sec": "comer",
+"slug": "restaurant-blau-la-pineda"
+},
+{
+"cid": "13235612365943383809",
+"name": "Bar Restaurante Carolina Beach",
+"cats": [
+"Bar & grill",
+"Mediterranean restaurant"
+],
+"type": "Bar & grill",
+"street": "Passeig de Pau Casals, 92",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "",
+"web": "",
+"rating": 4.2,
+"votes": 599,
+"lat": 41.0770106,
+"lon": 1.18296,
+"sub": "cat",
+"sec": "comer",
+"slug": "bar-restaurante-carolina-beach"
+},
+{
+"cid": "15622048360698408823",
+"name": "Bar Restaurante Los Faroles",
+"cats": [
+"Family restaurant",
+"Bar"
+],
+"type": "Family restaurant",
+"street": "Carrer de Victòria dels Àngels, 15",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977371875",
+"web": "",
+"rating": 4.1,
+"votes": 594,
+"lat": 41.0825343,
+"lon": 1.1847784,
+"sub": "rest",
+"sec": "comer",
+"slug": "bar-restaurante-los-faroles"
+},
+{
+"cid": "14127449290623848781",
+"name": "Burguer Casablanca",
+"cats": [
+"Hamburger restaurant",
+"Cocktail bar"
+],
+"type": "Hamburger restaurant",
+"street": "Passeig de Pau Casals, 69",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "",
+"web": "",
+"rating": 4.4,
+"votes": 582,
+"lat": 41.0739631,
+"lon": 1.179905,
+"sub": "fast",
+"sec": "comer",
+"slug": "burguer-casablanca"
+},
+{
+"cid": "7461451484222831221",
+"name": "Aires del Sur",
+"cats": [
+"Restaurant",
+"Churreria"
+],
+"type": "Restaurant",
+"street": "Passeig de Pau Casals, 97",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977371610",
+"web": "",
+"rating": 4.2,
+"votes": 559,
+"lat": 41.0774802,
+"lon": 1.1815965,
+"sub": "rest",
+"sec": "comer",
+"slug": "aires-del-sur"
+},
+{
+"cid": "12272042020714387398",
+"name": "La Pineda Snack Kebab House",
+"cats": [
+"Restaurant",
+"Kebab shop"
+],
+"type": "Restaurant",
+"street": "Passeig de Pau Casals, 114, Loc 1",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34877053548",
+"web": "",
+"rating": 4.0,
+"votes": 484,
+"lat": 41.081305,
+"lon": 1.1842239,
+"sub": "intl",
+"sec": "comer",
+"slug": "la-pineda-snack-kebab-house"
+},
+{
+"cid": "18124571140143462122",
+"name": "Restaurant Can Costa",
+"cats": [
+"Mediterranean restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Passeig de Pau Casals, 76-78",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977371182",
+"web": "",
+"rating": 3.9,
+"votes": 475,
+"lat": 41.0756059,
+"lon": 1.1817648,
+"sub": "cat",
+"sec": "comer",
+"slug": "restaurant-can-costa"
+},
+{
+"cid": "11923940964816403349",
+"name": "Restaurant El Cruixent",
+"cats": [
+"Mediterranean restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Carrer de Montserrat Caballé, 5",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977370284",
+"web": "",
+"rating": 4.5,
+"votes": 446,
+"lat": 41.0772834,
+"lon": 1.1807512,
+"sub": "cat",
+"sec": "comer",
+"slug": "restaurant-el-cruixent"
+},
+{
+"cid": "11216771127259567449",
+"name": "Restaurant Camenea",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer d'Emili Vendrell, 5",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34669318394",
+"web": "",
+"rating": 4.5,
+"votes": 438,
+"lat": 41.0793643,
+"lon": 1.1828392,
+"sub": "rest",
+"sec": "comer",
+"slug": "restaurant-camenea"
+},
+{
+"cid": "16297532187571679885",
+"name": "Bar Restaurant Casa Ana",
+"cats": [
+"Bar & grill"
+],
+"type": "Bar & grill",
+"street": "Passeig de Pau Casals, 133",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34640306768",
+"web": "",
+"rating": 4.6,
+"votes": 414,
+"lat": 41.0820247,
+"lon": 1.1835028,
+"sub": "rest",
+"sec": "comer",
+"slug": "bar-restaurant-casa-ana"
+},
+{
+"cid": "1276345866318727054",
+"name": "Mateu & Domi",
+"cats": [
+"Takeout restaurant",
+"Mediterranean restaurant"
+],
+"type": "Takeout restaurant",
+"street": "Carrer de Montserrat Caballé, 9",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34722319655",
+"web": "",
+"rating": 3.8,
+"votes": 398,
+"lat": 41.0776543,
+"lon": 1.1801535,
+"sub": "fast",
+"sec": "comer",
+"slug": "mateu-domi"
+},
+{
+"cid": "5301866286081182467",
+"name": "Restaurant La Caleta",
+"cats": [
+"Spanish restaurant",
+"Bar"
+],
+"type": "Spanish restaurant",
+"street": "Carrer de Pep Ventura, 25",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977372513",
+"web": "",
+"rating": 3.9,
+"votes": 368,
+"lat": 41.0817726,
+"lon": 1.1844446,
+"sub": "rest",
+"sec": "comer",
+"slug": "restaurant-la-caleta"
+},
+{
+"cid": "14171778570792906756",
+"name": "Restaurant Mestres",
+"cats": [
+"Restaurant",
+"Mediterranean restaurant"
+],
+"type": "Restaurant",
+"street": "Passeig de Pau Casals, 66",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34622706946",
+"web": "",
+"rating": 3.9,
+"votes": 358,
+"lat": 41.074865,
+"lon": 1.1813293,
+"sub": "cat",
+"sec": "comer",
+"slug": "restaurant-mestres"
+},
+{
+"cid": "870165161670631145",
+"name": "Restaurant Obsidiana",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Passeig de Pau Casals, 113",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34635624302",
+"web": "https://restauranteobsidiana.com/",
+"rating": 4.3,
+"votes": 346,
+"lat": 41.079586,
+"lon": 1.1835474,
+"sub": "rest",
+"sec": "comer",
+"slug": "restaurant-obsidiana"
+},
+{
+"cid": "14203151917030343241",
+"name": "MIKA Restaurant",
+"cats": [
+"Restaurant",
+"Bar & grill"
+],
+"type": "Restaurant",
+"street": "Passeig de Pau Casals, 51",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977373099",
+"web": "",
+"rating": 2.5,
+"votes": 333,
+"lat": 41.072499,
+"lon": 1.179234,
+"sub": "rest",
+"sec": "comer",
+"slug": "mika-restaurant"
+},
+{
+"cid": "366412000193178137",
+"name": "108 Restaurant & Chill Out",
+"cats": [
+"Mediterranean restaurant",
+"Cocktail bar"
+],
+"type": "Mediterranean restaurant",
+"street": "Passeig de Pau Casals, 108",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34687402927",
+"web": "",
+"rating": 4.1,
+"votes": 306,
+"lat": 41.0800804,
+"lon": 1.1845321,
+"sub": "cat",
+"sec": "comer",
+"slug": "108-restaurant-chill-out"
+},
+{
+"cid": "4442706429241015492",
+"name": "Polleria Llort i Mari",
+"cats": [
+"Chicken shop",
+"Restaurant"
+],
+"type": "Chicken shop",
+"street": "Carrer de Pep Ventura, 12",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34617835928",
+"web": "",
+"rating": 4.4,
+"votes": 301,
+"lat": 41.0801301,
+"lon": 1.1821601,
+"sub": "rest",
+"sec": "comer",
+"slug": "polleria-llort-i-mari"
+},
+{
+"cid": "6298769922254594991",
+"name": "Sebas Taberna",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Passeig de Pau Casals",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34646651579",
+"web": "",
+"rating": 4.4,
+"votes": 288,
+"lat": 41.0742652,
+"lon": 1.1794303,
+"sub": "rest",
+"sec": "comer",
+"slug": "sebas-taberna"
+},
+{
+"cid": "4954420347425871783",
+"name": "Restaurant La Tostadica",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer d'Enrico Caruso, 11",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977371441",
+"web": "",
+"rating": 3.9,
+"votes": 285,
+"lat": 41.0777822,
+"lon": 1.1784163,
+"sub": "rest",
+"sec": "comer",
+"slug": "restaurant-la-tostadica"
+},
+{
+"cid": "774872014702492848",
+"name": "Pollos a l'Ast Don Pechugas",
+"cats": [
+"Chicken shop",
+"Takeout restaurant"
+],
+"type": "Chicken shop",
+"street": "Passeig de Pau Casals, 137",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "",
+"web": "https://donpechugas.com/",
+"rating": 4.4,
+"votes": 278,
+"lat": 41.0831849,
+"lon": 1.1829198,
+"sub": "fast",
+"sec": "comer",
+"slug": "pollos-a-l-ast-don-pechugas"
+},
+{
+"cid": "6323019655324942264",
+"name": "Restaurant Can Ferré",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer de Pep Ventura",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977370154",
+"web": "",
+"rating": 4.1,
+"votes": 268,
+"lat": 41.0817116,
+"lon": 1.1842328,
+"sub": "rest",
+"sec": "comer",
+"slug": "restaurant-can-ferre"
+},
+{
+"cid": "12211395547081123320",
+"name": "Bar Restaurant El Chiringuito",
+"cats": [
+"Bar",
+"Restaurant"
+],
+"type": "Bar",
+"street": "Ctra. de la Costa, 41",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977373185",
+"web": "",
+"rating": 4.0,
+"votes": 264,
+"lat": 41.0613509,
+"lon": 1.1702609,
+"sub": "rest",
+"sec": "comer",
+"slug": "bar-restaurant-el-chiringuito"
+},
+{
+"cid": "12763867789442758376",
+"name": "Sabors de la Meva Terra",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer d'Emili Vendrell, 4",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34643905765",
+"web": "https://saboresdemitierralapineda.com/",
+"rating": 4.2,
+"votes": 238,
+"lat": 41.0793894,
+"lon": 1.1831322,
+"sub": "rest",
+"sec": "comer",
+"slug": "sabors-de-la-meva-terra"
+},
+{
+"cid": "9484426787064991152",
+"name": "Bar Restaurant El Trasgu",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Passeig de Pau Casals, 117",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "",
+"web": "",
+"rating": 4.6,
+"votes": 230,
+"lat": 41.0808938,
+"lon": 1.1835896,
+"sub": "rest",
+"sec": "comer",
+"slug": "bar-restaurant-el-trasgu"
+},
+{
+"cid": "3560405558707946812",
+"name": "Los Cabrones Restaurant Bar",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer d'Amadeu Vives, 34",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34635106957",
+"web": "",
+"rating": 4.6,
+"votes": 224,
+"lat": 41.0820835,
+"lon": 1.1831241,
+"sub": "rest",
+"sec": "comer",
+"slug": "los-cabrones-restaurant-bar"
+},
+{
+"cid": "4747623606022198831",
+"name": "Teerum GastroBar",
+"cats": [
+"Bar & grill"
+],
+"type": "Bar & grill",
+"street": "Passeig de Pau Casals, s/n",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977371580",
+"web": "https://www.estivalgroup.com/teerum-gastrobar.html",
+"rating": 3.8,
+"votes": 216,
+"lat": 41.0698092,
+"lon": 1.1757894,
+"sub": "rest",
+"sec": "comer",
+"slug": "teerum-gastrobar"
+},
+{
+"cid": "15182924091548704332",
+"name": "Papa's Belgas",
+"cats": [
+"Restaurant",
+"Bar"
+],
+"type": "Restaurant",
+"street": "Carrer d'Hipòlit Lázaro, 8, L9",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34622653873",
+"web": "http://www.papasbelgas.es/",
+"rating": 4.9,
+"votes": 191,
+"lat": 41.0744618,
+"lon": 1.1788518,
+"sub": "rest",
+"sec": "comer",
+"slug": "papa-s-belgas"
+},
+{
+"cid": "10140506073853011934",
+"name": "La Vasca 2.0",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer de Marcos Redondo, 10",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "",
+"web": "",
+"rating": 4.0,
+"votes": 182,
+"lat": 41.0754003,
+"lon": 1.1795908,
+"sub": "rest",
+"sec": "comer",
+"slug": "la-vasca-2-0"
+},
+{
+"cid": "817958838173229115",
+"name": "Restaurant Tennis Salou H2O",
+"cats": [
+"Restaurant",
+"Mediterranean restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer de l'Avenc, 37",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.3,
+"votes": 159,
+"lat": 41.0804911,
+"lon": 1.1655211,
+"sub": "cat",
+"sec": "comer",
+"slug": "restaurant-tennis-salou-h2o"
+},
+{
+"cid": "680064402384433387",
+"name": "Restaurant Castilla",
+"cats": [
+"Restaurant",
+"Bar & grill"
+],
+"type": "Restaurant",
+"street": "Carrer d'Emili Vendrell, 3",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "",
+"web": "",
+"rating": 3.8,
+"votes": 152,
+"lat": 41.0793894,
+"lon": 1.1827906,
+"sub": "rest",
+"sec": "comer",
+"slug": "restaurant-castilla"
+},
+{
+"cid": "9465870669271416134",
+"name": "La Torre Pizzeria",
+"cats": [
+"Pizza restaurant"
+],
+"type": "Pizza restaurant",
+"street": "Passeig de Pau Casals, 114, local 1",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "",
+"web": "",
+"rating": 4.8,
+"votes": 151,
+"lat": 41.0810394,
+"lon": 1.1840589,
+"sub": "pizza",
+"sec": "comer",
+"slug": "la-torre-pizzeria"
+},
+{
+"cid": "1168702397910860084",
+"name": "Frankfurt's by Casa Arturo",
+"cats": [
+"Fast food restaurant"
+],
+"type": "Fast food restaurant",
+"street": "Carrer de Marcos Redondo, 9, local 2",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "",
+"web": "",
+"rating": 4.7,
+"votes": 140,
+"lat": 41.0753075,
+"lon": 1.1792581,
+"sub": "fast",
+"sec": "comer",
+"slug": "frankfurt-s-by-casa-arturo"
+},
+{
+"cid": "15956866760720689687",
+"name": "AMA Sports Bar & Pizzeria",
+"cats": [
+"Pizza restaurant",
+"Sports bar"
+],
+"type": "Pizza restaurant",
+"street": "Carrer de Montserrat Caballé, 11",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34877643005",
+"web": "",
+"rating": 4.9,
+"votes": 117,
+"lat": 41.0778718,
+"lon": 1.1797793,
+"sub": "pizza",
+"sec": "comer",
+"slug": "ama-sports-bar-pizzeria"
+},
+{
+"cid": "3310845768276150279",
+"name": "My Happy Place",
+"cats": [
+"Colombian restaurant"
+],
+"type": "Colombian restaurant",
+"street": "Passeig de Pau Casals, 78",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34641365458",
+"web": "",
+"rating": 4.9,
+"votes": 116,
+"lat": 41.07552,
+"lon": 1.1819501,
+"sub": "intl",
+"sec": "comer",
+"slug": "my-happy-place"
+},
+{
 "cid": "8229311838242309258",
 "name": "Bamboo Salou",
 "cats": [
@@ -6821,6 +7539,473 @@
 "slug": "oh-que-bo-cafe-bar"
 },
 {
+"cid": "1681143209823015458",
+"name": "Gelateria Sanchís",
+"cats": [
+"Ice cream shop",
+"Coffee shop"
+],
+"type": "Ice cream shop",
+"street": "Passeig de Pau Casals, 81",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977371216",
+"web": "",
+"rating": 4.2,
+"votes": 767,
+"lat": 41.075641,
+"lon": 1.1809567,
+"sub": "cafe",
+"sec": "comer",
+"slug": "gelateria-sanchis"
+},
+{
+"cid": "12008186837758819780",
+"name": "Insytus",
+"cats": [
+"Cafe"
+],
+"type": "Cafe",
+"street": "Passeig de Pau Casals, 75",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977371553",
+"web": "",
+"rating": 4.3,
+"votes": 679,
+"lat": 41.0749241,
+"lon": 1.180717,
+"sub": "cafe",
+"sec": "comer",
+"slug": "insytus"
+},
+{
+"cid": "18321600695553122218",
+"name": "Graffiti Disco-Bar",
+"cats": [
+"Piano bar",
+"Cocktail bar"
+],
+"type": "Piano bar",
+"street": "Passeig de Pau Casals, 61",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34649746404",
+"web": "http://www.graffitidiscobar.com/",
+"rating": 4.1,
+"votes": 551,
+"lat": 41.0716359,
+"lon": 1.1788825,
+"sub": "bar",
+"sec": "comer",
+"slug": "graffiti-disco-bar"
+},
+{
+"cid": "6366633145631198365",
+"name": "La Luz del Faro",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de la Punta del Cavall, 80",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977371823",
+"web": "",
+"rating": 4.1,
+"votes": 547,
+"lat": 41.0586707,
+"lon": 1.167585,
+"sub": "bar",
+"sec": "comer",
+"slug": "la-luz-del-faro"
+},
+{
+"cid": "3171665589605056724",
+"name": "Adictoss Açaí Heladeria La Pineda",
+"cats": [
+"Frozen yogurt shop",
+"Ice cream shop"
+],
+"type": "Frozen yogurt shop",
+"street": "Passeig de Pau Casals, 69, Loc 38",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34601525365",
+"web": "",
+"rating": 4.7,
+"votes": 542,
+"lat": 41.0736379,
+"lon": 1.1797587,
+"sub": "cafe",
+"sec": "comer",
+"slug": "adictoss-acai-heladeria-la-pineda"
+},
+{
+"cid": "7635027787508734931",
+"name": "Cafè del Far Salou",
+"cats": [
+"Tapas bar",
+"Pub"
+],
+"type": "Tapas bar",
+"street": "Carrer de la Cala Crancs, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34683558096",
+"web": "https://www.facebook.com/cafedelfar/",
+"rating": 4.5,
+"votes": 526,
+"lat": 41.0587403,
+"lon": 1.1675712,
+"sub": "tapas",
+"sec": "comer",
+"slug": "cafe-del-far-salou"
+},
+{
+"cid": "10133329490841256020",
+"name": "Bar Potorrito",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Ctra. de la Costa, 117",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34688387378",
+"web": "",
+"rating": 4.3,
+"votes": 474,
+"lat": 41.0648101,
+"lon": 1.1755953,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-potorrito"
+},
+{
+"cid": "14284300150529302717",
+"name": "Bar Tropic",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer d'Amadeu Vives, 69",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34600857798",
+"web": "",
+"rating": 3.8,
+"votes": 443,
+"lat": 41.0850364,
+"lon": 1.1875625,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-tropic"
+},
+{
+"cid": "9668159662100175063",
+"name": "Veinti3 Bar de Tapas",
+"cats": [
+"Tapas bar"
+],
+"type": "Tapas bar",
+"street": "Carrer de Marcos Redondo, 5",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34677843716",
+"web": "",
+"rating": 4.6,
+"votes": 397,
+"lat": 41.0749303,
+"lon": 1.1800493,
+"sub": "tapas",
+"sec": "comer",
+"slug": "veinti3-bar-de-tapas"
+},
+{
+"cid": "243081077530043432",
+"name": "Guingueta Arena Beach",
+"cats": [
+"Stand bar"
+],
+"type": "Stand bar",
+"street": "Passeig de Pau Casals",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34629604930",
+"web": "",
+"rating": 4.5,
+"votes": 347,
+"lat": 41.0742222,
+"lon": 1.1812281,
+"sub": "bar",
+"sec": "comer",
+"slug": "guingueta-arena-beach"
+},
+{
+"cid": "12541006152404200430",
+"name": "Sublime Beach",
+"cats": [
+"Snack bar"
+],
+"type": "Snack bar",
+"street": "Ctra. de la Costa, 80",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34685764283",
+"web": "",
+"rating": 4.6,
+"votes": 304,
+"lat": 41.0649416,
+"lon": 1.1762779,
+"sub": "bar",
+"sec": "comer",
+"slug": "sublime-beach"
+},
+{
+"cid": "5873357103600677774",
+"name": "El Rincón de Anna",
+"cats": [
+"Cafe"
+],
+"type": "Cafe",
+"street": "Passeig de Pau Casals",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34631829447",
+"web": "",
+"rating": 3.5,
+"votes": 296,
+"lat": 41.0749939,
+"lon": 1.180344,
+"sub": "cafe",
+"sec": "comer",
+"slug": "el-rincon-de-anna"
+},
+{
+"cid": "11674459126313558733",
+"name": "Gelatus Gelateria La Pineda",
+"cats": [
+"Ice cream shop"
+],
+"type": "Ice cream shop",
+"street": "Passeig de Pau Casals, local 34",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34669313324",
+"web": "",
+"rating": 3.5,
+"votes": 290,
+"lat": 41.0734617,
+"lon": 1.179714,
+"sub": "cafe",
+"sec": "comer",
+"slug": "gelatus-gelateria-la-pineda"
+},
+{
+"cid": "1289917960635147190",
+"name": "Bar Musical Asuuucar",
+"cats": [
+"Piano bar"
+],
+"type": "Piano bar",
+"street": "Passeig de Pau Casals, 27, Loc 27-28",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977915162",
+"web": "",
+"rating": 4.1,
+"votes": 284,
+"lat": 41.0733756,
+"lon": 1.1797662,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-musical-asuuucar"
+},
+{
+"cid": "7652337980141286934",
+"name": "llaollao La Pineda",
+"cats": [
+"Frozen yogurt shop"
+],
+"type": "Frozen yogurt shop",
+"street": "Carrer de Marcos Redondo, 2",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "",
+"web": "",
+"rating": 4.0,
+"votes": 777,
+"lat": 41.07507,
+"lon": 1.180564,
+"sub": "bar",
+"sec": "comer",
+"slug": "llaollao-la-pineda"
+},
+{
+"cid": "5041102518408937119",
+"name": "Batucada La Pineda",
+"cats": [
+"Piano bar",
+"Cocktail bar"
+],
+"type": "Piano bar",
+"street": "Passeig de Pau Casals, 33",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34619140593",
+"web": "https://batucadalapineda.es/",
+"rating": 3.9,
+"votes": 769,
+"lat": 41.071852,
+"lon": 1.1789115,
+"sub": "bar",
+"sec": "comer",
+"slug": "batucada-la-pineda"
+},
+{
+"cid": "587892104690336823",
+"name": "Diablo",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de Montserrat Caballé, 18",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977371590",
+"web": "",
+"rating": 4.6,
+"votes": 252,
+"lat": 41.0786988,
+"lon": 1.179091,
+"sub": "bar",
+"sec": "comer",
+"slug": "diablo"
+},
+{
+"cid": "11889506782069406547",
+"name": "Bar Coen",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de Joaquim Serra",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34661412394",
+"web": "",
+"rating": 4.0,
+"votes": 243,
+"lat": 41.0865764,
+"lon": 1.1847166,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-coen"
+},
+{
+"cid": "13307591840047567472",
+"name": "Cafeteria Obrador Artis@n",
+"cats": [
+"Coffee shop",
+"Cake shop"
+],
+"type": "Coffee shop",
+"street": "Passeig de Pau Casals, 2",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34877915242",
+"web": "",
+"rating": 3.7,
+"votes": 241,
+"lat": 41.0749918,
+"lon": 1.1804901,
+"sub": "cafe",
+"sec": "comer",
+"slug": "cafeteria-obrador-artis-n"
+},
+{
+"cid": "5868632441672866617",
+"name": "Chiringuito Marina La Pineda",
+"cats": [
+"Bar & grill",
+"Stand bar"
+],
+"type": "Bar & grill",
+"street": "Passeig de Pau Casals, 104",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34684713164",
+"web": "",
+"rating": 4.5,
+"votes": 186,
+"lat": 41.0785922,
+"lon": 1.1842777,
+"sub": "bar",
+"sec": "comer",
+"slug": "chiringuito-marina-la-pineda"
+},
+{
+"cid": "3400160202786508646",
+"name": "Bar Europa Playa",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Passeig de Pau Casals, 114",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34631223932",
+"web": "",
+"rating": 3.9,
+"votes": 157,
+"lat": 41.0811625,
+"lon": 1.184107,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-europa-playa"
+},
+{
+"cid": "4503638681118172139",
+"name": "Casa Nostra Beach",
+"cats": [
+"Tapas bar"
+],
+"type": "Tapas bar",
+"street": "Passeig de Pau Casals, 92",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "",
+"web": "",
+"rating": 4.2,
+"votes": 142,
+"lat": 41.0771053,
+"lon": 1.1830312,
+"sub": "tapas",
+"sec": "comer",
+"slug": "casa-nostra-beach"
+},
+{
+"cid": "5307843214434241261",
+"name": "El Petit de l'Ana",
+"cats": [
+"Tapas bar"
+],
+"type": "Tapas bar",
+"street": "Carrer de Marcos Redondo, 8, Loc 2",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "",
+"web": "",
+"rating": 4.8,
+"votes": 133,
+"lat": 41.0752333,
+"lon": 1.1799649,
+"sub": "tapas",
+"sec": "comer",
+"slug": "el-petit-de-l-ana"
+},
+{
 "cid": "6379348626674743346",
 "name": "PortAventura Hotel Gold River",
 "cats": [
@@ -8461,6 +9646,187 @@
 "slug": "hostal-salvado"
 },
 {
+"cid": "18319736791294977648",
+"name": "Oassium Hotel Adults Only",
+"cats": [
+"Wellness hotel"
+],
+"type": "Wellness hotel",
+"street": "Passeig de Pau Casals, 53",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977358050",
+"web": "https://www.estivalgroup.com/",
+"rating": 4.6,
+"votes": 586,
+"lat": 41.0699608,
+"lon": 1.1774861,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "oassium-hotel-adults-only"
+},
+{
+"cid": "7419355155805806103",
+"name": "Estival Park Marena",
+"cats": [
+"Hotel"
+],
+"type": "Hotel",
+"street": "Carrer del Camí del Racó, 19",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977358050",
+"web": "https://www.estivalgroup.com/",
+"rating": 4.0,
+"votes": 446,
+"lat": 41.0685538,
+"lon": 1.1746399,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "estival-park-marena"
+},
+{
+"cid": "5657988400190118439",
+"name": "Salou4you Apartaments",
+"cats": [
+"Apartment complex"
+],
+"type": "Apartment complex",
+"street": "Carrer de la Torre Alta, 15",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977351105",
+"web": "https://apolosuites.com/",
+"rating": 2.8,
+"votes": 359,
+"lat": 41.064054,
+"lon": 1.177141,
+"sub": "rural",
+"sec": "dormir",
+"slug": "salou4you-apartaments"
+},
+{
+"cid": "5507374421490067016",
+"name": "Apolo Suites Rentalmar",
+"cats": [
+"Holiday apartment"
+],
+"type": "Holiday apartment",
+"street": "Carrer de la Torre Alta, 15",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977351105",
+"web": "https://apolosuites.com/",
+"rating": 3.2,
+"votes": 358,
+"lat": 41.0638983,
+"lon": 1.1770929,
+"sub": "rural",
+"sec": "dormir",
+"slug": "apolo-suites-rentalmar"
+},
+{
+"cid": "8617126366651472556",
+"name": "Hotel SunClub CalaVinya",
+"cats": [
+"Hotel"
+],
+"type": "Hotel",
+"street": "Carrer de les Pedres Fogueres, 4",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977373032",
+"web": "https://www.sunclubcalavinya.com/",
+"rating": 4.3,
+"votes": 286,
+"lat": 41.0611948,
+"lon": 1.164855,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "hotel-sunclub-calavinya"
+},
+{
+"cid": "2913164345256014682",
+"name": "Apartamento Paradis Playa",
+"cats": [
+"Holiday apartment"
+],
+"type": "Holiday apartment",
+"street": "Carrer de Plácido Domingo, 2",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34670278866",
+"web": "",
+"rating": 4.2,
+"votes": 233,
+"lat": 41.0826121,
+"lon": 1.1867618,
+"sub": "rural",
+"sec": "dormir",
+"slug": "apartamento-paradis-playa"
+},
+{
+"cid": "10315536363546414636",
+"name": "Pineda Park Apartaments",
+"cats": [
+"Apartment complex"
+],
+"type": "Apartment complex",
+"street": "Carrer d'Amadeu Vives, 32",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977371117",
+"web": "https://www.pinedapark.com/",
+"rating": 4.7,
+"votes": 165,
+"lat": 41.0814365,
+"lon": 1.1824954,
+"sub": "rural",
+"sec": "dormir",
+"slug": "pineda-park-apartaments"
+},
+{
+"cid": "17448433091238756060",
+"name": "Apartamentos Los Juncos",
+"cats": [
+"Apartment complex"
+],
+"type": "Apartment complex",
+"street": "Passeig de Pau Casals, 137",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34649236333",
+"web": "http://www.apartamentosbesasfin.com/",
+"rating": 4.4,
+"votes": 126,
+"lat": 41.0828409,
+"lon": 1.1828506,
+"sub": "rural",
+"sec": "dormir",
+"slug": "apartamentos-los-juncos"
+},
+{
+"cid": "16301193657749621535",
+"name": "Estival Park Apartamentos",
+"cats": [
+"Apartment complex",
+"Resort hotel"
+],
+"type": "Apartment complex",
+"street": "Carrer del Camí del Racó, 15",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977358050",
+"web": "https://www.estivalgroup.com/",
+"rating": 4.0,
+"votes": 117,
+"lat": 41.0692652,
+"lon": 1.1746741,
+"sub": "rural",
+"sec": "dormir",
+"slug": "estival-park-apartamentos"
+},
+{
 "cid": "17919633225935224856",
 "name": "Supermercat Michelangelo",
 "cats": [
@@ -9477,6 +10843,87 @@
 "slug": "panaderia-marmol"
 },
 {
+"cid": "5233305884812351992",
+"name": "Condis Express La Pineda",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Passeig de Pau Casals, 109",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977374035",
+"web": "http://www.condis.es/",
+"rating": 4.1,
+"votes": 322,
+"lat": 41.0791354,
+"lon": 1.1830381,
+"sub": "food",
+"sec": "comprar",
+"slug": "condis-express-la-pineda"
+},
+{
+"cid": "3886962149059327381",
+"name": "Supermercats Michelangelo V",
+"cats": [
+"Supermarket",
+"Bakery"
+],
+"type": "Supermarket",
+"street": "Passeig de Pau Casals, 45",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977371252",
+"web": "",
+"rating": 4.0,
+"votes": 1045,
+"lat": 41.0690721,
+"lon": 1.1774572,
+"sub": "food",
+"sec": "comprar",
+"slug": "supermercats-michelangelo-v"
+},
+{
+"cid": "130519235614591989",
+"name": "Supermercat Núria",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Carrer de la Punta del Cavall, 80",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977372278",
+"web": "",
+"rating": 4.3,
+"votes": 250,
+"lat": 41.0586707,
+"lon": 1.167585,
+"sub": "food",
+"sec": "comprar",
+"slug": "supermercat-nuria"
+},
+{
+"cid": "12828323663752573712",
+"name": "Carrefour Express Ginesta",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Carrer de la Ginesta, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34914908900",
+"web": "https://www.carrefour.es/",
+"rating": 4.0,
+"votes": 128,
+"lat": 41.0617984,
+"lon": 1.1632758,
+"sub": "food",
+"sec": "comprar",
+"slug": "carrefour-express-ginesta"
+},
+{
 "cid": "11686850352004838568",
 "name": "Clínica Dental San Pedro Salou",
 "cats": [
@@ -10277,6 +11724,47 @@
 "sub": "farm",
 "sec": "salud",
 "slug": "farmacia-domingo"
+},
+{
+"cid": "2012215547532228124",
+"name": "Farmàcia La Pineda Masot-Alustiza",
+"cats": [
+"Pharmacy"
+],
+"type": "Pharmacy",
+"street": "Passeig de Pau Casals, 85",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977371111",
+"web": "",
+"rating": 3.9,
+"votes": 262,
+"lat": 41.0762221,
+"lon": 1.181048,
+"sub": "farm",
+"sec": "salud",
+"slug": "farmacia-la-pineda-masot-alustiza"
+},
+{
+"cid": "5842675265802445098",
+"name": "Can Racó Clíniques Veterinàries La Pineda",
+"cats": [
+"Animal hospital",
+"Veterinarian"
+],
+"type": "Animal hospital",
+"street": "Carrer d'Amadeu Vives, 2",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977371211",
+"web": "http://www.vetscanraco.com/",
+"rating": 4.7,
+"votes": 120,
+"lat": 41.075038,
+"lon": 1.1769016,
+"sub": "vet",
+"sec": "salud",
+"slug": "can-raco-cliniques-veterinaries-la-pineda"
 },
 {
 "cid": "2241564459628077187",
@@ -11767,6 +13255,109 @@
 "sub": "bell",
 "sec": "comprar",
 "slug": "va-de-pelos-by-andrea"
+},
+{
+"cid": "15186705122605074597",
+"name": "SPAlas",
+"cats": [
+"Spa",
+"Massage therapist"
+],
+"type": "Spa",
+"street": "Carrer de la Sèquia Major, 5",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977374256",
+"web": "http://www.spalas.es/",
+"rating": 4.1,
+"votes": 774,
+"lat": 41.0663148,
+"lon": 1.1763926,
+"sub": "bell",
+"sec": "comprar",
+"slug": "spalas"
+},
+{
+"cid": "6746759514452710575",
+"name": "Meili Concept by Jenny",
+"cats": [
+"Nail salon",
+"Beautician"
+],
+"type": "Nail salon",
+"street": "Passeig de Pau Casals, 85",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34648106181",
+"web": "",
+"rating": 4.3,
+"votes": 201,
+"lat": 41.0762722,
+"lon": 1.1810898,
+"sub": "bell",
+"sec": "comprar",
+"slug": "meili-concept-by-jenny"
+},
+{
+"cid": "14206503728292301277",
+"name": "Guillén Perruquers",
+"cats": [
+"Hairdresser"
+],
+"type": "Hairdresser",
+"street": "Carrer de Montserrat Caballé, local 3",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977371264",
+"web": "https://peluqueriaguillen.es/",
+"rating": 4.6,
+"votes": 181,
+"lat": 41.0773549,
+"lon": 1.1808276,
+"sub": "bell",
+"sec": "comprar",
+"slug": "guillen-perruquers"
+},
+{
+"cid": "1367352832188473231",
+"name": "Angela Troyano Perruqueria",
+"cats": [
+"Hairdresser"
+],
+"type": "Hairdresser",
+"street": "Passeig de Pau Casals, 76",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977370214",
+"web": "",
+"rating": 4.8,
+"votes": 175,
+"lat": 41.0753953,
+"lon": 1.1812469,
+"sub": "bell",
+"sec": "comprar",
+"slug": "angela-troyano-perruqueria"
+},
+{
+"cid": "5133290281727763610",
+"name": "Kris Perruqueria",
+"cats": [
+"Hair salon",
+"Beauty salon"
+],
+"type": "Hair salon",
+"street": "Carrer d'Enrico Caruso, 20",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977372626",
+"web": "",
+"rating": 4.8,
+"votes": 111,
+"lat": 41.077951,
+"lon": 1.1785955,
+"sub": "bell",
+"sec": "comprar",
+"slug": "kris-perruqueria"
 },
 {
 "cid": "645914230426017966",
@@ -13508,6 +15099,26 @@
 "slug": "llibreria-vanessa"
 },
 {
+"cid": "579820748145683069",
+"name": "R.C.C. Magic Sport",
+"cats": [
+"Outdoor sports store"
+],
+"type": "Outdoor sports store",
+"street": "Passeig de Pau Casals, 51, Loc 6-7",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34662284477",
+"web": "",
+"rating": 4.9,
+"votes": 170,
+"lat": 41.0720797,
+"lon": 1.1791678,
+"sub": "llar",
+"sec": "comprar",
+"slug": "r-c-c-magic-sport"
+},
+{
 "cid": "5559214335638464441",
 "name": "Club Tennis Salou",
 "cats": [
@@ -13712,6 +15323,69 @@
 "slug": "crossfit-costa-daurada"
 },
 {
+"cid": "15927814467633156904",
+"name": "Club EuroSport",
+"cats": [
+"Fitness center",
+"Sports club"
+],
+"type": "Fitness center",
+"street": "Carrer del Camí del Racó, 15",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977370410",
+"web": "http://clubeurosport.cat/",
+"rating": 4.4,
+"votes": 338,
+"lat": 41.069884,
+"lon": 1.1758675,
+"sub": "esport",
+"sec": "comprar",
+"slug": "club-eurosport"
+},
+{
+"cid": "2049055501944748038",
+"name": "Infinitum Golf Hills",
+"cats": [
+"Golf course",
+"Golf club"
+],
+"type": "Golf course",
+"street": "Carrer del Camí del Racó, s/n",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977129070",
+"web": "https://www.infinitumliving.com/es/golf/campos-golf/hills",
+"rating": 4.5,
+"votes": 296,
+"lat": 41.07643,
+"lon": 1.1603313,
+"sub": "esport",
+"sec": "comprar",
+"slug": "infinitum-golf-hills"
+},
+{
+"cid": "14217088480058954093",
+"name": "Infinitum Golf Lakes",
+"cats": [
+"Golf course",
+"Golf club"
+],
+"type": "Golf course",
+"street": "Carrer del Camí del Racó, s/n",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977129070",
+"web": "https://www.infinitumliving.com/es/golf/campos-golf/lakes",
+"rating": 4.5,
+"votes": 771,
+"lat": 41.0830862,
+"lon": 1.1728888,
+"sub": "esport",
+"sec": "comprar",
+"slug": "infinitum-golf-lakes"
+},
+{
 "cid": "198945615038272822",
 "name": "Escola Innova",
 "cats": [
@@ -13852,6 +15526,26 @@
 "sub": "edu",
 "sec": "comprar",
 "slug": "autoescola-montana-vila-seca"
+},
+{
+"cid": "11724452256877278417",
+"name": "Grup Tarraco Formació",
+"cats": [
+"Education center"
+],
+"type": "Education center",
+"street": "Carrer d'Amadeu Vives, 5, Bloc 1, Baix C",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34877055185",
+"web": "https://grupotarraco.com/",
+"rating": 4.3,
+"votes": 393,
+"lat": 41.0774614,
+"lon": 1.1775598,
+"sub": "edu",
+"sec": "comprar",
+"slug": "grup-tarraco-formacio"
 },
 {
 "cid": "4508018158480293347",
@@ -14423,6 +16117,46 @@
 "slug": "khalid-multiserveis"
 },
 {
+"cid": "9017622398168817620",
+"name": "WashaLo Lavanderia Autoservei",
+"cats": [
+"Laundromat"
+],
+"type": "Laundromat",
+"street": "Carrer de Marcos Redondo, 7A, Local 3",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34698959744",
+"web": "https://www.washalo.com/",
+"rating": 4.6,
+"votes": 263,
+"lat": 41.0750455,
+"lon": 1.1797602,
+"sub": "pro",
+"sec": "comprar",
+"slug": "washalo-lavanderia-autoservei"
+},
+{
+"cid": "16638428657604247387",
+"name": "BusPlana La Pineda",
+"cats": [
+"Bus tour agency"
+],
+"type": "Bus tour agency",
+"street": "Passeig de Pau Casals, 45",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977553680",
+"web": "http://www.busplana.com/",
+"rating": 4.2,
+"votes": 138,
+"lat": 41.068637,
+"lon": 1.1772391,
+"sub": "pro",
+"sec": "comprar",
+"slug": "busplana-la-pineda"
+},
+{
 "cid": "5693152712803768972",
 "name": "Inmobiliaria Barnamar Salou",
 "cats": [
@@ -14923,6 +16657,66 @@
 "sub": "immo",
 "sec": "comprar",
 "slug": "gestio-luceno"
+},
+{
+"cid": "12149975256389096146",
+"name": "Servicios Inmobiliarios Sant Just",
+"cats": [
+"Real estate agency"
+],
+"type": "Real estate agency",
+"street": "Passeig de Pau Casals, 113",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977371151",
+"web": "https://www.sant-just.com/",
+"rating": 4.9,
+"votes": 446,
+"lat": 41.079754,
+"lon": 1.1836379,
+"sub": "immo",
+"sec": "comprar",
+"slug": "servicios-inmobiliarios-sant-just"
+},
+{
+"cid": "13192983371265930051",
+"name": "Grasset Serveis Immobiliaris",
+"cats": [
+"Real estate agency"
+],
+"type": "Real estate agency",
+"street": "Passeig de Pau Casals, 104",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977371778",
+"web": "http://www.grasset.es/",
+"rating": 4.9,
+"votes": 291,
+"lat": 41.0789938,
+"lon": 1.1835857,
+"sub": "immo",
+"sec": "comprar",
+"slug": "grasset-serveis-immobiliaris"
+},
+{
+"cid": "12665245958891568528",
+"name": "Just Oliver",
+"cats": [
+"Real estate agency"
+],
+"type": "Real estate agency",
+"street": "Carrer de Marcos Redondo, 7",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977533808",
+"web": "https://justoliver.net/",
+"rating": 4.8,
+"votes": 137,
+"lat": 41.0749969,
+"lon": 1.1796342,
+"sub": "immo",
+"sec": "comprar",
+"slug": "just-oliver"
 },
 {
 "cid": "12878941306711870287",
@@ -15448,6 +17242,26 @@
 "sub": "motor",
 "sec": "comprar",
 "slug": "oasis-del-coche"
+},
+{
+"cid": "5365580844644375894",
+"name": "Shell La Pineda",
+"cats": [
+"Gas station"
+],
+"type": "Gas station",
+"street": "Passeig de Pau Casals, 152",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34699357806",
+"web": "",
+"rating": 3.8,
+"votes": 320,
+"lat": 41.0858385,
+"lon": 1.1826749,
+"sub": "motor",
+"sec": "comprar",
+"slug": "shell-la-pineda"
 },
 {
 "cid": "11424375192704865613",
@@ -16390,5 +18204,25 @@
 "sub": "oci",
 "sec": "vino",
 "slug": "bela-s-park"
+},
+{
+"cid": "9373704178053124561",
+"name": "Pk2 Disco",
+"cats": [
+"Night club"
+],
+"type": "Night club",
+"street": "Passeig de Pau Casals",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "",
+"web": "",
+"rating": 3.5,
+"votes": 300,
+"lat": 41.0708763,
+"lon": 1.1782972,
+"sub": "oci",
+"sec": "vino",
+"slug": "pk2-disco"
 }
 ]

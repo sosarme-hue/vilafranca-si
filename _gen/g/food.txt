@@ -48,3 +48,7 @@
 8160591358263140244|Vinyes del Terrer|Winery;Wine store|Camí del Terrer, s/n, 43480 Vila-seca|+34696477583|http://www.vinyesdelterrer.com/|4.8|100|41.0951798|1.1478249|1
 15205868689763892787|La Violeta Càtering & Events|Caterer|Carrer de la Riera, 86, 43480 Vila-seca|+34618643555|http://www.lavioletaevents.com/es/|4.1|94|41.1122691|1.1423043|1
 456886838559026852|Panaderia Mármol|Bakery|Carrer de Tarragona, 10, 43480 Vila-seca|+34977395032||4.8|88|41.1105259|1.1484143|1
+5233305884812351992|Condis Express La Pineda|Supermarket|Passeig de Pau Casals, 109, 43481 La Pineda|+34977374035|http://www.condis.es/|4.1|322|41.0791354|1.1830381|1
+3886962149059327381|Supermercats Michelangelo V|Supermarket;Bakery|Passeig de Pau Casals, 45, 43481 La Pineda|+34977371252||4.0|1045|41.0690721|1.1774572|1
+130519235614591989|Supermercat Núria|Supermarket|Carrer de la Punta del Cavall, 80|+34977372278||4.3|250|41.0586707|1.167585|1
+12828323663752573712|Carrefour Express Ginesta|Supermarket|Carrer de la Ginesta, 3|+34914908900|https://www.carrefour.es/|4.0|128|41.0617984|1.1632758|1

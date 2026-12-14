@@ -84,3 +84,4 @@
 17941600019677555275|CajadeCarton.es|Packaging supply store|Carrer del Mas de l'Abat, 126, 43480 Vila-seca|+34646887054|https://www.cajadecarton.es/|4.6|106|41.1157831|1.148352|1
 17259234495687609458|Hiper China Vila-seca|Bazar|Carrer de la Riera, 86, 43480 Vila-seca|+34977432565||4.5|104|41.1122339|1.1422506|1
 12812802303150017445|Llibreria Vanessa|Book store|Av. de la Verge de Montserrat, 2, 43480 Vila-seca|+34977376045||4.5|87|41.1091993|1.1431967|1
+579820748145683069|R.C.C. Magic Sport|Outdoor sports store|Passeig de Pau Casals, 51, Loc 6-7, 43481 La Pineda|+34662284477||4.9|170|41.0720797|1.1791678|1

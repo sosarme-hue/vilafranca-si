@@ -23,3 +23,6 @@
 2127497863462325296|InmoBooking|Real estate agency|Carrer Major, 15, Local 1|+34605947089|https://inmobooking.com/|4.0|65|41.0767031|1.1353395|1
 17383054169978154933|ServiGestio Vila-seca|Real estate agent|Av. de Ramon d'Olzina, 42, 43480 Vila-seca|+34977376006|http://www.servigestio.com/|4.9|189|41.1078759|1.145706|1
 5925056587129207066|Gestió Luceño|Real estate agency|Carrer de la Riera, 65, 43480 Vila-seca|+34652230588|http://gestioluceno.com/|4.9|159|41.1116551|1.1425224|1
+12149975256389096146|Servicios Inmobiliarios Sant Just|Real estate agency|Passeig de Pau Casals, 113, 43481 La Pineda|+34977371151|https://www.sant-just.com/|4.9|446|41.079754|1.1836379|1
+13192983371265930051|Grasset Serveis Immobiliaris|Real estate agency|Passeig de Pau Casals, 104, 43481 La Pineda|+34977371778|http://www.grasset.es/|4.9|291|41.0789938|1.1835857|1
+12665245958891568528|Just Oliver|Real estate agency|Carrer de Marcos Redondo, 7, 43481 La Pineda|+34977533808|https://justoliver.net/|4.8|137|41.0749969|1.1796342|1

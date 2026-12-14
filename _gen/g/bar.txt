@@ -112,3 +112,26 @@
 12036375207771396042|Fleca & Cafè|Cafe;Bakery|Carrer del Requet de Fèlix, 34, 43480 Vila-seca|||4.5|108|41.1104522|1.1492638|1
 640342640143607861|Café Chineas|Espresso bar|Av. de l'Alcalde Pere Molas, 12, 43480 Vila-seca|+34643453133||4.4|98|41.1058682|1.1493711|1
 12446581361982940327|Oh! Que Bo Cafè Bar|Cafe|Plaça Parc de la Riera, 3, 43480 Vila-seca||https://cafeteriavilaseca.com/|4.6|90|41.1084367|1.1449238|1
+1681143209823015458|Gelateria Sanchís|Ice cream shop;Coffee shop|Passeig de Pau Casals, 81, 43481 La Pineda|+34977371216||4.2|767|41.075641|1.1809567|1
+12008186837758819780|Insytus|Cafe|Passeig de Pau Casals, 75, 43481 La Pineda|+34977371553||4.3|679|41.0749241|1.180717|1
+18321600695553122218|Graffiti Disco-Bar|Piano bar;Cocktail bar|Passeig de Pau Casals, 61, 43481 La Pineda|+34649746404|http://www.graffitidiscobar.com/|4.1|551|41.0716359|1.1788825|1
+6366633145631198365|La Luz del Faro|Bar|Carrer de la Punta del Cavall, 80|+34977371823||4.1|547|41.0586707|1.167585|1
+3171665589605056724|Adictoss Açaí Heladeria La Pineda|Frozen yogurt shop;Ice cream shop|Passeig de Pau Casals, 69, Loc 38, 43481 La Pineda|+34601525365||4.7|542|41.0736379|1.1797587|1
+7635027787508734931|Cafè del Far Salou|Tapas bar;Pub|Carrer de la Cala Crancs, 2|+34683558096|https://www.facebook.com/cafedelfar/|4.5|526|41.0587403|1.1675712|1
+10133329490841256020|Bar Potorrito|Bar|Ctra. de la Costa, 117|+34688387378||4.3|474|41.0648101|1.1755953|1
+14284300150529302717|Bar Tropic|Bar|Carrer d'Amadeu Vives, 69, 43481 La Pineda|+34600857798||3.8|443|41.0850364|1.1875625|1
+9668159662100175063|Veinti3 Bar de Tapas|Tapas bar|Carrer de Marcos Redondo, 5, 43481 La Pineda|+34677843716||4.6|397|41.0749303|1.1800493|1
+243081077530043432|Guingueta Arena Beach|Stand bar|Passeig de Pau Casals, 43481 La Pineda|+34629604930||4.5|347|41.0742222|1.1812281|1
+12541006152404200430|Sublime Beach|Snack bar|Ctra. de la Costa, 80|+34685764283||4.6|304|41.0649416|1.1762779|1
+5873357103600677774|El Rincón de Anna|Cafe|Passeig de Pau Casals, 43481 La Pineda|+34631829447||3.5|296|41.0749939|1.180344|1
+11674459126313558733|Gelatus Gelateria La Pineda|Ice cream shop|Passeig de Pau Casals, local 34, 43481 La Pineda|+34669313324||3.5|290|41.0734617|1.179714|1
+1289917960635147190|Bar Musical Asuuucar|Piano bar|Passeig de Pau Casals, 27, Loc 27-28, 43481 La Pineda|+34977915162||4.1|284|41.0733756|1.1797662|1
+7652337980141286934|llaollao La Pineda|Frozen yogurt shop|Carrer de Marcos Redondo, 2, 43481 La Pineda|||4.0|777|41.07507|1.180564|1
+5041102518408937119|Batucada La Pineda|Piano bar;Cocktail bar|Passeig de Pau Casals, 33, 43481 La Pineda|+34619140593|https://batucadalapineda.es/|3.9|769|41.071852|1.1789115|1
+587892104690336823|Diablo|Bar|Carrer de Montserrat Caballé, 18, 43481 La Pineda|+34977371590||4.6|252|41.0786988|1.179091|1
+11889506782069406547|Bar Coen|Bar|Carrer de Joaquim Serra, 43481 La Pineda|+34661412394||4.0|243|41.0865764|1.1847166|1
+13307591840047567472|Cafeteria Obrador Artis@n|Coffee shop;Cake shop|Passeig de Pau Casals, 2, 43481 La Pineda|+34877915242||3.7|241|41.0749918|1.1804901|1
+5868632441672866617|Chiringuito Marina La Pineda|Bar & grill;Stand bar|Passeig de Pau Casals, 104, 43481 La Pineda|+34684713164||4.5|186|41.0785922|1.1842777|1
+3400160202786508646|Bar Europa Playa|Bar|Passeig de Pau Casals, 114, 43481 La Pineda|+34631223932||3.9|157|41.0811625|1.184107|1
+4503638681118172139|Casa Nostra Beach|Tapas bar|Passeig de Pau Casals, 92, 43481 La Pineda|||4.2|142|41.0771053|1.1830312|1
+5307843214434241261|El Petit de l'Ana|Tapas bar|Carrer de Marcos Redondo, 8, Loc 2, 43481 La Pineda|||4.8|133|41.0752333|1.1799649|1

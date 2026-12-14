@@ -37,3 +37,5 @@
 2102889680313505119|Clínica Dental Dra. Sonia Ruiz Castillo|Dental clinic|Carrer de Francesc Martí Padró, 2, 43480 Vila-seca|+34977390200|http://www.dentalvilaseca.com/|4.8|174|41.1105439|1.149581|1
 5059452932101098423|Can Racó Clíniques Veterinàries|Animal hospital;Veterinarian|Av. de la Generalitat, 42, 43480 Vila-seca|+34977395149|https://www.vetscanraco.com/|4.4|125|41.1118711|1.1414926|1
 12374705041195920198|Farmàcia Domingo|Pharmacy|Av. de Ramon d'Olzina, 42, 43480 Vila-seca|+34977395086||4.6|90|41.1078304|1.1459789|1
+2012215547532228124|Farmàcia La Pineda Masot-Alustiza|Pharmacy|Passeig de Pau Casals, 85, 43481 La Pineda|+34977371111||3.9|262|41.0762221|1.181048|1
+5842675265802445098|Can Racó Clíniques Veterinàries La Pineda|Animal hospital;Veterinarian|Carrer d'Amadeu Vives, 2, 43481 La Pineda|+34977371211|http://www.vetscanraco.com/|4.7|120|41.075038|1.1769016|1

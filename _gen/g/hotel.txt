@@ -79,3 +79,12 @@
 15049669688752880601|Apartamentos Indasol|Apartment complex|Carrer de la Ciutat de Reus, 4|+34977382286|http://www.apartamentosindasol.com/|3.9|78|41.0797452|1.1302249|1
 11153030568849614839|Apartbeach Costa Dorada|Holiday apartment;Apartment rental agency|Carrer del Nord, 4|+34640960567|https://apartbeach.com/|4.2|75|41.0771003|1.1320744|1
 15338440230158489837|Hostal Salvadó|Hotel|Plaça de l'Església, 18, 43480 Vila-seca|+34977390921||3.6|112|41.111036|1.1454885|1
+18319736791294977648|Oassium Hotel Adults Only|Wellness hotel|Passeig de Pau Casals, 53, 43481 La Pineda|+34977358050|https://www.estivalgroup.com/|4.6|586|41.0699608|1.1774861|1
+7419355155805806103|Estival Park Marena|Hotel|Carrer del Camí del Racó, 19, 43481 La Pineda|+34977358050|https://www.estivalgroup.com/|4.0|446|41.0685538|1.1746399|1
+5657988400190118439|Salou4you Apartaments|Apartment complex|Carrer de la Torre Alta, 15|+34977351105|https://apolosuites.com/|2.8|359|41.064054|1.177141|1
+5507374421490067016|Apolo Suites Rentalmar|Holiday apartment|Carrer de la Torre Alta, 15|+34977351105|https://apolosuites.com/|3.2|358|41.0638983|1.1770929|1
+8617126366651472556|Hotel SunClub CalaVinya|Hotel|Carrer de les Pedres Fogueres, 4|+34977373032|https://www.sunclubcalavinya.com/|4.3|286|41.0611948|1.164855|1
+2913164345256014682|Apartamento Paradis Playa|Holiday apartment|Carrer de Plácido Domingo, 2, 43481 La Pineda|+34670278866||4.2|233|41.0826121|1.1867618|1
+10315536363546414636|Pineda Park Apartaments|Apartment complex|Carrer d'Amadeu Vives, 32, 43481 La Pineda|+34977371117|https://www.pinedapark.com/|4.7|165|41.0814365|1.1824954|1
+17448433091238756060|Apartamentos Los Juncos|Apartment complex|Passeig de Pau Casals, 137, 43481 La Pineda|+34649236333|http://www.apartamentosbesasfin.com/|4.4|126|41.0828409|1.1828506|1
+16301193657749621535|Estival Park Apartamentos|Apartment complex;Resort hotel|Carrer del Camí del Racó, 15, 43481 La Pineda|+34977358050|https://www.estivalgroup.com/|4.0|117|41.0692652|1.1746741|1

@@ -26,3 +26,5 @@
 12545879769299179039|Grupo Garin|Cleaners|Pol. Ind. Alba, Carrer de Barenys, 6, Nau 4, 43480 Vila-seca|+34673359123|http://www.grupogarin.es/|5.0|125|41.1157603|1.1497645|1
 9154247658817259414|Huellitas Perruqueria Canina|Pet groomer|Carrer de Josep Vicenç Foix, 7, 43480 Vila-seca|+34640975883||5.0|98|41.105439|1.1489192|1
 733623089360090515|Khalid Multiserveis|Consultant;Legal services|Carrer de la Riera, 37, 43480 Vila-seca|+34640646524|https://sjuridicokym.com/|4.3|88|41.110298|1.1441867|1
+9017622398168817620|WashaLo Lavanderia Autoservei|Laundromat|Carrer de Marcos Redondo, 7A, Local 3, 43481 La Pineda|+34698959744|https://www.washalo.com/|4.6|263|41.0750455|1.1797602|1
+16638428657604247387|BusPlana La Pineda|Bus tour agency|Passeig de Pau Casals, 45, 43481 La Pineda|+34977553680|http://www.busplana.com/|4.2|138|41.068637|1.1772391|1

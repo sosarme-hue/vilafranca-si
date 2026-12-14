@@ -5,3 +5,4 @@
 8111827776197825426|Novatècnica Centre de Formació|Training center|Av. de la Vila del Comú, 10, 43480 Vila-seca|+34977556031|https://www.novatecnica.es/|4.9|162|41.1172584|1.1515701|1
 11921508017059230613|Always Makeup Escola de Maquillatge|Make-up artist;School|Pol. Ind. Alba, Carrer de la Vila dels Olzina, 2, Nau 6, 43480 Vila-seca|+34689712033|https://alwaysmakeup.es/|5.0|122|41.1146581|1.1490903|1
 14101984742542849508|Autoescola Montaña Vila-seca|Driving school|Av. de Ramon d'Olzina, 7, 43480 Vila-seca|+34977376424||4.9|118|41.1082416|1.142705|1
+11724452256877278417|Grup Tarraco Formació|Education center|Carrer d'Amadeu Vives, 5, Bloc 1, Baix C, 43481 La Pineda|+34877055185|https://grupotarraco.com/|4.3|393|41.0774614|1.1775598|1

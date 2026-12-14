@@ -214,3 +214,38 @@
 7815270001269399493|Restaurante Choto's|Tapas restaurant|Plaça dels Països Catalans, 2, 43480 Vila-seca|+34624539675||4.5|115|41.1074205|1.1484886|1
 4888764442780100900|Restaurante Mi Sushi|Japanese restaurant;Sushi restaurant|Av. de la Verge de Montserrat, 36, 43480 Vila-seca|+34977788619||4.0|111|41.1118648|1.1437926|1
 13256168031060832909|El Paraíso|Italian restaurant|Av. de Ramon d'Olzina, 89, local 10, 43480 Vila-seca|+34877215218||4.4|105|41.109729|1.1533827|1
+4670378809488272001|Restaurante Porto Alegre|Restaurant;Mediterranean restaurant|Carrer d'Alfredo Kraus, 7, 43481 La Pineda|+34977370114||4.0|728|41.0785507|1.180978|1
+2762652241953830805|Restaurant Blau La Pineda|Mediterranean restaurant|Passeig de Pau Casals, 45, 43481 La Pineda|+34977370475|https://www.restaurantblaulapineda.com/|3.9|646|41.0689301|1.177385|1
+13235612365943383809|Bar Restaurante Carolina Beach|Bar & grill;Mediterranean restaurant|Passeig de Pau Casals, 92, 43481 La Pineda|||4.2|599|41.0770106|1.18296|1
+15622048360698408823|Bar Restaurante Los Faroles|Family restaurant;Bar|Carrer de Victòria dels Àngels, 15, 43481 La Pineda|+34977371875||4.1|594|41.0825343|1.1847784|1
+14127449290623848781|Burguer Casablanca|Hamburger restaurant;Cocktail bar|Passeig de Pau Casals, 69, 43481 La Pineda|||4.4|582|41.0739631|1.179905|1
+7461451484222831221|Aires del Sur|Restaurant;Churreria|Passeig de Pau Casals, 97, 43481 La Pineda|+34977371610||4.2|559|41.0774802|1.1815965|1
+12272042020714387398|La Pineda Snack Kebab House|Restaurant;Kebab shop|Passeig de Pau Casals, 114, Loc 1, 43481 La Pineda|+34877053548||4.0|484|41.081305|1.1842239|1
+18124571140143462122|Restaurant Can Costa|Mediterranean restaurant|Passeig de Pau Casals, 76-78, 43481 La Pineda|+34977371182||3.9|475|41.0756059|1.1817648|1
+11923940964816403349|Restaurant El Cruixent|Mediterranean restaurant|Carrer de Montserrat Caballé, 5, 43481 La Pineda|+34977370284||4.5|446|41.0772834|1.1807512|1
+11216771127259567449|Restaurant Camenea|Restaurant|Carrer d'Emili Vendrell, 5, 43481 La Pineda|+34669318394||4.5|438|41.0793643|1.1828392|1
+16297532187571679885|Bar Restaurant Casa Ana|Bar & grill|Passeig de Pau Casals, 133, 43481 La Pineda|+34640306768||4.6|414|41.0820247|1.1835028|1
+1276345866318727054|Mateu & Domi|Takeout restaurant;Mediterranean restaurant|Carrer de Montserrat Caballé, 9, 43481 La Pineda|+34722319655||3.8|398|41.0776543|1.1801535|1
+5301866286081182467|Restaurant La Caleta|Spanish restaurant;Bar|Carrer de Pep Ventura, 25, 43481 La Pineda|+34977372513||3.9|368|41.0817726|1.1844446|1
+14171778570792906756|Restaurant Mestres|Restaurant;Mediterranean restaurant|Passeig de Pau Casals, 66, 43481 La Pineda|+34622706946||3.9|358|41.074865|1.1813293|1
+870165161670631145|Restaurant Obsidiana|Restaurant|Passeig de Pau Casals, 113, 43481 La Pineda|+34635624302|https://restauranteobsidiana.com/|4.3|346|41.079586|1.1835474|1
+14203151917030343241|MIKA Restaurant|Restaurant;Bar & grill|Passeig de Pau Casals, 51, 43481 La Pineda|+34977373099||2.5|333|41.072499|1.179234|1
+366412000193178137|108 Restaurant & Chill Out|Mediterranean restaurant;Cocktail bar|Passeig de Pau Casals, 108, 43481 La Pineda|+34687402927||4.1|306|41.0800804|1.1845321|1
+4442706429241015492|Polleria Llort i Mari|Chicken shop;Restaurant|Carrer de Pep Ventura, 12, 43481 La Pineda|+34617835928||4.4|301|41.0801301|1.1821601|1
+6298769922254594991|Sebas Taberna|Restaurant|Passeig de Pau Casals, 43481 La Pineda|+34646651579||4.4|288|41.0742652|1.1794303|1
+4954420347425871783|Restaurant La Tostadica|Restaurant|Carrer d'Enrico Caruso, 11, 43481 La Pineda|+34977371441||3.9|285|41.0777822|1.1784163|1
+774872014702492848|Pollos a l'Ast Don Pechugas|Chicken shop;Takeout restaurant|Passeig de Pau Casals, 137, 43481 La Pineda||https://donpechugas.com/|4.4|278|41.0831849|1.1829198|1
+6323019655324942264|Restaurant Can Ferré|Restaurant|Carrer de Pep Ventura, 43481 La Pineda|+34977370154||4.1|268|41.0817116|1.1842328|1
+12211395547081123320|Bar Restaurant El Chiringuito|Bar;Restaurant|Ctra. de la Costa, 41|+34977373185||4.0|264|41.0613509|1.1702609|1
+12763867789442758376|Sabors de la Meva Terra|Restaurant|Carrer d'Emili Vendrell, 4, 43481 La Pineda|+34643905765|https://saboresdemitierralapineda.com/|4.2|238|41.0793894|1.1831322|1
+9484426787064991152|Bar Restaurant El Trasgu|Restaurant|Passeig de Pau Casals, 117, 43481 La Pineda|||4.6|230|41.0808938|1.1835896|1
+3560405558707946812|Los Cabrones Restaurant Bar|Restaurant|Carrer d'Amadeu Vives, 34, 43481 La Pineda|+34635106957||4.6|224|41.0820835|1.1831241|1
+4747623606022198831|Teerum GastroBar|Bar & grill|Passeig de Pau Casals, s/n, 43481 La Pineda|+34977371580|https://www.estivalgroup.com/teerum-gastrobar.html|3.8|216|41.0698092|1.1757894|1
+15182924091548704332|Papa's Belgas|Restaurant;Bar|Carrer d'Hipòlit Lázaro, 8, L9, 43481 La Pineda|+34622653873|http://www.papasbelgas.es/|4.9|191|41.0744618|1.1788518|1
+10140506073853011934|La Vasca 2.0|Restaurant|Carrer de Marcos Redondo, 10, 43481 La Pineda|||4.0|182|41.0754003|1.1795908|1
+817958838173229115|Restaurant Tennis Salou H2O|Restaurant;Mediterranean restaurant|Carrer de l'Avenc, 37|||4.3|159|41.0804911|1.1655211|1
+680064402384433387|Restaurant Castilla|Restaurant;Bar & grill|Carrer d'Emili Vendrell, 3, 43481 La Pineda|||3.8|152|41.0793894|1.1827906|1
+9465870669271416134|La Torre Pizzeria|Pizza restaurant|Passeig de Pau Casals, 114, local 1, 43481 La Pineda|||4.8|151|41.0810394|1.1840589|1
+1168702397910860084|Frankfurt's by Casa Arturo|Fast food restaurant|Carrer de Marcos Redondo, 9, local 2, 43481 La Pineda|||4.7|140|41.0753075|1.1792581|1
+15956866760720689687|AMA Sports Bar & Pizzeria|Pizza restaurant;Sports bar|Carrer de Montserrat Caballé, 11, 43481 La Pineda|+34877643005||4.9|117|41.0778718|1.1797793|1
+3310845768276150279|My Happy Place|Colombian restaurant|Passeig de Pau Casals, 78, 43481 La Pineda|+34641365458||4.9|116|41.07552|1.1819501|1
