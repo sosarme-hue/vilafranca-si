@@ -82,9 +82,8 @@
       const lines = [f.service.options[f.service.selectedIndex].text, f.biz.value.trim(), f.msg.value.trim()];
       if (f.origin.value) lines.push(G.origin + ': ' + f.origin.value);
       const r = $('.result', f);
-      r.innerHTML = `<label>${G.draftLabel}<textarea readonly rows="7"></textarea></label><div class="row"><button type="button" class="link copy">${G.copy}</button><a class="link mail">${G.mail} →</a><a class="link web" target="_blank" rel="noopener">${G.open} →</a></div><p class="copymsg" role="status"></p>`;
+      r.innerHTML = `<label>${G.draftLabel}<textarea readonly rows="7"></textarea></label><div class="row"><button type="button" class="link copy">${G.copy}</button><a class="link mail">${G.mail} →</a></div><p class="copymsg" role="status"></p>`;
       const ta = $('textarea', r); ta.value = lines.join('\n\n');
-      $('a.web', r).href = G.contactUrl;
       $('a.mail', r).href = 'mailto:' + G.email + '?subject=' + encodeURIComponent('Guias.ai · ' + lines[0]) + '&body=' + encodeURIComponent(ta.value);
       $('.copy', r).onclick = async () => {
         const msg = $('.copymsg', r);
