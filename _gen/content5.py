@@ -9,7 +9,7 @@ def L3(x, lang): return x if isinstance(x, str) else x[LI[lang]]
 
 # streets: palabras para reconocer los negocios del directorio que están en las calles principales del barrio
 BARRIS = [
- dict(key='centre', slug=L('centro', 'centre', 'old-town'), name=L('Centro', 'Centre', 'Old town (Centre)'),
+ dict(key='centre', fest=L('La Festa Major de Sant Fèlix (29 y 30 de agosto) tiene su escenario principal aquí: la plaça de la Vila, la de Sant Joan y la de Jaume I acogen los castells, las bajadas, los bailes y el bestiario. En diciembre, la Fira del Gall llena las Ramblas y el centro.', "La Festa Major de Sant Fèlix (29 i 30 d'agost) té l'escenari principal aquí: la plaça de la Vila, la de Sant Joan i la de Jaume I acullen els castells, les baixades, els balls i el bestiari. Al desembre, la Fira del Gall omple les Rambles i el centre.", 'The Festa Major of Sant Fèlix (29 and 30 August) has its main stage here: Plaça de la Vila, Plaça de Sant Joan and Plaça de Jaume I host the castells, processions, dances and festival beasts. In December the Fira del Gall fair fills the Ramblas and the centre.'), c=(41.3462, 1.699), slug=L('centro', 'centre', 'old-town'), name=L('Centro', 'Centre', 'Old town (Centre)'),
   where=L('El corazón de la ciudad, dentro del anillo de las Ramblas', 'El cor de la ciutat, dins l\'anella de les Rambles', 'The heart of town, inside the ring of the Ramblas'),
   photos=['f-placajaume', 'f-casavila', 'p-ajunt', 'f-mercat', 'p-santjoanpl', 'f-rambla'],
   lead=L('La antigua villa amurallada y su primer ensanche: aquí están la basílica, el Vinseum, la Casa de la Vila, los mercados y casi todo el comercio de proximidad.',
@@ -35,7 +35,7 @@ BARRIS = [
   sights=['basilica', 'vinseum', 'placa-vila', 'placa-jaume', 'palau-balta', 'sant-joan', 'sant-francesc', 'cal-figarot', 'ramblas'],
   streets=['Parellada', 'Rambla de Sant Francesc', 'Rambla de Nostra Senyora', 'Rambla de Sant Josep', 'Ferrers', 'Constitució', 'Carrer de la Palma', 'Carrer de la Cort', 'Carrer de la Font', 'Santa Clara', 'Jaume I', 'Plaça de Sant Joan', 'Carrer de Sant Joan', 'Plaça de la Vila', 'Carrer del Casal', 'Carrer del Coll', 'Cal Bolet', 'Santa Maria']),
 
- dict(key='santjulia', slug=L('sant-julia', 'sant-julia', 'sant-julia'), name=L('Sant Julià', 'Sant Julià', 'Sant Julià'),
+ dict(key='santjulia', fest=L('En junio se celebra la Festa del Barri de Sant Julià, organizada por la Associació Veïnal de Sant Julià, con conciertos en la plaça de la Sardana y actividades como las jornadas de puertas abiertas en el rocódromo del Centre Excursionista del Penedès. El barrio tiene su propia águila festiva, presentada en la fiesta de 2015. A finales de agosto, la Capta de la Festa Major para en la plaça de la Sardana.', "Al juny se celebra la Festa del Barri de Sant Julià, organitzada per l'Associació Veïnal de Sant Julià, amb concerts a la plaça de la Sardana i activitats com les portes obertes al rocòdrom del Centre Excursionista del Penedès. El barri té la seva pròpia àliga festiva, presentada a la festa del 2015. A finals d'agost, la Capta de la Festa Major s'atura a la plaça de la Sardana.", "In June the Festa del Barri de Sant Julià is held, organised by the Sant Julià residents' association, with concerts in Plaça de la Sardana and activities such as open days at the Centre Excursionista del Penedès climbing wall. The district has its own festival eagle, presented at the 2015 festival. At the end of August the Festa Major collection parade (Capta) stops in Plaça de la Sardana."), c=(41.347, 1.6905), slug=L('sant-julia', 'sant-julia', 'sant-julia'), name=L('Sant Julià', 'Sant Julià', 'Sant Julià'),
   where=L('Al oeste del centro, hasta la zona deportiva', 'A l\'oest del centre, fins a la zona esportiva', 'West of the centre, out to the sports grounds'),
   photos=['p-santjulia', 'p-rellotgesj', 'p-aligasj'],
   lead=L('El segundo barrio más poblado de Vilafranca, con el parque de Sant Julià, el Pla del Diable y toda la zona deportiva municipal.',
@@ -57,7 +57,7 @@ BARRIS = [
          (L('Ideal para', 'Ideal per a', 'Best for'), L('Familias y gente que hace deporte', 'Famílies i gent que fa esport', 'Families and sporty people'))],
   sights=[], streets=['Catalunya', 'Sant Fèlix', 'Pla del Diable', 'Carrer de Sant Julià']),
 
- dict(key='espirall', slug=L('espirall', 'espirall', 'espirall'), name=L('L\'Espirall', 'L\'Espirall', 'L\'Espirall'),
+ dict(key='espirall', fest=L('El barrio celebra sus propias fiestas, con pregón incluido. A finales de agosto, la Capta de la Festa Major, que recorre los barrios anunciando la fiesta, para en la plaça del Doctor Bonet.', "El barri celebra les seves pròpies festes, amb pregó inclòs. A finals d'agost, la Capta de la Festa Major, que recorre els barris anunciant la festa, s'atura a la plaça del Doctor Bonet.", 'The district holds its own festival, complete with an opening speech. At the end of August the Festa Major collection parade (Capta), which tours the districts announcing the festival, stops in Plaça del Doctor Bonet.'), c=(41.3545, 1.703), slug=L('espirall', 'espirall', 'espirall'), name=L('L\'Espirall', 'L\'Espirall', 'L\'Espirall'),
   where=L('Al norte de la ciudad', 'Al nord de la ciutat', 'In the north of town'),
   photos=['p-hospital'],
   lead=L('El barrio de los grandes servicios: el Hospital Comarcal de l\'Alt Penedès, el CAP Nord, los Mossos d\'Esquadra, los bomberos y el espacio joven La NAU.',
@@ -79,7 +79,7 @@ BARRIS = [
          (L('Ideal para', 'Ideal per a', 'Best for'), L('Pisos amplios y aparcamiento fácil', 'Pisos amplis i aparcament fàcil', 'Roomier flats and easy parking'))],
   sights=[], streets=['Espirall', 'Pelegrina', 'Cabanyes', 'Francesc Candel', 'Hospital Comarcal']),
 
- dict(key='poblenou', slug=L('poble-nou', 'poble-nou', 'poble-nou'), name=L('Poble Nou', 'Poble Nou', 'Poble Nou'),
+ dict(key='poblenou', fest=L('A finales de agosto, la Capta de la Festa Major, que recorre los barrios anunciando la fiesta, para en el parque del Tívoli.', "A finals d'agost, la Capta de la Festa Major, que recorre els barris anunciant la festa, s'atura al parc del Tívoli.", 'At the end of August the Festa Major collection parade (Capta), which tours the districts announcing the festival, stops in Tívoli park.'), c=(41.3415, 1.696), slug=L('poble-nou', 'poble-nou', 'poble-nou'), name=L('Poble Nou', 'Poble Nou', 'Poble Nou'),
   where=L('Al sur del centro, alrededor del parque del Tívoli', 'Al sud del centre, al voltant del parc del Tívoli', 'South of the centre, around Tívoli park'),
   photos=['p-tivoli', 'p-amalia'],
   lead=L('El barrio más poblado de Vilafranca, con el parque del Tívoli y la larga calle de Amàlia Soler llena de comercios.',
@@ -101,7 +101,7 @@ BARRIS = [
          (L('Ideal para', 'Ideal per a', 'Best for'), L('Familias y comercio de barrio', 'Famílies i comerç de barri', 'Families and local shopping'))],
   sights=[], streets=['Amàlia Soler', 'Bisbe Morgades', 'Carrer de Moja', 'Maria Manent']),
 
- dict(key='clotes', slug=L('les-clotes', 'les-clotes', 'les-clotes'), name=L('Les Clotes', 'Les Clotes', 'Les Clotes'),
+ dict(key='clotes', fest=L('A finales de agosto, la Capta de la Festa Major para en la calle de Torrelles de Foix. En 2026 el Ayuntamiento empezó en Les Clotes su programa de visitas de proximidad del alcalde a los barrios.', "A finals d'agost, la Capta de la Festa Major s'atura al carrer de Torrelles de Foix. El 2026 l'Ajuntament va començar a les Clotes el seu programa de visites de proximitat de l'alcalde als barris.", 'At the end of August the Festa Major collection parade (Capta) stops on Carrer de Torrelles de Foix. In 2026 the town council launched its programme of mayoral neighbourhood visits in Les Clotes.'), c=(41.35, 1.6958), slug=L('les-clotes', 'les-clotes', 'les-clotes'), name=L('Les Clotes', 'Les Clotes', 'Les Clotes'),
   where=L('Al noroeste del centro', 'Al nord-oest del centre', 'North-west of the centre'),
   photos=['p-escorxador'],
   lead=L('Un barrio pegado al centro, con la biblioteca Torras i Bages, el antiguo Escorxador y las plazas de la Verema y del Gas.',
@@ -121,9 +121,9 @@ BARRIS = [
          (L('Plazas', 'Places', 'Squares'), L('de la Verema, del Gas', 'de la Verema, del Gas', 'de la Verema, del Gas')),
          (L('Equipamientos', 'Equipaments', 'Facilities'), L('Biblioteca Torras i Bages, antiguo Escorxador', 'Biblioteca Torras i Bages, antic Escorxador', 'Torras i Bages library, old Escorxador')),
          (L('Ideal para', 'Ideal per a', 'Best for'), L('Vivir cerca del centro con más calma', 'Viure a prop del centre amb més calma', 'Living close to the centre, but quieter'))],
-  sights=[], streets=['Clotes', 'Escorxador', 'Verema', 'Plaça del Gas']),
+  sights=[], streets=['Clotes', 'Escorxador', 'Verema', 'Plaça del Gas', 'Torrelles de Foix']),
 
- dict(key='barceloneta', slug=L('barceloneta-sant-magi', 'barceloneta-sant-magi', 'barceloneta-sant-magi'), name=L('Barceloneta - Sant Magí', 'Barceloneta - Sant Magí', 'Barceloneta - Sant Magí'),
+ dict(key='barceloneta', fest=L('A finales de agosto, la Capta de la Festa Major para en la calle de Barba i Roca.', "A finals d'agost, la Capta de la Festa Major s'atura al carrer de Barba i Roca.", 'At the end of August the Festa Major collection parade (Capta) stops on Carrer de Barba i Roca.'), c=(41.348, 1.7062), slug=L('barceloneta-sant-magi', 'barceloneta-sant-magi', 'barceloneta-sant-magi'), name=L('Barceloneta - Sant Magí', 'Barceloneta - Sant Magí', 'Barceloneta - Sant Magí'),
   where=L('Al este del centro, alrededor de la estación', 'A l\'est del centre, al voltant de l\'estació', 'East of the centre, around the station'),
   photos=['estacio'],
   lead=L('El barrio de la estación de tren, con el aparcamiento de Cal Rodina y la salida natural hacia Barcelona.',
@@ -143,9 +143,9 @@ BARRIS = [
          (L('Aparcamiento', 'Aparcament', 'Parking'), L('Cal Rodina, junto a la estación', 'Cal Rodina, al costat de l\'estació', 'Cal Rodina, next to the station')),
          (L('Ejes', 'Eixos', 'Main streets'), L('Plaça de l\'Estació, avinguda de Barcelona, Muralla de Sant Magí', 'Plaça de l\'Estació, avinguda de Barcelona, Muralla de Sant Magí', 'Plaça de l\'Estació, Avinguda de Barcelona, Muralla de Sant Magí')),
          (L('Ideal para', 'Ideal per a', 'Best for'), L('Quien trabaja en Barcelona', 'Qui treballa a Barcelona', 'Barcelona commuters'))],
-  sights=[], streets=['Estació', 'Sant Magí', 'Av. de Barcelona', 'Avinguda de Barcelona']),
+  sights=[], streets=['Estació', 'Sant Magí', 'Av. de Barcelona', 'Avinguda de Barcelona', 'Barba i Roca']),
 
- dict(key='girada', slug=L('la-girada', 'la-girada', 'la-girada'), name=L('La Girada', 'La Girada', 'La Girada'),
+ dict(key='girada', fest=L('La Associació de Comerciants de La Girada organiza actividades en la rambla, como la castañada de otoño. A finales de agosto, la Capta de la Festa Major para en la rambla de la Girada.', "L'Associació de Comerciants de la Girada organitza activitats a la rambla, com la castanyada de tardor. A finals d'agost, la Capta de la Festa Major s'atura a la rambla de la Girada.", "The La Girada traders' association organises events on the rambla, such as the autumn chestnut festival. At the end of August the Festa Major collection parade (Capta) stops on the Rambla de la Girada."), c=(41.3372, 1.702), slug=L('la-girada', 'la-girada', 'la-girada'), name=L('La Girada', 'La Girada', 'La Girada'),
   where=L('Al sureste, junto a la estación de autobuses', 'Al sud-est, al costat de l\'estació d\'autobusos', 'South-east, by the bus station'),
   photos=['f-vinyesprim'],
   lead=L('Uno de los barrios más nuevos de Vilafranca, con la estación de autobuses, la larga rambla de la Girada y el parque del 1 d\'Octubre.',
@@ -167,7 +167,7 @@ BARRIS = [
          (L('Ideal para', 'Ideal per a', 'Best for'), L('Pisos nuevos con garaje', 'Pisos nous amb garatge', 'New flats with parking'))],
   sights=[], streets=['Girada', 'Mediterrània', '1 d\'Octubre']),
 
- dict(key='moli', slug=L('moli-d-en-rovira', 'moli-d-en-rovira', 'moli-d-en-rovira'), name=L('Molí d\'en Rovira', 'Molí d\'en Rovira', 'Molí d\'en Rovira'),
+ dict(key='moli', c=(41.3428, 1.706), slug=L('moli-d-en-rovira', 'moli-d-en-rovira', 'moli-d-en-rovira'), name=L('Molí d\'en Rovira', 'Molí d\'en Rovira', 'Molí d\'en Rovira'),
   where=L('En el extremo de la ciudad, junto a La Girada', 'A l\'extrem de la ciutat, tocant a la Girada', 'On the edge of town, next to La Girada'),
   photos=['f-vinyestardor'],
   lead=L('Un barrio de carácter industrial, con la calle del Comerç y sus bonitas fachadas, que linda con La Girada.',
@@ -212,15 +212,37 @@ def barri_cards(lang, exclude=None):
     return f'<div class="vf-sights">{h}</div>'
 
 
+import math
+def _d(a, b):
+    return math.hypot((a[0] - b[0]) * 111320, (a[1] - b[1]) * 83600)
+
+def barri_of(x):
+    """Barrio aproximado de una ficha: primero por calle, si no por cercanía (máx. 700 m)."""
+    st = (x.get('street') or '').lower()
+    for b in BARRIS:
+        if any(w.lower() in st for w in b['streets']): return b['key']
+    if not x.get('lat'): return None
+    p = (float(x['lat']), float(x['lon']))
+    best = min(BARRIS, key=lambda b: _d(p, b['c']))
+    return best['key'] if _d(p, best['c']) <= 700 else None
+
+SERV = ['farm', 'publ', 'clinic', 'park', 'mercat', 'cult', 'edu']
+
 def barri_biz(b):
-    out = []
-    for x in F:
-        s = x.get('street') or ''
-        if any(w.lower() in s.lower() for w in b['streets']):
-            out.append(x)
+    out = [x for x in F if barri_of(x) == b['key']]
     out.sort(key=lambda x: -(x.get('votes') or 0))
     return out
 
+PLACA_VILA = (41.3467, 1.6981); ESTACIO = (41.3448, 1.7032); BUS = (41.3378, 1.7015)
+def walk(a, b):
+    return max(1, round(_d(a, b) * 1.3 / 80))
+
+def bmap(lang, cur=None, pts=None, z=14, sm=False):
+    import json as _j
+    P = [[b['c'][0], b['c'][1], L3(b['name'], lang), barri_url(b, lang), 1 if b['key'] == cur else 0] for b in BARRIS]
+    P += pts or []
+    c = next((b['c'] for b in BARRIS if b['key'] == cur), (41.3452, 1.6990))
+    return f'<div class="vf-bmap{" vf-bmap--sm" if sm else ""}" data-c="{c[0]},{c[1]}" data-z="{z}" data-pts=\'{E(_j.dumps(P, ensure_ascii=False))}\' role="img" aria-label="Mapa"></div>'
 
 def barri_page(b, lang):
     from content4 import SIGHTS, sight_url
@@ -239,14 +261,26 @@ def barri_page(b, lang):
     more = [k for k in b['photos'] if has(k) and k != ph]
     gal = band(h2(T_('Fotos', 'Fotos', 'Photos')) + figs(lang, [(k, n, E(IMG[k].get('title', n).rsplit('.', 1)[0])) for k in more]), soft=True) if more else ''
     biz = barri_biz(b)
-    bz = band(h2(T_(f'Negocios y servicios en {n}', f'Negocis i serveis a {n}', f'Businesses and services in {n}')) +
-              f'<p class="vf-src">{T_("Fichas del directorio situadas en las calles principales del barrio.", "Fitxes del directori situades als carrers principals del barri.", "Directory listings on the main streets of the district.")}</p>' +
-              listing(lang, biz, None, page=24, show_zone=False, cta=False)) if len(biz) >= 3 else ''
+    serv = [x for x in biz if x['sub'] in SERV]
+    shops = [x for x in biz if x['sub'] not in SERV]
+    pts = [[float(x['lat']), float(x['lon']), E(x['name']), UF(x['slug'], lang), 2] for x in serv if x.get('lat')]
+    wk = (f'<ul class="vf-walk"><li>{T_("A pie hasta la plaça de la Vila", "A peu fins a la plaça de la Vila", "Walk to Plaça de la Vila")}: <b>~{walk(b["c"], PLACA_VILA)} min</b></li>'
+          f'<li>{T_("Hasta la estación de tren", "Fins a l\'estació de tren", "To the train station")}: <b>~{walk(b["c"], ESTACIO)} min</b></li>'
+          f'<li>{T_("Hasta la estación de autobuses", "Fins a l\'estació d\'autobusos", "To the bus station")}: <b>~{walk(b["c"], BUS)} min</b></li></ul>'
+          f'<p class="vf-src">{T_("Tiempos aproximados desde el centro del barrio. Líneas de autobús urbano y horarios en", "Temps aproximats des del centre del barri. Línies d\'autobús urbà i horaris a", "Approximate times from the middle of the district. Town bus lines and timetables on")} <a href="{U("transporte", lang)}">{T_("Transporte", "Transport", "Transport")}</a>.</p>')
+    mp = band(h2(T_(f'Mapa de {n}', f'Mapa de {n}', f'Map of {n}')) + bmap(lang, b['key'], pts, z=15) +
+              f'<p class="vf-src">{T_("Situación aproximada del barrio. Los puntos verdes son los servicios del barrio.", "Situació aproximada del barri. Els punts verds són els serveis del barri.", "Approximate location of the district. Green dots are local services.")}</p>' +
+              h2(T_('Cómo moverse', 'Com moure\'s', 'Getting around')) + wk)
+    fe = band(h2(T_('Fiestas y vida de barrio', 'Festes i vida de barri', 'Festivals and community life')) + f'<div class="vf-prose"><p>{E(L3(b["fest"], lang))}</p></div>', soft=True) if b.get('fest') else ''
+    sv = band(h2(T_(f'Servicios en {n}', f'Serveis a {n}', f'Services in {n}')) + listing(lang, serv, None, page=24, show_zone=False, cta=False)) if serv else ''
+    bz = band(h2(T_(f'Comercios, restaurantes y negocios en {n}', f'Comerços, restaurants i negocis a {n}', f'Shops, restaurants and businesses in {n}')) +
+              f'<p class="vf-src">{T_("Asignación aproximada según la calle y la ubicación en el mapa.", "Assignació aproximada segons el carrer i la ubicació al mapa.", "Approximate, based on street and map location.")}</p>' +
+              listing(lang, shops, None, page=24, show_zone=False, cta=False)) if shops else ''
     rel = band(h2(T_('Otros barrios', 'Altres barris', 'Other districts')) + barri_cards(lang, exclude=b['key']) +
                more_link(T_('Volver a Barrios de Vilafranca del Penedès', 'Torna a Barris de Vilafranca del Penedès', 'Back to Neighbourhoods of Vilafranca del Penedès'), U('barrios', lang)))
     src = band(f'<p class="vf-src">{T_("Fuentes: Viquipèdia, Inventari del Patrimoni Arquitectònic de Catalunya y Ajuntament de Vilafranca del Penedès.", "Fonts: Viquipèdia, Inventari del Patrimoni Arquitectònic de Catalunya i Ajuntament de Vilafranca del Penedès.", "Sources: Catalan Wikipedia, Catalan Architectural Heritage Inventory and Vilafranca del Penedès Town Council.")} <a href="{U("voz", lang)}">{T_("¿Ves un error? Avísanos", "Hi veus un error? Avisa\'ns", "Spotted a mistake? Tell us")}</a>.</p>')
     title = n + ' · ' + T_('Barrios de Vilafranca del Penedès', 'Barris de Vilafranca del Penedès', 'Neighbourhoods of Vilafranca del Penedès')
-    return title, L3(b['lead'], lang)[:155], head + art + gal + bz + rel + src, 'vivir'
+    return title, L3(b['lead'], lang)[:155], head + art + mp + fe + gal + sv + bz + rel + src, 'vivir'
 
 
 def barrios_index_body(lang):
@@ -255,6 +289,8 @@ def barrios_index_body(lang):
         'Vilafranca del Penedès se divide en ocho barrios: el Centro histórico, Sant Julià, L\'Espirall, Poble Nou, Les Clotes, Barceloneta - Sant Magí, La Girada y el Molí d\'en Rovira. Cada uno tiene su carácter: del casco medieval al barrio de la estación, de los grandes servicios del norte a los pisos nuevos de La Girada. Entra en cada uno para ver cómo es, qué hay y qué negocios encontrarás.',
         'Vilafranca del Penedès es divideix en vuit barris: el Centre històric, Sant Julià, l\'Espirall, el Poble Nou, les Clotes, Barceloneta - Sant Magí, la Girada i el Molí d\'en Rovira. Cadascun té el seu caràcter: del nucli medieval al barri de l\'estació, dels grans serveis del nord als pisos nous de la Girada. Entra a cadascun per veure com és, què hi ha i quins negocis hi trobaràs.',
         'Vilafranca del Penedès is divided into eight districts: the historic Centre, Sant Julià, L\'Espirall, Poble Nou, Les Clotes, Barceloneta - Sant Magí, La Girada and Molí d\'en Rovira. Each has its own character, from the medieval core to the station district and from the big public services in the north to the new flats of La Girada. Open each one to see what it is like, what is there and which businesses you will find.') + '</p></div>')
-    return (band(intro + barri_cards(lang)) +
+    mapa = band(h2(T_('Mapa de Vilafranca del Penedès por barrios', 'Mapa de Vilafranca del Penedès per barris', 'Map of Vilafranca del Penedès by district')) + bmap(lang, None, None, z=14) +
+                f'<p class="vf-src">{T_("Pulsa un barrio para ver su página. Situación aproximada.", "Prem un barri per veure la seva pàgina. Situació aproximada.", "Tap a district to open its page. Approximate locations.")}</p>')
+    return (band(intro) + mapa + band(barri_cards(lang)) +
             band(h2(T_('Vecindarios del término', 'Veïnats del terme', 'Outlying hamlets')) + figs(lang, [('p-perepau', 'Pere Pau', 'Pere Pau')]) + f'<div class="vf-prose"><p>{E(L3(VEINATS, lang))}</p></div>', soft=True) +
             band(f'<p class="vf-src">{T_("En el directorio puedes filtrar los negocios por zona (centro, norte, sur, este y oeste).", "Al directori pots filtrar els negocis per zona (centre, nord, sud, est i oest).", "In the directory you can filter businesses by area (centre, north, south, east and west).")} <a href="{U("directorio", lang)}">{T_("Ir al directorio", "Ves al directori", "Go to the directory")} →</a></p>'))

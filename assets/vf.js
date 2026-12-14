@@ -58,3 +58,27 @@
     if(box.getAttribute('data-view')==='map'){var mb=box.querySelector('.vf-toggle button[data-v=map]');if(mb)mb.click();}
   });
 })();
+/* Mapas de barrios: <div class="vf-bmap" data-c="lat,lon" data-z="14" data-pts='[[lat,lon,"nombre","url",esActual],...]'> */
+(function(){
+  var els=document.querySelectorAll('.vf-bmap');if(!els.length)return;
+  function go(){els.forEach(function(el){
+    var c=el.getAttribute('data-c').split(',').map(Number),z=+el.getAttribute('data-z')||14,pts=JSON.parse(el.getAttribute('data-pts')||'[]');
+    var m=L.map(el,{scrollWheelZoom:false}).setView(c,z);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(m);
+    pts.forEach(function(p){
+      var cur=p[4]===1,kind=p[4]===2;
+      var mk=kind?L.circleMarker([p[0],p[1]],{radius:6,color:'#fff',weight:2,fillColor:'#2e6b4f',fillOpacity:1}):
+        L.circle([p[0],p[1]],{radius:cur?330:260,color:'#7a1f3d',weight:cur?3:1.5,fillColor:'#7a1f3d',fillOpacity:cur?.28:.12});
+      mk.addTo(m);
+      var html=p[3]?'<a href="'+p[3]+'">'+p[2]+'</a>':p[2];
+      if(kind)mk.bindPopup(html);else mk.bindTooltip(html,{permanent:true,direction:'center',className:'vf-blabel'+(cur?' is-cur':''),interactive:!!p[3]});
+      if(!kind&&p[3])mk.on('click',function(){location.href=p[3];});
+    });
+  });}
+  function load(){
+    if(window.L&&window.L.map)return go();
+    var c=document.createElement('link');c.rel='stylesheet';c.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';document.head.appendChild(c);
+    var s=document.createElement('script');s.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';s.onload=go;document.head.appendChild(s);
+  }
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting;})){io.disconnect();load();}},{rootMargin:'300px'});els.forEach(function(e){io.observe(e);});}else load();
+})();

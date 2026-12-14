@@ -190,7 +190,7 @@ def page(lang, alts, title, desc, main, active=None, body_cls='', canonical=None
 <link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/assets/sitges-si.css"><link rel="stylesheet" href="/assets/global.min.css"><link rel="stylesheet" href="/assets/header.min.css"><link rel="stylesheet" href="/assets/content.min.css"><link rel="stylesheet" href="/assets/footer.min.css"><link rel="stylesheet" href="/assets/gfonts.css">
 <link rel="stylesheet" href="/assets/base-inline.css">
 <style>:root{{--ssi-sea:#7A1F3D;--ssi-sea-d:#561228;--ssi-sun:#E0A93B}}.ssi-btn--sea{{background:#7A1F3D}}</style>
-<link rel="stylesheet" href="/assets/vf.css?v=6">
+<link rel="stylesheet" href="/assets/vf.css?v=7">
 {extra_head}
 </head>
 <body class="wp-embed-responsive wp-theme-kadence ssi-site ssi-af2 {body_cls} footer-on-bottom link-style-standard content-title-style-hide content-width-fullwidth content-style-unboxed content-vertical-padding-hide non-transparent-header mobile-non-transparent-header">
@@ -202,7 +202,7 @@ def page(lang, alts, title, desc, main, active=None, body_cls='', canonical=None
 {footer(lang, alts)}
 </div>
 <script>window.kadenceConfig={{screenReader:{{expand:"Abrir",expandOf:"Abrir",collapse:"Cerrar",collapseOf:"Cerrar"}},breakPoints:{{desktop:"1024",tablet:768}},scrollOffset:0}};</script><script src="/assets/navigation.min.js" async></script>
-<script src="/assets/vf.js?v=2" defer></script><script src="/assets/search.js?v=3" defer></script>
+<script src="/assets/vf.js?v=3" defer></script><script src="/assets/search.js?v=3" defer></script>
 {scripts}
 </body></html>'''
 
