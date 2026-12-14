@@ -1,24 +1,50 @@
-8563484062214059506|La Tabernita de la Neia|Bar & grill|Ctra. de Barcelona, 67, 43882 Segur de Calafell|+34977673005||3.9|1270|41.1931446|1.6042885|1
-8420285738033162370|Disco Vip's Calafell|Night club|Carrer de Monturiol, 25, 43820 Calafell|+34648459838|http://www.discovips.cat/|3.8|1160|41.188571|1.5730252|1
-2348291909173174250|Bar Calafell|Bar & grill|Av. Sant Joan de Déu, 46, 43820 Calafell|+34977696073|https://barcalafell.com/|3.4|1084|41.1871147|1.5706731|1
-15738769902757731006|Budasbar|Cocktail bar|Carrer de Monturiol, 21, 43820 Calafell|+34977690829||4.2|762|41.1884362|1.5731044|1
-14106477494434542851|Restaurante Casa Pedro Calafell|Bar & grill|Carrer de Vilamar, 87, 43820 Calafell|+34977691507||4.1|745|41.1881432|1.5747499|1
-12403360193267202029|Bora Bora|Pub|Carrer de Vilamar, 65, 43820 Calafell|+34977690110||4.2|663|41.1878907|1.5729872|1
-10099688325649275187|Moon Bar|Bar|Av. Sant Joan de Déu, 24, 43820 Calafell|||4.3|654|41.1867125|1.5688646|1
-3305539035738303968|Restaurant Els Arcs|Bar & grill;Cafe|Av. de la Cossetània, 15, 43820 Calafell|+34977693955||4.1|647|41.1892069|1.5817833|1
-17082927958004163398|Bar Restaurant Pariente|Bar & grill|Carrer Brasil, 9, 43882 Segur de Calafell|||3.9|646|41.202494|1.603795|1
-1610652003419523731|Aquabar Vilarenc|Bar;Restaurant|Av. Vilarenc, 2-4, 43820 Calafell|+34665137217|https://www.facebook.com/aquabarvilarenc/|4.4|413|41.1931506|1.5708804|1
-2460634403558342494|La Goleta|Bar;Restaurant|Av. Sant Joan de Déu, 59, 43820 Calafell|+34977691894||3.8|413|41.1870501|1.5716884|1
-13785173456581443571|Bar Tapas Vincere|Bar & grill;Tapas bar|Ctra. Barcelona, 59, 43882 Segur de Calafell|+34977672382|https://www.facebook.com/BarVincere/|4.5|313|41.19286|1.6033885|1
-759839090350382874|Playeros Calafell|Bar & grill;Restaurant|Pg. Marítim de Sant Joan de Déu, 221, 43882 Segur de Calafell|||4.3|286|41.1889662|1.6034956|1
-17802029753689491992|Neptuno|Bar|Pg. Marítim de Sant Joan de Déu, 204, 43882 Segur de Calafell|||4.0|619|41.1897448|1.5996264|1
-5170865401873336686|Bar Franny|Bar & grill;Cafe|Av. Catalunya, 11, 43882 Segur de Calafell|+34977672895||4.2|587|41.1944638|1.6054418|1
-14268827252182830177|Don Corbatón|Cocktail bar;Pub|Carrer de Vilamar, 71, 43820 Calafell|+34610551515||4.5|529|41.1879631|1.5732363|1
-18039320876479574193|Sammy's|Pub|Carrer de Monturiol, 30, 43820 Calafell|+34646100009||4.6|437|41.1884564|1.5732551|1
-10726505347805162780|Sweet Karaoke Calafell|Video karaoke;Bar;Pub|Carrer d'Àngel Guimerà, 16, 43820 Calafell|+34635402770||4.5|377|41.1883271|1.5750448|1
-1775358820167248011|Glops Calafell|Bar;Brewpub|Carrer de Vilamar, 31, 43820 Calafell|+34652090460||4.4|377|41.1877606|1.570999|1
-14542992486147714368|Bar Edu|Bar|Pg. Marítim, 206-207, 43882 Segur de Calafell|+34622290331||4.1|366|41.1895972|1.6000185|1
-10608359474586971924|Bar Restaurant El 75|Bar|Rambla Mossèn Jaume Tobella, 96, 43820 Calafell|+34977692734||4.4|351|41.2013233|1.5658784|1
-3280956109804383140|Bar Coral|Bar|C/ Baixador, 4, 43882 Segur de Calafell||https://www.facebook.com/BarCoralSegur/|4.2|282|41.1923541|1.6035158|1
-1960229155886165631|Don Bocata|Bar & grill;Cafe|Carrer d'Àngel Guimerà, 29, 43820 Calafell|+34685917435||4.1|205|41.1889984|1.5747279|1
-9176922182412378388|Ágora|Bar;Cafe|Av. Catalunya, 4, 43882 Segur de Calafell|+34611454338||4.2|199|41.1938872|1.6060876|1
+2445023022132233994|Antonio Sirvent|Ice cream shop;Pastry shop|Carrer del Consolat de Mar, 44, 43850 Cambrils|+34651976551|http://www.antoniosirvent.es/|4.4|1993|41.06576|1.0613429|1
+8656782066778411753|Can Alberto Bar de Tapeo|Bar & grill;Bar|Carrer de Jaume Ferran, 33, 43850 Cambrils|+34977364536||4.4|1367|41.0720141|1.0494241|1
+11438179880554448760|Tap de suro|Tapas bar|Passeig de Miramar, 38, 43850 Cambrils|+34610777941||4.2|882|41.0654258|1.0606428|1
+15019798531007340140|Bar and Tablecloth|Bar|Rambla de Jaume I, 53, 43850 Cambrils|+34977365314||3.7|875|41.067568|1.062651|1
+7853880055156460246|El cafè de la Tertúlia|Tapas bar;Cafe;Tapas restaurant|Passeig de Francesc Macià, nº8, Loc 5, 43850 Cambrils|+34977177504|https://elcafedelatertulia.shop/|4.4|823|41.0687164|1.0586865|1
+1812793861346668458|Àmbit Cambrils|Ice cream shop;Breakfast restaurant;Cocktail bar|Carrer del Consolat de Mar, 68, 43850 Cambrils|+34977795425|https://www.facebook.com/pages/%C3%80mbit-Lounge-Beach/337064226442437|3.8|768|41.0658618|1.0625139|1
+6461078418113969982|MUCCA DA LATTE Puro Gelato|Ice cream shop|Passeig de Miramar, 36, 43850 Cambrils|+34611649334||4.8|767|41.065407|1.0604006|1
+2509926282411335367|HELADOS Y TURRONES SIRVENT J.Enrique|Ice cream shop|Carrer del Consolat de Mar, 36, 43850 Cambrils|+34977360385|https://turronessirvent.net/|4.3|739|41.065795|1.0610232|1
+15125438709565535452|Gelati Mozart|Ice cream shop|Carrer de Roger de Llúria, 3, 43850 Cambrils|+34648674329||4.4|644|41.0659562|1.0625351|1
+13544234706875544744|Bar Pica Tapas|Tapas bar|Carrer Josep Anselm Clavé, número 18, 43850 Cambrils|+34627429537||4.2|625|41.0732564|1.0494101|1
+2532577209706219563|Bar Barlovento CNCB Cambrils|Bar;Restaurant|Passeig de Miramar, 44, 43850 Cambrils|+34654329840||4.1|597|41.0629168|1.0638224|1
+1159720162849188289|Degustació Daniel Salinas|Tapas bar|Carrer Pescadors, 9, LOCAL 2, 43850 Cambrils|+34977360193|http://www.danielsalinas.es/|4|559|41.0658243|1.0611677|1
+156392775579322982|El Passeig Bar Restaurant|Tapas bar;Breakfast restaurant;Cafe;Hamburger restaurant;Tapas restaurant|Passeig d'Albert, 9, 43850 Cambrils|+34638976392||4.5|516|41.0751228|1.0526889|1
+9690097758070489973|La Via|Bar;Coffee shop|Carrer Segre, 2, 43850 Cambrils|+34977857465|http://ubcambrils.com/|3.8|473|41.0702829|1.0867162|1
+13965852369288725686|Cafeteria Cal Bafa|Cafe;Bar;Coffee shop|Carrer de Pau Casals, 34, 43850 Cambrils|+34666797581||4.7|471|41.0667985|1.0623117|1
+11446128507923507728|Bar la Ermita|Tapas bar;Bar & grill|Carrer Jaume Balmes, 14, 43850 Cambrils|+34663701070||4.5|470|41.071733|1.0497035|1
+3258583222540571181|La Surfera Cambrils|Brewpub;Tapas bar|Carrer de Frederic Mompou, 10, 43850 Cambrils||https://www.instagram.com/lasurferaontap/|4.6|417|41.0657086|1.0576218|1
+18384102157386241408|El Rincon De Manolo|Bar|Carrer de les Drassanes, 23, 43850 Cambrils|+34977362580||4.1|405|41.0670602|1.0629347|1
+14520866654018530764|Nou Espantall Bar Cambrils|Bar;Cafe;Lounge bar;Pub;Tapas bar|Passeig de Francesc Macià, 5, 43850 Cambrils|+34641853367|http://www.nouespantallbar.com/|4.3|403|41.068562|1.0583329|1
+15476526252358633388|GUINGUETA L'ESQUIROL|Bar|Av. de la Diputació, 56, 58, 43850 Cambrils|||3.9|366|41.0659459|1.0885868|1
+15124449056379836283|Bar Giralda|Bar|Av. Juan Sebastián Bach, 22, 43850 Cambrils|+34673504128||4.4|361|41.0698655|1.0737767|1
+313319778232671092|Bar Siddharta|Bar|Passeig de Miramar, 9, 43850 Cambrils|+34977368523||3.8|349|41.0647218|1.0584713|1
+17213928302322443754|Xurreria Costa Daurada|Churreria;Restaurant|Carrer de Robert Gerhard, 14, 43850 Cambrils|||4.7|330|41.0668101|1.056373|1
+3505519937264747681|El Racó del Moll|Brunch restaurant;Bar;Dog cafe;Espresso bar;Gluten-free restaurant|Carrer de Frederic Mompou, 4, 43850 Cambrils|+34679464613|http://el-raco-del-moll.metro.rest/|4.8|321|41.0648827|1.058059|1
+6642754489841976345|Bar Negresco|Bar|Passeig de Francesc Macià, 4, 43850 Cambrils|+34640891392||4.1|321|41.0682682|1.0587879|1
+9829181782355564677|blau|Bar|Plaça de Catalunya, 3, 43850 Cambrils|||4.3|299|41.0654793|1.0594612|1
+3495307085000602136|Dolce Italia|Ice cream shop;Cafe;Cake shop;Espresso bar|Carrer de Frederic Mompou, 8, 43850 Cambrils|+34644274097||4.6|296|41.0654874|1.0577228|1
+14599114407041532714|Gelati Dino|Ice cream shop|Carrer del Consolat de Mar, 44, 43850 Cambrils||https://gelatidino.com/|4.4|292|41.06576|1.0613429|1
+8947764463392785776|Bar L'Eixample|Tapas bar|Carrer de Sant Isidre, 4, 43850 Cambrils||https://www.facebook.com/pages/LEixample/460897783959260|4.1|259|41.071428|1.054508|1
+15877691378503318924|Hi CAMBRILS|Cafeteria|Av. de la Diputació, 38, 43850 Cambrils|+34609661859||4.7|252|41.0648724|1.0785719|1
+16199417167762609032|Kai Beach Club Cambrils|Stand bar;Cocktail bar;Rice restaurant;Seafood restaurant|Av. de la Diputació, 21, 43850 Cambrils|+34675226156|https://linktr.ee/kaibeachclub|4.6|247|41.0671174|1.0706577|1
+1607778590241253702|Il Capriccio|Cafeteria;Coffee shop|Carrer de Robert Gerhard, 6, 43850 Cambrils|+34977361174||4.3|246|41.0651842|1.0574515|1
+15554114622764024876|Pedazos de Sabor|Coffee shop|Carrer de les Drassanes, 21, 43850 Cambrils|+34685737121||4.8|236|41.0668725|1.0630731|1
+5687179839856097283|Snack Bar Vilafortuny|Bar|Carrer Maria Teresa Rivero, 12, 43850 Cambrils|+34977363719|http://ubcambrils.com/|3.7|233|41.0709672|1.0975629|1
+720754198900647647|BAR-DE TAPAS LOS JIMÉNEZ BRASERIA|Tapas bar;Brasserie|Carrer de Santa Joaquima de Vedruna, 32, 43850 Cambrils|+34877239101||4.9|215|41.0708029|1.0521386|1
+12976852452479850767|InnoBar|Tapas bar|Carrer de Frederic Mompou, 3, 43850 Cambrils|+34665564081|https://www.instagram.com/innobarcambrils/|4.8|194|41.064713|1.057979|1
+16847094091328591236|Rincón Los Morenos Bar-Restaurante|Bar;Restaurant|Av. del Mil·lenari, 9, 43850 Cambrils|+34664180848||4.5|189|41.0753133|1.0491496|1
+521325558481020415|K de Cambrils|Tapas bar|Carrer de Frederic Mompou, 8, 43850 Cambrils|||4.6|180|41.0656532|1.0576269|1
+14261325437308468996|Cafetería Fleca Del Port|Cafe;Bakery;Cake shop;Coffee shop|Rambla de Jaume I, 44, 43850 Cambrils|+34877052298||4|160|41.0665557|1.0644831|1
+15408945875786269993|Bar Casa Blanca|Tapas bar|Carrer de Ferran Sors, 6, 43850 Cambrils|+34605480002||4.6|145|41.0654831|1.0586406|1
+12804718726185791521|Bar Independència|Tapas bar|Avinguda de la Independència, 16, 43850 Cambrils|||4.1|98|41.0743352|1.0498135|1
+1452917201217441428|Can Vicenç|Cafe;Bakery;Coffee shop|Plaça de l'Ajuntament, 43850 Cambrils|+34977368296|http://canvicenc.com/|3.9|88|41.0715142|1.0570055|1
+2000942929910453100|RACÓ IBÈRIC|Bar;Espresso bar;Restaurant;Sandwich shop;Tapas bar|Rambla de Jaume I, 11, Loc 2, 43850 Cambrils|+34640637870||4.5|86|41.0670243|1.0582581|1
+16430242405940254369|Bar Alhambra Vila|Tapas bar|Avinguda de la Independència, 16, 43850 Cambrils|+34625147069||4.6|79|41.0743609|1.0498138|1
+16315620345516783099|EL TABLÓN ( CAMBRILS )|Tapas bar;Beer hall;Wine bar|Carrer de Galceran Marquet, 4, Loc 2, 43850 Cambrils|+34699091892|https://www.eltabloncambrils.es/|4.8|67|41.0669995|1.0652545|1
+14707088896612135752|El Raconet|Cafeteria;Fast food restaurant;Restaurant;Tapas restaurant|Carrer General Belgrano, 2, 43850 Cambrils|+34672863162|http://www.elraconet.org/|4.7|60|41.0647334|1.0473544|1
+14247123261224432128|Cal Clemen|Bar & grill;Tapas bar|Carrer del País Basc, nº 9, 43850 Cambrils|+34877017752||4.1|50|41.0678842|1.0573313|1
+1792992767200388784|La casa de los Cocktails|Cocktail bar;Bar;Tapas bar|Rambla del Regueral, 12, 43850 Cambrils|||4.9|49|41.0675874|1.0663312|1
+2830826823245952494|La Plaça Cambrils|Tapas bar|Plaça Josep Martí Nolla, 1, 43850 Cambrils|+34977636917|https://www.facebook.com/laplaza.cambrils|4.1|45|41.0725492|1.052577|1
+3828229182020466117|Bar Delfos|Tapas bar|Carrer del País Basc, 16, 43850 Cambrils|+34877641122||4.7|41|41.0688619|1.0574538|1

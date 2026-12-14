@@ -1,132 +1,54 @@
-3678885433972810227|Fisionatura Calafell|Physical therapist;Massage therapist|Carrer de Montserrat, 25, 43820 Calafell|+34629457270||4.4|49|41.1882349|1.572109|1|fisio
-7138155277901451523|Ergodinámica Calafell|Physical therapist;Osteopath|Rbla. Nova, 15, 43820 Calafell|+34639885727|https://www.ergodinamica.com/|5|25|41.1913719|1.5669108|1|fisio
-3893904805103291146|Fisioteràpia i Osteopatia Semart|Physical therapist|Ctra. Barcelona, 99, 43882 Segur de Calafell|+34977161503|http://www.fisiosemart.webnode.es/|4.7|15|41.194153|1.609203|1|fisio
-13305837286361787718|CuerpoMente Centre de salut integral|Osteopath|Av. Marca Hispànica, 2, 43882 Segur de Calafell|+34677641270|https://osteopatia-hipnosis-calafell.com/|5|4|41.2057339|1.6098986|1|fisio
-7043611888994444981|Estació de servei Repsol Calafell|Gas station;Car wash|Ctra. C-31, km 56, 43820 Calafell|+34977162225|https://www.repsol.es/|4.1|600|41.1918112|1.5961106|1|motor
-13522415509718561828|Estació de servei Moeve (Cepsa) Camí de Mar|Gas station;Car wash|Passeig de la Unió, 43820 Calafell|+34877001220|https://www.moeve.es/|4|464|41.1955297|1.5693115|1|motor
-4365145467999564031|Talleres J. Grau|Auto repair shop|Ctra. Barcelona, 147, 43882 Segur de Calafell|+34977673060||4.6|156|41.1944662|1.6120381|1|motor
-1478891089855385876|Moto Bike|Motorcycle shop|Ctra. Barcelona, 76, 43882 Segur de Calafell|+34977162220|http://motobikescp.wordpress.com/|4.6|154|41.192506|1.6033706|1|motor
-16587629246839438791|Pistons Cars|Mechanic|Ctra. Barcelona, 149, 43882 Segur de Calafell|+34691179278|https://tallerpistonscars.com/|4.9|93|41.1945212|1.6125889|1|motor
-18378448207820972619|Tallers Car Repair Center|Mechanic|Carrer Baixador, 2, 43882 Segur de Calafell|||4.2|86|41.1923215|1.6037169|1|motor
-8848140187246520216|Taller Angar|Auto repair shop|Av. Mossèn Jaume Soler, 11, 43820 Calafell|+34977693999||4.2|85|41.1885968|1.5680918|1|motor
-11499772934892764004|Garatge Service Oujabar|Mechanic|Carrer del Doctor Dachs, 28, 43820 Calafell|+34602894559||4.3|63|41.1880715|1.5668191|1|motor
-12047700232631609572|Túnel de lavado Mas Mel|Car wash|Ctra. C-31, Sector 6, parcel·la 4, Mas Mel, 43820 Calafell|+34687906677||3.5|60|41.1916827|1.5945669|1|motor
-5356234241756568071|Taller Mecánico Amados Calafell|Auto repair shop|Ctra. Barcelona, 20, 43882 Segur de Calafell|+34644586606||4.4|52|41.191838|1.5979791|1|motor
-10226146121392837345|Ecolimp Coches|Car wash|Carrer Costa Rica, 18, 43882 Segur de Calafell||https://www.instagram.com/ecolimp_coches/|4|12|41.2014|1.6092155|1|motor
-3690025958491874942|Lavadero de coches Ortoll|Self service car wash|Passeig de la Unió, 7, 43820 Calafell|+34977693069|http://www.ortoll.cat/|4.3|10|41.1953331|1.5693074|1|motor
-8593365417762731402|MD Detailing|Car wash|Carrer de Miramar, 43820 Calafell|+34619689682|https://www.instagram.com/md_detailing_premium|5|10|41.2013416|1.5628778|1|motor
-4927169149692224809|Auto Taller Mudarra|Auto repair shop|Carrer Jaume Rafel, 8, 43820 Calafell|+34977693328||3.8|6|41.2020964|1.5659404|1|motor
-12515783529025760746|Botiga Movistar Calafell|Cell phone store|Av. Sant Joan de Déu, 68, 43820 Calafell|+34682263993|https://tiendas.movistar.es/|3.5|436|41.1871423|1.5724286|1|tec
-1334261482063116953|Vodafone Calafell|Cell phone store|Carrer de Montserrat, 9, 43820 Calafell|+34673277041|https://tiendas.vodafone.es/|4|224|41.18752|1.572397|1|tec
-3268024765684599079|Imad Computers|Computer repair service;Computer store|Carrer de Josep Maria Juncadella, 67, 43882 Segur de Calafell|+34977164997|https://www.imadcomputers.com/|4.6|196|41.1906719|1.6023974|1|tec
-5050614373326770331|Ciber Space (Dynos Calafell)|Computer store;Electronics repair shop|Carrer de Montserrat, 23, 43820 Calafell|+34977691788|http://penedesdigital.net/|4.2|141|41.1881369|1.5721555|1|tec
-16092517088688145303|MasLife Telefonia i mòbils|Cell phone store|Carrer de Montserrat, 4, 43820 Calafell|+34613523815|https://tiendasneksus.es/|4.8|114|41.187233|1.572547|1|tec
-4009454587462589203|Autoescola Vilafell|Driving school|Ctra. Barcelona, 104, 43882 Segur de Calafell|+34977162786|http://www.vilafell.com/|4.5|73|41.1932089|1.6060904|1|edu
-5206944319556687745|Núcleo Digital|Computer store|Passeig de la Unió, Masia Vilarenc, 43820 Calafell|+34937371510|http://www.nucleodigital.com/|4.4|67|41.1923549|1.5692618|1|tec
-1779476517954858861|Alma Music - Formació artística|Music school|Av. Mossèn Jaume Soler, 19A, 43820 Calafell|+34603118004|http://www.almamusiccenter.com/|4.8|43|41.1887122|1.5697652|1|edu
-8139929388113812092|Kids&Us Calafell|English language school|Av. Mossèn Jaume Soler, 3, 43820 Calafell|+34660048180|https://www.kidsandus.es/es/academias-ingles/calafell|4.7|19|41.1884876|1.5671006|1|edu
-10302914949732319989|Música Jove Villasante|Music school|Ronda Sant Miquel de Segur, 43882 Segur de Calafell|+34618298045|http://musicajovesegurdecalafell.blogspot.com/|5|15|41.1929032|1.6032599|1|edu
-3336510529606244514|Sing Your Dreams Academy Calafell|Music school|Carrer d'Àngel Guimerà, 16, 43820 Calafell|+34603118004|http://www.sydartist.com/|5|11|41.1883768|1.5750258|1|edu
-1222997850858651068|Escola Castell de Calafell|Educational institution|Plaça Cosme Maine, 43820 Calafell|+34977694120|https://agora.xtec.cat/ceipcastelldecalafell/|4|10|41.2031816|1.5677755|1|edu
-17992487799551990742|Josep Olaya SL (Sijoc)|Computer support and services|Av. Mossèn Jaume Soler, 36, 43820 Calafell|+34977692013|http://www.sijoc.com/|5|9|41.189102|1.574038|1|tec
-1887092459251271450|Llar d'infants pública Petit Trenet|Preschool|Carrer Terral de Dalt, 1, 43820 Calafell|||4.3|7|41.1928273|1.5942418|1|edu
-18271706724587979050|L'Epígraf Cafè & Brunch|Brunch restaurant;Breakfast restaurant|Av. Sant Joan de Déu, 66, 43820 Calafell|+34722839407|http://www.lepigrafcafe.com/|4.6|368|41.1871109|1.5722642|1|cafe
-8430840230000550290|El Mate|Cafe|Passeig Marítim de Sant Joan de Déu, 256, 43882 Segur de Calafell|||4.6|247|41.1907917|1.6107235|1|cafe
-10327560373159815102|Vivari Cafè i Fleca|Coffee shop;Cafe|Carrer de Vilamar, 73, 43820 Calafell|||3.5|224|41.1879822|1.573501|1|cafe
-7524648112442345951|Salmeron Cafeteria Restaurant|Cafe;Coffee shop|Ctra. Sanatori, 29, 43820 Calafell|+34977693166||4.5|214|41.1895725|1.5684335|1|cafe
-13590270107448903882|Jijonenca Segur|Ice cream shop;Espresso bar|Carrer de la Garona, 2, 43882 Segur de Calafell|||4.3|183|41.1907563|1.6115868|1|cafe
-17400019648293665822|Antiuxixona Gelateria|Ice cream shop|Passeig Marítim de Sant Joan de Déu, 245, 43882 Segur de Calafell|||4.6|169|41.190486|1.6078314|1|cafe
-3104900421987796396|Bar Cafeteria Lixi|Coffee shop|Carrer Andalusia, 28, 43820 Calafell|||4.1|168|41.202559|1.5674856|1|cafe
-16298496578829897995|El Arte del Café|Coffee shop|Ctra. Barcelona, 73, 43882 Segur de Calafell|||4.6|148|41.1932179|1.6046675|1|cafe
-4074154395492572944|Café del Paseo|Cafe;Coffee shop|Passeig de la Unió, 43820 Calafell|||4.6|141|41.1951949|1.5693085|1|cafe
-5641646512703733607|Xurreria Naranjo|Churreria|Carrer Baixador, 41, 43882 Segur de Calafell|+34637555489||4.1|123|41.192759|1.6071946|1|cafe
-8881820154784004005|Finques Tomàs|Property management company|Carrer Prat de la Riba, 13, 43882 Segur de Calafell|+34977164443|http://www.fincastomas.com/|3.5|209|41.1911355|1.6040068|1|admfinc
-4891547618127296644|Finques Cossetània|Property administration service;Property management company|Carrer de Sant Pere, 32, 43820 Calafell|+34977694679|http://finquescossetania.es/es/|4.6|101|41.1880322|1.5695796|1|admfinc
-11882019806040227982|ADF Nacar Administradores de Fincas|Property management company|Ctra. Barcelona, 99, Local F, 43882 Segur de Calafell|+34977161073|https://www.adfnacar.com/|3.9|94|41.1940736|1.6087311|1|admfinc
-6402046570884246643|Finques Sant Telm|Real estate agency|Passeig Marítim de Sant Joan de Déu, 233, 43882 Segur de Calafell|+34977164074|http://www.finquessanttelm.com/|4.6|74|41.1903418|1.6055865|1|immo
-5115827273052109293|Anna Gómez Assessoria Immobiliària|Real estate agency|Carrer Mallorca, 49, 43820 Calafell|+34977693971|https://inmobiliariacalafell.com/|4.7|73|41.1886711|1.5704085|1|immo
-10405531142691896483|Finques i Serveis Calafell|Property administration service|Carrer de Montserrat, 22, 43820 Calafell|+34977690548|http://www.finquesiserveis.com/|3.7|66|41.188044|1.5725422|1|admfinc
-2188506873136742292|Finques i Serveis Segur|Real estate agency|Carrer de Lluís Companys, 57, 43882 Segur de Calafell|+34977672416|http://www.finquesiserveis.com/|3.1|50|41.1922134|1.6067889|1|admfinc
-14885245250512218825|Finques Gestim Calafell|Property administration service|Carrer Mallorca, 27, 43820 Calafell|+34977949420|http://gestimcalafell.wixsite.com/gestim|3.8|41|41.1879992|1.5705423|1|admfinc
-10709873474359338313|Finques Valls Calafell|Real estate agency|Carrer Mallorca, 44, 43820 Calafell|+34977691455|https://www.finquesvallscalafell.com/|3.9|39|41.1885056|1.5707118|1|immo
-3378937137315614519|Finques Orven|Real estate agency|Av. Sant Joan de Déu, 61, 43820 Calafell|+34977695054|http://www.finquesorven.com/|4.2|38|41.1870879|1.5718846|1|immo
-3875452184222425519|Fincas Fanny|Real estate agency;Property administration service|Carrer Noruega, 14, 43882 Segur de Calafell|+34637591653|http://www.fincasfanny.com/|4.4|38|41.1966349|1.6010336|1|immo
-9937753663888059078|Elenkar|Real estate agency|Ctra. Barcelona, 132, 43882 Segur de Calafell|+34977162313|https://www.elenkar.com/|4.2|36|41.193691|1.6088894|1|immo
-3826464551994241633|Finques Faba|Real estate agency|Ctra. Barcelona, 128, 43882 Segur de Calafell|+34977163319|http://www.finquesfaba.com/|4.9|31|41.193631|1.6082509|1|immo
-5876186534170773102|donpiso Calafell|Real estate agency|Carrer de Vilamar, 54, 43820 Calafell|+34977691733|http://www.donpiso.com/|3.6|26|41.1878572|1.5736003|1|immo
-8034597579053682409|Fila Inmobiliaria Segur|Real estate agency|Ronda Universitat, 1, 43882 Segur de Calafell|+34977164974|http://www.filainmobiliaria.com/|4.8|25|41.1930638|1.6044055|1|immo
-11120358056750783066|Finques Torrens|Property administration service|Pg. Marítim, 277, 43882 Segur de Calafell|+34977160393||4.4|24|41.1911161|1.6147066|1|admfinc
-5642028368209816078|Fila Inmobiliaria Calafell|Real estate agency|Carrer de Vilamar, 16, 43820 Calafell|+34977693867|https://www.filainmobiliaria.com/es|4.6|23|41.1874871|1.5703067|1|immo
-4629955728606090568|Mistral Gestió Immobiliària|Property administration service|Carrer de Sant Pere, 39, 43820 Calafell|+34977692853||3.1|21|41.1884355|1.5691817|1|admfinc
-2999271827322053529|Calafell Inmobiliaria|Real estate agency|Carrer de Montserrat, 4, 43820 Calafell|+34977078938|http://www.calafell-inmobiliaria.com/|4.7|20|41.1873759|1.5725801|1|immo
-356678090179047697|Isamar21 Gestión Inmobiliaria|Real estate agency|Carrer Pablo Neruda, 2, 43882 Segur de Calafell|+34675833740||4.4|14|41.1931336|1.6037525|1|immo
-17087780997506037882|Hiperfincas Calafell|Real estate agency|Carrer de Sant Pere, 2, 43820 Calafell|+34648289625|https://www.hiperfincas.com/|4.5|8|41.1868646|1.5696649|1|immo
-17458362302775880646|Sara Assessora Immobiliària|Real estate agency|Carrer Mallorca, 23, 43820 Calafell|+34640114736||5|8|41.1878886|1.5705516|1|immo
-2497135638134481135|Instalaciones y Servicios Llorens|Electrician;Plumber;Air conditioning contractor;Remodeler|Carrer de Montserrat, 37, 43820 Calafell|+34977692959|http://www.instalacionesllorens.com/|4.8|240|41.1887433|1.5719203|1|electr
-6749188502193340576|Pintures SanMunt|Painter|Carrer Ribagorça, 6, 43820 Calafell|+34670201768||5|86|41.1940809|1.5646481|1|reform
-3279826688988240559|Penedès Color|Painter|Av. Mossèn Jaume Soler, 8, 43820 Calafell|+34661347267|https://penedescolor.com/|5|64|41.188482|1.5678406|1|reform
-6837311748723207472|Reformes Mar Blau|Remodeler;Bathroom remodeler;Kitchen remodeler|Ctra. Barcelona, 99, 43882 Segur de Calafell|+34606130587|http://reformesmarblau.com/|4.7|56|41.194137|1.6088488|1|reform
-9316400716885493230|Duo Interiorismo|Remodeler|Passeig Marítim de Sant Joan de Déu, 284, 43882 Segur de Calafell|+34877074370|https://duointeriorismo.es/|4.7|54|41.1912779|1.6162773|1|reform
-8247990213517829376|Penedès Reformas Calafell|Remodeler|Carrer Gegants Pere i Carme, 7, 43820 Calafell|+34877056830|http://penedesreformascalafell.com/|5|41|41.1915815|1.5716354|1|reform
-11800583702411319495|Fusteria Solé|Carpenter|Carrer Bassa Miquela, 37, Parc Empresarial, 43820 Calafell|+34977151127|https://www.fusteria-sole.com/es/|4.7|31|41.2100857|1.5656048|1|reform
-5022322311210433792|Ardan Reformas|Remodeler;Construction company|Ctra. Barcelona, 5, 43882 Segur de Calafell|+34607463932|http://www.ardanreformas.es/|4.6|30|41.1923504|1.5971943|1|reform
-1664102835528604950|Reformas Calle|Remodeler;Contractor|Carrer Bassa Miquela, 71, Parc Empresarial, 43820 Calafell|+34651034405|https://www.reformascalle.com/|4.4|28|41.2111195|1.5675276|1|reform
-7101565766853545670|Euroreformes Calafell|Remodeler|Carrer de Vilamar, 54, 43820 Calafell|+34663844655||4.7|25|41.1878682|1.5735861|1|reform
-7997572523727132557|Reformas y Construcciones Sacris|Remodeler|Carrer Perú, 21, 43882 Segur de Calafell|+34614334915|https://sacrisreformas.com/|5|25|41.2039322|1.6065269|1|reform
-15398391335351768096|Fusteria Jorbe|Carpenter;Woodworker|Carrer Bassa Miquela, 15, 43820 Calafell|+34650759919|https://www.fusteriajorbe.com/|4.5|24|41.2116201|1.5668824|1|reform
-506050754252578953|Arquitectura Gemma Arjona|Architect|Port de Segur, Edifici Vilarenc Zenit, 43882 Segur de Calafell|+34677188588|http://www.garjona.com/|4.9|22|41.1883484|1.6055906|1|reform
-3410470367576020056|Rehabilitacions i reformes Masmel|General contractor|Carrer Bassa Miquela, 11, 43820 Calafell|+34628989814|http://www.rehabilitacionescalafell.com/|4.3|18|41.2117128|1.567229|1|reform
-18337847496041493209|Reformas Integrales Yafra|Kitchen remodeler|Av. Anglaterra, 14, 43882 Segur de Calafell||http://reformasyafra.com/|4.6|14|41.203456|1.5955217|1|reform
-11690850357525143716|Reformas JTM|Remodeler|Carrer Perú, 38, 43882 Segur de Calafell|+34617655912|https://reformasjtm.com/|5|13|41.2048055|1.6078226|1|reform
-7703433612890330323|A. Lebron Reformas|Remodeler|Rambla Mossèn Jaume Tobella, 43, 43820 Calafell|+34654987075||5|13|41.1971329|1.5685451|1|reform
-2430843371721862171|Estructuras Medina 2021|Home builder;Remodeler|Carrer Duesaigües, 6, 43820 Calafell|+34674215413|https://estructurasmedina2021.com/|5|12|41.1921249|1.578526|1|reform
-14184226154794540059|Calvo Decoración y Reformas|Remodeler;Flooring contractor|Carrer Comte Gómez de Orbaneja, 18, 43882 Segur de Calafell|+34692187028|https://www.reformescalafell.com/|4.1|10|41.1986691|1.5966339|1|reform
-2823207111433465666|Aluminios y Reformas R&R|Metalwork;Remodeler|Av. Mossèn Jaume Soler, 31, 43820 Calafell|+34674976099|http://www.aluminiorrcalafell.com/|4.6|10|41.1889774|1.5726785|1|reform
-14020888761987859079|MFC Reformas y Servicios|Remodeler|Carrer Segura, 43882 Segur de Calafell|+34640842569|https://mfcreformasyserviciossl.com/|5|9|41.1934902|1.6100221|1|reform
-15840516677697642979|Fuster Parera|Carpenter|Avinguda d'Itàlia, 48, 43882 Segur de Calafell|+34637817121||3.7|9|41.1943947|1.6010815|1|reform
-14510456570910557459|Assistències i Reformes Global|Remodeler|Ctra. Barcelona, 157, 43882 Segur de Calafell|+34691123105|http://www.adecuacionesyreformasglobalarg.com/|4.5|8|41.1944982|1.6132285|1|reform
-3974745480101907434|BZ Construcciones|Construction company|Carrer Barcelona, 43882 Segur de Calafell|+34617818595|https://www.bzconstrucciones.net/|4.9|7|41.1964942|1.6030504|1|reform
-10886261707161795761|Construccions Kerzazi|Construction company|Carrer de Montserrat, 40, 43820 Calafell|+34671142875||4.2|5|41.1884718|1.5721214|1|reform
-13527981864812993210|Universal Reformas|Remodeler|Carrer de Josep Vicenç Foix, 17, 43820 Calafell|+34631274826||5|5|41.1900197|1.5921184|1|reform
-11168802002277076914|Reformas Manitas|Remodeler|Carrer de Bonaventura Carles Aribau, 43820 Calafell|+34670821551||4.8|4|41.1909261|1.5953251|1|reform
-17757487322872829674|Lampista Cunit (Fontanería)|Plumber|Av. Espanya, 198, 43882 Segur de Calafell|+34629724514|https://fontanerocunit.org/|5|355|41.2048385|1.6047433|1|electr
-6997991114611460756|Arvi Instal·lacions|Electrician|Carrer del Pacífic, 15, 43882 Segur de Calafell|+34664645421|https://arvi-instal.com/|5|113|41.2066648|1.5980653|1|electr
-8357182803777281525|Gabriel Pulgar Instalador|Electrician;Plumber;HVAC contractor|Carrer del Pintor Mir, 11, 43820 Calafell|+34616322272|https://www.gabrielpulgarinstalador.com/|4.8|98|41.1888972|1.5770566|1|electr
-14359424261180069992|Instafell Servicios|HVAC contractor;Electrician|Carrer de Sant Pere, 37, 43820 Calafell|+34664137008|http://instafell.es/|4.8|88|41.1884669|1.5691906|1|electr
-10170973366141047011|Electrofix Electricista 24h|Electrician|Ctra. Barcelona, 151, 43882 Segur de Calafell|+34625246048|https://electrofix.pro/|5|82|41.19437|1.6126992|1|electr
-9422025582386334833|Multiserve Localización de fugas de agua|Plumber|Av. Mediterrani, 18, 43882 Segur de Calafell|+34633453009|https://www.fugasdeaguamultiserve.com/|4.8|22|41.1955633|1.6029007|1|electr
-1389806517383591544|Serviclau Cerrajeros|Locksmith|Rambla Mossèn Jaume Tobella, 98, 43820 Calafell|+34637732032|https://www.serviclau.es/|4.3|15|41.2014197|1.5658062|1|neteja
-5217357579966879429|Lampisteria Àguila|Electrician;Plumber;HVAC contractor|Carrer Gironès, 9, 43820 Calafell|+34667676663|https://www.aguilainstalaciones.com/|4.7|15|41.193007|1.5641928|1|electr
-15675393932547957326|J. Miguel Resina Servicios Jurídicos|Lawyer;Immigration attorney;Labor relations attorney|Passeig de la Unió, 43820 Calafell|+34669587317|https://jmiguelresina-ssjj.com/|5|98|41.1923738|1.5696436|1|advoc
-17406430600384093009|RS Assessors|Legal services;Tax consultant|Carrer Mallorca, 29, 43820 Calafell|+34977087629|http://rs-assessors.com/|5|49|41.1880054|1.5705308|1|gestor
-7419572634226098711|Notaria Antonio A. Longo|Notary public|Carrer d'Igualada, 1, 43820 Calafell|||4.6|44|41.1871948|1.5676212|1|advoc
-17686485007896306564|Mode Legal Abogados|Lawyer;Family law attorney|Carrer del Carme, 16, 43820 Calafell|+34633417493|https://modelegal.com/|5|42|41.1875734|1.5717753|1|advoc
-10542838869412659947|Assessoria Garriga|Tax consultant;Accountant;Insurance broker|Av. Vinya Llarga, 1, 43820 Calafell|+34977694704|http://agarriga.net/|3.8|35|41.1963844|1.5699482|1|gestor
-12210594882931184995|Notaria Pilar Latorre Guillorme|Notary public|Carrer d'Igualada, 1, 43820 Calafell|+34977694252|http://www.notariapilarlatorre.com/|4.5|29|41.1870892|1.5674847|1|advoc
-15551944944332884141|Silvia Ramo Guerrero, advocada|Lawyer|Carrer de l'Església, 1, 43820 Calafell|+34677422164||4.8|27|41.2014392|1.5692477|1|advoc
-13098473015216575777|CSC EasyPeasy Assegurances|Insurance agency|Ctra. Barcelona, 104, 43882 Segur de Calafell|+34977162607||4.7|26|41.1931531|1.6060267|1|gestor
-5158954130710723316|AFIC Majoran Asesores|Tax consultant|Ctra. Barcelona, 111, 43882 Segur de Calafell|+34977159060|https://aficasesores.com/|4.2|22|41.1942723|1.6095895|1|gestor
-12029462035914049189|Mapfre Calafell|Insurance agency|Carrer de Sant Pere, 35, 43820 Calafell|+34977691856|https://www.mapfre.es/|4|21|41.1883973|1.5693706|1|gestor
-1352564222464862063|ABG Serveis Integrals 1988|Tax consultant;Business administration service|Port de Segur, local H1, 43882 Segur de Calafell|+34699503102||4.8|20|41.1891884|1.6053866|1|gestor
-7293559681359831607|Offipyme Calafell|Tax consultant;Employment consultant|Carrer del Llobregat, 14, 43882 Segur de Calafell|+34977672877|http://www.offipyme.es/|4.5|17|41.1932125|1.6064677|1|gestor
-6117329279005580470|Audrey Clemenceau, avocate|Lawyer|Av. Catalunya, 11, 43882 Segur de Calafell|+34877999314|https://www.audreyclemenceau.com/|4.9|16|41.1943901|1.6054364|1|advoc
-17527143946965055290|Marta Barrios Ledesma, abogada|Lawyer;Mediation service|Passeig de la Unió, 43820 Calafell|+34600328953|https://martabarriosledesma.es/|4.5|8|41.1924436|1.56959|1|advoc
-11302880056739059503|Seguros Ocaso Calafell|Insurance agency|Carrer Mallorca, 42, 43820 Calafell|+34877061420|https://www.ocaso.es/es|3.9|7|41.1883741|1.5707294|1|gestor
-8556201856408101631|Assessorament Integral Grup Vandellós|Tax consultant|Av. Catalunya, 10, 43882 Segur de Calafell|+34902077001||3.7|6|41.1944116|1.6059246|1|gestor
-12070554776865670828|Escura Abogados y Economistas|Lawyer;Tax assessor|Av. Mossèn Jaume Soler, 14, 43820 Calafell|+34977692222|http://www.escura.com/|3|4|41.1886188|1.5687392|1|advoc
-7723574777309969251|Assessoria Calafell|Tax consultant|Av. Mossèn Jaume Soler, 36, 43820 Calafell|+34977694823||3.7|3|41.1890873|1.574089|1|gestor
-3988005025354530041|Tienda-Piscinas|Swimming pool contractor;Pool cleaning service|Ctra. Barcelona, 86, 43882 Segur de Calafell|+34977159042|https://www.tienda-piscinas.net/|4.2|137|41.1928372|1.6046991|1|jardi
-15088660852363565784|Costa Piscinas|Swimming pool contractor;Swimming pool supply store|Av. Espanya, 10, 43882 Segur de Calafell|+34664326476|https://www.tutiendadepiscinas.com/|4.8|109|41.1931724|1.60228|1|jardi
-9650119067523440401|La Wash Calafell|Laundry;Laundromat|Av. Mossèn Jaume Soler, 40, 43820 Calafell|+34666242460|http://www.lawash.es/|3.7|106|41.1890829|1.5755529|1|neteja
-5953417418210397509|Ignasi Jardiners|Lawn care service;Gardener|Av. de la Cossetània, 101, 43820 Calafell|+34664131953|https://ignasijardiners.es/|4.9|96|41.1905258|1.5935182|1|jardi
-9187733645605144734|Sector Arbol|Gardener;Tree service|Ctra. de l'Estació, 43820 Calafell|+34613468190|https://www.sectorarbol.es/|4.9|92|41.190938|1.5737932|1|jardi
-8794980280087130746|MADI Clean|Cleaning service|Carrer Villarroel, 11, 43820 Calafell|+34616630222|http://www.madilimpieza.com/|4.7|43|41.1972664|1.5702468|1|neteja
-2623940821184359399|Piscinas Segur|Swimming pool contractor|Ctra. Barcelona, 108, 43882 Segur de Calafell|+34977673158|https://piscinassegur.com/|3.3|29|41.1932984|1.6067057|1|jardi
-15660188746630971197|Mundo Césped Calafell|Garden center|Carrer Bassa Miquela, 73, 43820 Calafell|+34977151122|http://www.mundo-cesped.com/|4.7|26|41.2111736|1.567613|1|jardi
-12169612047394612922|OpenBlue Bugaderia|Laundry|Passeig Marítim de Sant Joan de Déu, 255, 43882 Segur de Calafell|||4.1|23|41.1907628|1.6105918|1|neteja
-3714271456784568518|Piedras Jardín Calafell|Garden center|Carrer Bassa Miquela, 43, 43820 Calafell|+34607467339|https://piedrasparajardin.com/|4.9|22|41.2099822|1.5659174|1|jardi
-10990581107074532737|Desjoyaux Piscinas Segur de Calafell|Swimming pool contractor|Av. França, 3, 43882 Segur de Calafell|+34872021138|https://www.piscinasdesjoyaux.es/|3.2|13|41.1922154|1.5968533|1|jardi
-17082496501913695730|Action DDD Control de plagas|Pest control service|Carrer Sant Tomàs, 2, 43820 Calafell||http://www.actionddd.es/|3.9|13|41.2149942|1.565499|1|neteja
-18197545514320864593|Limpianet|Cleaning service;Upholstery cleaning service|Carrer Romania, 10, 43882 Segur de Calafell|+34877061130||4.9|13|41.2021473|1.5994804|1|neteja
-8929175112820788645|Cleaning Mothers|House cleaning service|Av. Espanya, 59, 43882 Segur de Calafell|+34698816096||4.2|5|41.1964246|1.5993386|1|neteja
-214310036754531932|Jardiner Segur de Calafell|Gardener|Av. d'Anglaterra, 100, 43882 Segur de Calafell|+34635885643|https://www.jardinerosegurcalafell.com/|5|4|41.1930805|1.6100222|1|jardi
+14294356219793720783|ERICKPHONE SERVICIO TECNICO|Mobile phone repair shop;Cell phone accessory store;Cell phone store;Computer accessories store;Computer repair service;Computer store;Computer support and services;Electrical repair shop;Electronics store;Internet service provider|Carrer de Roger de Llúria, 22, 43850 Cambrils|+34685087566|https://erickphone.com/|4.9|770|41.0670339|1.0624003|1|tec
+185548985581321644|Clima Ortiz|HVAC contractor;Air conditioning repair service;Air conditioning store;Heating contractor;Heating equipment supplier|Carrer Camí de la Creu, 24, 43850 Cambrils|+34977366288|http://climaortiz.com/|4.8|332|41.0732787|1.0583165|1|electr
+14673589453036379356|BEEP INFORMÀTICA Cambrils|Computer store;Appliance repair service;Cell phone accessory store;Cell phone store;Computer accessories store;Computer repair service;Computer support and services;Electronics store;Printer repair service;Telephone company|Carrer de València, 24, 43850 Cambrils|+34977103013|https://www.beep.es/|4.7|195|41.0680283|1.0595085|1|tec
+1630106711536803993|Tintorería Cambrils|Dry cleaner;Laundry|Carrer d'Extremadura, 16, 43850 Cambrils|+34622427664||4.9|184|41.0689158|1.0591205|1|neteja
+7568562759509796603|Césped artificial en casa|Lawn care service;Artificial plant supplier;Carpet installer;Garden;Garden center;Gardener;Landscape designer;Landscaper;Landscaping supply store|Carrer d'Eladi Homs, 4, 43850 Cambrils|+34607292432|https://www.cespedartificialencasa.com/|4.9|173|41.0717386|1.0706555|1|jardi
+3070337213696333711|Bufete Trujillo Abogados|Lawyer|Rambla de Jaume I, 36, 43850 Cambrils|+34977368081|http://www.bufetetrujillo.com/|4.7|130|41.0669307|1.064086|1|advoc
+564746460114357035|PCDani|Computer store;Cell phone accessory store;Cell phone store;Computer accessories store;Computer repair service;Computer service;Computer support and services;Electronics store;Mobile phone repair shop;Printing equipment supplier|Avinguda del Països Catalans, 3, 43850 Cambrils|+34977791050|http://www.pcdani.com/|4.4|108|41.0688536|1.0565205|1|tec
+12553870004262309658|Toquero Assessors|Tax consultant;Employment consultant|Carrer de les Barques, 6, B, 43850 Cambrils|+34977794542|https://toqueroassessors.com/|4.8|90|41.0664909|1.0617314|1|gestor
+2625944333330825616|Allianz|Insurance agency;Auto insurance agency;Home insurance agency;Investment service;Life insurance agency;Motorcycle insurance agency;Renter's insurance agency;Superannuation consultant|Av. del Baix Camp, 25, 43850 Cambrils|+34877990607|https://www.allianz.es/agencia/perefeixas.html|4.9|81|41.071396|1.052889|1|gestor
+5403992518396250444|La Colada|Laundromat;Laundry|Carrer de les Balears, 4, 43850 Cambrils|+34671655669||4.4|79|41.0680551|1.0569459|1|neteja
+4548570780052708575|NOTARIA JOSÉ RODRÍGUEZ CALVO CAMBRILS|Notary public;Tax preparation|Carrer de les Barques, 8, 1º, 43850 Cambrils|+34977364547|http://www.notariojoserodriguezcalvo.com/|4.6|72|41.066846|1.0614472|1|advoc
+6769801879328748668|Tecnic Center|Mobile phone repair shop;Cell phone accessory store;Cell phone store;Computer accessories store;Computer store;Phone repair service;Repair service|Rambla de Jaume I, n31, 43850 Cambrils|+34666888086||4.6|66|41.0671928|1.0599021|1|tec
+5374633667901448688|I CASA by Santos|Remodeler;Interior designer|Carrer de Pau Casals, 43, 43850 Cambrils|+34977005565|http://icasabysantos.es/|4.8|57|41.0668861|1.0622162|1|reform
+11441199737756084894|Reformas Andrei|Remodeler|Carrer de les Drassanes, 29, 43850 Cambrils|+34636377841|http://reformasandrei.com/|4.9|54|41.067741|1.0628479|1|reform
+5474757500004508941|LIMPIEZA CAMBRILS-SERVIHOME CAMBRILS|Cleaning service;Boat repair shop;Fabric product manufacturer;Home health care service;Septic system service|Carrer Barcelona, 6, 4º1ª, 43850 Cambrils|+34643006713|https://www.servihomecambrils.com/|5|53|41.0705539|1.0513807|1|neteja
+15785598734507150462|NOTARÍA JAVIER CARLOS GARCÍA BAYÓN (CAMBRILS)|Notary public;Notaries association|Carrer del Doctor Alexander Fleming, 3A, bajos, Local 2, 43850 Cambrils|+34877002500|http://www.notariogarciabayon.com/|4.7|45|41.0664258|1.0639047|1|advoc
+16764678192057547322|Pujals Cía Assessors - Asesoría en Cambrils|Tax consultant;Accounting firm;Auditor;Business management consultant;Certified public accountant;Counselor;Employment consultant;Financial consultant;Legal services;Tax preparation|Carrer de Cristòfor Colom, 51, 43850 Cambrils|+34977365358|https://pujalsassessors.com/|4.9|45|41.0681299|1.0624501|1|gestor
+12746201343992226017|Mapfre|Insurance agency;Auto insurance agency;Dental insurance agency;Health insurance agency;Home insurance agency;Life insurance agency;Motorcycle insurance agency;Renter's insurance agency;Superannuation consultant|Plaça de la Constitució, 6, 43850 Cambrils|+34977369683|https://www.mapfre.es/oficina/es_ES/cambrils/L5675/|4.8|44|41.0672362|1.0569977|1|gestor
+13545320716543588776|Vidres Vitrobisel|Glassware store;Glass repair service;Glazier;Remodeler|Polg.Inds. Balianes, C/ Metalurgia, A-7, 43850 Cambrils|+34977362089|http://www.vidresvitrobisel.com/|4.8|39|41.0784323|1.0384751|1|reform
+11174397277562692264|Allianz Seguros - Agente Esperanza Ciordia Guergues|Insurance agency;Auto insurance agency;Home insurance agency;Life insurance agency;Motorcycle insurance agency;Renter's insurance agency;Superannuation consultant|Avinguda de la Independència, 5, 43850 Cambrils|+34977360325|https://www.allianz.es/agencia/ciordia-guergues.html|4.8|38|41.0732057|1.0509374|1|gestor
+4149456408215198385|LQ Electricidad y Fontanería|Electrician;Plumber|Av. de la Diputació, 19, 43850 Cambrils|+34722577362|https://wa.me/34722577362|4.9|37|41.0671267|1.0704951|1|electr
+11891703480685550566|ADVOCATS CAMBRILS- BUFET JURÍDIC CAMBRILS|Lawyer;Citizen information bureau;Civil law attorney;Family law attorney;Labor relations attorney|Carrer Joan Maragall, 7, BAJOS, 43850 Cambrils|+34687292249|https://bufetjuridiccambrils.es/|4.6|34|41.07385|1.04926|1|advoc
+8741172429674646342|BeIn Interiors - Reformas Integrales Cambrils|Remodeler;Interior designer|Carrer de Pau Casals, 14, 43850 Cambrils|+34633935582|http://beinsoluciones.com/|4.4|32|41.0663738|1.0597934|1|reform
+8033747998188195831|Notaría de Diana Penadés Cuñat. Cambrils.|Notary public|Carrer de Roger de Llúria, 18C, 43850 Cambrils|+34977361119|http://notariacambrils.com/|4|30|41.0670146|1.0624403|1|advoc
+2718597808108519172|DE DONATO ADVOCATS - ASSESSORS I ADMINISTRADORS|Lawyer;Accounting firm;Business management consultant;Certified public accountant;Employment consultant;Financial advisor;Property administration service;Real estate agent;Tax consultant;Tax preparation|Carrer de la Verge del Camí, 16-18, 43850 Cambrils|+34977369773|http://www.dedonatoadvocats.cat/|4.7|29|41.07252|1.05154|1|advoc
+3469461294565910522|Instalclima|HVAC contractor|Carrer Josep Anselm Clavé, 5, 43850 Cambrils|+34697272446|https://instalclima.es/|5|27|41.0735184|1.050114|1|electr
+13737627403236763743|Pintures Gutiérrez|Painter;Painting|Av. Horta de Santa Maria, 23, A 1º 3ª, 43850 Cambrils|+34609350457|https://pinturasgutierrez.com/|4.8|20|41.0688041|1.0528475|1|reform
+7806070873382861298|Tallers Masdeu|Locksmith|Carrer de la Metal·lúrgia, 27, 43850 Cambrils|+34977360579||3.8|20|41.0768532|1.0395171|1|reform
+10389957737748746243|Josep Casadó Assessors|Real estate agent;Employment consultant;Insurance company;Tax consultant;Tax preparation|Grup Sant Pau, 58, 43850 Cambrils|+34977365860|http://www.josepcasado.com/|4.2|19|41.0671275|1.0607035|1|gestor
+13265675879418045330|Occident - Agència d’assegurances Pep Juncosa|Insurance agency|Carrer Pere III, 1, 43850 Cambrils|+34977795586|https://www.occident.com/ca/agent/ca-pepjuncosa|5|18|41.0725492|1.052577|1|gestor
+16729408242837568435|Riba Sarrà|Property management company|Carrer de Ferran Sors, 4, 43850 Cambrils|+34977369838|http://coaft.com/|3.3|17|41.0651775|1.0586863|1|admfinc
+14953233177842477964|4espais muebles y decoración Cambrils|Interior Decorator;Appliance store;Architecture firm;Bar restaurant furniture store;Furniture store;Interior architect office;Kitchen furniture store;Outdoor furniture store;Remodeler;Sofa store|Carrer d'Eduard Toldrà, 3, local 2, 43850 Cambrils|+34679573244|http://4espais.com/|4.7|16|41.066239|1.0579426|1|reform
+15337225604009894584|VIZCAINO ADVOCATS ASSOCIATS, S.C.P.|Lawyer|Carrer del Carme, 1A, 43850 Cambrils|+34629308278|http://www.vizcainoassociats.com/|3.8|16|41.0661179|1.0621474|1|advoc
+977985640106642580|ASSA Instalaciones|HVAC contractor;Electrician;Plumber|Carrer d'Andalusía, 12, local, 43850 Cambrils|+34877214141|https://assainstalaciones.es/index.html|5|15|41.0692432|1.0588005|1|electr
+6025677919686599638|Nouinterior - Reforma Integral en Cambrils|Remodeler;Architecture firm;Bathroom remodeler;Interior designer;Kitchen remodeler|Pl. de la Vila, 19, 43850 Cambrils|+34609759855|http://www.nouinterior.com/|4.7|15|41.0745114|1.0529461|1|reform
+8103402234781246073|Ray multiservicio|Remodeler|Carrer Gervasi Artigas, 11, 43850 Cambrils|+34610824740||5|14|41.0679127|1.0470425|1|reform
+15795426086109201910|Torres Ventura|Electrician;HVAC contractor;Plumber;Remodeler|Carrer Josep Anselm Clavé, 11, 43850 Cambrils|+34977360598|https://torresventura.com/|5|13|41.0732164|1.0497935|1|electr
+2214780897471280935|Fincas La Rambla|Property administration service;Criminal justice attorney;Employment consultant;Tax assessor;Tax consultant|Rambla de Jaume I, 18, 43850 Cambrils|+34977794656||3.5|12|41.0668544|1.0587446|1|admfinc
+18183812816383893567|Compta Clar Cambrils|Tax assessor;Accounting firm;Employment consultant|Carrer Xalet del Bau, 10, 43850 Cambrils|+34977792887|https://www.cccambrils.cat/|3.8|11|41.0677932|1.0537059|1|gestor
+16277706546118296195|Eco Jardinería|Gardener|Carrer de Josep Maria Subirachs, 43850 Cambrils|+34651303364||5|11|41.0827228|1.0933096|1|jardi
+9626250689559093396|Reforma Cambrils-Construcciones Y Reformas Nuevo Cambrils|Remodeler|Carrer de Josep Pla, 40, 43850 Cambrils|+34615567137||5|10|41.08139|1.05185|1|reform
+1207596581214519603|MBM Advocats|Lawyer|Carrer de les Drassanes, 27, 43850 Cambrils|+34877448448|http://www.mbmadvocats.com/|4.6|10|41.067336|1.0628973|1|advoc
+12810165088098843139|ABZadvocats|Lawyer|Carrer d'Extremadura, 4, 43850 Cambrils|+34977369877||5|10|41.0686381|1.056983|1|advoc
+3505846825087574196|Reale Seguros|Insurance agency;Auto insurance agency;Health insurance agency;Home insurance agency;Insurance broker;Insurance company;Life insurance agency|Carrer General Prim, 6, 43850 Cambrils|+34977795944|https://www.reale.es/agencia/tarragona/seguros-cambrils|3.2|10|41.0704626|1.0553434|1|gestor
+14696112619860790641|PINTURES LUQUE|Painter|Pol. Ind. Belianes Pasaje de, Carrer de los Ferreries, 15, 5B, 43850 Cambrils|+34977363061|https://www.pinturesluque.com/|4.1|10|41.0754858|1.0392915|1|reform
+16269015273909216661|Reformas Tec|Remodeler|Carrer de Sant Pere, 28, 43850 Cambrils|+34624300974|https://www.instagram.com/reformastech|5|9|41.0669266|1.0620907|1|reform
+522252982648044932|REFORMES JBR|Remodeler|Carrer del País Basc, 13, 43850 Cambrils|+34622311555|https://www.instagram.com/reformesjbr|4.9|9|41.0685595|1.0571656|1|reform
+4399429763268913661|Estilo Único Creaciones y Aislamientos SL|Remodeler|Calle Arístides mallol 35, 43850 Cambrils|+34656271684||5|8|41.078782|1.0911465|1|reform
+18238374979612002303|Miguel Torrente Martínez|Insurance agency|Carrer de Santa Joaquima de Vedruna, 9, 43850 Cambrils|+34977791423||4.9|8|41.0710188|1.054335|1|gestor
+14470109811447464862|Cambra de la Propietat Urbana de Reus, Delegació de Cambrils|Property administration service;Accounting firm;Architect;Bail bonds service;Property management company;Real estate agency;Real estate agent;Real estate attorney;Real estate consultant;Real estate rental agency|Plaça Espanya, 12, 43850 Cambrils|+34977792056|https://cpureus.com/|4.7|7|41.074307|1.052921|1|admfinc
+8224384254144080090|RACC Oficina Cambrils|Insurance agency|Carrer de les Balears, 22, 43850 Cambrils|+34682470366|https://www.racc.es/|4.4|7|41.0684018|1.0590289|1|gestor
+4745193185746906093|Construcciones ML|Remodeler|Carrer Joan Maragall, 20, Loc A, 43850 Cambrils|+34679598324|http://mlconstruccionesyreformas.com/|5|6|41.0734443|1.0484594|1|reform
+13284868803080405132|Itziar Pizarro Advocat|Lawyer|Carrer Juan Sebastián Elcano, 22, 43850 Cambrils|+34607769982||5|5|41.0676568|1.0589083|1|advoc
+7141502723250109696|Cadens Estudi|Architect;Architectural designer;Interior designer;Photography service|Carrer Barcelona, 22, 43850 Cambrils|+34662091701||4.8|5|41.0695414|1.0519923|1|reform

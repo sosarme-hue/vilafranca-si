@@ -1,4 +1,4 @@
-# Barrios de Calafell: índice con mapa y una página por zona
+# Barrios de Cambrils: índice con mapa y una página por zona
 import re, math
 from kit import *  # noqa
 from sights import L
@@ -8,67 +8,63 @@ def t3(es, ca, en, lang): return {'es': es, 'ca': ca, 'en': en}[lang]
 def L3(x, lang): return x if isinstance(x, str) else x[LI[lang]]
 
 BARRIS = [
- dict(key='poble', c=(41.2003, 1.5690), slug=L('calafell-poble', 'calafell-poble', 'calafell-poble'),
-  name=L('Calafell Poble', 'Calafell Poble', 'Calafell Poble'),
-  where=L('El pueblo antiguo, a 2 km del mar', 'El poble antic, a 2 km del mar', 'The old village, 2 km inland'),
-  photos=['carrermajor', 'castell', 'santacreu', 'ajuntament', 'rellotge'], sights=['castell', 'poble'],
-  lead=L('El núcleo histórico al pie del castillo: Ayuntamiento, parroquia de la Santa Creu, calles medievales y vida de pueblo todo el año.', 'El nucli històric al peu del castell: Ajuntament, parròquia de la Santa Creu, carrers medievals i vida de poble tot l\'any.', 'The historic core below the castle: town hall, Santa Creu parish church, medieval lanes and village life all year round.'),
-  body=[L('Calafell Poble es el origen del municipio y su capital administrativa: aquí están el Ayuntamiento, en la plaça de Catalunya, la parroquia, el castillo y buena parte de los servicios municipales. Sus calles empinadas, con casas de piedra y relojes de sol, tienen un ritmo tranquilo y muy diferente del de la playa.',
-          'Calafell Poble és l\'origen del municipi i la seva capital administrativa: aquí hi ha l\'Ajuntament, a la plaça de Catalunya, la parròquia, el castell i bona part dels serveis municipals. Els seus carrers costeruts, amb cases de pedra i rellotges de sol, tenen un ritme tranquil i molt diferent del de la platja.',
-          'Calafell Poble is where the town began and remains its administrative centre: the town hall on Plaça de Catalunya, the parish church, the castle and many council services are here. Its steep lanes of stone houses and sundials keep a calm pace, very different from the beach.'),
-        L('Alrededor del casco antiguo han crecido barrios de casas y pisos. Es un buen lugar para vivir si buscas ambiente de pueblo, con la playa a cinco minutos en coche o en autobús urbano.',
-          'Al voltant del nucli antic hi han crescut barris de cases i pisos. És un bon lloc per viure si busques ambient de poble, amb la platja a cinc minuts en cotxe o en autobús urbà.',
-          'Neighbourhoods of houses and flats have grown up around the old core. It is a good place to live if you want a village feel, with the beach five minutes away by car or town bus.')],
-  facts=[(L('Ejes', 'Eixos', 'Main streets'), 'Plaça de Catalunya, Carrer Major, Carrer de les Penyes'), (L('Fiestas', 'Festes', 'Festivals'), L('Candelera, Santa Creu, Mercado Medieval', 'Candelera, Santa Creu, Mercat Medieval', 'Candelera, Santa Creu, Medieval Market'))]),
- dict(key='vilarenc', c=(41.1925, 1.5720), slug=L('el-vilarenc-y-la-estacion', 'el-vilarenc-i-l-estacio', 'el-vilarenc-and-the-station'),
-  name=L('El Vilarenc y la estación', 'El Vilarenc i l\'estació', 'El Vilarenc and the station'),
-  where=L('Entre el pueblo y la playa', 'Entre el poble i la platja', 'Between the village and the beach'),
-  photos=['estacio', 'masvilarenc', 'vilarenc'], sights=['vilarenc'],
-  lead=L('La franja que une los dos Calafells, alrededor de la estación de tren, el Mas Vilarenc y los equipamientos deportivos.', 'La franja que uneix els dos Calafells, al voltant de l\'estació de tren, el Mas Vilarenc i els equipaments esportius.', 'The strip that joins the two Calafells, around the railway station, Mas Vilarenc and the sports facilities.'),
-  body=[L('Entre la vía del tren y la carretera hacia el pueblo, el Vilarenc reúne la estación de Rodalies, escuelas, instalaciones deportivas, supermercados y bloques de pisos donde vive mucha gente todo el año. El passeig de la Unió, con la Cooperativa Agrícola y el Mas Vilarenc, es el eje que sube al pueblo.',
-          'Entre la via del tren i la carretera cap al poble, el Vilarenc reuneix l\'estació de Rodalies, escoles, instal·lacions esportives, supermercats i blocs de pisos on viu molta gent tot l\'any. El passeig de la Unió, amb la Cooperativa Agrícola i el Mas Vilarenc, és l\'eix que puja al poble.',
-          'Between the railway and the road up to the village, El Vilarenc has the Rodalies station, schools, sports facilities, supermarkets and blocks of flats where many people live all year. Passeig de la Unió, with the Agricultural Cooperative and Mas Vilarenc, is the avenue that climbs to the village.'),
-        L('Es la zona más práctica para quien va a trabajar a Barcelona o Tarragona en tren.', 'És la zona més pràctica per a qui va a treballar a Barcelona o Tarragona en tren.', 'It is the most practical area for commuting to Barcelona or Tarragona by train.')],
-  facts=[(L('Transporte', 'Transport', 'Transport'), L('Estación de Calafell (R2 Sud)', 'Estació de Calafell (R2 Sud)', 'Calafell station (R2 Sud)')), (L('Ambiente', 'Ambient', 'Feel'), L('Residencial, práctico', 'Residencial, pràctic', 'Residential, practical'))]),
- dict(key='platja', c=(41.1875, 1.5690), slug=L('calafell-platja', 'calafell-platja', 'calafell-platja'),
-  name=L('Calafell Platja', 'Calafell Platja', 'Calafell Platja'),
-  where=L('El antiguo barrio de pescadores, frente al mar', 'L\'antic barri de pescadors, davant del mar', 'The old fishing quarter on the seafront'),
-  photos=['hero', 'botigues', 'barral', 'confraria', 'santpere'], sights=['platja', 'barral'],
-  lead=L('El centro comercial y turístico de Calafell: el paseo marítimo, la illa de vianants, el mercado, Sant Pere Pescador y la Casa Barral.', 'El centre comercial i turístic de Calafell: el passeig marítim, l\'illa de vianants, el mercat, Sant Pere Pescador i la Casa Barral.', 'Calafell\'s shopping and holiday hub: the promenade, the pedestrian zone, the market, Sant Pere Pescador church and Casa Barral.'),
-  body=[L('Calafell Platja nació como barrio de pescadores a finales del siglo XVIII y hoy es la zona con más vida del municipio. El Passeig Marítim de Sant Joan de Déu concentra restaurantes y terrazas; detrás, la illa de vianants y las calles de alrededor tienen la mayoría de las tiendas, y el Mercado Municipal está en la carretera del Sanatori.',
-          'Calafell Platja va néixer com a barri de pescadors a finals del segle XVIII i avui és la zona amb més vida del municipi. El Passeig Marítim de Sant Joan de Déu concentra restaurants i terrasses; al darrere, l\'illa de vianants i els carrers del voltant tenen la majoria de les botigues, i el Mercat Municipal és a la carretera del Sanatori.',
-          'Calafell Platja began as a fishing quarter in the late 18th century and is now the liveliest part of town. Passeig Marítim de Sant Joan de Déu is lined with restaurants and terraces; behind it, the pedestrian zone and surrounding streets hold most of the shops, and the Municipal Market is on Carretera del Sanatori.'),
-        L('Se llena en verano, pero mantiene vida todo el año gracias a los vecinos que viven en sus pisos. Aquí se celebran Sant Pere, las havaneres y el Carnaval.', 'S\'omple a l\'estiu, però manté vida tot l\'any gràcies als veïns que viuen als seus pisos. Aquí se celebren Sant Pere, les havaneres i el Carnaval.', 'It fills up in summer but stays lively all year thanks to the many residents in its flats. Sant Pere, the havaneres and Carnival are celebrated here.')],
-  facts=[(L('Ejes', 'Eixos', 'Main streets'), 'Passeig Marítim de Sant Joan de Déu, Carrer de Sant Pere, Av. de Sant Joan de Déu'), (L('Playa', 'Platja', 'Beach'), L('Playa de Calafell', 'Platja de Calafell', 'Calafell beach'))]),
- dict(key='costa', c=(41.1890, 1.5810), slug=L('platja-este-y-la-ciutadella', 'platja-est-i-la-ciutadella', 'east-beach-and-the-citadel'),
-  name=L('Platja este y la Ciutadella', 'Platja est i la Ciutadella', 'East beach and the Citadel'),
-  where=L('Al este de Calafell Platja', 'A l\'est de Calafell Platja', 'East of Calafell Platja'),
-  photos=['ciutadella', 'platja2'], sights=['ciutadella'],
-  lead=L('Apartamentos frente al mar, el tramo más tranquilo de la playa de Calafell y la Ciudadela Ibérica de les Toixoneres.', 'Apartaments davant del mar, el tram més tranquil de la platja de Calafell i la Ciutadella Ibèrica de les Toixoneres.', 'Seafront apartments, the quietest stretch of Calafell beach and the Iberian Citadel of Les Toixoneres.'),
-  body=[L('Siguiendo el paseo hacia el este, los edificios de apartamentos se vuelven más bajos y espaciados. Junto a la carretera C-31 está la Ciudadela Ibérica, y la playa se vuelve más ancha y tranquila.',
-          'Seguint el passeig cap a l\'est, els edificis d\'apartaments es tornen més baixos i espaiats. Al costat de la carretera C-31 hi ha la Ciutadella Ibèrica, i la platja es torna més ampla i tranquil·la.',
-          'Following the promenade east, the apartment blocks become lower and more spread out. The Iberian Citadel stands beside the C-31 road, and the beach becomes wider and quieter.'),
-        L('Es una zona sobre todo de segunda residencia, muy tranquila fuera del verano.', 'És una zona sobretot de segona residència, molt tranquil·la fora de l\'estiu.', 'It is mostly holiday homes and very quiet outside summer.')],
-  facts=[(L('Qué hay', 'Què hi ha', 'Highlights'), L('Ciudadela Ibérica, playa ancha', 'Ciutadella Ibèrica, platja ampla', 'Iberian Citadel, wide beach'))]),
- dict(key='masmel', c=(41.1920, 1.5890), slug=L('mas-mel', 'mas-mel', 'mas-mel'),
-  name=L('Mas Mel', 'Mas Mel', 'Mas Mel'),
-  where=L('Entre Calafell y Segur', 'Entre Calafell i Segur', 'Between Calafell and Segur'),
-  photos=['estany'], sights=['estany'],
-  lead=L('El barrio entre Calafell Platja y Segur: casas, la zona comercial de la C-31, la laguna del Estany Llarg y la playa de Mas Mel.', 'El barri entre Calafell Platja i Segur: cases, la zona comercial de la C-31, la llacuna de l\'Estany Llarg i la platja de Mas Mel.', 'The district between Calafell Platja and Segur: houses, the C-31 shopping area, the Estany Llarg lagoon and Mas Mel beach.'),
-  body=[L('Mas Mel, con unos 2.300 vecinos, es un barrio sobre todo de casas que va del mar a la carretera C-31. Junto a la carretera está la principal zona comercial del municipio, con supermercados, tiendas de electrónica y cines. Junto al mar está el Estany Llarg, el último resto de las antiguas lagunas litorales, y la playa de l\'Estany-Mas Mel.',
-          'Mas Mel, amb uns 2.300 veïns, és un barri sobretot de cases que va del mar a la carretera C-31. Al costat de la carretera hi ha la principal zona comercial del municipi, amb supermercats, botigues d\'electrònica i cinemes. Arran de mar hi ha l\'Estany Llarg, l\'última resta de les antigues llacunes litorals, i la platja de l\'Estany-Mas Mel.',
-          'Mas Mel, home to about 2,300 people, is a mostly residential district running from the sea up to the C-31 road. Along the road is the town\'s main shopping area, with supermarkets, electronics stores and a cinema. By the sea lies the Estany Llarg, the last remnant of the old coastal lagoons, and l\'Estany-Mas Mel beach.'),
-        L('Fuera de la zona comercial es un barrio residencial y tranquilo.', 'Fora de la zona comercial és un barri residencial i tranquil.', 'Away from the shopping area it is a quiet residential district.')],
-  facts=[(L('Ambiente', 'Ambient', 'Feel'), L('Residencial y comercial', 'Residencial i comercial', 'Residential and shopping')), (L('Población', 'Població', 'Population'), '2.295 (2025)')]),
- dict(key='segur', c=(41.1940, 1.6100), slug=L('segur-de-calafell', 'segur-de-calafell', 'segur-de-calafell'),
-  name=L('Segur de Calafell', 'Segur de Calafell', 'Segur de Calafell'),
-  where=L('El este del municipio, hasta Cubelles', 'L\'est del municipi, fins a Cubelles', 'The east of the town, up to Cubelles'),
-  photos=['segurplatja', 'port', 'santmiquel'], sights=['santmiquel', 'portsegur', 'segurplatja'],
-  lead=L('La gran ciudad jardín de 1947, donde vive casi la mitad de los calafellenses. Tiene su propia sección en esta guía.', 'La gran ciutat jardí del 1947, on viu gairebé la meitat dels calafellencs. Té la seva pròpia secció en aquesta guia.', 'The great 1947 garden city, home to almost half of Calafell\'s residents. It has its own section in this guide.'),
-  body=[L('Segur de Calafell tiene estación de tren propia, CAP, biblioteca, puerto deportivo, paseo marítimo de 3 km y una red enorme de calles con casas y jardines. Lo contamos todo en la sección Segur de Calafell.',
-          'Segur de Calafell té estació de tren pròpia, CAP, biblioteca, port esportiu, passeig marítim de 3 km i una xarxa enorme de carrers amb cases i jardins. Ho expliquem tot a la secció Segur de Calafell.',
-          'Segur de Calafell has its own railway station, health centre, library, marina, a 3 km promenade and a huge grid of streets with houses and gardens. We cover it all in the Segur de Calafell section.')],
-  facts=[(L('Sección propia', 'Secció pròpia', 'Own section'), L('Ver Segur de Calafell en el menú', 'Vegeu Segur de Calafell al menú', 'See Segur de Calafell in the menu'))]),
+ dict(key='vila', c=(41.0744, 1.0528), slug=L('la-vila', 'la-vila', 'la-vila-old-town'),
+  name=L('La Vila', 'La Vila', 'La Vila (old town)'),
+  where=L('El casco antiguo, a 1 km del mar', 'El nucli antic, a 1 km del mar', 'The old town, 1 km inland'),
+  photos=['vila', 'portal', 'santamaria', 'ermita'], sights=['barriantic', 'ermita', 'moli', 'agricola'],
+  lead=L('El Cambrils de siempre: la plaça de la Vila, el Ayuntamiento, la iglesia de Santa Maria, los museos y el mercadillo de los miércoles.', 'El Cambrils de sempre: la plaça de la Vila, l\'Ajuntament, l\'església de Santa Maria, els museus i el mercadet dels dimecres.', 'Cambrils as it has always been: Plaça de la Vila, the town hall, Santa Maria church, the museums and the Wednesday market.'),
+  body=[L('La Vila es el núcleo medieval y el centro administrativo: aquí están el Ayuntamiento, la Oficina de Atención Ciudadana, la parroquia de Santa Maria, el Molí de les Tres Eres y el Museu Agrícola. Sus calles estrechas, con el portal de la muralla y la Torre de la Presó, se animan cada miércoles con el mercadillo.',
+          'La Vila és el nucli medieval i el centre administratiu: aquí hi ha l\'Ajuntament, l\'Oficina d\'Atenció Ciutadana, la parròquia de Santa Maria, el Molí de les Tres Eres i el Museu Agrícola. Els seus carrers estrets, amb el portal de la muralla i la Torre de la Presó, s\'animen cada dimecres amb el mercadet.',
+          'La Vila is the medieval core and administrative centre: the town hall, the citizen service office, Santa Maria parish church, the Tres Eres Mill and the Agricultural Museum are all here. Its narrow streets, with the old town gate and the Torre de la Presó, come alive every Wednesday with the market.'),
+        L('Alrededor ha crecido la ciudad residencial, con escuelas, el Ateneu Juvenil y la estación de tren al norte. Es la zona con más vida de pueblo todo el año, y el Port queda a 15 minutos a pie por la rambla de Jaume I.',
+          'Al voltant hi ha crescut la ciutat residencial, amb escoles, l\'Ateneu Juvenil i l\'estació de tren al nord. És la zona amb més vida de poble tot l\'any, i el Port queda a 15 minuts a peu per la rambla de Jaume I.',
+          'The residential town has grown around it, with schools, the youth centre and the railway station to the north. It is the area with the most year-round local life, and the harbour is 15 minutes\' walk down Rambla de Jaume I.')],
+  facts=[(L('Ejes', 'Eixos', 'Main streets'), 'Plaça de la Vila, Carrer de Sant Pere, Passeig d\'Albert'), (L('Fiesta', 'Festa', 'Festival'), L('Mare de Déu del Camí, 8 de septiembre', 'Mare de Déu del Camí, 8 de setembre', 'Mare de Déu del Camí, 8 September'))]),
+ dict(key='eixample', c=(41.0698, 1.0575), slug=L('eixample-y-rambla', 'eixample-i-rambla', 'eixample-and-rambla'),
+  name=L('Eixample y rambla de Jaume I', 'Eixample i rambla de Jaume I', 'Eixample and Rambla de Jaume I'),
+  where=L('Entre la Vila y el Port', 'Entre la Vila i el Port', 'Between the old town and the harbour'),
+  photos=['rambla', 'botigues'], sights=[],
+  lead=L('La franja que unió los dos pueblos: la rambla de Jaume I, tiendas, pisos, servicios y el Parc del Pescador al final.', 'La franja que va unir els dos pobles: la rambla de Jaume I, botigues, pisos, serveis i el Parc del Pescador al final.', 'The strip that joined the two villages: Rambla de Jaume I, shops, flats, services and Parc del Pescador at the end.'),
+  body=[L('Durante siglos, entre la Vila y la Marina solo había huertos. El crecimiento del siglo XX los llenó de calles alrededor de la rambla de Jaume I y la avenida de la Diputació, y hoy es la zona más comercial y céntrica para el día a día: supermercados, bancos, consultas, academias y bares de barrio.',
+          'Durant segles, entre la Vila i la Marina només hi havia horts. El creixement del segle XX els va omplir de carrers al voltant de la rambla de Jaume I i l\'avinguda de la Diputació, i avui és la zona més comercial i cèntrica per al dia a dia: supermercats, bancs, consultes, acadèmies i bars de barri.',
+          'For centuries there were only orchards between the farming town and the fishing quarter. 20th-century growth filled them with streets around Rambla de Jaume I and Avinguda de la Diputació, and today it is the most central area for everyday shopping: supermarkets, banks, clinics, schools and neighbourhood bars.')],
+  facts=[(L('Ejes', 'Eixos', 'Main streets'), 'Rambla de Jaume I, Av. de la Diputació'), (L('Para', 'Per a', 'Good for'), L('Vivir sin coche', 'Viure sense cotxe', 'Car-free living'))]),
+ dict(key='port', c=(41.0655, 1.0595), slug=L('el-port', 'el-port', 'the-harbour'),
+  name=L('El Port', 'El Port', 'The Harbour'),
+  where=L('El antiguo barrio marinero', 'L\'antic barri mariner', 'The old fishing quarter'),
+  photos=['port', 'torreport', 'barques'], sights=['torreport', 'port', 'llotja'],
+  lead=L('El corazón turístico y gastronómico: la Torre del Port, la lonja, el club náutico y el paseo de restaurantes. Tiene su propia sección.', 'El cor turístic i gastronòmic: la Torre del Port, la llotja, el club nàutic i el passeig de restaurants. Té la seva pròpia secció.', 'The tourist and food heart of town: the harbour tower, the fish market, the yacht club and the restaurant promenade. It has its own section.'),
+  body=[L('El Port concentra la mayor parte de restaurantes, hoteles y apartamentos turísticos de Cambrils, junto a las playas del Regueral y la Llosa. Lo contamos todo en la sección El Port.',
+          'El Port concentra la major part de restaurants, hotels i apartaments turístics de Cambrils, al costat de les platges del Regueral i la Llosa. Ho expliquem tot a la secció El Port.',
+          'The harbour area has most of Cambrils\'s restaurants, hotels and holiday flats, next to the Regueral and La Llosa beaches. We cover it all in the Harbour section.')],
+  facts=[(L('Sección propia', 'Secció pròpia', 'Own section'), L('Ver El Port en el menú', 'Vegeu El Port al menú', 'See The Harbour in the menu'))]),
+ dict(key='regueral', c=(41.0692, 1.0735), slug=L('regueral-y-cavet', 'regueral-i-cavet', 'regueral-and-cavet'),
+  name=L('Regueral y Cavet', 'Regueral i Cavet', 'Regueral and Cavet'),
+  where=L('Primera línea al este del Port', 'Primera línia a l\'est del Port', 'Seafront east of the harbour'),
+  photos=['platja', 'passeig'], sights=['platja'],
+  lead=L('La playa grande de Cambrils, con el paseo marítimo, hoteles, apartamentos, el Club Natació y urbanizaciones hasta l\'Esquirol.', 'La platja gran de Cambrils, amb el passeig marítim, hotels, apartaments, el Club Natació i urbanitzacions fins a l\'Esquirol.', 'Cambrils\'s big beach, with the promenade, hotels, apartments, the swimming club and estates as far as l\'Esquirol.'),
+  body=[L('Del Port hacia el este se extiende la playa del Prat d\'en Forès o Regueral, la más amplia y concurrida, seguida por las del Cavet y l\'Esquirol. Es zona de hoteles y segundas residencias, muy animada en verano y tranquila en invierno, con supermercados y restaurantes a pie de paseo.',
+          'Del Port cap a l\'est s\'estén la platja del Prat d\'en Forès o Regueral, la més àmplia i concorreguda, seguida per les del Cavet i l\'Esquirol. És zona d\'hotels i segones residències, molt animada a l\'estiu i tranquil·la a l\'hivern, amb supermercats i restaurants a peu de passeig.',
+          'East of the harbour stretches Prat d\'en Forès or Regueral beach, the widest and busiest, followed by Cavet and l\'Esquirol. It is an area of hotels and second homes, lively in summer and quiet in winter, with supermarkets and restaurants along the promenade.')],
+  facts=[(L('Playas', 'Platges', 'Beaches'), 'Regueral, Cavet, l\'Esquirol'), (L('Para', 'Per a', 'Good for'), L('Playa y paseo', 'Platja i passeig', 'Beach and promenade'))]),
+ dict(key='vilafortuny', c=(41.0705, 1.0930), slug=L('vilafortuny', 'vilafortuny', 'vilafortuny'),
+  name=L('Vilafortuny', 'Vilafortuny', 'Vilafortuny'),
+  where=L('Entre pinos, junto a Salou', 'Entre pins, tocant a Salou', 'Among pines, next to Salou'),
+  photos=['vilafortuny', 'posta'], sights=['vilafortuny'],
+  lead=L('Antiguo señorío medieval, hoy barrio de casas con jardín, pinares, el castillo de 1152 y las playas de Vilafortuny y el Cap de Sant Pere.', 'Antiga senyoria medieval, avui barri de cases amb jardí, pinedes, el castell del 1152 i les platges de Vilafortuny i el Cap de Sant Pere.', 'A former medieval lordship, now a neighbourhood of houses with gardens, pine woods, the 1152 castle and the Vilafortuny and Cap de Sant Pere beaches.'),
+  body=[L('Vilafortuny fue un señorío propio hasta la Edad Moderna y hoy es el barrio más verde de Cambrils: casas unifamiliares, pinares, campings y playas más recogidas. Linda con Salou y PortAventura, y tiene parada de autobús hacia el centro y hacia Salou.',
+          'Vilafortuny va ser una senyoria pròpia fins a l\'edat moderna i avui és el barri més verd de Cambrils: cases unifamiliars, pinedes, càmpings i platges més recollides. Limita amb Salou i PortAventura, i té parada d\'autobús cap al centre i cap a Salou.',
+          'Vilafortuny was a lordship in its own right until early modern times and is now Cambrils\'s greenest neighbourhood: detached houses, pine woods, campsites and more sheltered beaches. It borders Salou and PortAventura, with buses to the centre and to Salou.')],
+  facts=[(L('Playas', 'Platges', 'Beaches'), 'Vilafortuny, Cap de Sant Pere'), (L('Para', 'Per a', 'Good for'), L('Familias y casas con jardín', 'Famílies i cases amb jardí', 'Families and houses with gardens'))]),
+ dict(key='ponent', c=(41.0630, 1.0420), slug=L('la-llosa-y-poniente', 'la-llosa-i-ponent', 'la-llosa-and-the-west'),
+  name=L('La Llosa y poniente', 'La Llosa i ponent', 'La Llosa and the west'),
+  where=L('Al oeste del Port, hacia Mont-roig', 'A l\'oest del Port, cap a Mont-roig', 'West of the harbour, towards Mont-roig'),
+  photos=['llosa', 'platja2'], sights=['llosa'],
+  lead=L('Barrio de la Llosa, la villa romana, campings y urbanizaciones como Horta de Santa Maria, el Dorado y la Dorada, con playas tranquilas hasta l\'Ardiaca.', 'Barri de la Llosa, la vil·la romana, càmpings i urbanitzacions com Horta de Santa Maria, el Dorado i la Dorada, amb platges tranquil·les fins a l\'Ardiaca.', 'La Llosa neighbourhood, the Roman villa, campsites and estates such as Horta de Santa Maria, El Dorado and La Dorada, with quiet beaches as far as l\'Ardiaca.'),
+  body=[L('Al oeste del Port, la Llosa es un barrio con vida propia, parroquia y servicios, rodeado de urbanizaciones de casas y apartamentos. Las playas de la Llosa, Horta de Santa Maria y l\'Ardiaca son las más tranquilas del municipio, con el Parc Ardiaca y el paseo marítimo que sigue hacia Miami Platja.',
+          'A l\'oest del Port, la Llosa és un barri amb vida pròpia, parròquia i serveis, envoltat d\'urbanitzacions de cases i apartaments. Les platges de la Llosa, Horta de Santa Maria i l\'Ardiaca són les més tranquil·les del municipi, amb el Parc Ardiaca i el passeig marítim que continua cap a Miami Platja.',
+          'West of the harbour, La Llosa is a neighbourhood with its own life, church and services, surrounded by estates of houses and apartments. The beaches of La Llosa, Horta de Santa Maria and l\'Ardiaca are the quietest in town, with Parc Ardiaca and the promenade continuing towards Miami Platja.')],
+  facts=[(L('Playas', 'Platges', 'Beaches'), 'La Llosa, Horta de Santa Maria, l\'Ardiaca'), (L('Para', 'Per a', 'Good for'), L('Tranquilidad y camping', 'Tranquil·litat i càmping', 'Peace and quiet, camping'))]),
 ]
 
 def barri_url(b, lang):
@@ -98,7 +94,7 @@ def bmap(lang, cur=None, pts=None, z=14, sm=False):
     import json as _j
     P = [[b['c'][0], b['c'][1], L3(b['name'], lang), barri_url(b, lang), 1 if b['key'] == cur else 0] for b in BARRIS]
     P += pts or []
-    c = next((b['c'] for b in BARRIS if b['key'] == cur), (41.1930, 1.5850))
+    c = next((b['c'] for b in BARRIS if b['key'] == cur), (41.0690, 1.0650))
     return f'<div class="vf-bmap{" vf-bmap--sm" if sm else ""}" data-c="{c[0]},{c[1]}" data-z="{z}" data-pts=\'{E(_j.dumps(P, ensure_ascii=False))}\' role="img" aria-label="Mapa"></div>'
 
 SERV = ['farm', 'publ', 'clinic', 'mercat', 'cult', 'edu', 'dent']
@@ -109,7 +105,7 @@ def barri_page(b, lang):
     n = L3(b['name'], lang)
     ph = first_photo(b)
     head = pagehead(lang, [(T_('Vivir', 'Viure', 'Living'), U('vivir', lang)), (T_('Barrios', 'Barris', 'Neighbourhoods'), U('barrios', lang)), (n, None)],
-                    L3(b['where'], lang), n + ' · Calafell', E(L3(b['lead'], lang)), ph, n)
+                    L3(b['where'], lang), n + ' · Cambrils', E(L3(b['lead'], lang)), ph, n)
     facts = ''.join(f'<div><dt>{E(L3(a, lang))}</dt><dd>{E(L3(c, lang))}</dd></div>' for a, c in b['facts'])
     sl = [s for s in SIGHTS if s['key'] in b['sights']]
     if sl:
@@ -126,17 +122,17 @@ def barri_page(b, lang):
     gal = band(h2(T_('Fotos', 'Fotos', 'Photos')) + figs(lang, [(k, n, E(IMG[k].get('title', n).replace('File:', '').rsplit('.', 1)[0])) for k in more]), soft=True) if more else ''
     bz = band(h2(T_(f'Negocios y servicios en {n}', f'Negocis i serveis a {n}', f'Businesses and services in {n}')) + listing(lang, biz, None, page=24, show_zone=False, cta=False)) if biz else ''
     rel = band(h2(T_('Otras zonas', 'Altres zones', 'Other areas')) + barri_cards(lang, exclude=b['key']) +
-               more_link(T_('Volver a Barrios de Calafell', 'Torna a Barris de Calafell', 'Back to Neighbourhoods of Calafell'), U('barrios', lang)), soft=True)
-    title = n + ' · ' + T_('Barrios de Calafell', 'Barris de Calafell', 'Neighbourhoods of Calafell') + ' | Calafell Sí'
+               more_link(T_('Volver a Barrios de Cambrils', 'Torna a Barris de Cambrils', 'Back to Neighbourhoods of Cambrils'), U('barrios', lang)), soft=True)
+    title = n + ' · ' + T_('Barrios de Cambrils', 'Barris de Cambrils', 'Neighbourhoods of Cambrils') + ' | Cambrils Sí'
     return title, L3(b['lead'], lang)[:155], head + art + mp + gal + bz + rel, 'vivir'
 
 def barrios_index_body(lang):
     T_ = lambda es, ca, en: t3(es, ca, en, lang)
     intro = ('<div class="vf-prose"><p>' + T_(
-        'Calafell tiene tres núcleos y muchas urbanizaciones. Arriba, a 2 km del mar, está Calafell Poble, al pie del castillo; entre el pueblo y la costa, el Vilarenc y la estación; junto al mar, Calafell Platja, el antiguo barrio de pescadores, y hacia el este la Ciutadella, Mas Mel y, finalmente, Segur de Calafell, que tiene su propia sección.',
-        'Calafell té tres nuclis i moltes urbanitzacions. A dalt, a 2 km del mar, hi ha Calafell Poble, al peu del castell; entre el poble i la costa, el Vilarenc i l\'estació; arran de mar, Calafell Platja, l\'antic barri de pescadors, i cap a l\'est la Ciutadella, Mas Mel i, finalment, Segur de Calafell, que té la seva pròpia secció.',
-        'Calafell has three main districts and many housing estates. Up top, 2 km from the sea, is Calafell Poble, below the castle; between the village and the coast, El Vilarenc and the station; on the seafront, Calafell Platja, the old fishing quarter, and to the east the Citadel, Mas Mel and finally Segur de Calafell, which has its own section.') +
-        f' <a href="{U("vilaseca", lang)}">' + T_('Ir a Segur de Calafell →', 'Anar a Segur de Calafell →', 'Go to Segur de Calafell →') + '</a></p></div>')
-    mapa = band(h2(T_('Mapa de Calafell por zonas', 'Mapa de Calafell per zones', 'Map of Calafell by area')) + bmap(lang, None, None, z=14) +
+        'Cambrils se reparte a lo largo de 9 km de costa. Tierra adentro está la Vila, el casco antiguo; entre la Vila y el mar, el Eixample alrededor de la rambla de Jaume I; junto al mar, el Port, el antiguo barrio marinero, que tiene su propia sección. Hacia el este siguen el Regueral, el Cavet y Vilafortuny, hasta Salou, y hacia el oeste la Llosa y las urbanizaciones de poniente.',
+        'Cambrils es reparteix al llarg de 9 km de costa. Terra endins hi ha la Vila, el nucli antic; entre la Vila i el mar, l\'Eixample al voltant de la rambla de Jaume I; arran de mar, el Port, l\'antic barri mariner, que té la seva pròpia secció. Cap a l\'est segueixen el Regueral, el Cavet i Vilafortuny, fins a Salou, i cap a l\'oest la Llosa i les urbanitzacions de ponent.',
+        'Cambrils stretches along 9 km of coast. Inland is La Vila, the old town; between it and the sea, the Eixample around Rambla de Jaume I; on the seafront, the Harbour, the old fishing quarter, which has its own section. To the east lie Regueral, Cavet and Vilafortuny, up to Salou, and to the west La Llosa and the western estates.') +
+        f' <a href="{U("vilaseca", lang)}">' + T_('Ir a El Port →', 'Anar a El Port →', 'Go to The Harbour →') + '</a></p></div>')
+    mapa = band(h2(T_('Mapa de Cambrils por zonas', 'Mapa de Cambrils per zones', 'Map of Cambrils by area')) + bmap(lang, None, None, z=13) +
                 f'<p class="vf-src">{T_("Pulsa una zona para ver su página. Situación aproximada.", "Prem una zona per veure la seva pàgina. Situació aproximada.", "Tap an area to open its page. Approximate locations.")}</p>')
     return band(intro) + mapa + band(barri_cards(lang)) + band(f'<p class="vf-src">{T_("En el directorio puedes filtrar los negocios por estas mismas zonas.", "Al directori pots filtrar els negocis per aquestes mateixes zones.", "In the directory you can filter businesses by these same areas.")} <a href="{U("directorio", lang)}">{ui("dir", lang)} →</a></p>', soft=True)

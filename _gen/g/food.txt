@@ -1,27 +1,37 @@
-2707271947749524985|Mercadona|Supermarket|Carrer de Sant Pere, 43, 43820 Calafell|+34977594852|https://www.mercadona.es/|3.9|5173|41.1895291|1.5687185|1
-8140931838010862835|Lidl|Discount supermarket;Supermarket|Carrer del Puigmal, 14-28, 43820 Calafell|+34900958311|https://www.lidl.es/|4.1|3738|41.18882|1.56574|1
-4119872680814680940|Condis Segur|Supermarket|Passeig Marítim de Sant Joan de Déu, 260, 43882 Segur de Calafell|+34977163711|http://www.condis.es/|3.8|1398|41.1908712|1.6122187|1
-4581702952122638832|Dia Segur|Supermarket|Ctra. de Barcelona, 90, 43882 Segur de Calafell|+34912170453|https://www.dia.es/|3.9|805|41.1916854|1.5949917|1
-7461390469213622829|Caprabo Calafell|Supermarket|Lateral Ctra. C-31, 246, 43820 Calafell|+34932616060|https://www.caprabo.com/|3.7|798|41.1914832|1.5905132|1
-17345266243415822973|Petisu Sweets & Coffee Lab|Pastry shop;Cafe|Av. Sant Joan de Déu, 34, 43820 Calafell|+34977459690||4.0|732|41.1868366|1.5696589|1
-1570630579201470487|Granier Calafell|Bakery;Cafe|Carrer de Vilamar, 43, 43820 Calafell|+34977895651|http://www.pansgranier.com/|3.7|621|41.1877437|1.5715197|1
-8160227975069067534|Coaliment Segur|Supermarket|Ctra. de Barcelona, 75, 43882 Segur de Calafell|+34977164488||3.8|347|41.193254|1.604801|1
-3015374910016227251|bonÀrea Calafell|Supermarket;Butcher shop|Rambla Nova, 7-8, 43820 Calafell|+34977694361|http://www.bonarea.com/|4.2|311|41.1915404|1.5670727|1
-8300146374768106339|Passions, l'Origen del Pa (Poble)|Bakery|Carrer de Mar, 39, 43820 Calafell|+34977694345|https://www.passionsorigen.com/|4.3|145|41.1974806|1.5690938|1
-5053538639816760581|Coaliment Calafell|Supermarket|Av. Mossèn Jaume Soler, 37, 43820 Calafell|+34931939005||3.8|128|41.189193|1.574229|1
-13972194621920721179|Torras Carnissers 1860|Butcher shop|Carrer de Sant Pere, 13, 43820 Calafell|+34977695761||4.3|109|41.1872428|1.5694766|1
-15727873706303275990|Condis Av. Catalunya|Supermarket|Av. de Catalunya, 9, 43882 Segur de Calafell|+34977538128|http://www.condis.es/|3.9|99|41.194246|1.6055581|1
-2807654575972701026|Carnisseria Xarcuteria Alsina|Butcher shop|Carrer de Pablo Neruda, 2, 43882 Segur de Calafell|+34977163963||4.6|45|41.1930978|1.6032579|1
-15825393537470339391|Passions, l'Origen del Pa (Platja)|Bakery|Carrer de Sant Pere, 46, 43820 Calafell|+34877667553|https://www.passionsorigen.com/|4.1|34|41.1885929|1.5695713|1
-14680460990773705179|La Piadina Calafell|Ice cream shop|Av. Sant Joan de Déu, 98, 43820 Calafell|+34679416623||3.8|551|41.1875014|1.5760822|1
-12633835386527777174|Pastisseria Rossana|Cake shop;Cafe|Av. Mossèn Jaume Soler, 39, 43820 Calafell|+34977690139||4.2|488|41.1891909|1.5750978|1
-1930849211771825827|El Refugi|Cafe;Coffee shop|Carrer de Vilamar, 17, 43820 Calafell|||4.5|435|41.187566|1.5703159|1
-2569306395711264715|Heladería L'Artesà Segur de Calafell|Ice cream shop;Creperie;Dessert shop|Port, local H3, 43882 Segur de Calafell||https://heladeriasegurdecalafell.com/|4.8|429|41.1894016|1.6052591|1
-16339114220714227796|Ruda Gastrobar Brunch & Coctelería|Cafeteria;Cocktail bar|Av. Sant Joan de Déu, 45, 43820 Calafell|||4.6|385|41.187055|1.5706102|1
-10561216442210798446|Cafeteria Pastisseria Palass|Cafe|Pg. Marítim de Sant Joan de Déu, 43882 Segur de Calafell|+34977162453||3.8|371|41.1897667|1.6001161|1
-11149729103913884582|Coffee & Bar 29|Cafe;Bar|C/ del Rin, 1, 43882 Segur de Calafell|||4.6|369|41.1903248|1.6044873|1
-11639066987981727686|Alma Celeste|Coffee shop|Pg. Marítim de Sant Joan de Déu, 245, 43882 Segur de Calafell|+34615677850||4.5|369|41.1904946|1.6079582|1
-17431761310796343198|El Racó de l'Ale, pastisseria i fleca|Cafe;Bakery|Plaça Mediterrani, 5, 43882 Segur de Calafell|||3.9|319|41.193752|1.60637|1
-11030462520395056447|Carnisseria La Pilarica|Butcher shop|Pg. Marítim de Sant Joan de Déu, 284, 43882 Segur de Calafell|+34977949010|http://www.carnicerialapilarica.es/|4.6|339|41.191294|1.6159246|1
-14417942737163976481|Petisu|Bakery|Carrer de Sant Pere, 24, 43820 Calafell|||3.8|80|41.1877203|1.5696358|1
-3437314661653340049|Pa a Diari|Bakery|Pg. Marítim de Sant Joan de Déu, 277, 43882 Segur de Calafell|+34600521599||4.6|48|41.1911055|1.6144925|1
+17539227362197226686|Mercadona|Supermarket|N-340, 3, 43850 Cambrils|+34977050031|https://www.mercadona.es/|4.1|2947|41.0737785|1.056126|1
+11013317267229673398|Cooperativa Agrícola de Cambrils - Olis Mestral|Agricultural cooperative;Olive oil bottling company;Supermarket|Ctra. Cambrils - Montbrió, Km 2, 43850 Cambrils|+34977369511|https://www.mestralcambrils.com/|4.1|1915|41.084381|1.036008|1
+12882812149460081154|Supermercats Michelangelo XII|Supermarket;Bakery;Magazine store|Av. de la Diputació, 19, 43850 Cambrils|+34977361425||3.9|1363|41.067179|1.0702352|1
+17135107350147464901|Forn Sant Salvador|Bakery;Cafe|Carrer Golf de Sant Jordi, 2, 43850 Cambrils|+34977795212|https://fornsantsalvador.com/|4.1|994|41.064522|1.0488829|1
+7517406214161710381|SUPERMERCADO SPAR|Supermarket|Av. Horta de Santa Maria, 16, 43850 Cambrils|+34690722850|http://www.fragadis.es/|4.1|862|41.0680896|1.051506|1
+5462026215983637209|Forn i pastisseria Sant Salvador|Bakery|Av. de la Diputació, 21, 43850 Cambrils|+34977361034|https://www.fornsantsalvador.com/|4|515|41.0671235|1.0707598|1
+15150409455290015675|bonÀrea|Supermarket;Butcher shop|Carrer de Pau Casals, 46, 43850 Cambrils|+34977362442|https://www.bonarea.com/|4.3|441|41.0669637|1.0635761|1
+7076354749891548547|Spar|Supermarket|Av. Vilafortuny, 25, 43850 Cambrils|+34683316967|http://www.fragadis.es/|4|437|41.0749259|1.0959499|1
+9652526166974477929|Plusfresc - Cambrils|Supermarket|Carrer de les Balears, 5, 43850 Cambrils|+34977362894|http://www.plusfresc.cat/|4.3|428|41.068289|1.057587|1
+15751410817122795572|Panishop|Bakery;Breakfast restaurant;Coffee shop|Carrer de Sant Pere, 21, 43850 Cambrils|+34877060917|http://panishop.com/|3.7|376|41.0671923|1.0618857|1
+6750980888485386265|Supermercado Spar|Supermarket|Rambla de Jaume I, 12, 43850 Cambrils|+34660876221|http://www.fragadis.es/|4|372|41.0668009|1.058329|1
+17637881358181139309|Supermercado Spar|Supermarket|Carrer de Cristòfor Colom, 48, 43850 Cambrils|+34676582329|http://www.fragadis.es/|4|339|41.0679138|1.0618518|1
+1459021162739907863|Forn Sant Salvador|Bakery|Carrer de Pau Casals, 15, 43850 Cambrils|+34977791232|https://www.fornsantsalvador.com/|4.1|291|41.0666512|1.0606098|1
+7585295296554740265|bonÀrea|Butcher shop;Supermarket|Plaça de Carles Roig, 7, 43850 Cambrils|+34977364724|http://www.bonarea.com/|4.1|256|41.0732452|1.0504592|1
+4188925230467748711|Supermercat Spar|Supermarket|Carrer Llobregat, 23, 43850 Cambrils|+34690020300|http://www.fragadis.es/|4|248|41.0666991|1.085036|1
+7794727416382705515|Supermercat Espolet|Supermarket;Box lunch supplier|Carrer de la Via Lactia, 35, 43850 Cambrils|+34977364893||4.3|243|41.0645665|1.0463517|1
+2841140423598213132|Forn Sant Salvador|Bakery|Carrer Pere III, 14, 43850 Cambrils|+34977361557|https://www.fornsantsalvador.com/|4.3|227|41.0722311|1.052361|1
+17183131144482271867|Super Carmen|Supermarket|Carrer de Neptú, 35, 43850 Cambrils|+34977364012||4.4|164|41.0553129|1.0251396|1
+11764965977003344249|Supermercats Dia|Supermarket;Bakery;Convenience store;Discount supermarket;Frozen food store;Grocery delivery service;Grocery store;Meat products store|Carrer de Santa Joaquima de Vedruna, 7, 43850 Cambrils|+34912170453|https://www.dia.es/|3.9|148|41.0710194|1.0548211|1
+13454035598442405933|Forn Sant Salvador|Bakery|Av. de la Diputació, 39, 43850 Cambrils|+34977090994|https://fornsantsalvador.com/|4.3|139|41.0648514|1.0792659|1
+6413318026945990520|Supermercat Tàrraco|Supermarket|Carrer Erida, 3, 43850 Cambrils|||3.8|136|41.0560816|1.0262159|1
+9287105202263485632|Supermercat Espolet|Supermarket|Av. de la Diputació, nº 71, 43850 Cambrils||http://ubcambrils.com/|4.1|107|41.0672493|1.0901121|1
+8435606842622118289|Forn Sant Salvador|Bakery|Av. Vidal i Barraquer, 14, 43850 Cambrils|+34977364003|https://www.fornsantsalvador.com/|3.8|98|41.0704287|1.0525346|1
+4956203943430951695|Suma Cambrils|Supermarket|Carrer Pere III, nº 8, 43850 Cambrils|+34977208552||4.4|86|41.0725357|1.0523713|1
+8558871116428925123|Forn Sant Salvador|Bakery|Av. Vilafortuny, 63, 43850 Cambrils|+34977377357|https://www.fornsantsalvador.com/|3.4|78|41.0806904|1.0960159|1
+14900930118805438567|Ametller Origen|Convenience store;Box lunch supplier;Dry fruit store;Fruit and vegetable store;Takeout restaurant;Natural goods store;Organic food store;Supermarket;Wine store|Rambla de Jaume I, 39, 43850 Cambrils|+34663258563|https://www.ametllerorigen.com/ca/|3.9|69|41.0673181|1.0607928|1
+15056950526985228539|Forn Sant Salvador|Bakery|Carrer Creus, 2, 43850 Cambrils|+34977795184|https://fornsantsalvador.com/|4.4|47|41.0739475|1.0521181|1
+8634405524925924104|SUPERMERCAT "Don Miguel" !|Supermarket|Carrer Doppler, 2, 43850 Cambrils|+34977364942||3.8|45|41.0607539|1.0370128|1
+7136858426776588898|Cafeteria Romero|Bakery;Cafeteria;Cake shop|Carrer de Pau Casals, 6, 43850 Cambrils|+34977794640||4.3|44|41.0662601|1.0589527|1
+9489673981319424551|Forn de pa L'eixample|Bakery|Carrer Ramon Berenguer IV, 5, 43850 Cambrils|+34633134325|http://www.intagram.com/forn_leixample|4.6|38|41.0713547|1.0538439|1
+7233444015655014734|Panaderia I Cafeteria La Pilarica|Bakery|43850 Cambrils|+34606731307||4.5|34|41.0748643|1.0494112|1
+12632618359843304891|Supermercado Eurospar|Supermarket|Carrer de Francesc Pérez Dolç, 26, 43850 Cambrils|+34608510935|https://www.fragadis.es/|4.1|28|41.0728138|1.0494962|1
+6435042011330601817|Smart supermercado|Supermarket|Carrer de Ramon Llull, 13, 43850 Cambrils|+34664000976||3.8|26|41.0659897|1.058793|1
+16099742128047715795|Mas compras Supermarcado 1|Supermarket|Av. del Baix Camp, 4, 43850 Cambrils|+34602397498||4.6|25|41.071974|1.0538503|1
+6627436377456490470|SUPER 7 DIES|Supermarket|Carrer de Galceran Marquet, 2, 43850 Cambrils|||3.9|21|41.0666266|1.0648018|1
+15998267807537880591|Supermercado Covirán|Supermarket|Av. Vidal i Barraquer, 28, local 1, 43850 Cambrils||https://tutienda.coviran.es/keyujia|3.8|19|41.0697619|1.0526271|1
+2666653699288025652|Panadería Romero|Bakery|Carrer Joan Maragall, 13, 43850 Cambrils|+34977361210||4.6|11|41.0734424|1.0487296|1

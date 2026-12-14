@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Farmacias de guardia de Calafell (Calafell, Calafell Platja y Segur de Calafell).
+"""Farmacias de guardia de Cambrils.
 
 Fuente oficial: buscador de guardias del Col·legi Oficial de Farmacèutics de Tarragona (COFT),
-https://www.coft.cat/font/gpobles.php?CODI=50&MES=<mes>&DIA=<día>  (CODI 50 = Calafell)
+https://www.coft.cat/font/gpobles.php?CODI=9&MES=<mes>&DIA=<día>  (CODI 9 = Cambrils)
 Consulta día a día desde ayer hasta dentro de 6 semanas y agrupa los días seguidos con la misma farmacia.
 Uso: python3 _gen/fetch_guardias.py _gen/data/guardias.json
 Si algo falla, no toca el archivo anterior y sale con código 1.
@@ -10,8 +10,8 @@ Si algo falla, no toca el archivo anterior y sale con código 1.
 import datetime, html, json, re, subprocess, sys, time
 
 SRC = 'https://www.coft.cat/font/guardies.php'
-DAY = 'https://www.coft.cat/font/gpobles.php?CODI=50&MES={m}&DIA={d}'
-UA = 'Mozilla/5.0 (compatible; CalafellSi/1.0; +https://calafell.si)'
+DAY = 'https://www.coft.cat/font/gpobles.php?CODI=9&MES={m}&DIA={d}'
+UA = 'Mozilla/5.0 (compatible; CambrilsSi/1.0; +https://cambrils.si)'
 
 def get(url):
     for i in range(3):

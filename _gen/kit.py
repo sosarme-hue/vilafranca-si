@@ -12,6 +12,7 @@ UNS = {
  'u-cava': ('Maria Petersson', 'https://unsplash.com/photos/NvPDn6LmMUc'),
  'u-hotel': ('reisetopia', 'https://unsplash.com/photos/aI6Su7Mu9Ro'),
  'u-farmacia': ('Richard Bell', 'https://unsplash.com/photos/MR0LrKp5Myw'),
+ 'arros': ('Kaitlin Dowis', 'https://unsplash.com/photos/VjM2t7VH9Uo'),
 }
 for k, (a, u) in UNS.items():
     IMG[k] = dict(artist=a, page=u, lic='Unsplash', src=f'/img/{k}.jpg', key=k, title=k)

@@ -1,206 +1,212 @@
 {
  "hero": {
-  "title": "File:Platja de Calafell.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3APlatja_de_Calafell.jpg",
-  "lic": "CC BY-SA 2.0",
-  "artist": "hobbs_luton"
- },
- "castell": {
-  "title": "File:Castell de Calafell.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3ACastell_de_Calafell.jpg",
-  "lic": "CC BY-SA 2.0",
-  "artist": "Angela LLop"
- },
- "castell2": {
-  "title": "File:056 Castell i absis i campanar de la Santa Creu.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3A056_Castell_i_absis_i_campanar_de_la_Santa_Creu.jpg",
+  "title": "File:Cambrils Port (Baix Camp, Catalunya).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ACambrils_Port_%28Baix_Camp%2C_Catalunya%29.jpg",
   "lic": "CC BY-SA 3.0",
-  "artist": "Enfo"
- },
- "castell3": {
-  "title": "File:087 Ruïnes del castell i campanar de la Santa Creu.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3A087_Ru%C3%AFnes_del_castell_i_campanar_de_la_Santa_Creu.jpg",
-  "lic": "CC BY-SA 3.0",
-  "artist": "Enfo"
- },
- "murals": {
-  "title": "File:084 Santa Creu del Castell, pintures murals.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3A084_Santa_Creu_del_Castell%2C_pintures_murals.jpg",
-  "lic": "CC BY-SA 3.0",
-  "artist": "Enfo"
- },
- "barral": {
-  "title": "File:004 Museu Casa Barral.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3A004_Museu_Casa_Barral.jpg",
-  "lic": "CC BY-SA 3.0",
-  "artist": "Enfo"
- },
- "barral2": {
-  "title": "File:Casa Barral - 2.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3ACasa_Barral_-_2.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Jordivolta"
- },
- "botigues": {
-  "title": "File:008 Botigues de pescadors.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3A008_Botigues_de_pescadors.jpg",
-  "lic": "CC BY-SA 3.0",
-  "artist": "Enfo"
- },
- "confraria": {
-  "title": "File:103 Confraria de Pescadors, pg. Marítim de Sant Joan de Déu (Calafell).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3A103_Confraria_de_Pescadors%2C_pg._Mar%C3%ADtim_de_Sant_Joan_de_D%C3%A9u_%28Calafell%29.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Enric"
- },
- "pescador": {
-  "title": "File:138 Monument al pescador, de Francesc Carulla, pg. Marítim de Sant Joan de Déu (Calafell).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3A138_Monument_al_pescador%2C_de_Francesc_Carulla%2C_pg._Mar%C3%ADtim_de_Sant_Joan_de_D%C3%A9u_%28Calafell%29.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Enric"
- },
- "platja": {
-  "title": "File:Plage à Calafell.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3APlage_%C3%A0_Calafell.jpg",
-  "lic": "CC BY 4.0",
-  "artist": "Exilexi"
- },
- "platja2": {
-  "title": "File:Plage à Calafell 2.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3APlage_%C3%A0_Calafell_2.jpg",
-  "lic": "CC BY 4.0",
-  "artist": "Exilexi"
- },
- "santacreu2": {
-  "title": "File:080 L'església de la Santa Creu des del Castell.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3A080_L%27esgl%C3%A9sia_de_la_Santa_Creu_des_del_Castell.jpg",
-  "lic": "CC BY-SA 3.0",
-  "artist": "Enfo"
- },
- "ajuntament": {
-  "title": "File:049 Ajuntament (Calafell).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3A049_Ajuntament_%28Calafell%29.jpg",
-  "lic": "CC BY-SA 3.0",
-  "artist": "Enfo (talk)"
- },
- "rellotge": {
-  "title": "File:067 Carrer de les Penyes, rellotge de sol.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3A067_Carrer_de_les_Penyes%2C_rellotge_de_sol.jpg",
-  "lic": "CC BY-SA 3.0",
-  "artist": "Enfo"
- },
- "vilarenc": {
-  "title": "File:El Vilarenc.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AEl_Vilarenc.jpg",
-  "lic": "CC BY-SA 3.0",
-  "artist": "Quelet"
- },
- "masvilarenc": {
-  "title": "File:023 Mas Vilarenc.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3A023_Mas_Vilarenc.jpg",
-  "lic": "CC BY-SA 3.0",
-  "artist": "Enfo"
- },
- "estany": {
-  "title": "File:117 Estany Llarg (Calafell).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3A117_Estany_Llarg_%28Calafell%29.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Enric"
- },
- "viola": {
-  "title": "File:Torre de Viola- a11.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File%3ATorre_de_Viola-_a11.JPG",
-  "lic": "CC BY-SA 3.0",
-  "artist": "Deosringas"
- },
- "estacio": {
-  "title": "File:001 Estació de ferrocarril de Calafell.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3A001_Estaci%C3%B3_de_ferrocarril_de_Calafell.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Enric"
- },
- "xato": {
-  "title": "File:Xató de Calafell.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AXat%C3%B3_de_Calafell.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Van Reubejn"
- },
- "arrossejat": {
-  "title": "File:Arrossejat de Calafell (c) Gabriel Mestre Photography.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AArrossejat_de_Calafell_%28c%29_Gabriel_Mestre_Photography.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Gabriel Mestre Photography"
- },
- "havaneres": {
-  "title": "File:XIIIa Trobada d'Havaneres de la Costa Daurada (2016).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AXIIIa_Trobada_d%27Havaneres_de_la_Costa_Daurada_%282016%29.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Jordivolta"
- },
- "gegants": {
-  "title": "File:Trobada Nacional de Gegants - BCN 2024 - 20240428 114600.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3ATrobada_Nacional_de_Gegants_-_BCN_2024_-_20240428_114600.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Pere López Brosa"
- },
- "vilamar": {
-  "title": "File:Colònies de Vilamar.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3ACol%C3%B2nies_de_Vilamar.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Magdarina"
- },
- "segurplatja": {
-  "title": "File:Platja de Segur de Calafell, est.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3APlatja_de_Segur_de_Calafell%2C_est.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Joandrés"
- },
- "segurplatja2": {
-  "title": "File:Platja de Segur de Calafell, oest.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3APlatja_de_Segur_de_Calafell%2C_oest.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Joandrés"
+  "artist": "1997"
  },
  "port": {
-  "title": "File:Port Segur de Calafell.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3APort_Segur_de_Calafell.jpg",
+  "title": "File:Port de Cambrils (18938655980).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APort_de_Cambrils_%2818938655980%29.jpg",
+  "lic": "CC BY 2.0",
+  "artist": "Jorge Franganillo"
+ },
+ "barques": {
+  "title": "File:Port de Cambrils (12196991776).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APort_de_Cambrils_%2812196991776%29.jpg",
+  "lic": "CC BY 2.0",
+  "artist": "Jorge Franganillo"
+ },
+ "llotja": {
+  "title": "File:Botes de luz sardineros, para la pesca de cerco.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ABotes_de_luz_sardineros%2C_para_la_pesca_de_cerco.jpg",
   "lic": "CC BY-SA 4.0",
   "artist": "Juan Emilio Prades Bel"
  },
- "port2": {
-  "title": "File:Puerto Segur de Calafell.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3APuerto_Segur_de_Calafell.jpg",
-  "lic": "CC BY 4.0",
+ "xarxes": {
+  "title": "File:Redes de pesca (Cambrils).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ARedes_de_pesca_%28Cambrils%29.jpg",
+  "lic": "CC BY-SA 4.0",
   "artist": "Juan Emilio Prades Bel"
+ },
+ "torreport": {
+  "title": "File:Cambrils - Torre del Barri de la Marina - DSC 6026 W.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ACambrils_-_Torre_del_Barri_de_la_Marina_-_DSC_6026_W.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Juanje 2712"
+ },
+ "torreport2": {
+  "title": "File:Torre del Port. Torre del puerto, Cambrils.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ATorre_del_Port._Torre_del_puerto%2C_Cambrils.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Juan Emilio Prades Bel"
+ },
+ "sama": {
+  "title": "File:Parc Samà (Cambrils) - 7.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AParc_Sam%C3%A0_%28Cambrils%29_-_7.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "MARIA ROSA FERRE ✿"
+ },
+ "sama2": {
+  "title": "File:Parc Samà (Cambrils) - 5.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AParc_Sam%C3%A0_%28Cambrils%29_-_5.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "MARIA ROSA FERRE ✿"
+ },
+ "sama3": {
+  "title": "File:Parc Samà, estany des de sota la cascada - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AParc_Sam%C3%A0%2C_estany_des_de_sota_la_cascada_-_panoramio.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "jordi domènech"
+ },
+ "platja": {
+  "title": "File:Playa de Cambrils - 001.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APlaya_de_Cambrils_-_001.jpg",
+  "lic": "CC0",
+  "artist": "Nicolas Vigier"
+ },
+ "platja2": {
+  "title": "File:Platja de l'Horta de Santa Maria 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APlatja_de_l%27Horta_de_Santa_Maria_01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Jordi Gili"
+ },
+ "posta": {
+  "title": "File:Atardecer en Cambrils - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AAtardecer_en_Cambrils_-_panoramio.jpg",
+  "lic": "CC BY 3.0",
+  "artist": "Santi Garcia"
+ },
+ "passeig": {
+  "title": "File:Passeig de les Palmeres.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APasseig_de_les_Palmeres.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Edison McCullen"
+ },
+ "vela": {
+  "title": "File:Velero (8193133298).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AVelero_%288193133298%29.jpg",
+  "lic": "CC BY 2.0",
+  "artist": "Juanedc"
  },
  "llaut": {
-  "title": "File:Barcas levantinas de vela latina, Carlos Barral y Galatzo-II. Puerto Segur de Calafell.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3ABarcas_levantinas_de_vela_latina%2C_Carlos_Barral_y_Galatzo-II._Puerto_Segur_de_Calafell.jpg",
-  "lic": "CC BY 4.0",
+  "title": "File:\"Llaüt\", embarcaciones de vela latina.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3A%22Lla%C3%BCt%22%2C_embarcaciones_de_vela_latina.jpg",
+  "lic": "CC BY-SA 4.0",
   "artist": "Juan Emilio Prades Bel"
  },
- "santmiquel": {
-  "title": "File:Ermita de Sant Miquel de Segur (Calafell).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AErmita_de_Sant_Miquel_de_Segur_%28Calafell%29.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Martinge636"
+ "vilafortuny": {
+  "title": "File:Castell de Vilafortuny 25-04-2026.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ACastell_de_Vilafortuny_25-04-2026.jpg",
+  "lic": "CC BY 4.0",
+  "artist": "Azulino"
  },
- "santmiquel2": {
-  "title": "File:Sant Miquel de Segur és una ermita del municipi de Calafell.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3ASant_Miquel_de_Segur_%C3%A9s_una_ermita_del_municipi_de_Calafell.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "JMSerraV"
+ "moli": {
+  "title": "File:Cambrils-Museu Moli Tres Eres.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ACambrils-Museu_Moli_Tres_Eres.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Coricm"
  },
- "segurestacio": {
-  "title": "File:Estació de Segur de Calafell.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File%3AEstaci%C3%B3_de_Segur_de_Calafell.JPG",
-  "lic": "Public domain",
-  "artist": "Albert SN"
+ "portal": {
+  "title": "File:Cambrils (51537415562).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ACambrils_%2851537415562%29.jpg",
+  "lic": "CC0",
+  "artist": "Nicolas Vigier"
  },
- "p-barral": {
-  "title": "File:Carlos Barral i Agesta.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3ACarlos_Barral_i_Agesta.jpg",
+ "preso": {
+  "title": "File:Torre de la Presó.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ATorre_de_la_Pres%C3%B3.jpg",
   "lic": "CC BY-SA 4.0",
-  "artist": "Judesba"
+  "artist": "Txapisotegi"
+ },
+ "ermita": {
+  "title": "File:Torre del santuari del Camí (Cambrils) - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ATorre_del_santuari_del_Cam%C3%AD_%28Cambrils%29_-_1.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "MARIA ROSA FERRE ✿"
+ },
+ "torreermita": {
+  "title": "File:Torre del Santuari de la Mare de Déu del Camí.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ATorre_del_Santuari_de_la_Mare_de_D%C3%A9u_del_Cam%C3%AD.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Mguerrar"
+ },
+ "llosa": {
+  "title": "File:Vila romana 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AVila_romana_2.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Cristian Schwartz"
+ },
+ "festa": {
+  "title": "File:2022 - Festa Mare de Déu del Carme - Cambrils 04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3A2022_-_Festa_Mare_de_D%C3%A9u_del_Carme_-_Cambrils_04.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Jordi Gili"
+ },
+ "estacio": {
+  "title": "File:Estació Cambrils.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AEstaci%C3%B3_Cambrils.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Alguma"
+ },
+ "mercat": {
+  "title": "File:Mercat municipal de Cambrils.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AMercat_municipal_de_Cambrils.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Jordi Gili"
+ },
+ "agricola": {
+  "title": "File:Celler del Sindicat Agrícola de Cambrils 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ACeller_del_Sindicat_Agr%C3%ADcola_de_Cambrils_01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Jordi Gili"
+ },
+ "rambla": {
+  "title": "File:Avinguda de la Diputacio – Cambrils.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AAvinguda_de_la_Diputacio_%E2%80%93_Cambrils.jpg",
+  "lic": "CC BY 4.0",
+  "artist": "Edison McCullen"
+ },
+ "vila": {
+  "title": "File:Cambrils (51537440032).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ACambrils_%2851537440032%29.jpg",
+  "lic": "CC0",
+  "artist": "Nicolas Vigier"
+ },
+ "botigues": {
+  "title": "File:Cambrils (51538218421).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ACambrils_%2851538218421%29.jpg",
+  "lic": "CC0",
+  "artist": "Nicolas Vigier"
+ },
+ "pescador": {
+  "title": "File:Parc del Pescador 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AParc_del_Pescador_01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Jordi Gili"
+ },
+ "santpere": {
+  "title": "File:Sant Pere de Cambrils 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ASant_Pere_de_Cambrils_01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Jordi Gili"
+ },
+ "p-gimbernat": {
+  "title": "File:Antoni Gimbernat i Arbós (1894).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AAntoni_Gimbernat_i_Arb%C3%B3s_%281894%29.jpg",
+  "lic": "CC0",
+  "artist": "J. Montserrat"
+ },
+ "p-vidal": {
+  "title": "File:Francisco Vidal y Barraquer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AFrancisco_Vidal_y_Barraquer.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Autor desconocido"
+ },
+ "p-cervantes": {
+  "title": "File:Ivan CERVANTES WEC Italy 2010.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AIvan_CERVANTES_WEC_Italy_2010.jpg",
+  "lic": "CC BY 2.0",
+  "artist": "Mark"
  }
 }

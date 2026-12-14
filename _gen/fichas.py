@@ -8,7 +8,7 @@ SUB = D.SUB
 F = json.load(open(GEN + '/fichas.json', encoding='utf-8'))
 F.sort(key=lambda x: x['name'].lower())
 BY = {x['slug']: x for x in F}
-C0 = (41.1875, 1.5710)
+C0 = (41.0690, 1.0560)
 
 def km(a, b, c, d):
     r = 6371; p = math.pi / 180
@@ -16,24 +16,25 @@ def km(a, b, c, d):
     return r * math.hypot(x, y)
 
 ZONES = {  # clave -> (es, ca, en)
- 'platja': ('Calafell Platja', 'Calafell Platja', 'Calafell Platja (beach)'),
- 'poble': ('Calafell Poble', 'Calafell Poble', 'Calafell Poble (old town)'),
- 'vilarenc': ('El Vilarenc y la estación', 'El Vilarenc i l\'estació', 'El Vilarenc & the station'),
- 'costa': ('Platja este y la Ciutadella', 'Platja est i la Ciutadella', 'East beach & the Iberian citadel'),
- 'masmel': ('Mas Mel', 'Mas Mel', 'Mas Mel'),
- 'segur': ('Segur de Calafell', 'Segur de Calafell', 'Segur de Calafell'),
+ 'port': ('El Port', 'El Port', 'The Harbour'),
+ 'eixample': ('Eixample del Port y la Rambla', 'Eixample del Port i la Rambla', 'Harbour district & Rambla'),
+ 'vila': ('La Vila (centro histórico)', 'La Vila (nucli antic)', 'La Vila (old town)'),
+ 'regueral': ('El Regueral y el Cavet', 'El Regueral i el Cavet', 'El Regueral & El Cavet'),
+ 'vilafortuny': ('Vilafortuny y Cap de Sant Pere', 'Vilafortuny i Cap de Sant Pere', 'Vilafortuny & Cap de Sant Pere'),
+ 'ponent': ('Poniente: la Llosa y Horta de Santa Maria', 'Ponent: la Llosa i l\'Horta de Santa Maria', 'West: La Llosa & Horta de Santa Maria'),
  'fuera': ('Alrededores', 'Voltants', 'Surroundings'),
 }
-LOCAL = ('Calafell', 'Segur de Calafell')
+LOCAL = ('Cambrils',)
 def zone(x):
     t = x['town']; la, lo = x['lat'], x['lon']
     if not t.startswith(LOCAL): return 'fuera'
-    if x['cp'] == '43882' or t.startswith('Segur') or lo >= 1.597: return 'segur'
-    if lo >= 1.586: return 'masmel'
-    if lo >= 1.5785: return 'costa'
-    if la > 41.1945: return 'poble'
-    if la > 41.1902: return 'vilarenc'
-    return 'platja'
+    if lo >= 1.083: return 'vilafortuny'
+    if lo >= 1.064: return 'regueral'
+    if lo < 1.0465 and la < 41.0795: return 'ponent'
+    if la < 41.069 and lo < 1.052: return 'ponent'
+    if la < 41.0672 and lo >= 1.052: return 'port'
+    if la < 41.0715 and lo >= 1.052: return 'eixample'
+    return 'vila'
 for x in F:
     x['z'] = zone(x); x['d'] = km(C0[0], C0[1], x['lat'], x['lon'])
 
@@ -53,7 +54,7 @@ L = {
  'search': ('Buscar', 'Cerca', 'Search'), 'zone': ('Zona', 'Zona', 'Area'), 'allz': ('Todas las zonas', 'Totes les zones', 'All areas'),
  'list': ('Lista', 'Llista', 'List'), 'map': ('Mapa', 'Mapa', 'Map'), 'more': ('Ver más', 'Veure\'n més', 'Show more'),
  'rate': ('%r ★ en Google (%v opiniones)', '%r ★ a Google (%v opinions)', '%r ★ on Google (%v reviews)'),
- 'cta_h': ('¿Tienes un negocio en Calafell o Segur de Calafell?', 'Tens un negoci a Calafell o a Segur de Calafell?', 'Do you run a business in Calafell or Segur de Calafell?'),
+ 'cta_h': ('¿Tienes un negocio en Cambrils?', 'Tens un negoci a Cambrils?', 'Do you run a business in Cambrils?'),
  'cta_p': ('Añade o verifica tu ficha gratis: fotos, horarios y enlace a tu web.', 'Afegeix o verifica la teva fitxa gratis: fotos, horaris i enllaç al teu web.', 'Add or verify your free listing: photos, opening hours and a link to your website.'),
 }
 def l(k, lang): return L[k][LI[lang]]
@@ -111,7 +112,7 @@ def subs_of(sec):
 
 # ---------- ficha ----------
 FL = {
- 'upd': ('Actualizada: 13 de diciembre de 2026', 'Actualitzada: 13 de desembre de 2026', 'Updated: 13 December 2026'),
+ 'upd': ('Actualizada: 14 de diciembre de 2026', 'Actualitzada: 14 de desembre de 2026', 'Updated: 14 December 2026'),
  'dir': ('Dirección', 'Adreça', 'Address'), 'tel': ('Teléfono', 'Telèfon', 'Phone'), 'web': ('Web', 'Web', 'Website'),
  'rat': ('Valoración en Google', 'Valoració a Google', 'Google rating'),
  'claim_h': ('¿Es tu negocio?', 'És el teu negoci?', 'Is this your business?'),
@@ -134,21 +135,21 @@ def desc(x, lang):
     d = round(x['d']) if x['d'] >= 1.5 else None
     p = []
     if lang == 'es':
-        p.append(f'{n} es {tp} situado en {st}, {tw}.' if not far else f'{n} es {tp} situado en {st}, en {tw}, a unos {d} km del centro de Calafell.')
+        p.append(f'{n} es {tp} situado en {st}, {tw}.' if not far else f'{n} es {tp} situado en {st}, en {tw}, a unos {d} km del centro de Cambrils.')
         p.append(f'En esta guía aparece en la categoría «{sl}».')
         if x['rating'] and x['votes'] >= 5:
             p.append(f'En Google Maps tiene una valoración media de {fmt_r(x["rating"], lang)} sobre 5 con {fmt_n(x["votes"], lang)} opiniones (datos de {MONTH[0]}).')
         if x['tel']: p.append(f'Puedes contactar por teléfono en el {tel(x["tel"])[1]}' + (' o a través de su web.' if x['web'] else '.'))
         p.append('Los horarios pueden cambiar en festivos y en verano: confírmalos antes de ir.')
     elif lang == 'ca':
-        p.append(f'{n} és {tp} situat a {st}, {tw}.' if not far else f'{n} és {tp} situat a {st}, a {tw}, a uns {d} km del centre de Calafell.')
+        p.append(f'{n} és {tp} situat a {st}, {tw}.' if not far else f'{n} és {tp} situat a {st}, a {tw}, a uns {d} km del centre de Cambrils.')
         p.append(f'En aquesta guia apareix a la categoria «{sl}».')
         if x['rating'] and x['votes'] >= 5:
             p.append(f'A Google Maps té una valoració mitjana de {fmt_r(x["rating"], lang)} sobre 5 amb {fmt_n(x["votes"], lang)} opinions (dades de {MONTH[1]}).')
         if x['tel']: p.append(f'Hi pots contactar per telèfon al {tel(x["tel"])[1]}' + (' o a través del seu web.' if x['web'] else '.'))
         p.append('Els horaris poden canviar els festius i a l\'estiu: confirma\'ls abans d\'anar-hi.')
     else:
-        p.append(f'{n} is {tp} at {st}, {tw}.' if not far else f'{n} is {tp} at {st}, {tw}, about {d} km from the centre of Calafell.')
+        p.append(f'{n} is {tp} at {st}, {tw}.' if not far else f'{n} is {tp} at {st}, {tw}, about {d} km from the centre of Cambrils.')
         p.append(f'In this guide it is listed under “{sl}”.')
         if x['rating'] and x['votes'] >= 5:
             p.append(f'On Google Maps it has an average rating of {fmt_r(x["rating"], lang)} out of 5 from {fmt_n(x["votes"], lang)} reviews (data from {MONTH[2]}).')
@@ -158,7 +159,7 @@ def desc(x, lang):
 
 def sec_key(sec): return {'comer': 'comer', 'dormir': 'dormir', 'vino': 'vino', 'comprar': 'comprar', 'salud': 'salud', 'visitar': 'visitar'}[sec]
 
-PUBLIC_NAMES = ('Ajuntament de', 'Mercat Municipal', 'Castell de la Santa Creu', 'Ciutadella Ibèrica', 'Port Segur', 'Parròquia', 'Museu')
+PUBLIC_NAMES = ('Ajuntament de', 'Mercat Municipal', 'Mercat setmanal', 'Parc del Pescador', 'Parc Ardiaca', 'Platja ', 'Parròquia', 'Museu', 'Torre ', 'Port de Cambrils')
 
 def is_public(x):
     """Centros e instituciones públicas: sin «¿Es tu negocio?» ni baja."""
@@ -209,8 +210,8 @@ def ficha(x, lang):
     if x['tel']: ld['telephone'] = x['tel']
     if x['web']: ld['url'] = x['web']
     head = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>'
-    tw = x['town'] if x['town'] in LOCAL else 'Calafell'
+    tw = x['town'] if x['town'] in LOCAL else 'Cambrils'
     title = f"{x['name']} · {sl} en {tw}" if lang == 'es' else (f"{x['name']} · {sl} a {tw}" if lang == 'ca' else f"{x['name']} · {sl} in {tw}")
     dsc = desc(x, lang)
     dsc = html.unescape(dsc)[:155]
-    return page(lang, alts, title + ' | Calafell Sí', dsc, main, active=sk, extra_head=head, body_cls='single-at_biz_dir')
+    return page(lang, alts, title + ' | Cambrils Sí', dsc, main, active=sk, extra_head=head, body_cls='single-at_biz_dir')

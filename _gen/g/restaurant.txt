@@ -1,99 +1,130 @@
-2566824160122223592|McDonald's Calafell|Fast food restaurant|Ctra. C-31, km 56, 43820 Calafell|+34977690034|https://mcdonalds.es/|3.7|3909|41.1917|1.59214|1
-3402705786048041228|La Tagliatella Calafell|Italian restaurant;Pizza restaurant|Av. Sant Joan de Déu, 85, 43820 Calafell|+34977699658|https://www.latagliatella.es/|4.2|3647|41.1872893|1.5742503|1
-16742549917548784796|Pizzeria Giuseppe|Pizza restaurant;Italian restaurant;Mediterranean restaurant|Pg. Marítim Sant Joan de Déu, 43820 Calafell|+34977694664|http://www.pizzeriagiuseppecalafell.com/|4.1|2944|41.187024|1.570515|1
-10629832578158893255|Gelateria La Valenciana|Ice cream shop|Av. Sant Joan de Déu, 91, 43820 Calafell|+34977692710|http://www.lavalenciana-calafell.com/|4.2|2879|41.1873856|1.5749928|1
-13201404137137711942|Restaurant l'Àncora|Mediterranean restaurant;Rice restaurant;Seafood restaurant|Av. Sant Joan de Déu, 2, 43820 Calafell|+34977694777|https://restaurante.covermanager.com/restaurant-lancora/|4.2|2495|41.1865666|1.5673685|1
-10840444227076179121|Bar Restaurant Emperador|Restaurant;Cafe;Spanish restaurant|Carrer Segura, 2, 43882 Segur de Calafell|+34977162550|http://www.restaurantemperador.com/|4.3|2200|41.1930156|1.6102572|1
-3844146301209810323|Hollywood Beach Burger Cocktail|Restaurant;American restaurant;Cocktail bar;Hamburger restaurant|Av. Sant Joan de Déu, 38, 43820 Calafell|+34977699629|http://hollywoodbeach.es/|4.4|1966|41.1869374|1.5700416|1
-1887236004209097873|Restaurant Claudi|Italian restaurant;Mediterranean restaurant;Pizza restaurant|Carrer de Carmen Desvalls, 12, 43882 Segur de Calafell|+34977159088||4.2|1857|41.1907803|1.6027764|1
-13519104019159465373|Restaurant Posta de Sol|Restaurant;Steak house|Passeig Marítim de Sant Joan de Déu, s/n, 43882 Segur de Calafell|+34977164991|https://restaurantepuestadelsol.com/|4.3|1772|41.189286|1.6049895|1
-13099215625318307670|La Porketa|Rice restaurant;Mediterranean restaurant|Carrer Mallorca, 8, 43820 Calafell|+34977695742|https://www.laporketa.com/|4.5|1688|41.18726|1.570817|1
-11796176944094772921|El Veler de Calafell|Restaurant;Fish restaurant;Mediterranean restaurant;Rice restaurant|Av. Sant Joan de Déu, 63, 43820 Calafell|+34977075592|https://mirestaurante.app/el-veler-de-calafell|4.5|1582|41.1870357|1.572039|1
-8303012846731494730|Restaurante Milán Calafell|Italian restaurant;Restaurant|Carrer d'Àngel Guimerà, 7, 43820 Calafell|+34977695719|https://www.restaurantemilancalafell.es/|4.2|1580|41.1880142|1.57507|1
-7472163541953024678|Guingueta Manolo|Mediterranean restaurant;Tapas bar|Carrer del Manzanares, 2, 43882 Segur de Calafell|+34977672056||4.1|1562|41.1909411|1.61276|1
-6645937855657093656|Amazonia|Restaurant;Mediterranean restaurant|Passeig Marítim de Sant Joan de Déu, 43882 Segur de Calafell|||3.9|1540|41.1894021|1.6049775|1
-6707295197406448616|A Cucina 'e Gino|Pizza restaurant;Italian restaurant|Av. Sant Joan de Déu, 22, 43820 Calafell|+34977696491|http://www.ginocalafell.com/|4.0|1532|41.1867196|1.5689378|1
-552538199711194574|Restaurant Òscar|Restaurant;Mediterranean restaurant|Passeig Marítim de Sant Joan de Déu, 236, 43882 Segur de Calafell|+34977164842||3.5|1512|41.1903291|1.6062818|1
-8603047256795239145|Restaurant Masia de la Platja|Catalan restaurant;Tapas restaurant|Carrer de Vilamar, 67, 43820 Calafell|+34977691341|https://masiadelaplatja.com/|4.3|1388|41.1878968|1.5730299|1
-475201418564479411|Oroma Cafè i Esmorzar|Cafe;Breakfast restaurant;Brunch restaurant|Av. Sant Joan de Déu, 35, 43820 Calafell||https://oromacoffee.com/|4.5|1350|41.1869621|1.5697967|1
-2298857811385394773|Restaurant Ca l'Emma|Catalan restaurant;Mediterranean restaurant|Carrer de Vilamar, 89, 43820 Calafell|+34664396044||4.0|1343|41.188174|1.575122|1
-6057587216792986639|L'Espineta|Restaurant;Tapas bar;Cocktail bar|Av. Sant Joan de Déu, 3, 43820 Calafell|+34977693700||4.8|1330|41.1865263|1.5675399|1
-1255227683723430112|Saborea|Restaurant;Tapas bar|Passeig Marítim de Sant Joan de Déu, 231, 43882 Segur de Calafell|+34977175380|http://saborea.net/|3.9|1321|41.1902778|1.6052778|1
-9211240483624074851|Duval|Restaurant;Mediterranean restaurant|Carrer de Montserrat, 32, 43820 Calafell|+34977693903|http://www.duval.restaurant/|4.5|1275|41.1882216|1.572225|1
-6671918645455349067|La Mar de Fons|Mediterranean restaurant|Av. Sant Joan de Déu, 12, 43820 Calafell|+34977692237|https://restaurante.covermanager.com/la-mar-de-fons/|4.3|1234|41.186634|1.5680934|1
-1003730152247794741|Bella Venezia Bar Restaurant|Spanish restaurant;Bar & grill;Tapas restaurant|Av. Sant Joan de Déu, 96, 43820 Calafell|+34977690719||3.7|1090|41.1874424|1.5757782|1
-5603147651865774145|Tikka|Indian restaurant|Av. Sant Joan de Déu, 72, 43820 Calafell|+34602839391||4.2|1089|41.1871409|1.5730015|1
-4087807115486511754|Restaurant Llamas|Mediterranean restaurant;Catalan restaurant|Av. Espanya, 92, 43882 Segur de Calafell|+34977160844||4.4|1076|41.1995019|1.5992197|1
-13419713352649547706|La Patrona Calafell|Mexican restaurant;Taco restaurant|Carrer Mallorca, 5, 43820 Calafell|+34977338704||4.7|1017|41.187273|1.570614|1
-4632795965769722066|La Bodegueta del Pa Torrat|Brasserie;Spanish restaurant|Carrer de Montserrat, 20, 43820 Calafell|+34977695552|https://restaurantepatorratcalafell.com/|4.0|981|41.1879532|1.5723815|1
-18322915951769478159|Restaurant Les Brases Calafell|Restaurant;Mediterranean restaurant|Carrer de Montserrat, 21, 43820 Calafell|+34654839297|https://lasbrasasdecalafell.com/|4.4|915|41.188071|1.5721528|1
-478383154933782660|La Nocciola Calafell|Ice cream shop;Cafeteria;Creperie|Carrer de Sant Pere, 1, 43820 Calafell|+34679296531|https://lanocciolacalafell.com/|3.7|909|41.18682|1.5695529|1
-16241998257379884850|Conrad's|Restaurant;Mediterranean restaurant|Carrer de Vilamar, 6, 43820 Calafell|+34977782726||4.2|838|41.1874371|1.5699264|1
-6579966580613468565|Monsoon Beach|Indian restaurant;Pub;Tapas bar|Av. Sant Joan de Déu, 97, 43820 Calafell|+34631757926||4.2|832|41.187463|1.575958|1
-3294857413767154868|Sushi 2 Segur de Calafell|Japanese restaurant|Passeig Marítim de Sant Joan de Déu, 233, 43882 Segur de Calafell|+34977164294|http://sushiprimero.es/|4.1|781|41.1902857|1.6056007|1
-903453648426530100|Restaurant La Barca de Ca l'Ardet|Restaurant;Mediterranean restaurant;Spanish restaurant|Carrer de la Marinada, 2, 43820 Calafell|+34977691559|http://www.labarcadecalardet.com/|4.6|762|41.1925926|1.5892682|1
-4539275485233394485|Punto de Encuentro|Restaurant;Tapas bar|Av. Sant Joan de Déu, 56, 43820 Calafell|+34977691949||4.2|761|41.1870955|1.5714983|1
-13963112538632674898|Frankfurt Pipol|Hamburger restaurant;Fast food restaurant|Av. de Barcelona, s/n, 43820 Calafell|||3.9|755|41.192032|1.5924692|1
-1746508575637211853|La Gondola|Italian restaurant;Cocktail bar;Pizza restaurant|Port de Segur, local N1, 43882 Segur de Calafell|+34678990280||3.0|751|41.1892891|1.6071177|1
-10098368754825184193|La Vermuteria del Mar|Tapas bar;Vermouth bar|Carrer Mallorca, 16, 43820 Calafell|+34977177136|https://vermuteriadelmar.com/|4.1|739|41.1874498|1.570769|1
-1352471302613467128|Pizzicata Calafell|Pizza restaurant;Tapas restaurant|Av. Sant Joan de Déu, 94, 43820 Calafell|+34977695666|https://www.pizzicatacalafell.com/|4.4|739|41.1874197|1.5754417|1
-11995371664939782034|Wasabi Calafell|Japanese restaurant;Sushi restaurant|Av. Sant Joan de Déu, 14, 43820 Calafell|+34977692925||4.2|727|41.186736|1.5682343|1
-8335539004984000449|Giovanni Restaurant|Mediterranean restaurant;Cafe|Plaça Mediterrani, 43882 Segur de Calafell|+34977160124||3.9|720|41.1936157|1.6057097|1
-17626237363702187018|Can Vicenç|Cafeteria;Bakery;Coffee shop|Passeig Marítim, 149, 43882 Segur de Calafell|+34977673679|http://www.canvicenc.com/|3.6|712|41.1902285|1.605063|1
-13829916320914290695|Restaurant Gran Muralla|Chinese restaurant|Carrer Mallorca, 6, 43820 Calafell|+34977694771||4.4|709|41.1872151|1.5708284|1
-12647178194352948509|EGO Hamburgueseria|Hamburger restaurant|Carrer del Carme, 25, 43820 Calafell|+34629948832||4.7|683|41.1879427|1.5713304|1
-537013252758146806|Il Peccato di Mangiare|Italian restaurant;Pizza restaurant|Carrer d'Antoni Artigas, 1, 43820 Calafell|+34689455242||4.7|679|41.1875608|1.5741422|1
-17656165256071346162|Foix del Port Restaurant & Billar|Restaurant;Mediterranean restaurant|Port de Segur, s/n, 43882 Segur de Calafell|+34685483738||3.8|664|41.1872976|1.6060958|1
-14192542474458284176|Restaurant Vell Papiol|Seafood restaurant;Catalan restaurant|Carrer de Vilamar, 30, 43820 Calafell||http://www.vellpapiol.com/|4.3|663|41.187616|1.571313|1
-17956627395393774048|Restaurant La Concha|Restaurant;Mediterranean restaurant|Carrer del Rin, 10, 43882 Segur de Calafell|+34977164321||4.1|660|41.1909592|1.6047244|1
-4461110182454098137|Lliga Naval de Segur|Restaurant;Pizza restaurant|Passeig Marítim de Sant Joan de Déu, 254, 43882 Segur de Calafell|+34877232703||3.8|654|41.1906967|1.610222|1
-14669937346048099347|Amazonia Restaurante|Restaurant;Steak house|Port de Segur, porta 9H, 43882 Segur de Calafell|+34977159022||4.3|639|41.189448|1.6049939|1
-6339199688754350524|Bella Mar Bar Restaurante|Restaurant;Mediterranean restaurant|Av. Sant Joan de Déu, 97, 43820 Calafell|+34977690719||4.4|635|41.1874476|1.5758826|1
-716053951057168687|Playa Mágica|Restaurant;Bar|Passeig Marítim de Sant Joan de Déu, 193, 43882 Segur de Calafell|+34623365357||4.0|635|41.1896349|1.5975838|1
-16768329881263735748|Restaurant Pas de Mar|Restaurant|Carrer de Sant Pere, 9, 43820 Calafell|+34977692955|http://www.pasdemar.es/|4.3|620|41.1871401|1.5695156|1
-10293274950489961524|El Racó|Restaurant;Mediterranean restaurant|Carrer de Sant Pere, 28, 43820 Calafell|+34977691604||4.0|587|41.1878288|1.5695859|1
-9743935392376585581|La Gamba Blanca|Restaurant|Pg. Marítim de Sant Joan de Déu, 253, 43882 Segur de Calafell|+34977161048||4.0|525|41.1911434|1.6149637|1
-13300959684420060791|Bar Los Faroles|Restaurant;Rice restaurant;Tapas restaurant|Carrer Pablo Neruda, 9, 43882 Segur de Calafell|+34633130195|http://www.losfarolessegurdecalafell.com/|4.4|523|41.1934478|1.6036992|1
-13782262349008261988|Fakhama Live Lounge Bar|Restaurant;Cocktail bar;Live music bar|Port, Local T1, 43882 Segur de Calafell|+34624357153||4.8|470|41.1899056|1.6078182|1
-9187661971898494628|A Can Pilis|Mediterranean restaurant|Carrer de Montserrat, 15, 43820 Calafell|+34977691315||4.3|461|41.1875779|1.5723357|1
-16260943997912795678|El Rei Pescador|Restaurant|Av. Sant Joan de Déu, 105, 43820 Calafell|+34977694297||4.1|446|41.1876684|1.5776651|1
-13626364884138491745|Bar Teixido Tapas|Restaurant;Bar|Carrer de Sant Pere, 34, 43820 Calafell|+34611798456||4.2|429|41.1880827|1.5695159|1
-10684230326306131668|Rachel's Bar|Restaurant|Av. Sant Joan de Déu, 37, 43820 Calafell|+34877069447||4.4|426|41.1868996|1.5700651|1
-15387922383407788092|Meridiano|Restaurant|Av. Sant Joan de Déu, 99, 43820 Calafell|+34632104948||4.3|404|41.1875601|1.5762432|1
-12705189256140375422|Karibu Food & Cocktail|Argentinian restaurant;Cocktail bar|Pg. Marítim de Sant Joan de Déu, 242, local C3, 43882 Segur de Calafell|+34608996418|https://www.instagram.com/karibu.mood|4.4|390|41.1897689|1.6070173|1
-5636070419322561668|Calafell Tapes|Tapas bar;Breakfast restaurant|Carrer Mallorca, 33, 43820 Calafell|+34639934091||4.4|383|41.1880956|1.5704831|1
-17062883269726944249|Mare Nostrum Restaurant Club Nàutic Calafell|Restaurant|Pg. Marítim de Sant Joan de Déu, 126, Local 2, 43820 Calafell|+34977174799||4.0|374|41.1883575|1.5830133|1
-6185773075225665946|Mesón Castellano|Restaurant|Av. Espanya, 323, 43882 Segur de Calafell|+34977162969||4.5|365|41.2017459|1.6068029|1
-8478916127328529464|La Cartuja|Restaurant|Carrer de Vilamar, 46, 43820 Calafell|+34977673937||4.4|356|41.187853|1.5730233|1
-13065809258336987302|La Dorada Bar Restaurante|Restaurant|Av. Sant Joan de Déu, 43, 43820 Calafell|+34877654144||4.0|350|41.1870033|1.5704815|1
-2134112073624692375|La Bona Cuina Sense|Rice restaurant;Gluten-free restaurant;Tapas restaurant|Carrer Ribera d'Ebre, 6, 43820 Calafell|+34977696145||4.2|319|41.1904537|1.5668996|1
-11645592170412741025|Restaurant El Bot, Cuina Catalana|Tapas bar;Mediterranean restaurant|Carrer del Carme, 4, 43820 Calafell|+34977691220|https://www.facebook.com/botcalafell|4.3|305|41.1872199|1.5718269|1
-3997648180515040881|Lavash & Paella|Restaurant|Pg. Marítim, 263, 43882 Segur de Calafell|+34977339735|http://www.lavashpaella.com/|4.8|300|41.1909552|1.6129036|1
-18214956025676845008|Frankfurt Stars|Restaurant;Hamburger restaurant|C.C. Caprabo, Av. Barcelona, s/n, 43820 Calafell|+34656677607||4.7|299|41.1916875|1.5932742|1
-15136637294307542751|Xperience Pipol|Restaurant|Carrer d'Àngel Guimerà, 17, 43820 Calafell|+34977914616||4.5|276|41.1885351|1.5748571|1
-14677419689375105695|Taverna La Brisa|Restaurant|Pg. Marítim de Sant Joan de Déu, 245, 43882 Segur de Calafell|+34607737762||3.7|272|41.190481|1.6078025|1
-9023621589129537744|Nàutic Grup Restaurant|Restaurant|Pg. Marítim de Sant Joan de Déu, 126, 43820 Calafell|+34977174799||4.5|259|41.1883671|1.5830287|1
-7385407919057645547|Cafès Elisa|Restaurant;Cafeteria|Carrer Jesús, 29-31, 43820 Calafell|+34977788028||4.4|241|41.1998538|1.5704114|1
-8416843274382983522|Frankfurts Calafell|Restaurant|Passatge de Sant Antoni, 1, 43820 Calafell|+34634720407||3.6|229|41.1876085|1.5741858|1
-13647804347554339286|Excentric|Restaurant;Tapas bar|Av. Sant Joan de Déu, 21, 43820 Calafell|+34658373964||4.5|193|41.1868194|1.5687365|1
-13062179198643277126|Nomada Gastrovermuteria|Restaurant;Hamburger restaurant|Carrer de Monturiol, 21, 43820 Calafell|+34977690829||4.6|178|41.1883938|1.5728073|1
-3847100958874836962|Bar Restaurant El Raconet|Restaurant;Tapas restaurant|Carrer del Duero, 21, 43882 Segur de Calafell|+34678608495||4.0|163|41.1926626|1.6155123|1
-5763459839608000502|Boho Beach|Restaurant;Cocktail bar|Av. Sant Joan de Déu, 87, 43820 Calafell|+34877019876||4.5|123|41.1872704|1.5743466|1
-6200972048306678695|Restaurante Bar Manolo|Restaurant|Calafell Poble, 43820 Calafell|+34693653450||4.8|119|41.1972556|1.5692423|1
-693445521595907358|Tetería Al Sultan|Halal restaurant|Pg. Marítim de Sant Joan de Déu, 181-188, Local 1, 43820 Calafell|+34977160730||4.1|111|41.1893658|1.5963686|1
-10797044351935491028|Ethan Beach|Restaurant|Av. Sant Joan de Déu, 37, 43820 Calafell|+34600864837||4.5|102|41.1869052|1.5700617|1
-2316939014744906940|Sol Doner Kebab|Restaurant|Carrer de Mar, 45, 43820 Calafell|+34685579589||4.1|102|41.1972724|1.5691764|1
-10782688014309876630|Lukin Racó de Sandra & Juan|Restaurant;Cafe|Carrer del Po, 2, 43882 Segur de Calafell|+34642503967||4.8|91|41.1912412|1.615127|1
-5776600677548024009|Boca Agua 66|Restaurant|Av. Sant Joan de Déu, 84, 43820 Calafell|+34977692918||4.7|90|41.187282|1.5741104|1
-17257272612177493678|Vaya Tela Cervecería|Restaurant|Pg. Marítim de Sant Joan de Déu, 271, 43882 Segur de Calafell|+34614459331||4.5|82|41.1910132|1.6135365|1
-9767129349535126051|Ocean Restaurant Lounge|Restaurant|Port, local 2, 43882 Segur de Calafell|||4.5|76|41.1891565|1.6052331|1
-12517115179795963120|Sol i Mar|Restaurant|C/ del Rin, 1, 43882 Segur de Calafell|+34977163556||3.6|73|41.1902273|1.6044904|1
-7534977369079304133|Restaurant Bona Vida|Restaurant|Av. Sant Joan de Déu, 32, 43820 Calafell|+34877251306|https://www.facebook.com/bonavidacalafell|4.1|69|41.1868688|1.569437|1
-17724024601602627681|Tapes Masia de la Platja|Catalonian restaurant|Carrer de Vilamar, 69, 43820 Calafell|+34977695100|https://masiadelaplatja.com/tapes/|4.2|67|41.187902|1.5730986|1
-13173830293787640306|Bar Hemu|Tapas bar;Asian restaurant|Carrer Ribera d'Ebre, 6, 43820 Calafell|+34877642092||4.4|61|41.1903986|1.566955|1
-4551349474006859924|Bar Restaurante Al Kasbah|Restaurant|Carrer del Po, 1, local 3, 43882 Segur de Calafell|+34603208482||4.9|60|41.1911994|1.6151164|1
-15438222790616122654|Poseidón|Restaurant|C/ del Rin, 43882 Segur de Calafell|+34603177886||4.4|50|41.1907066|1.6044155|1
-3932225882465658558|El Peixet|Tapas bar|Carrer del Carme, 9, 43820 Calafell|+34977694333||4.4|589|41.1873422|1.5716473|1
-9942929589205445183|Don Corbaton Beach|Tapas bar;Cocktail bar|Pg. Marítim Sant Joan de Déu, 87, 43820 Calafell|+34977693492|https://m.facebook.com/DonCorbatonBeach/|4.1|576|41.1873|1.5743414|1
-295857370307786606|El Romesco|Tapas bar|Carrer del Carme, 10, 43820 Calafell|+34637024462||4.6|417|41.1874118|1.5717264|1
-15189282496759829330|Plaça del Cava|Tapas bar|Plaça Espanya, 3, 43882 Segur de Calafell|+34877216103||4.2|334|41.198588|1.599125|1
+4990229586679952093|El Pòsit|Mediterranean restaurant;Seafood restaurant|Plaça, Carrer de Mossèn Joan Batalla, 3, 43850 Cambrils|+34977369604|https://www.elposit.com/|4.4|10433|41.06556|1.0578688|1
+14709897713194201563|La Tagliatella|Italian restaurant;Pizza restaurant|Passeig de Miramar, 26, 43850 Cambrils|+34977365335|https://www.latagliatella.es/restaurantes/tarragona/barrio-maritimo-cambrils|3.8|5216|41.0652005|1.05963|1
+7424702052409839697|McDonald's|Fast food restaurant|Av. de la Diputació, 8, 43850 Cambrils|+34977369084|https://mcdonalds.es/|3.4|4143|41.0666|1.06684|1
+1799007874035887237|Taberna Lekeitio|Tapas bar;Basque restaurant;Catalonian restaurant;Mediterranean restaurant|Carrer de Miquel Planas, 19, 43850 Cambrils|+34977794668|http://www.lekeitiocambrils.com/|3.7|3847|41.0658851|1.0601403|1
+1076496790370006426|Bar del Pòsit|Restaurant;Health food restaurant|Carrer Pescadors, 27, 43850 Cambrils|+34977131274|https://www.elposit.com/|4.6|3630|41.0665182|1.0608645|1
+17229919346122087559|Restaurant Les Barques - Cambrils|Mediterranean restaurant;Catalonian restaurant;Family restaurant;Takeout restaurant;Restaurant;Rice restaurant;Seafood restaurant;Spanish restaurant|Les Barques, Carrer del Consolat de Mar, 64, 43850 Cambrils|+34672167687||4.3|3604|41.065838|1.0621228|1
+13747308115401843741|Xiringuito Restaurant Del Mar - Camping Joan|Mediterranean restaurant|Passeig Marítim, 88, 43850 Cambrils|+34977276941|https://xiringuito.campingjoan.com/|4.3|3514|41.0557163|1.0282121|1
+1176422800229002970|L'Indret de Cambrils|Restaurant;Mediterranean restaurant|Carrer Josep Iglesias, 40, Bloc B Local 1, 43850 Cambrils|+34664485038|http://www.lindretdecambrils.com/|4.2|2975|41.0648466|1.0501351|1
+558954556725568491|Al Punt|Mediterranean restaurant|Carrer Pescadors, 23, 43850 Cambrils|+34977366424|http://www.alpunt.com/|4.7|2807|41.0663532|1.0609932|1
+13853069017387722691|Restaurant Acuamar|Restaurant;Mediterranean restaurant;Seafood restaurant;Spanish restaurant|Carrer del Consolat de Mar, 66, 43850 Cambrils|+34977360059|http://www.acuamar.com/|4.6|2515|41.0658077|1.0622098|1
+2817498974943263407|PASTA E BASTA CAMBRILS|Pizza restaurant;Restaurant|Rambla de Jaume I, 75, 43850 Cambrils|+34977844451|http://www.pastaebastacambrils.com/|4.6|2473|41.0664833|1.0647931|1
+17335200044781023843|Bar Restaurant - Sol y Sombra|Mediterranean restaurant;Breakfast restaurant;Espresso bar;Tapas bar|Passeig Marítim, 7, 43850 Cambrils|+34977365615||4.3|2127|41.0647028|1.0535827|1
+9894370260279774436|Restaurante Moraima|Mediterranean restaurant|Avinguda del Països Catalans, 1, 43850 Cambrils|+34977792821||4|2035|41.0682543|1.056537|1
+9169294724335592046|Asador Argentino Puerto Madero Cambrils|Grill;Argentinian restaurant;Barbecue restaurant;Creole restaurant;Mediterranean restaurant;Brasserie|Carrer de les Drassanes, 31, 43850 Cambrils|+34977791783||4.2|2029|41.0679439|1.0630245|1
+16566458896578155189|Restaurant Brisas de Mar|Mediterranean restaurant;Rice restaurant|Av. de la Diputació, 72, 43850 Cambrils|+34977185183|http://www.brisasdemarcambrils.info/|4.6|1911|41.0679366|1.0925639|1
+12028735254644374047|Restaurant ROCE|Restaurant|Carrer de Sant Pere, 11, 43850 Cambrils|+34623546937|http://www.micuerpopideroce.com/|4.5|1883|41.0666774|1.0619457|1
+3621949930897381871|Restaurant Can Jordi|Restaurant;Mediterranean restaurant|Passeig de Francesc Macià, 10, 43850 Cambrils|+34977793390||4.4|1765|41.0691007|1.0585421|1
+12658067069273437318|Restaurant A la fresca|Bar & grill;Cafe;Mediterranean restaurant|Carrer de Neptú, 22, 43850 Cambrils|+34977793449|http://alafrescarestaurant.com/|4.6|1659|41.0566115|1.0233373|1
+11747338689846733736|Llop de Mar|Restaurant;Mediterranean restaurant;Seafood restaurant|Passeig de Miramar, 8, 43850 Cambrils|+34977792567||4.4|1590|41.064688|1.058388|1
+9452872430754569333|Restaurant El Bogavante - Cambrils|Mediterranean restaurant|Passeig de Miramar, 14, 43850 Cambrils|+34877014842||4|1463|41.0648518|1.0587015|1
+14449266422707008702|Restaurant Can Bosch|Fine dining restaurant;Mediterranean restaurant;Restaurant;Spanish restaurant|Rambla de Jaume I, 19, 43850 Cambrils|+34977360019|http://canbosch.com/|4.7|1453|41.0671237|1.0590226|1
+7780655841485104951|Miramar|Fine dining restaurant;Fish restaurant;Mediterranean restaurant;Restaurant;Rice restaurant;Seafood restaurant|Passeig de Miramar, 30, 43850 Cambrils|+34977360063|https://www.miramar-cambrils.com/|4.3|1378|41.0654329|1.0598354|1
+12965103444778623941|RESTAURANT MACARRILLA|Seafood restaurant;Mediterranean restaurant;Spanish restaurant|Carrer de les Barques, 14, 43850 Cambrils|+34977360814|http://www.casamacarrilla1966.com/|4.5|1368|41.067065|1.061404|1
+13583753619791074980|7 Mares|Bar & grill;Mediterranean restaurant|Carrer del Consolat de Mar, 70, 43850 Cambrils|+34877059820||4.2|1340|41.0658975|1.0628977|1
+13907477847861821435|Restaurant Montserrat|Mediterranean restaurant|Carrer del Mestre, Carrer de Miquel Planas, 9, BAJO, 43850 Cambrils|+34977361640|http://www.restaurantmontserrat.com/|4.6|1304|41.0659695|1.0606626|1
+7616701595001882646|Instint Restaurant|Restaurant|Carrer de Pau Casals, 39, 43850 Cambrils|+34643960537|http://www.instintcambrils.com/|4.5|1251|41.0668827|1.0618964|1
+8131067693441820334|El Portal Cambrils|Restaurant;Bar & grill;Catalonian restaurant;Mediterranean restaurant|Carrer Creus, 51, 43850 Cambrils||http://elportalrestaurante.es/|4.3|1212|41.075631|1.0499311|1
+11993878501836331082|Pizzeria Restaurante Zia María|Italian restaurant;Pizza restaurant;Pizza takeaway|Av. de la Diputació, 22, 43850 Cambrils|+34977364362||4.4|1210|41.0671179|1.0711043|1
+13041645200154570329|Restaurant Denver|Mediterranean restaurant|Carrer de Mont-roig, 9, 43850 Cambrils|+34977360023|https://restaurantdenvercambrils.com/es/|4.5|1206|41.0675389|1.0668702|1
+14349306922075812942|Restaurant Kema Cambrils|Brasserie;Grill;Cocktail bar;Restaurant|Carrer de Pau Casals, 37, 43850 Cambrils|+34977364054|https://kemacambrils.com/|4.5|1193|41.0668837|1.0617647|1
+14197448846379601357|Bar Pizzeria San Marco Venezia|Pizza restaurant;Bar & grill;Italian restaurant|Carrer de Robert Gerhard, 5, locacal 6, 43850 Cambrils|+34977102054|https://sanmarco1.goodbarber.app/|4.4|1142|41.0650604|1.0575353|1
+13979046370650564411|Cambium Restaurant|Restaurant;Mediterranean restaurant|Carrer Mossèn Jacint Verdaguer, 17, 43850 Cambrils|+34696357083|http://www.cambiumrestaurant.com/|4.7|1132|41.0721909|1.0535021|1
+3029947722411688112|Restaurante Gami Cambrils|Restaurant;Fish restaurant;Tapas restaurant|Carrer de Sant Pere, 9, 43850 Cambrils|+34977361049|http://www.gamicambrils.com/|4.5|1085|41.0666767|1.0620038|1
+8124554392638641496|La Galera Port Cambrils|Mediterranean restaurant|Carrer del Consolat de Mar, 58, 43850 Cambrils|+34977361731||4|1077|41.0657835|1.061836|1
+5077758017471531552|RESTAURANTE LA TRESCA|Restaurant|Carrer de Ramon Llull, 6, 43850 Cambrils|+34977364074|https://restaurantelatresca.shop/|3.8|1071|41.065774|1.058891|1
+8743164046617029563|Marino|Restaurant;Rice restaurant;Seafood restaurant;Tapas restaurant|Av. Horta de Santa Maria, 1, 43850 Cambrils|+34667670122|https://marinocambrils.com/|4.1|1037|41.0646625|1.0538393|1
+18087453726070800665|Cal Siscu|Restaurant;Bar;Mediterranean restaurant|Passeig de Sant Joan Baptista de la Salle, 28, 43850 Cambrils|+34977366273|http://calsiscurestaurantcambrils.blogspot.com/|4.3|1034|41.0672674|1.0552091|1
+9643275281821172410|Bar Restaurante Ángela|Mediterranean restaurant|Passeig Marítim, 10, 43850 Cambrils|+34977362745||4.1|1023|41.0649099|1.0527578|1
+7077114614237215932|BRASERIA DEL PORT|Restaurant|Passeig de les Palmeres, 21, 43850 Cambrils|+34877010148|https://www.braseriadelport.es/es/|4.2|1018|41.0649773|1.0590883|1
+14182583724077218492|"LA MURALLA" Bar-Restaurant (Barri Antic Cambrils)|Bar & grill;Grill;Breakfast restaurant;Fish restaurant;Brasserie;Tapas restaurant|Passeig d'Albert, 10, 43850 Cambrils|+34977098470|https://www.instagram.com/restaurantlamurallacambrils|4.2|986|41.0750286|1.0528119|1
+8475544738183174409|Restaurante Pizza Cruixent|Restaurant;Pizza restaurant|Rambla del Regueral, 12, 43850 Cambrils|+34877642808|https://tucarta.wixsite.com/pizzacruixent|4.8|985|41.0676237|1.066318|1
+10984469159934543079|Restaurante las Cadenas ( des de 1967)|Restaurant;Hamburger restaurant;Sandwich shop;Spanish restaurant;Tapas restaurant;Vegan restaurant;Vegetarian restaurant;Wine bar|cantonada amb, Carrer Gimbernat, Passeig d'Albert, 7, 43850 Cambrils|+34977363304|https://barlascadenas.jimdofree.com/|4|972|41.0749494|1.0528862|1
+2248176792746830638|Restaurant Del Mar|Bar & grill;Mediterranean restaurant|Av. de la Diputació, 30, 43850 Cambrils|+34977360407|http://www.restaurantdelmar.es/|4.5|959|41.0668184|1.0735065|1
+17002964802620466387|Pizzeria Zebra Playa Cambrils "Zebra Family - Pizzeria artesanal y restaurante"|Pizza restaurant|Playa del Cavet, Av. de la Diputació, 38, Loc 1, 43850 Cambrils|+34977009457|https://zebrafamilycambrils.com/|4.6|955|41.0649297|1.0778725|1
+11527352793621293909|Restaurante chino ciudad feliz Cambrils|Chinese restaurant;Chinese takeaway;Continental restaurant;Delivery Chinese restaurant;Fast food restaurant;Korean restaurant;Restaurant|Carrer de les Drassanes, 10, 43850 Cambrils|+34977791579||4.3|932|41.0666995|1.063269|1
+4031382539167692556|La Selva Menjar de carrer Cambrils|Restaurant;Asian fusion restaurant;Cocktail bar;Sushi restaurant;Tapas bar|Carrer de les Barques, 6, 43850 Cambrils|+34977232009|https://laselvastreetfood.com/|4.5|931|41.0664048|1.06157|1
+7486830238356650287|Prik Thai|Thai restaurant;Asian restaurant;Health food restaurant;Vegan restaurant|Carrer d'Andalusía, 14, 43850 Cambrils|+34877067957|http://prikthairestaurant.com/|4.8|928|41.0693006|1.0591293|1
+6978473641186875248|Germans Miquel’s|Mediterranean restaurant;Seafood restaurant|Carrer del Consolat de Mar, 28, 43850 Cambrils|+34977791653||4.5|923|41.0656358|1.0608465|1
+2760294523893758170|Bar Restaurante Les Fonts|Restaurant;Bar;Mediterranean restaurant|Carrer de Cristòfor Colom, 1, 43850 Cambrils|+34977793352||4.3|893|41.0673837|1.0576969|1
+5495670889384506865|RISTORANTE PIZZERIA ZERO ZERO|Pizza restaurant;Cocktail bar;Espresso bar;Ice cream shop;Restaurant|Carrer de Mossèn Joan Batalla, 1, 43850 Cambrils|+34977505700||4.3|878|41.0650329|1.0579987|1
+11060884613300102091|Restaurant Maritim|Mediterranean restaurant|Passeig Marítim, 105, 43850 Cambrils|+34977364755||4.2|858|41.0533378|1.0240193|1
+693298031606055769|Pizzeria La Stiva Ristorante|Restaurant;Italian restaurant;Mediterranean restaurant;Pizza restaurant;Pizza takeaway|Carrer de Sant Pere, 7, 43850 Cambrils|+34977792334|https://www.lastivaristorante.es/|4.4|840|41.066446|1.0620721|1
+2449712662259147110|Restaurante Bul Bul|Indian restaurant|Carrer de Sant Pere, 5B, 43850 Cambrils|+34633375241|http://www.bulbul.es/|4.7|764|41.0664502|1.0621014|1
+4574698097554351059|Sotacel|Restaurant;Mediterranean restaurant|Passeig de Miramar, 42, 43850 Cambrils|+34977791506|https://sotacel.com/cambrils/|4.3|761|41.0655323|1.060925|1
+7477423355059309169|Restaurant Onades|Mediterranean restaurant|Av. de la Diputació, 68, 43850 Cambrils|+34977791309|http://www.onadesrestaurant.com/|4.1|738|41.066904|1.0912942|1
+4387612618389837460|Restaurante las Palmeras|Grill;Barbecue restaurant;Mediterranean restaurant|Carrer de Ramon Llull, 7, 43850 Cambrils|+34977363188||4.2|732|41.065909|1.0590726|1
+1703825979698210374|Bar Casa Llevant|Restaurant|Carrer del Consolat de Mar, 76, 43850 Cambrils|+34977792603||4.1|730|41.0659366|1.0632211|1
+5953016125510719425|Pizzeria DAGENNARO|Pizza restaurant;Italian restaurant;Neapolitan restaurant|Carrer de Pau Casals, 35, 43850 Cambrils|+34674790428||4.3|721|41.0668822|1.0616777|1
+588462097790515301|Stromboli Restaurant Pizzeria|Pizza restaurant;Italian restaurant|Av. de la Diputació, 23, 43850 Cambrils|+34977917377||4.4|717|41.0670711|1.07135|1
+1424929276974806697|Frankfurt L'Espai|Hamburger restaurant|Passeig d'Albert, 8, 43850 Cambrils|+34977794521|http://restaurantlespai.com/|4.3|712|41.075314|1.0523563|1
+17684054414647963399|La Taberna del Mar|Restaurant;Bar;Cocktail bar;Mediterranean restaurant;Seafood restaurant;Spanish restaurant|Carrer del Consolat de Mar, 84, 43850 Cambrils|+34977361029||4.2|695|41.0660391|1.0638415|1
+10998540498799539573|Restaurant Els Pins|Restaurant;Mediterranean restaurant|Av. de la Diputació, 21, 43850 Cambrils|+34722241247|http://ubcambrils.com/|4.2|671|41.067127|1.070617|1
+2640865716025786270|Lisu Àncora|Restaurant|Carrer del Consolat de Mar, 72, 43850 Cambrils|+34603271478|https://ancoracambrils.wixsite.com/misitio|3.7|671|41.0659199|1.0630386|1
+13958663728832546175|Marinada|Tavern;Restaurant|Rambla de Jaume I, 51, 43850 Cambrils|||4.4|667|41.067578|1.062384|1
+8094070405311365225|Curry Paradise Cambrils|Indian restaurant|Carrer de Frederic Mompou, N° 4, 43850 Cambrils|+34877650178|http://curryparadise.es/|4.8|665|41.0649392|1.058007|1
+11617596432088547912|CHES Burger & Bar|Hamburger restaurant;American restaurant;Bar;Fast food restaurant;Restaurant|Carrer de Pau Casals &, Carrer de Roger de Flor, 43850 Cambrils|+34977362738|https://cambrils.restaurantacasa.cat/#!/restaurant/ches-cmb|4.3|647|41.066608|1.0602581|1
+13517284335071561382|La Confraria|Restaurant;Bar & grill|Moll de, Carrer Ponent, S/N, 43850 Cambrils|+34630250300||4.5|631|41.0632049|1.0591936|1
+7975872118711303222|La Palmera de la Llosa|Restaurant;Fine dining restaurant;Fusion restaurant;Takeout restaurant;Mediterranean restaurant;Spanish restaurant|Carrer Margarides, 8, 43850 Cambrils|+34977793354|https://lapalmeradelallosa.com/|4.5|631|41.0656642|1.0431562|1
+16248245088087789662|Copacabana Cambrils|Restaurant|Av. de la Diputació, 37, 43850 Cambrils|+34678419154|https://restaurante.covermanager.com/copacabana-cambrils/|4.6|626|41.0650002|1.0771637|1
+7554032748363624430|Restaurant El Quincho Mar Cambrils|Argentinian restaurant;Bar & grill;Barbecue restaurant;Padel court;Tennis court|Carrer Valls, 2, 43850 Cambrils|+34666377672|https://quinchocambrils.com/|4.2|626|41.0625495|1.0321215|1
+697303140190867157|Restaurant Miquel|Restaurant;Mediterranean restaurant|Av. de la Diputació, 3, 43850 Cambrils|+34977360357|http://www.restaurantmiquel.com/|4.2|620|41.0663699|1.0656198|1
+3536452667697142591|Thai Orchid Cambrils - Food of Paradise|Thai restaurant;Restaurant|Carrer del Consolat de Mar, 50, 43850 Cambrils|+34977360214|http://www.thaiorchidcambrils.com/|4.5|586|41.065729|1.0615865|1
+10785959998470477487|Mar De Tierras|Bar & grill;Beer hall;Espresso bar;Restaurant|Pl. de la Vila, 3, 43850 Cambrils|||3.9|584|41.0746562|1.0525234|1
+7221705285101800582|Tem Restaurant|Mediterranean restaurant;Fish restaurant;Restaurant;Rice restaurant;Seafood restaurant;Spanish restaurant|Av. de la Diputació, 64, 43850 Cambrils|+34977792924|https://www.restauranttem.com/|3.9|575|41.0665387|1.09039|1
+14422831087989254365|Can Martí (El Xipiró)|Restaurant;Bar;Mediterranean restaurant|Av. de la Diputació, 22, 43850 Cambrils|+34660992522||3.6|564|41.0670923|1.0710097|1
+8606919031298624154|Restaurante Club Nàutico Cambrils CNCB|Restaurant|Passeig de Miramar, 44, 43850 Cambrils|+34977914890|https://restaurantcncb.com/|4|540|41.0656525|1.0645272|1
+5641469017636155697|New les taules|Restaurant|Rambla de Jaume I, 37, 43850 Cambrils|+34877057150|https://www.instagram.com/les_taulesnew?igsh=MTh5cWllcXJrZjF3eg==|4.5|535|41.0673339|1.0606383|1
+16282049424223582897|Pizza TAURA Cambrils|Pizza restaurant;Fast food restaurant;Italian restaurant;Pizza delivery;Restaurant|Rambla de Jaume I, 34, 43850 Cambrils|+34977368384|https://pizzataura.com/|4.4|531|41.0672117|1.0636899|1
+4172012982350989400|Restaurant HIU|Restaurant|Av. del Baix Camp, 2, Local 12, 43850 Cambrils|+34877071720|https://hiurestaurant.com/|4.7|529|41.0722631|1.0545498|1
+7058767673574406037|Chiringuito Amore|Mediterranean restaurant;Cocktail bar;Restaurant;Rice restaurant;Seafood restaurant;Spanish restaurant;Tapas bar;Tapas restaurant|Carrer Pineda platja, 43850 Cambrils|+34692117111|https://chiringuito-amorebeachclub.localo.site/|4.2|504|41.0692772|1.0996521|1
+16266176683255456501|Botella Restaurant|Restaurant;Mediterranean restaurant|Carrer del Consolat de Mar, 52b, 43850 Cambrils|+34977507893|http://www.botellarestaurant.com/|4.3|495|41.0657541|1.0616318|1
+14876125369201619719|Bar Restaurant Martinez|Restaurant;Bar|Carrer de les Balears, 20, 43850 Cambrils|+34977361712|https://sites.google.com/view/bar-restaurant-martinez|4.4|492|41.068266|1.0581918|1
+5708360076622258639|La Finestreta Restaurante|Mediterranean restaurant;Restaurant;Seafood restaurant|Carrer de Pau Casals, 24, 43850 Cambrils|+34877018910||4.3|485|41.0667053|1.0616653|1
+3575673746226597868|l'Original|Restaurant;Mediterranean restaurant|Plaça, Carrer de Mossèn Joan Batalla, 5, 43850 Cambrils|+34977911602||3.9|484|41.0656183|1.0580245|1
+15740391613781547708|Kalma Beach Cambrils|Restaurant|Av. de la Diputació, 31, 43850 Cambrils|+34618503043|http://kalmabeach.com/|4.3|474|41.0664295|1.0726935|1
+11664832612342082682|Ciutat Gaudí|Restaurant;Mediterranean restaurant;Seafood restaurant|Passeig de Miramar, 43850 Cambrils|||3.5|471|41.0651667|1.0598333|1
+17589234096860437577|Fina Beach Club . Ardiaca|Restaurant|Passeig Marítim, 72, 43850 Cambrils|+34673907192|https://finabeach.com/|4|454|41.0574572|1.0328466|1
+13857182172223705692|Taller9|Restaurant;Bar;Mediterranean restaurant|Carrer Sant Antoni, 9, 43850 Cambrils|+34977364179||4.5|453|41.0651283|1.0591669|1
+13962928416395637164|Restaurante Casa Enzo|Restaurant|Plaza de Aragon, 5, 43850 Cambrils|+34877071981||4.1|451|41.0675083|1.0612414|1
+16828170307960990998|M'Art|Restaurant;Concert hall;Dance restaurant;Disco club;Function room facility;Gastropub;Live music bar|Av. Horta de Santa Maria, 4, 43850 Cambrils|+34622694550|http://www.mart.cat/|4.2|447|41.0650449|1.0542306|1
+14639614381007747292|Bambú Bar|Restaurant;Bar|Av. de la Diputació, 38, 43850 Cambrils|+34626539687||4.5|436|41.0648798|1.0784897|1
+11755428754294157693|Restaurant Sidreria la Muralla|Restaurant;Grill;Castilian restaurant;Mediterranean restaurant;Seafood restaurant;Spanish restaurant|Camí de Reus, 21, 43850 Cambrils|+34977363696|http://sidrerialamuralla.es/|4.4|432|41.075942|1.056037|1
+11518159460452772291|Fuji|Asian restaurant;Chinese restaurant;Japanese restaurant;Sushi restaurant|Rambla de Jaume I, 23, 43850 Cambrils|+34977363390||4.3|429|41.0670977|1.05941|1
+2643883722599214543|Restaurant Duomo|Restaurant|Rambla del Regueral, 4, BAJO, 43850 Cambrils|+34977365457|http://www.duomorestaurant.com/|4.6|425|41.0667686|1.0664868|1
+13040196782307598368|Restaurante Classico Duomo|Italian restaurant;Mediterranean restaurant;Pizza restaurant;Restaurant|Carrer Creus, 1, 43850 Cambrils|+34977361276|http://www.classicoduomocambrils.com/|4.2|424|41.0738994|1.052011|1
+17494863346431692540|Telepizza|Pizza restaurant;Fast food restaurant;Gluten-free restaurant;Italian restaurant;Meal delivery;Pizza delivery;Pizza takeaway;Restaurant|Carrer d'Andalusía, 7, 43850 Cambrils|+34977368443|https://www.telepizza.es/|3.4|424|41.0692608|1.0574258|1
+1539980305257260692|Pizzeria Restaurant Al-Lamborghini Cambrils|Restaurant|Carrer d'Hug de Montcada, 1, 43850 Cambrils|+34977369812||3.9|419|41.0676838|1.0631492|1
+16642564507813744068|Guingueta|Restaurant|avenida diputación, xinguiritu de la playa, 13, 43850 Cambrils|+34722660696||4.3|372|41.0663424|1.0682977|1
+10790767087721585686|So'Cantina|Restaurant;Brunch restaurant|Av. de la Diputació, 11, 43850 Cambrils|+34667647087|https://app.eatself.com/3658/accueil|4.7|367|41.0666968|1.067688|1
+4219148338834114192|Km0 - Camping Joan|Restaurant|Passeig Marítim, 88, 43850 Cambrils|+34877449971|http://km0.campingjoan.com/|4.5|362|41.0552301|1.028139|1
+10702597759508230397|Keoke Bar|Restaurant|Carrer del Carme, 15, 43850 Cambrils|+34977042564|https://instagram.com/keokebar|4.2|360|41.0659696|1.0613987|1
+15186929256227896935|Vil.la Paquita|Restaurant|Carrer de la Verge del Camí, 6, 43850 Cambrils|+34613776277|https://www.instagram.com/vilapaquita_cambrils|4.3|359|41.0732408|1.0517716|1
+5604962644319470866|Wind Beach Club Cambrils|Restaurant|Av. de la Diputació, 44, 43850 Cambrils|+34675166224||3.7|332|41.0641299|1.0851075|1
+8317852898457259627|Les 3 Marias Pizza, Pasta, Prescado|Italian restaurant;European restaurant;Fish restaurant;Pizza restaurant;Pizza takeaway;Restaurant|Carrer del Consolat de Mar, 84, 43850 Cambrils|+34676828282|https://www.les3marias.cat/|4.6|330|41.0660469|1.0638909|1
+16167167761750378395|Pizzeria Gaudi Port Cambrils|Pizza restaurant;Italian restaurant;Mediterranean restaurant;Restaurant|Carrer del Consolat de Mar, 56, 43850 Cambrils|||3.2|322|41.0657683|1.0617475|1
+7035403650542824006|Pizza y Pollo Cambrils|Restaurant;Chicken shop;Chicken wings restaurant;Pizza delivery;Pizza restaurant;Pizza takeaway|Carrer de Robert Gerhard, 13, 43850 Cambrils|+34977071778||4.5|320|41.0665422|1.056901|1
+8873476549165716004|Torrente Restaurant - Cambrils|Restaurant;Pub|Carrer de Neptú, 35, 43850 Cambrils|+34977793601|https://bartorrente.webnode.es/|4.1|318|41.0549961|1.0254266|1
+12688553462104797569|Pizzeria La Bambola|Italian restaurant;Pizza restaurant;Restaurant|Av. Felip Pedrell, 19, 43850 Cambrils|+34658900891|https://cambrils.restaurantacasa.cat/#!/restaurant/bambola_cmb|4.4|308|41.0689849|1.0740133|1
+14273616871006112151|Marisqueria Cambrils|Restaurant|Av. de la Diputació, 2, 43850 Cambrils|+34977091195||4.5|302|41.0663648|1.0652353|1
+11053499616549406789|Barabar|Restaurant;Bar|Carrer de Frederic Mompou, 12, 43850 Cambrils|+34977363806|http://www.barabarcambrils.makro.bar/|4.4|300|41.0658707|1.057556|1
+13242415709025996100|Estimable cafe|Restaurant|Passeig Marítim, 54, 43850 Cambrils|+34977361175|https://www.amararbeachclub.es/|4.1|300|41.0596602|1.0384947|1
+18429331884960456316|El Moll|Seafood restaurant;Bar;Mediterranean restaurant;Restaurant|Carrer Juan Sebastián Elcano, 8, 43850 Cambrils|+34631763497||3.9|295|41.0662635|1.0593407|1
+1073132482287055139|Los Lugares|Tapas bar;Restaurant|Carrer de Vila-seca, 2, Loc 3, 43850 Cambrils|+34977597351|https://www.instagram.com/loslugares2024/|4.7|291|41.0676103|1.0693253|1
+15865365234485104296|El Drac|Restaurant;Bar|Carrer Juan Sebastián Elcano, 21, 43850 Cambrils|+34877652513||4.6|275|41.0671466|1.0588577|1
+1213673855200711362|Ambra Restaurante Georgiano - Cambrils|Georgian restaurant;Restaurant|Passeig de Francesc Macià, 5, 43850 Cambrils|+34672799965||4.9|267|41.0685129|1.0583324|1
+16871431043985457806|Restaurante Taj Mahal Kebab|Halal restaurant;Cafe;Kebab shop|Carrer Juan Sebastián Elcano, 43850 Cambrils|+34632060794||4.1|259|41.0664484|1.0592921|1
+9773076828653242795|Olivo|Restaurant|Carrer Golf de Sant Jordi, 43850 Cambrils|+34698324042|https://www.instagram.com/restaurant_olivo|4.2|238|41.064543|1.0490991|1
+18194983509911005520|EL FAR|Restaurant;Bar|Carrer de Mossèn Joan Batalla, 8, 43850 Cambrils|+34688365565||4.6|235|41.0655493|1.0585905|1
+7367856567473077560|Restaurante MOBI Beach Cambrils|Mediterranean restaurant;Espresso bar;Tapas bar;Tapas restaurant|Av. de la Diputació, 38, local 1, 43850 Cambrils|+34877930188|https://www.mobibeach.com/|4.6|230|41.064955|1.0778963|1
+8491332471036779493|Menjar Beure|Sushi restaurant;Chinese restaurant|Carrer de Ferran Sors, 11, 43850 Cambrils|+34693940547||4.5|205|41.0660604|1.0580044|1
+14207111225882656901|Bar Restaurant Núria|Restaurant;Bar|Av. Vidal i Barraquer, 31, 43850 Cambrils|+34977361072||4.3|197|41.0696216|1.0531304|1
+14539929726743791624|Restaurant Bar L’estacio|Tapas bar;Restaurant;Sandwich shop|Av. Vidal i Barraquer, 30, 43850 Cambrils|+34622271015|https://kachopoking.es/cachopo-en-tarragona/bar-lestacio/|4|196|41.0696941|1.0526866|1
+8171536554921714992|Pak Cambrils Halal Doner Kebab|Kebab shop|Av. Josep, Av. Vidal i Barraquer, 4, 43850 Cambrils|+34617247536||3.8|187|41.070979|1.052406|1
+14181422643745156777|Harri's|Restaurant|Passeig de Sant Joan Baptista de la Salle, 9, 43850 Cambrils|+34977791625||4.7|184|41.0709725|1.0553738|1
+5166860973807816386|La Pequena Polonia|Restaurant|Carrer Erida, 3, 43850 Cambrils|+34640895930|https://www.instagram.com/lapequenapolonia/|4.8|176|41.0563399|1.0263598|1
+12646958210198913510|Restaurante Hache Cambrils|Restaurant;Oyster bar restaurant;Tapas restaurant|Carrer de Mossèn Joan Batalla, 5, 43850 Cambrils|+34977546767|https://hachecambrils.com/|4.6|175|41.0656133|1.058012|1
+8848210820418141624|Rey De Tacos Y Pizzeria Halal|Restaurant;Doner kebab restaurant;Family restaurant;Fast food restaurant;Kebab shop;Pizza restaurant;Pizza takeaway;Spanish restaurant|Av. del Baix Camp, 4, 43850 Cambrils|+34640786027||4.3|126|41.071974|1.0538503|1
+11876341635279601278|FUSION FOOD CAMBRILS - TAQUERIA EL TABLÓN|Mexican restaurant;Beer hall;Tapas bar;Wine bar|Carrer de Galceran Marquet, 4, Loc 2, 43850 Cambrils|+34699091892|https://glovoapp.com/es/es/cambrils/stores/no-mames-wey-cambrils|3.8|86|41.0669995|1.0652545|1
+8933426379600569992|Chickenkrispy Kebab|Fast food restaurant;Chicken restaurant;Doner kebab restaurant;Halal restaurant;Kebab shop|Carrer de Robert Gerhard, 10, 43850 Cambrils|+34877640777|https://www.instagram.com/chickenkrispy_|3.9|71|41.0661224|1.0571702|1
+11710472126840599615|Tacos No Mames Wey|Mexican restaurant;Burrito restaurant;Delivery service;Restaurant;Taco restaurant|Carrer de Galceran Marquet, 4, 43850 Cambrils|+34877655859|https://pidenmw.com/|3.8|41|41.0669995|1.0652545|1

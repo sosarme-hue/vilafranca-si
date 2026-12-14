@@ -1,28 +1,56 @@
-1316169477893422633|Clínica Veterinària Calafell|Animal hospital|Carrer Mallorca, 47, 43820 Calafell|+34977694841|http://www.vidavet.es/|4.1|1026|41.1885709|1.5704371|1
-6810368130556231687|Ardenne Dental|Dentist;Dental clinic;Pediatric dentist|Av. Espanya, 61, 43882 Segur de Calafell|+34977150087|http://www.ardennedental.com/|4.7|365|41.1965502|1.5996818|1
-816816760872775606|Centre Veterinari AmorVet|Veterinarian|Ctra. de Barcelona, s/n (edifici de Correus), 43882 Segur de Calafell|+34977164702|http://amorvet.es/|4.8|215|41.193134|1.6036|1
-8380838433368697064|Equican Veterinaris (a domicili)|Veterinarian|Carrer de Vilamar, 46, 43820 Calafell|+34650578925|http://www.equicanveterinaris.com/|4.9|165|41.1878374|1.5729271|1
-7439745568569024733|Farmàcia-Òptica Josep M. Pujol|Pharmacy;Optician|Av. Sant Joan de Déu, 79, 43820 Calafell|+34977692738|https://www.farmaciapujol.com/|3.8|138|41.1872049|1.5734128|1
-7277371059903841717|Farmàcia Ortopèdia Medrano Mauri|Pharmacy|Carrer de Sant Pere, 44, 43820 Calafell|+34977690308|https://farmaciamedrano.com/|4.2|115|41.1884039|1.5694934|1
-8688708011603983600|Centre Veterinari 4 Potes|Veterinarian;Pet groomer|Ctra. de Barcelona, 99, 43882 Segur de Calafell|+34977164565|http://4potesveterinaria.com/|4.3|111|41.1940736|1.6087311|1
-9487902035683719628|Farmàcia Ortopèdia Carla Plaja|Pharmacy|Av. Mossèn Jaume Soler, 38, 43820 Calafell|+34977078515|https://www.farmaciacarlaplaja.com/|4.0|111|41.1891247|1.5745096|1
-15888095538429838439|Totviu Calafell|Veterinarian|Plaça de Pau Casals, 3, 43882 Segur de Calafell|+34977672969||4.3|100|41.1955747|1.604661|1
-11308541878083533243|Farmàcia del Port|Pharmacy|Passeig Marítim de Sant Joan de Déu, 238, 43882 Segur de Calafell|+34977160255|https://www.farmaciaportsegur.com/|4.1|93|41.1904222|1.6067169|1
-7981034314319205198|Farmàcia Gràcia|Pharmacy|Carrer de Jesús, 48, 43820 Calafell|+34977691639|https://farmaciagraciacalafell.com/|4.2|93|41.1968844|1.5697363|1
-14609300562290015175|Clínica Dental Imagine|Dental clinic|Carrer de Sant Pere, 62, 43820 Calafell|+34977691791|https://clinicadentalimagine.com/|4.5|87|41.1896647|1.5693636|1
-2444892417732769072|María Rosa Blaiotta Psicòloga|Psychologist|Av. Espanya, 100, 43882 Segur de Calafell|+34645446460|https://mariarosablaiottapsicologa.com/|5.0|86|41.2001897|1.5990157|1
-11705550489443980707|Tutto Vision Òptica|Optician|Carrer de Vilamar, 33, 43820 Calafell|+34977699196||3.9|84|41.1876853|1.5710679|1
-14259163280470584501|Farmàcia Ortopèdia Casulleras|Pharmacy|Carrer del Rin, 17, 43882 Segur de Calafell|+34977160181|https://www.farmaciacasullerasonline.es/|4.4|72|41.1914504|1.6042832|1
-9976342024638504582|Clínica Dental Talavera Vallès|Dental clinic|Carrer de les Eres, 18, 43820 Calafell|+34977268243|http://www.talaveravallesdental.com/|4.6|68|41.1985673|1.5680695|1
-5765655297071892195|Clínica Dental Pina|Dental clinic|Carrer de Vilamar, 70, 43820 Calafell|+34977691550|http://www.calafellpina.com/|4.6|67|41.1880232|1.5752615|1
-5982986735945116406|Steldent Clínica Dental|Dental clinic|Av. Mossèn Jaume Soler, 21, 43820 Calafell|+34977694663|http://www.steldent.com/|4.4|67|41.188742|1.5703079|1
-6990141275734149479|Consulta Podològica Ángela Piñeiro|Podiatrist|Carrer de Pablo Neruda, 12, 43882 Segur de Calafell|+34697356102|https://consultapodologicaangelapineiro.com/|5.0|66|41.193342|1.6042128|1
-4234686936443993337|Segur Dental|Dental clinic|Av. de Catalunya, 10, 43882 Segur de Calafell|+34977469600|http://segurdental.net/|4.7|56|41.1943553|1.6057876|1
-11346749013473932921|Farmàcia Fornas Andreu|Pharmacy;Optician|Ctra. de Barcelona, 95, 43882 Segur de Calafell|+34977161350||4.1|53|41.1939171|1.6080877|1
-15843123558254017727|Farmàcia Safont|Pharmacy|Ronda de la Universitat, 1, 43882 Segur de Calafell|+34977160041|https://www.farmaciasafont.com/|4.2|43|41.1934345|1.6042364|1
-10893590086342411118|Evelyn Pauli Psicologia|Psychologist|Edifici Vilarenc Zenit, Port, 43882 Segur de Calafell|+34645445641|https://www.evelynpauli.com/|4.9|34|41.1891145|1.6051898|1
-11429423346999755505|Psicologia Calafell|Psychologist|Carrer de Vilamar, 91, 43820 Calafell|+34683324585|http://www.psicologiacalafell.com/|4.8|33|41.1881984|1.5753963|1
-6056673423990387764|Rabassó Clínica Podològica|Podiatrist|Carrer de Mar, 48, 43820 Calafell|+34611950146||4.9|33|41.1977348|1.5688122|1
-12299655121973926534|Clínica Dental-Mar|Dental clinic|Av. Vinya Llarga, 1, 43820 Calafell|+34977693512||3.6|29|41.1961322|1.5700338|1
-9230590565511079403|Yolanda Medina Psicòloga|Psychologist;Psychotherapist|Passeig de la Unió, s/n, 43820 Calafell|+34644724874||5.0|16|41.1923479|1.5695827|1
-4412498592562225903|Centre Sanitari Villaquet|Medical Center|Carrer del Molí del Blanquet, 24, 43820 Calafell|+34877643360|http://www.villaquet.com/|5.0|8|41.1927166|1.5705672|1
+15637303126365982135|Lentillas Si - Lentillas Baratas Online|Optician|Carrer Mossèn Jacint Verdaguer, 6, Local, 43850 Cambrils|+34911232500|https://www.lentillassi.es/|4.9|4628|41.0723533|1.0530663|1
+3562486932588777991|AniCura Vetamic Clínica Veterinària|Veterinarian|Polígon Industrial Belianes, Camí de Belianes, 43850 Cambrils|+34977792374|https://www.anicura.es/vetamic-clinica-veterinaria/|4.6|1102|41.076011|1.03981|1
+12413125992236047944|Òptica Cambrils|Optician;Audiologist|Carrer Verge de Montserrat, 4, 43850 Cambrils|+34977364512|http://opticambrils.com/|4.9|462|41.0696879|1.0553435|1
+2039493200664700094|Clínica Dental Vitaldent|Dental clinic;Dental hygienist;Dental implants periodontist;Dentist;Emergency dental service;Orthodontist|Carrer de Pau Casals, 45, 43850 Cambrils|+34977369959|https://clinicas.vitaldent.com/tarragona/clinica-dental-vitaldent-cambrils-342/|4.5|449|41.0670126|1.0624289|1
+12603221108352405678|Farmàcia Vilafortuny|Pharmacy|Av. de la Diputació, 79, 43850 Cambrils|+34977361041|http://farmaciavilafortuny.com/|4.5|301|41.0683079|1.0920866|1
+10129779221637694481|Clínica Dental Dentalvi|Dental clinic;Cosmetic dentist;Dental hygienist;Dental implants periodontist;Dentist;Endodontist;Orthodontist;Pediatric dentist;Periodontist|Carrer de Francesc Pérez Dolç, 33, 43850 Cambrils|+34977362638|https://dentalvicambrils.com/|4.8|236|41.0723472|1.0501752|1
+6807406008183371643|Alain Afflelou Óptico y Audiólogo, Carrer de les Barques, Cambrils|Optician;Audiologist;Optometrist;Sunglasses store|Carrer de les Barques, 4, 43850 Cambrils|+34977174555|https://www.afflelou.es/opticas/cambrils/afflelou-carrer-de-les-barques-4-43850|4.8|175|41.06632|1.06151|1
+10621124660097698882|Farmàcia Sònia Gómez|Pharmacy|Carrer del País Basc, 18, 43850 Cambrils|+34977369912|http://www.farmaciasoniagomez.com/|4.2|145|41.069095|1.0572359|1
+15529656899156652711|Domingo Veterinaris Cambrils|Veterinarian|Carrer de València, 44, 43850 Cambrils|+34977795835||4.5|139|41.0683038|1.0613101|1
+10720258929217954171|Farmàcia Barcelona Martí|Pharmacy;Homeopathic pharmacy;Parapharmacy;Veterinary pharmacy|Avinguda de la Independència, 1, 43850 Cambrils|+34977360466|https://farmaciabarcelonaonline.com/|4.4|137|41.0730599|1.0514997|1
+17268965141235719660|Farmàcia Núria Guillén|Pharmacy;Optician|Carrer Verge de Montserrat, 6, 43850 Cambrils|+34977364512|http://www.farmacianuriaguillen.es/|4.3|113|41.0696546|1.0552048|1
+8159869099193425460|Centre Infanto-Juvenil i Adults - Atención Psicológica en Cambrils|Psychopedagogy clinic;Child psychologist;Psychologist;Psychotherapist;Speech pathologist|Carrer Xalet del Bau, 8, 43850 Cambrils|+34629525480|http://cijacambrils.com/|4.9|106|41.0678329|1.0541977|1
+17916295515389451353|Clínica Dental Cambrils|Dentist|Avinguda de la Independència, 11, 43850 Cambrils|+34977279299|https://www.dentalcambrils.com/|4.9|101|41.0738709|1.0498041|1
+1227222263342531512|Ananda psicologa Cambrils|Psychologist|Carrer Xalet del Bau, 10, 43850 Cambrils|+34605430713||5|98|41.0676648|1.0537762|1
+2251538992259624982|Farmàcia Mireia Valls Cucurella|Pharmacy;Medical laboratory;Nutritionist;Orthotics & prosthetics service;Wellness center|Rambla de Jaume I, 17, 43850 Cambrils|+34977369003|https://farmacia-valls.com/|4.1|96|41.0670227|1.0588579|1
+17519260594303566127|Farmacia del Mar Cambrils|Pharmacy|Av. de la Diputació, 12, 43850 Cambrils|+34977364510|https://www.farmaciadelmarcambrilsonline.com/|4.5|94|41.0667702|1.0680888|1
+1362094293717873636|Dental Díaz - Clínica Dental - Dra Cecilia Díaz y Clara Díaz|Dental clinic;Dental implants periodontist;Dentist;Endodontist;Oral and maxillofacial surgeon;Oral surgeon;Orthodontist;Prosthodontist;Teeth whitening service|Av. del Baix Camp, 20, 43850 Cambrils|+34676126067|https://dentaldiaz.es/dentista-cambrils/|5|94|41.0715795|1.0523617|1
+3946744898521786391|Oriol Torres Osteopatia|Osteopath;Alternative medicine practitioner;Craniosacral therapy;Physical therapist;Physical therapy clinic|Carrer d'Extremadura, 4, Loc 1, 43850 Cambrils|+34977097212|https://orioltorresosteopatia.com/|5|93|41.0686448|1.05701|1
+3088615155283772531|Farmàcia marta vaquer|Pharmacy|Carrer del Consolat de Mar, 60, 43850 Cambrils|+34977360270||4.1|90|41.0658174|1.0619161|1
+10348135229616622105|Centre Mèdic Cambrils|General practitioner;Child psychologist;Psychologist|Carrer del Carme, 1 A, 2º, 43850 Cambrils|+34977361531|http://www.centromedicocambrils.com/|3.7|84|41.0661009|1.0621208|1
+17716068812627418909|Clinica Dental Dr. Marcelo Junyent|Dentist|Carrer Pere III, nº 8, 1º,1ª, 43850 Cambrils|+34977365503|http://www.clinicadentalcambrils.com/|4.8|83|41.0725357|1.0523713|1
+442594274307085448|Fisiocambrils|Physical therapist;Physical therapy clinic;Sports massage therapist|Carrer de la Corona d'Aragó, 19, 3-2, 43850 Cambrils|+34636655518|http://www.fisiocambrils.com/|4.9|77|41.0751827|1.0500304|1
+10923559360707016305|Dra. Ilse Maes|Medical clinic|Carrer de Frederic Mompou, 12, 43850 Cambrils|+34619908976|http://ilsemaes.com/|4.5|76|41.0657219|1.0576059|1
+6417243665247456748|Farmàcia Esqué|Pharmacy|Av. Vidal i Barraquer, 3, 43850 Cambrils|+34977791702|http://www.farmaciaesque.com/|4.2|74|41.07122|1.0527446|1
+947265027395575067|CLÍNICA DENTAL FAMILIAR NÚRIA GATNAU|Dentist|Plaça de la Constitució, 7, 43850 Cambrils|+34605057879|http://www.nuriagatnau.com/|4.3|69|41.0672953|1.0572611|1
+4057166717476144571|Rioles Salud - Centro de Fisioterapia|Physical therapist|Carrer Josep Anselm Clavé, 23, Local 5, 43850 Cambrils|+34684406713|https://www.instagram.com/riolessalud/|5|66|41.0727403|1.0488186|1
+12114256194578606174|Farmàcia Suils|Pharmacy;Homeopathic pharmacy;Medical laboratory;Nutritionist|Carrer de Francesc Moragas i Barret, 2, 43850 Cambrils|+34977368569|http://www.farmaciasuils.com/|4.6|62|41.0746092|1.0490484|1
+18048587601401993831|Psicología / Psicoterapia - Pilar Santoyo|Psychologist;Psychotherapist|Passeig de Lluís Companys, 3, 43850 Cambrils|+34634418694|https://terapiaonlineenespanol.com/|5|61|41.068339|1.0594995|1
+12672522147742050097|Miriam Recio - Psicóloga Cambrils|Psychologist;EMDR psychotherapist;Psychotherapist|Clínica Mar, Carrer Xalet del Bau, 10, 43850 Cambrils|+34636095435|https://miriamreciopsicologa.com/|5|60|41.0676648|1.0537762|1
+11667565705579121747|Farmàcia Blanca Hernández (La Llosa)|Pharmacy|LA LLOSA, Carrer Golf de Sant Jordi, 2, 43850 Cambrils|+34977365153||4|58|41.0645584|1.0490056|1
+16448262155319907134|Centre Mèdic Pasquali & Asociados|Medical Center;Dermatologist;General practitioner;Gynecologist;Internal medicine ward;Medical diagnostic imaging center;Nutritionist;Podiatrist;Psychologist;Skin care clinic|Centro Médico Pasquali & Asociados, Avinguda de la Independència, 20, Loc 4, 43850 Cambrils|+34877977878|http://www.medpasquali.com/|4|54|41.0745616|1.0496131|1
+5482333435281195875|Farmacia Cañas|Pharmacy|Carrer del Consolat de Mar, 70, 43850 Cambrils|+34977792712|https://www.farmaciacanas.com/|4.1|52|41.0659591|1.062871|1
+9655001839735953753|Clínica Dental Riacci|Dental clinic;Dental implants periodontist;Dentist;Emergency dental service;Endodontist;Oral surgeon;Orthodontist;Pediatric dentist;Periodontist|Passeig de Francesc Macià, 1, 43850 Cambrils|+34659697451|http://www.clinicadentalriacci.com/|4.8|44|41.0681276|1.0584599|1
+1224003742523751683|Cenfis Funcional|Physical therapist|Carrer de Santa Joaquima de Vedruna, 4, Bajos, 43850 Cambrils|+34977792255|http://www.cenfisfuncional.com/|3.8|41|41.0713451|1.0551636|1
+11492109636636113057|Òptica Gemma Salas|Optician|Carrer de Sant Pere, 1A, 43850 Cambrils|+34977792020||4.4|39|41.06607|1.06212|1
+1156505003543969801|VISTAOPTICA Cambrils|Optician;Audiologist;Contact lenses supplier;Fashion accessories store;Hearing aid store;Store;Sunglasses store|Plaça, Carrer de Mossèn Joan Batalla, 7, 43850 Cambrils|+34633941323|https://www.vistaopticacambrils.cat/|4.8|38|41.0656832|1.0581524|1
+14927379362336700347|Dinàmic|Podiatrist;Physical therapist|Carrer Mestral, 10, 43850 Cambrils|+34656388920|http://dinamiccambrils.com/|4.8|36|41.0681374|1.0527514|1
+1391457441708179773|ÉLAN FISIOTERÀPIA|Physical therapist;Physical therapy clinic|Carrer de Francesc Pérez Dolç, 19, 43850 Cambrils|+34633030555||5|35|41.0733174|1.0492877|1
+16484537966664402832|Clínica Veterinària Mestral|Veterinarian|Carrer del Camí Molí d'Avall, 3, 43850 Cambrils|+34977793516|http://clinicaveterinariamestral.com/|4.7|34|41.0686221|1.0612566|1
+1352909684738540106|Clínica Dental Doctor Antoni Filgueras Martí|Dentist|Rambla de Jaume I, 53, 43850 Cambrils|+34977360022||3.7|33|41.0675753|1.0625603|1
+6393901422451845990|Adrià Cabestany Psicologia Cambrils|Psychologist;Child psychologist;Family counselor;Life coach;Marriage or relationship counselor;Mental health service;Psychoanalyst;Psychotherapist;Wellness center;Wellness program|Passeig d'Albert, 43850 Cambrils|+34651621597|https://www.adriacabestany.com/psicologia/cambrils/|4.9|33|41.0753113|1.0523506|1
+4432031547554233647|Podólogo David Valle Verdura|Podiatrist|Carrer Pere III, 8, 3º 2ª, 43850 Cambrils|+34977364654|https://www.podologodavidvalleverdura.com/|4.4|31|41.0725357|1.0523713|1
+15195692894605594092|Clínica WONNDER Salud Integral Femenina|Specialized clinic;Childbirth class;Endocrinologist;Gastroenterologist;Gynecologist;Nutritionist;Physical therapist;Psychologist;Training centre|Carrer de la Verge del Camí, 20, Local 1, 43850 Cambrils|+34877061726|http://wonnder-health.com/|4.8|28|41.0723064|1.0515317|1
+10233761334693871617|Arlè, Psicología y Logopedia|Psychologist;Child psychologist;Speech pathologist|Passeig de Francesc Macià, 9, 43850 Cambrils||http://www.arlecentre.com/|5|28|41.0691316|1.0580897|1
+12376949290799577917|Quel Fisioterapia-Raquel Diaz Garcia|Physical therapist|Carrer de Francesc Pérez Dolç, 19, 43850 Cambrils|+34627186127||5|26|41.0733435|1.049374|1
+136240666153522245|Centre LogoFísic|Speech pathologist;Psychologist;Psychopedagogy clinic|Av. Vidal i Barraquer, Carrer de l'Oli, 7, 2, 3-2, 43850 Cambrils|+34625948803|http://www.logofisic.com/|4.6|21|41.0711423|1.0528557|1
+614317925223779914|Clinicamar|Medical clinic|Carrer Xalet del Bau, 10, 43850 Cambrils|+34977363453|http://clinicamarcambrils.com/|4.1|21|41.0677819|1.053573|1
+3478514931941538832|Elena Sáez Istilart (Podóloga)|Podiatrist|Plaça de la Constitució, nº7, Bajos, 43850 Cambrils|+34636765647||4.9|17|41.0672615|1.0571946|1
+4810333074563021111|Kinexia fisioterapia cambrils|Physical therapist|Carrer Xalet del Bau, 12, 43850 Cambrils|+34699490978|https://www.instagram.com/c.m.fisioterapia|5|16|41.0676795|1.0525577|1
+18217325181513456002|RECOVER|Medical Center|Carrer de l'Oli, 1, Loc 15, 43850 Cambrils|+34653062474||5|15|41.0726421|1.0540438|1
+14185082074218826601|Carles Doz Fisioterapeuta|Physical therapy clinic;Physical therapist|Carrer Josep Anselm Clavé, 23, 43850 Cambrils|+34696623743|https://fisiodoz.centrefisio.cat/|5|14|41.0727403|1.0488186|1
+7746862130203021051|Òptica Art Visual Cambrils|Optician;Audiologist|Carrer Pere III, 7, 43850 Cambrils|+34977791195|http://www.artvisualoptica.com/|5|13|41.0718208|1.0525238|1
+5684758932494292140|óptica Rovira Barenys|Optician|Passeig de Sant Joan Baptista de la Salle, 7, 43850 Cambrils|+34977361023|http://ubcambrils.com/|4.9|11|41.0715245|1.0553389|1
+1027564567784259142|Mimi Dental Clinic|Dentist|Avinguda del Països Catalans, 3, Local 17, 43850 Cambrils|+34722431331|https://www.mimi-dental-clinic.es/|5|9|41.0689712|1.0565853|1
+11315651667289495878|ESPAI NUMMA. Psicologia|Psychologist|Passeig de Francesc Macià, 9, 43850 Cambrils|+34630757839|http://www.espainumma.com/|5|7|41.0691316|1.0580897|1
+14574276556417738019|Gabinet Mèdic Cambrils|Dentist|Carrer de Sant Joan Baptista de la Salle, 8 i 9 43850, Carrer de la Verge del Camí, 25-27, 1, 43850 Cambrils|+34977360049||3.4|5|41.0711749|1.0554363|1

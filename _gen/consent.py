@@ -1,7 +1,7 @@
 # Aviso de cookies y Google Analytics 4 con consentimiento previo.
 # Analytics solo se carga si el visitante pulsa «Aceptar». La elección se guarda
 # en localStorage y en la cookie técnica ssi_consent (180 días).
-GA_ID = 'G-B1QLL7QQED'
+GA_ID = ''  # se pondrá el de Cambrils cuando se dé de alta en Analytics
 
 _TXT = {
     'es': ('Usamos cookies de Google Analytics para saber cuántas personas visitan la guía y qué páginas leen. Solo se activan si las aceptas.',
@@ -15,6 +15,7 @@ _TXT = {
 
 def head():
     g = GA_ID
+    if not g: return ''
     return ('<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
             'gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied"});'
             'window.ssiGA=function(){if(window.ssiGAon)return;window.ssiGAon=1;gtag("consent","update",{analytics_storage:"granted"});'
@@ -26,6 +27,7 @@ def head():
 
 
 def banner(lang, cookies_url):
+    if not GA_ID: return ''
     msg, ok, no, more, label = _TXT[lang]
     css = ('<style>#ssi-cc{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:720px;margin:0 auto;background:#fff;color:#1d2a33;'
            'border:1px solid #d9e1e7;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:16px 18px;font-size:15px;line-height:1.45;display:none}'

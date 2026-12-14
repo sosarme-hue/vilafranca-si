@@ -1,12 +1,24 @@
-16527459270280893444|Immoban|Real estate agency|Av. Sant Joan de Déu, 54, 43820 Calafell|+34977691999|http://www.immoban.com/|4.4|178|41.1870394|1.5713304|1
-12135298235451489137|Finques Vilarenc|Real estate agency|Carrer de Sant Pere, 44, 43820 Calafell|+34977694375|http://www.finquesvilarenc.es/|4.7|138|41.1883873|1.5695043|1
-13545433138993079205|Villaservice|Real estate agency;Apartment rental agency|Av. Sant Joan de Déu, 57, 43820 Calafell|+34977691515|http://www.villaservice.com/|4.1|122|41.1871149|1.5715576|1
-16360431231654624051|Finques Vicenç|Real estate agency|Av. Sant Joan de Déu, 19, 43820 Calafell|+34877440380||4.8|115|41.1867813|1.5685616|1
-9738921835032581751|InmoCalafell|Real estate agency|Av. Sant Joan de Déu, 34, 43820 Calafell|+34977694231|https://www.inmocalafell.com/|4.8|114|41.1869038|1.5697685|1
-6804362123827163412|Merkapiso Calafell|Real estate agency|Ctra. de Barcelona, 99, 43882 Segur de Calafell|+34977161183|https://www.merkapisocalafell.es/|4.5|96|41.1937946|1.6083717|1
-882140490769756960|Immosegur Calafell|Real estate agency|Port de Segur, local D1, 43882 Segur de Calafell|+34653577101|https://www.immosegur.com/|4.9|92|41.1898579|1.6075128|1
-13453901276823527943|Finques Esteve Penedès|Real estate agency|Passeig Marítim de Sant Joan de Déu, 248, 43882 Segur de Calafell|+34977163822|http://www.finquesesteve.com/|4.2|91|41.190587|1.6086992|1
-6974698724644687092|Immobiliària Finques El Prat|Real estate agency|Av. Vilarenc, 9, 43820 Calafell|+34617903981|https://www.finqueselprat.com/|4.7|83|41.1927018|1.5707573|1
-9149358321532860793|Finques Serrano Calafell|Real estate agency|Ctra. Barcelona, 109, Loc L, 43882 Segur de Calafell|+34977045593|https://www.finquesserrano.com/|5.0|82|41.1941668|1.6091755|1
-11750934933819127803|Finques Albert|Apartment rental agency|Av. Sant Joan de Déu, 65, 43820 Calafell|+34977690611|http://www.finquesalbert.com/|4.6|21|41.1870609|1.5721646|1
-9340947232861772599|Inversiones Perfect Deal|Real estate agency;Apartment rental agency|Carrer d'Antoni Almazor, 2, 43882 Segur de Calafell|+34655499400|https://perfectdeal.es/|5|3|41.1905745|1.6077421|1
+5907738411434216643|Inmo22 - Vhapartments|Real estate agency|Passeig Marítim, 7, Inmo22, 43850 Cambrils|+34977360216|https://inmo22.com/|4.8|711|41.0647028|1.0535827|1
+12193556456002618779|SYNERGIE IMMOBILIÈRE - Inmobiliaria en Cambrils|Real estate agency|Carrer de Roger de Llúria, 13, 43850 Cambrils|+34977071138|http://www.synergieimmobiliere.com/|4.9|258|41.0663667|1.062424|1
+3984753282901151916|Litoral Costa Dorada alquiler de apartamentos|Real estate agency|Av. de la Diputació, 39, 43850 Cambrils|+34977369015|http://www.litoral.es/|3.9|209|41.0649091|1.0790062|1
+8259463528974840264|AGN FINCAS|Real estate agency;Legal services;Property administration service;Real estate attorney;Real estate rental agency|Pl. d'Aragó, 10, 43850 Cambrils|+34977368082|http://www.agn-consulting.com/|4.2|176|41.0673638|1.0623203|1
+12907791657992685614|Finques Innova Immobiliària Cambrils|Real estate agency;Real estate appraiser;Real estate consultant|Av. Horta de Santa Maria, 21, Loc 8, 43850 Cambrils|+34618250389|http://www.finquesinnova.com/|4.9|136|41.0680113|1.0530145|1
+7425793608981059165|Interhome|Vacation home rental agency;Apartment rental agency;Property management company|Av. de la Diputació, 37, 43850 Cambrils|+34977364948|https://www.interhome.es/servicio-en-destino/interhome-cambrils-es010/|4.3|124|41.0649586|1.0775064|1
+14368216367592010513|Immo mediterrania|Real estate agency|Carrer de Sant Pere, 3, 43850 Cambrils|+34692563468|http://www.immomediterrania.com/|4.3|122|41.0663532|1.0620966|1
+16399065452187288347|Socio Casa|Real estate agency|Carrer de Ramon Llull, 20, 43850 Cambrils|+34636065107|http://www.sociocasa.com/|4.9|111|41.0663398|1.0579339|1
+729558948408434817|Brisasol Inmobiliaria y Administración de Comunidades Cambrils|Real estate agency|Carrer del Doctor Alexander Fleming, 5B, 43850 Cambrils|+34977369246|http://www.brisasol.com/|4.5|109|41.0666377|1.0638488|1
+13228924922170066290|Agencia Valles|Real estate agent;Real estate agency;Real estate rental agency|Raval de Gràcia, 11-B, 43850 Cambrils|+34977360527|http://agenciavalles.com/|4.8|87|41.0753146|1.0554898|1
+1877388777622971179|ONE CL1CK Inmobiliaria|Real estate agency|Carrer d'Eduard Toldrà, 2, 43850 Cambrils|+34639820830|https://onecl1ck.es/|4.9|87|41.0659334|1.0572001|1
+16819996794143986669|Teval Inmobiliaria|Real estate agency|Carrer de Neptú, 34, 43850 Cambrils|+34977369848|https://www.inmobiliaria-teval.com/|4.6|78|41.0549057|1.0248452|1
+10911352826983405325|Inmobiliaria - Puro Éxito Real Estate|Real estate agency;Real estate agent|Carrer de Pau Casals, 22, 43850 Cambrils|+34687734378|https://puroexitorealestate.com/|4.8|77|41.0666889|1.0615574|1
+14238325851563984141|SENTISGROUP Gestión Inmobiliaria|Real estate agency;Employment consultant;Financial planner;International trade consultant;Tax assessor;Tax preparation|Carrer de Pau Casals, 13, 1ª, 43850 Cambrils|+34977791916|http://www.sentisgroup.com/|4.8|67|41.0664831|1.0594583|1
+15818282076534126873|Espai PIs Gup Immobiliari|Real estate agency|Rambla de Jaume I, 35, 43850 Cambrils|+34675601872|http://espaipis.com/|4.7|63|41.0672774|1.0605184|1
+7716078889131335899|Patricia Urbano Solucions Immobiliàries|Real estate agency|Carrer Llobregat, 28, Loc 1, 43850 Cambrils|+34626924139|http://www.patriciaurbano.com/|4.9|57|41.0663056|1.0849733|1
+701348671333930408|Finques Cavet Mar|Real estate agency|Av. de la Diputació, 38, 43850 Cambrils|+34977793649|http://www.cavetmar.com/|4.3|55|41.0649068|1.0781348|1
+9272775102125067058|Fincas Recasens|Real estate agency|Carrer d'Eduard Toldrà, 3, 43850 Cambrils|+34977360285||3.4|55|41.0662269|1.0575671|1
+18222295750250604187|Immobiliària FORTUNY Costa Daurada|Real estate agency;Appraiser;Commercial real estate agency|Carrer de les Barques, 16, Loc 2, 43850 Cambrils|+34977911122|https://www.inmobiliariafortuny.com/|4.5|53|41.0671267|1.0613888|1
+11701521844064676851|Inmobiliaria en Cambrils - InmoGuasch|Real estate agency;Real estate agent;Real estate appraiser;Real estate consultant|Grup Sant Pau, 59, 43850 Cambrils|+34600573766|http://www.inmoguaschcambrils.com/|5|51|41.0672427|1.0607327|1
+10996819089970491325|COSTADORADAVILLAS|Real estate agent;Home insurance agency;Real estate agency;Real estate rental agency;Real estate surveyor;Remodeler;Renter's insurance agency|Carrer de Montbrió, 5, 43850 Cambrils|+34977366222|http://www.costadorada-villas.com/|4.2|47|41.0673491|1.0684404|1
+14967174234268416616|Locamar Vilafortuny|Real estate agency;Holiday apartment rental|Carrer de Roger de Flor, 87, 43850 Cambrils|+34636958460|http://locamar.eu/|4.9|27|41.0674586|1.0600396|1
+8102332650383559898|SHG GROUP|Vacation home rental agency;Holiday apartment rental;Real estate agency|Carrer de Mossèn Joan Batalla, 4, 43850 Cambrils|+34977789422||4.8|18|41.0651385|1.0582565|1
+4357798819902732957|Homes CS Inmobiliaria|Real estate agency;Remodeler|Carrer Josep Maria Crusat, 43850 Cambrils|+34618510807|http://www.homescs.es/|5|7|41.0712123|1.0986268|1

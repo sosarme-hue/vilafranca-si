@@ -1,4 +1,4 @@
-// Farmacia de guardia de Calafell: elige la de hoy según el turno oficial del Col·legi de Farmacèutics de Tarragona (coft.cat).
+// Farmacia de guardia de Cambrils: elige la de hoy según el turno oficial del Col·legi de Farmacèutics de Tarragona (coft.cat).
 (function(){
   var box=document.getElementById('vf-gu'), el=document.getElementById('vf-gu-data'); if(!box||!el) return;
   var L=box.getAttribute('data-lang')||'es', D=[]; try{D=JSON.parse(el.textContent)}catch(e){}

@@ -1,24 +1,33 @@
-16899245053452345283|Ester Saumell Imatge i Benestar|Massage therapist;Beauty salon|Carrer de Montserrat, 4, 43820 Calafell|+34645424302|http://www.estersaumell.com/|5.0|729|41.1873759|1.5725801|1
-10753831308050908576|New Ibra Barberia|Hairdresser;Barber shop|Carrer d'Àngel Guimerà, 21, 43820 Calafell|+34603265107||4.8|652|41.1889367|1.5747448|1
-15016848093243374355|Moisès Perruquers|Hairdresser;Barber shop;Beauty salon|Carrer de Josep Bargés i Barba, 3, 43820 Calafell|+34672082530||4.9|446|41.1995116|1.5681853|1
-3423566338311872055|Más Que Pelos Estilistas|Hairdresser;Barber shop|Ctra. de Barcelona, 17-19, 43882 Segur de Calafell|+34977673055||4.7|199|41.1922996|1.5980668|1
-12599718146343414635|Barberia 33|Barber shop|Carrer de Montserrat, 39, 43820 Calafell|+34635748809||4.9|155|41.1888279|1.5718928|1
-13461026634600568090|Perruqueria Pep|Hair salon;Beauty salon|Carrer del Carme, 18, 43820 Calafell|+34977691946||4.7|152|41.1876035|1.5716873|1
-6868130920687117491|Barberia Eric|Barber shop|Carrer de Pablo Neruda, 2, 43882 Segur de Calafell|+34617507868||4.7|139|41.1931828|1.6034791|1
-1291001596906023702|Neus Martí Perruqueria|Hairdresser;Beautician;Nail salon|Carrer de Vilamar, 27, 43820 Calafell|+34977695997||4.7|119|41.1877525|1.570876|1
-17757509072812733820|Osito Nails|Nail salon|Carrer del Carme, 2, 43820 Calafell|+34632261337||4.6|117|41.1871431|1.5717916|1
-5355826056923682915|Centre d'Estètica Eva Grífols|Beauty salon;Massage therapist|Carrer de Sant Pere, 39, 43820 Calafell|+34977694755|https://evagrifols.com/|4.8|117|41.18865|1.5691395|1
-422108699581211946|Nou Estil|Hair salon|Av. de Catalunya, 7, 43882 Segur de Calafell|+34600865227||4.5|114|41.1940905|1.6055498|1
-507345305119611504|Saló de Bellesa Velis|Hairdresser;Beauty salon;Nail salon|Passeig Marítim, 235, 43882 Segur de Calafell|+34677612689||4.2|112|41.1903063|1.6058533|1
-5196091954608946806|Inma Rodríguez Estilistes|Hair salon;Beauty salon|Av. Vilarenc, 2, 43820 Calafell|+34685008353||4.6|111|41.1932039|1.5709927|1
-3990836321708952741|Ungles & Nails|Nail salon|Plaça Mediterrani, 6, 43882 Segur de Calafell|+34606276835||4.3|103|41.1936692|1.606562|1
-8999454168161270303|Perruqueria de la Natàlia|Hair salon|Carrer del Doctor Dachs, 14, 43820 Calafell|+34977694293|https://www.laperruqueriadelanatalia.com/|4.6|96|41.1881729|1.5680265|1
-10085699812911434368|Perruqueria Unisex Paradise|Hair salon|Carrer del Llobregat, 18, 43882 Segur de Calafell|+34977673829||4.3|90|41.1932196|1.6063805|1
-3157395756927932783|Ananta Ioga, Meditació i So|Yoga studio|Carrer de Jesús, 50, 43820 Calafell|+34620052397||5.0|23|41.1966071|1.5696606|1
-8184619190609861382|Karana Studio Pilates i Ioga|Yoga studio;Pilates studio|Carrer Mallorca, 25, 43820 Calafell|+34653191933|https://karanayogastudio.com/|5.0|22|41.187882|1.5703987|1
-5110191655606427516|Espai Sauca|Yoga studio;Massage therapist|Carrer Major, 4B, 43820 Calafell|+34607488907|http://espaisauca.com/|5.0|16|41.2016856|1.5689858|1
-9189349470230412832|Spira Pilates|Pilates studio|Av. Mossèn Jaume Soler, 57, 43820 Calafell|+34621030990|https://spira-pilates.es/|5.0|10|41.1897467|1.5815498|1
-7886025142075293851|Lidia Rasero, Nutrició i Estètica|Nutritionist;Beautician|Port, local A5, 43882 Segur de Calafell|+34672081711|http://www.lidiarasero.com/|4.7|168|41.1891736|1.6074673|1
-2565418110543085251|Achraf Barbería|Barber shop|Carrer de Montserrat, 40, 43820 Calafell|+34677376546||4.8|79|41.1884889|1.5722703|1
-6814409096836925501|Centro de Estética y Spa Experience|Beauty salon|Carrer Mallorca, 44, 43820 Calafell|+34669439702||4.7|78|41.1885056|1.5707118|1
-10263727926009281805|Perruqueria Unisex Yo & Lui|Hair salon|Carrer Baix Penedès, 1, 43820 Calafell|+34977690125||4.9|77|41.2006241|1.56707|1
+13101781131660813165|Dope Nails Vietnamita|Nail salon|Carrer de Ramon Llull, 15, 43850 Cambrils|+34625113291|https://www.instagram.com/dope_nails_cambrils|4.8|470|41.0660087|1.0587799|1
+8644827971955863591|JAVI TORRENTE BARBERS CAMBRILS|Barber shop;Hair salon|Av. del Baix Camp, 2A, 43850 Cambrils|+34689544278|http://javitorrentebarbers.es/|4.8|394|41.0725104|1.0550475|1
+16924456172457731917|PERFECT NAILS BELLEZA|Nail salon;Eyelash salon;Facial spa;Hair removal service;Laser hair removal service;Make-up artist;Hairdresser|Carrer de Pau Casals, 40, 43850 Cambrils|+34644389585|https://www.instagram.com/perfectnailsbelleza|4.3|342|41.0667982|1.06283|1
+3898224329613619920|Barbería Caballero|Barber shop;Hairdresser|Carrer de Roger de Llúria, 25, bajos, 43850 Cambrils|+34698945879||4.9|309|41.0667383|1.0622963|1
+8752410080053244605|Barbería North&West|Barber shop|Plaça Creu de la Missió, 3, 43850 Cambrils|+34634122246||4.8|283|41.0676227|1.056725|1
+5773437326307623210|ALFREDO BARBERIA|Barber shop;Hairdresser|Carrer de Roger de Llúria, 20, 43850 Cambrils|+34977795496||4.9|249|41.0670542|1.0623932|1
+1064323302549613305|LOS MUCHACHOS BARBER SHOP|Barber shop|Carrer de Sant Isidre, 2, 43850 Cambrils|+34631456324|http://booksy.com/|4.9|227|41.0717237|1.0543863|1
+9055197358956005489|Aloma Estilistes|Hair salon|Creu de la missio, Plaça Creu de la Missió, 3, 43850 Cambrils|+34977360458||4.6|157|41.0677855|1.0566382|1
+18067214835589381454|Tasty Beauty Salon|Beauty salon;Hairdresser|Carrer de Pau Casals, 59, 43850 Cambrils|+34669865189|http://tastynailshop.com/|4.6|141|41.0671275|1.0637|1
+4133874480108041615|Vadity Hair Studio|Hair salon|Av. Vilafortuny, 63, 43850 Cambrils|+34977386077||4.9|141|41.0804694|1.0958943|1
+9541804038234367784|Ell.Ella Estilistes Perruqueria i quiropràctic|Hairdresser;Nail salon;Sports massage therapist|Carrer de Ferran Sors, 3, 43850 Cambrils|+34977364462|https://www.facebook.com/pages/EllElla-perruquers/130460947020881|4.8|134|41.065001|1.058599|1
+2223505695098319436|Barberia PANISELLO|Barber shop|Plaça Marquès Marianao, 4, 43850 Cambrils|+34635670654|https://barberiapanisello.koibox.site/|4.8|133|41.0737658|1.0520476|1
+10700444101595611873|Pel.look's|Hairdresser;Beautician;Beauty salon;Lounge bar;Stylist|Carrer de Frederic Mompou, 18, 43850 Cambrils|+34977795261||4.8|116|41.0665923|1.0571883|1
+5932660809479973020|BARBERÍA TARRACO|Barber shop;Hair salon|Passeig de Francesc Macià, 5, 43850 Cambrils|+34631808604||4.9|109|41.0681849|1.0588112|1
+3997003871582194629|Studio Virginia Falcao I Peluquería y Belleza Cambrils|Hairdresser;Beauty salon|Carrer del Dr. Alexandre Frias, 11, Loc, 43850 Cambrils|+34687869611|https://studiovirginiafalcao.freshasite.com/|4.5|108|41.0723984|1.0512893|1
+16582655421656896509|MILANO COSMETICS Hairdressers|Hair salon|Carrer de Sant Pere, 27, 43850 Cambrils|+34977533905||4.4|105|41.068141|1.061615|1
+4076312079963058838|UÑAS DE GEL y Manicura Yomi Cambrils|Nail salon;Hair salon|Carrer del País Basc, 17, 43850 Cambrils|+34627560332|https://www.facebook.com/unas.yomi|4.7|95|41.0688245|1.0571286|1
+17125142349718125540|TCUIDA DEL MAR -CENTRO ESTETICA|Beautician;Beauty salon;Beauty supply store;Facial spa;Foot care;Laser hair removal service;Massage spa;Nail salon;Waxing hair removal service|Carrer de Riudoms, 2, 43850 Cambrils|+34977794582|https://www.tcuidadelmar.com/|5|88|41.0668034|1.0680818|1
+7507641200169430811|Nature Clinic|Beauty salon;Laser hair removal service;Massage therapist;Nutritionist;Physical therapist;Plastic surgeon;Plastic surgery clinic;Tattoo removal service|Rambla de Jaume I, 34, 43850 Cambrils|+34977070115|https://natureclinic.cat/|4.9|81|41.0672132|1.0635509|1
+16946649099832635439|BARBERIA MELILLA Coiffeur Hairdresser|Barber shop|Carrer de les Balears, 13, Loc 5, 43850 Cambrils|+34630865796|https://barberiamelilla.es/|4.8|81|41.0684383|1.05823|1
+16157401833782522360|Centre de Estética Hona by Núria Fortuny|Beauty salon;Nail salon|Rambla de Jaume I, 35, 43850 Cambrils|+34977794253||5|78|41.0674176|1.0604467|1
+16843341055209318493|ESTÈTICA CAMBRILS- M. DE ARMAS|Beauty salon;Beauty product supplier;Plastic surgery clinic|Carrer de les Drassanes, 2, Loc, 43850 Cambrils|+34977791092|http://www.esteticamdearmas.com/|4.6|78|41.066145|1.063469|1
+8291443377507290745|Centro de Estética y Salud Rogem|Beauty salon;Nail salon|Rambla de Jaume I, 11, bajos, 43850 Cambrils|+34977362123|https://www.esteticarogem.es/es/|4.6|77|41.0670243|1.0582581|1
+3725686064378155837|Hair Club|Barber shop|Rambla de Jaume I, 67, local 2, 43850 Cambrils|+34614783285||4.8|71|41.0670938|1.0642677|1
+7126051617839584170|Lorena & Edmi|Hairdresser;Beauty salon|Carrer de Pau Casals, 59, 43850 Cambrils|+34977795682||4.4|66|41.0671128|1.0635766|1
+11710920220267306897|Yogi House|Yoga studio|Carrer General Prim, 4, 43850 Cambrils|+34695876950|http://www.yogihousecambrils.com/|4.9|64|41.0704715|1.0554253|1
+6840222275178997716|PATMANANDA YOGA STUDIO|Yoga studio|Av. Vilafortuny, 63, Loc 1, 43850 Cambrils|+34660729077|https://www.yogapatmananda.es/|5|64|41.0804551|1.0958249|1
+7137401056252489290|Estética M. De Armas|Beauty salon;Facial spa;Laser hair removal service;Nail salon;Physical therapist;Sports massage therapist|Carrer Joan Maragall, 16, 43850 Cambrils|+34977073778|https://www.esteticamdearmas.com/|4.8|56|41.0737008|1.0488455|1
+18442148986658697279|Aaaurah Studio|Beauty salon|Avinguda Vilafortuny, 63, local 7, Av. Vilafortuny, 63, local 8, 43850 Cambrils|+34642691432|https://www.instagram.com/aaaurah_nails/|4.8|54|41.080521|1.0958223|1
+2141693154030809293|GMACIA PERRUQUER|Hair salon;Beauty salon|Carrer de Cristòfor Colom, 52, baixos, 43850 Cambrils|+34977361603||5|53|41.0680126|1.0624158|1
+1140669878164983367|AIRE YOGA STUDIO CAMBRILS|Yoga studio|Carrer General Prim, 4, 43850 Cambrils|+34623965152||5|45|41.0704698|1.055381|1
+12073115032329641498|Empirica|Yoga studio;Pilates studio;Yoga instructor|Passeig de Lluís Companys, 7, 43850 Cambrils|+34613556754|http://www.empiricacambrils.com/|5|35|41.0688264|1.0593774|1
+11088787494907299141|Iska Fisioestetica & Salut Integral|Beauty salon;Physical therapist|Carrer de Cristòfor Colom, 56, loc 5, 43850 Cambrils|+34977791455|https://iskafisioestetica.com/|5|32|41.068023|1.063141|1

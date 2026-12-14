@@ -1,2 +1,14 @@
-5383274626388652623|Segur Talleres Miguel (Renault Service)|Car repair and maintenance service|Ctra. de Barcelona, km 56, 43882 Segur de Calafell|+34977162219||4.2|254|41.1919631|1.5987478|1
-9622261008626825727|Guinovart Mecànics|Car repair and maintenance service|Rambla de Mossèn Jaume Tobella, 80, 43820 Calafell|+34977692940|http://guinovartmecanics.com/|4.5|149|41.2005181|1.5665243|1
+12816949657941295570|BonÀrea|Gas station|Carrer Indústria, 43850 Cambrils|||4.4|885|41.078552|1.0395988|1
+8088316057008105595|SHELL CAMBRILS|Gas station;Courier service|Avda. Nova, Via Augusta, Nº 14, 43850 Cambrils|+34699357999|https://www.disagrupo.es/estaciones/peninsula/90298/cambrils|4.1|384|41.0757689|1.0592874|1
+5576663723290330906|Rodi Motor Services|Auto repair shop;ATV repair shop;Auto spring shop;Auto tune up service;Brake shop;Car repair and maintenance service;Mechanic;Oil change service;Tire shop|Carrer de Santa Joaquima de Vedruna, 9, 43850 Cambrils|+34977360885|https://www.rodi.es/talleres-mecanicos/tarragona/cambrils/|4.2|342|41.0710155|1.054377|1
+10493420572392729495|CARBOX - Neumáticos Cambrils|Auto repair shop;Auto spring shop;Brake shop;Car repair and maintenance service;Mechanic;Tire shop|Pol. Ind. Belianes, Carrer Indústria, 7, 43850 Cambrils|+34977911193|https://www.neumaticoscambrils.com/|4.5|253|41.0776734|1.0402653|1
+3560910986657766179|Bosch Car Service Tallers Laguna|Auto repair shop;Auto glass shop;Auto tune up service;Brake shop;Car battery store;Car repair and maintenance service;Diesel engine repair service;Electric motor repair shop;Mechanic|Carrer Indústria, 10, 43850 Cambrils|+34977266979|https://tallerlaguna.cat/|4|169|41.0779551|1.0400518|1
+12222067523563441428|CESCAR GARAGE SERVICE|Car repair and maintenance service|N-340, 43850 Cambrils|+34679534361|http://www.cescargarage.com/|4.9|133|41.0683888|1.0610128|1
+3145953426887789310|TALLER LAGUNA|Car repair and maintenance service;Auto glass shop;Brake shop;Mechanic|Avinguda de la Independència, 29, 43850 Cambrils|+34977362450|http://tallerlaguna.cat/|4.4|117|41.0749755|1.0488423|1
+15482370887137398382|AUTO MOTIVE CENTER|Car repair and maintenance service|Carrer de los Ferreries, 19, 43850 Cambrils|+34877018642|http://automotivecenter.es/|4.3|96|41.0758948|1.0387356|1
+6997085552056097394|SHELL La Dorada|Gas station|Ctra. N-340,Km. 1144, 43850 Cambrils||https://www.disagrupo.es/estaciones/peninsula/90009/la-dorada-n|3.4|96|41.0630744|1.0234389|1
+14253780582728568888|Manual Car Wash ( Cambrils)|Car wash|Avinguda de la Independència, 33, 43850 Cambrils|+34977364767|http://www.manualcarwash.com/|4.3|92|41.0750999|1.0487122|1
+11356935496601740308|Autorecambios El Baix Camp|Auto parts store|Carrer de la Verge del Camí, 31, 43850 Cambrils|+34977364751|http://www.elbaixcamp.es/|4.1|75|41.0716681|1.0516851|1
+18006502198772231201|Antigons|Car wash|N-340, 14, 43850 Cambrils|+34977369685|http://ubcambrils.com/|3.6|75|41.0752714|1.0578457|1
+14287353272490743796|Reparator|Car repair and maintenance service|Carrer del Camí Molí d'Avall, 3, 43850 Cambrils|+34977070527||4.9|66|41.0686221|1.0612566|1
+6151367106682664114|Tallers Germans Cabré|Car repair and maintenance service|Carrer de Sant Isidre, 2, bajos, 43850 Cambrils|+34977361265||3.4|7|41.0716744|1.0544523|1

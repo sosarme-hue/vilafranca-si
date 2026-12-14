@@ -1,2 +1,12 @@
-1004850488859414605|Autoescola Calafell|Driving school|Av. Vinya Llarga, 1, 43820 Calafell|+34977690158|https://www.autoescolacalafell.com/|4.9|101|41.1961322|1.5700338|1
-7823681486808643193|Autoescola Boxes|Driving school|Av. Mossèn Jaume Soler, 22, 43820 Calafell|+34977693134||4.7|93|41.1888048|1.5706372|1
+16429736415724321335|AUTOESCOLA MONTAÑA|Driving school|Carrer de Pompeu Fabra, 11 A, local 2, 43850 Cambrils|+34977362702|https://autostool.com/autoescuelas-Cambrils/AUTOESCUELA-MONTAYA-5200|4.8|586|41.0725106|1.0497881|1
+15398610921329452179|Autoescola Santos|Driving school|Carrer Barcelona, 8, 43850 Cambrils|+34977361767||4.9|335|41.070461|1.0515422|1
+17067703253098246937|RACC Autoescola Reddis Cambrils|Driving school;Drivers license training school;Motorcycle driving school|Av. Vidal i Barraquer, 12, 43850 Cambrils|+34977793365|https://raccautoescuela.es/racc-cambrils-es/|4.6|214|41.0704628|1.052385|1
+9080440862713157444|La nostra|Driving school|Av. del Baix Camp, 4b, 43850 Cambrils|+34877653000|http://www.lanostraautoescola.com/|5|56|41.0720497|1.0539815|1
+9647322100802625775|Càlamus Escola d'Idiomes|Language school|Carrer de Sant Isidre, 24, Bajos, 43850 Cambrils|+34683379008|http://www.calamus.es/|4.9|42|41.0699832|1.0547543|1
+10659446073563505232|Español Sin Estrés|Language school|Carrer Creus, 10, 43850 Cambrils|+34602631251|https://espanolsinestres.es/|5|33|41.0744835|1.0514565|1
+1223367690696468043|Kids&Us - Anglès per a nens|English language school;Language school|Passeig de Sant Joan Baptista de la Salle, 26, 43850 Cambrils|+34977792740|https://www.kidsandus.es/es/academias-ingles/lamartina|4.7|17|41.0675229|1.0553077|1
+6627914431326430541|Eclèctic Estudi de Gravació i classes de música|Recording studio;Music producer;Music school;Musician and composer|Carrer Pau Vila, 3A, 43850 Cambrils|+34615588842|https://www.eclecticestudi.cat/|5|15|41.0711765|1.0691331|1
+9997380769788572121|i-speake online language services|Language school;English language school;French language school|Carrer Verge de Montserrat, 43850 Cambrils|+34608923470||5|11|41.0695788|1.0535954|1
+11722058303002220098|Centre Artístic Cambrils|Dance school|Av. del Baix Camp, 16, 43850 Cambrils|+34646159910||5|10|41.0716974|1.0527589|1
+9874301641216355069|Escola de música Rock & Soul|Music school|Carrer General Prim, 50, 43850 Cambrils|+34637494517|https://www.rockandsoul.es/|4.8|6|41.0699869|1.0515085|1
+2880703956393966496|Autoescola Montaña|Driving school|Carrer de la Verge del Camí, 15, 43850 Cambrils|+34977362702|https://autostool.com/autoescuelas-Cambrils/AUTOESCUELA-MONTAYA-5200|5|5|41.0725919|1.0518218|1

@@ -133,7 +133,7 @@ def load():
             if m:
                 street=addr[:m.start()]; cp=m.group(1); town=m.group(2)
             else:
-                street,cp,town=addr,'43820','Calafell'
+                street,cp,town=addr,'43850','Cambrils'
             s=slug(name); b=s; i=2
             while s in slugs: s=f'{b}-{i}'; i+=1
             slugs.add(s)

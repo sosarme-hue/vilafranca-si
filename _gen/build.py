@@ -30,14 +30,14 @@ def event_page(e, lang):
     head = pagehead(lang, [(A, U('agenda', lang)), (t, None)], catl(e.get('cat'), lang) or A, t, AL.when(e, lang))
     im = f'<figure class="ssi-pagephoto"><img src="{E(e["img"])}" alt="{E(t)}" loading="eager" referrerpolicy="no-referrer"></figure>' if e.get('img') else ''
     rows = [(T_('Cuándo', 'Quan', 'When'), AL.when(e, lang))]
-    if e.get('place'): rows.append((T_('Dónde', 'On', 'Where'), E(e['place']) + ', Calafell'))
+    if e.get('place'): rows.append((T_('Dónde', 'On', 'Where'), E(e['place']) + ', Cambrils'))
     if e.get('cat'): rows.append((T_('Tipo', 'Tipus', 'Type'), E(catl(e['cat'], lang))))
     dl = ''.join(f'<p><b>{k}:</b> {v}</p>' for k, v in rows)
     body = band('<div class="vf-prose">' + im + (f'<p class="ssi-lead">{E(a)}</p>' if a else '') + dl +
         f'<p><a class="wp-block-button__link wp-element-button" href="{E(e["url"])}" rel="noopener">' + AL.SRC[lang] + ' ↗</a></p>' +
-        '<p class="vf-src">' + T_('Información del Ayuntamiento de Calafell, traducida por Calafell Sí. Confirma horarios y entradas en la fuente oficial.', 'Informació de l\'Ajuntament de Calafell. Confirma horaris i entrades a la font oficial.', 'Information from Calafell Town Council, translated by Calafell Sí. Check times and tickets at the official source.') + '</p>' +
+        '<p class="vf-src">' + T_('Información del Ayuntamiento de Cambrils y Cambrils Turisme, traducida por Cambrils Sí. Confirma horarios y entradas en la fuente oficial.', 'Informació de l\'Ajuntament de Cambrils i Cambrils Turisme. Confirma horaris i entrades a la font oficial.', 'Information from Cambrils Town Council and Cambrils Turisme, translated by Cambrils Sí. Check times and tickets at the official source.') + '</p>' +
         f'<p><a href="{U("agenda", lang)}">← ' + T_('Toda la agenda', 'Tota l\'agenda', 'All events') + '</a></p></div>')
-    return t + ' · ' + A + ' | Calafell Sí', (a or t)[:155], head + body, 'agenda'
+    return t + ' · ' + A + ' | Cambrils Sí', (a or t)[:155], head + body, 'agenda'
 
 def write(path, html_):
     p = OUT + path
@@ -50,46 +50,37 @@ HOME_ES = open(GEN + '/home_main_es.html', encoding='utf-8').read()
 HOME_ES = HOME_ES[HOME_ES.find('>') + 1:]  # quita <main ...>
 HOME_TR = [  # (es, ca, en)
  ('Los próximos actos de la agenda oficial, actualizados cada lunes.', 'Els propers actes de l\'agenda oficial, actualitzats cada dilluns.', 'Upcoming events from the official listings, updated every Monday.'), ('Sede electrónica ↗', 'Seu electrònica ↗', 'Online services ↗'),
- ('El directorio de Calafell', 'El directori de Calafell', 'The Calafell directory'),
- ('Ajuntament de Calafell ↗', 'Ajuntament de Calafell ↗', 'Calafell Town Council ↗'),
- ('Segur de Calafell', 'Segur de Calafell', 'Segur de Calafell'),
- ('>Playa, puerto y dunas</a>', '>Platja, port i dunes</a>', '>Beach, marina & dunes</a>'),
- ('>Historia y ciudad jardín</a>', '>Història i ciutat jardí</a>', '>History & garden city</a>'),
- ('Calafell y Segur: castillo, playa y mucho más.', 'Calafell i Segur: castell, platja i molt més.', 'Calafell and Segur: castle, beach and much more.'),
- ('Cinco kilómetros de playa, el castillo de la Santa Creu, la Ciudadela Ibérica, restaurantes, hoteles, salud, farmacias de guardia y agenda, en una sola guía hecha con vecinos y negocios. Lo oficial, siempre enlazado a su fuente.', 'Cinc quilòmetres de platja, el castell de la Santa Creu, la Ciutadella Ibèrica, restaurants, hotels, salut, farmàcies de guàrdia i agenda, en una sola guia feta amb veïns i negocis. Allò oficial, sempre enllaçat a la seva font.', 'Five kilometres of beach, Santa Creu castle, the Iberian Citadel, restaurants, hotels, health, duty pharmacies and events, in one guide made with residents and businesses. Official information always linked to its source.'),
- ('Buscar en la guía', 'Cerca a la guia', 'Search the guide'), ('Hoteles, restaurantes, farmacias…', 'Hotels, restaurants, farmàcies…', 'Hotels, restaurants, pharmacies…'),
- ('>Buscar<', '>Cerca<', '>Search<'),
- ('Lo más consultado', 'El més consultat', 'Most viewed'), ('Farmacia de guardia', 'Farmàcia de guàrdia', 'Duty pharmacy'), ('>Fiestas<', '>Festes<', '>Festivals<'),
- ('>Segur de Calafell<', '>Segur de Calafell<', '>Segur de Calafell<'), ('>Playas<', '>Platges<', '>Beaches<'), ('>Aparcar<', '>Aparcar<', '>Parking<'), ('Tren y bus', 'Tren i bus', 'Train & bus'),
- ('>Vivienda<', '>Habitatge<', '>Housing<'), ('>Trabajo<', '>Treball<', '>Work<'), ('>Mapa<', '>Mapa<', '>Map<'), ('>Salud<', '>Salut<', '>Health<'),
- ('Explora Calafell', 'Explora Calafell', 'Explore Calafell'), ('Nueve puertas de entrada, para visitantes y para vecinos.', 'Nou portes d\'entrada, per a visitants i per a veïns.', 'Nine ways in, for visitors and residents alike.'),
- ('>Visitar<', '>Visitar<', '>Visit<'), ('>Dormir<', '>Dormir<', '>Stay<'), ('>Comer y beber<', '>Menjar i beure<', '>Eat & drink<'), ('>Agenda<', '>Agenda<', '>What\'s on<'),
- ('Castillo de la Santa Creu, Ciudadela Ibérica, Casa Barral, el paseo marítimo y las dunas.', 'Castell de la Santa Creu, Ciutadella Ibèrica, Casa Barral, el passeig marítim i les dunes.', 'Santa Creu castle, the Iberian Citadel, Casa Barral, the seafront and the dunes.'),
- ('Hoteles frente al mar, apartamentos, campings y casas en Segur.', 'Hotels davant del mar, apartaments, càmpings i cases a Segur.', 'Seafront hotels, apartments, campsites and houses in Segur.'),
- ('Arrossejat, xató, pescado de la Confraria, tapas, cafés y copas.', 'Arrossejat, xató, peix de la Confraria, tapes, cafès i copes.', 'Arrossejat, xató, fish from the Confraria, tapas, cafés and drinks.'),
- ('>Playas y ocio<', '>Platges i lleure<', '>Beaches & fun<'),
- ('La playa del biberón, Port Segur, vela, pádel surf y el Estany Llarg.', 'La platja del biberó, Port Segur, vela, pàdel surf i l\'Estany Llarg.', 'The "baby-bottle" beach, Port Segur, sailing, paddle-boarding and the Estany Llarg lagoon.'),
- ('>Tiendas y negocios<', '>Botigues i negocis<', '>Shops & businesses<'),
- ('Mercados, supermercados, comercio y servicios del día a día.', 'Mercats, supermercats, comerç i serveis del dia a dia.', 'Markets, supermarkets, shops and everyday services.'),
- ('CAP 24 horas, hospital del Vendrell, farmacias, dentistas y veterinarios.', 'CAP 24 hores, hospital del Vendrell, farmàcies, dentistes i veterinaris.', '24-hour health centre, El Vendrell hospital, pharmacies, dentists and vets.'),
- ('>Vivir en Calafell<', '>Viure a Calafell<', '>Living in Calafell<'),
- ('Vivienda, trabajo, tren y bus, educación, deporte y trámites.', 'Habitatge, treball, tren i bus, educació, esport i tràmits.', 'Housing, work, trains and buses, education, sport and paperwork.'),
- ('Candelera, Sant Pere, Mercat Medieval, havaneres, Sant Miquel de Segur y más.', 'Candelera, Sant Pere, Mercat Medieval, havaneres, Sant Miquel de Segur i més.', 'Candelera, Sant Pere, the Medieval Market, havaneres, Sant Miquel de Segur and more.'),
- ('>Directorio<', '>Directori<', '>Directory<'),
- ('Todos los negocios de Calafell y Segur de Calafell, con buscador, zonas y mapa.', 'Tots els negocis de Calafell i Segur de Calafell, amb cercador, zones i mapa.', 'Every business in Calafell and Segur de Calafell, with search, areas and a map.'),
- ('Segur de Calafell, un mundo aparte', 'Segur de Calafell, un món a part', 'Segur de Calafell, a world of its own'),
- ('Una ciudad jardín de 1947 con su propia playa, puerto deportivo, estación de tren, iglesia románica y fiesta mayor. Pertenece a Calafell, pero tiene vida propia.', 'Una ciutat jardí del 1947 amb platja pròpia, port esportiu, estació de tren, església romànica i festa major. Pertany a Calafell, però té vida pròpia.', 'A 1947 garden city with its own beach, marina, railway station, Romanesque church and festival. It belongs to Calafell but has a life of its own.'),
- ('Sant Miquel de Segur (1238), el plan de Baldrich, el apeadero del tren y la Festa Major de Sant Miquel.', 'Sant Miquel de Segur (1238), el pla de Baldrich, el baixador del tren i la Festa Major de Sant Miquel.', 'Sant Miquel de Segur (1238), the Baldrich plan, the railway halt and the Sant Miquel festival.'),
- ('Tres kilómetros de arena, Port Segur-Calafell, dunas protegidas y el paseo hacia Cunit.', 'Tres quilòmetres de sorra, Port Segur-Calafell, dunes protegides i el passeig cap a Cunit.', 'Three kilometres of sand, Port Segur-Calafell, protected dunes and the promenade towards Cunit.'),
- ('Dormir, comer y directorio', 'Dormir, menjar i directori', 'Stay, eat & directory'),
- ('Restaurantes, comercios, salud y todos los negocios de Segur de Calafell.', 'Restaurants, comerços, salut i tots els negocis de Segur de Calafell.', 'Restaurants, shops, health and every business in Segur de Calafell.'),
- ('Todo el capítulo Segur de Calafell', 'Tot el capítol Segur de Calafell', 'The full Segur de Calafell chapter'),
- ('Fotos de Wikimedia Commons:', 'Fotos de Wikimedia Commons:', 'Photos from Wikimedia Commons:'),
- ('El tiempo en Calafell', 'El temps a Calafell', 'Weather in Calafell'),
+ ('Cambrils: puerto, playa y buena mesa.', 'Cambrils: port, platja i bona taula.', 'Cambrils: harbour, beach and great food.'),
+ ('Nueve kilómetros de playa, el Port y su Torre de 1664, el Parc Samà, restaurantes, hoteles, salud, farmacias de guardia y agenda, en una sola guía hecha con vecinos y negocios. Lo oficial, siempre enlazado a su fuente.', 'Nou quilòmetres de platja, el Port i la seva Torre del 1664, el Parc Samà, restaurants, hotels, salut, farmàcies de guàrdia i agenda, en una sola guia feta amb veïns i negocis. Allò oficial, sempre enllaçat a la seva font.', 'Nine kilometres of beach, the harbour and its 1664 tower, Parc Samà, restaurants, hotels, health, duty pharmacies and events, in one guide made with residents and businesses. Official information is always linked to its source.'),
+ ('Buscar en la guía', 'Cerca a la guia', 'Search the guide'), ('Hoteles, restaurantes, farmacias…', 'Hotels, restaurants, farmàcies…', 'Hotels, restaurants, pharmacies…'), ('>Buscar<', '>Cercar<', '>Search<'),
+ ('Lo más consultado', 'El més consultat', 'Most visited'), ('>Farmacia de guardia<', '>Farmàcia de guàrdia<', '>Duty pharmacy<'), ('>Salud<', '>Salut<', '>Health<'), ('>Fiestas<', '>Festes<', '>Festivals<'),
+ ('>El Port</a></div>', '>El Port</a></div>', '>The Harbour</a></div>'), ('>Playas<', '>Platges<', '>Beaches<'), ('>Aparcar<', '>Aparcar<', '>Parking<'), ('Tren y bus', 'Tren i bus', 'Train & bus'),
+ ('>Vivienda<', '>Habitatge<', '>Housing<'), ('>Trabajo<', '>Treball<', '>Work<'), ('>Mapa<', '>Mapa<', '>Map<'),
+ ('<p class="vs-k">El Port</p>', '<p class="vs-k">El Port</p>', '<p class="vs-k">The Harbour</p>'),
+ ('El Port, el corazón marinero de Cambrils', 'El Port, el cor mariner de Cambrils', 'The Harbour, the seafaring heart of Cambrils'),
+ ('El antiguo barrio de pescadores: la Torre del Port de 1664, la flota y su lonja, el club náutico y el paseo de restaurantes que ha hecho de Cambrils la capital gastronómica de la Costa Daurada.', 'L\'antic barri de pescadors: la Torre del Port del 1664, la flota i la seva llotja, el club nàutic i el passeig de restaurants que ha fet de Cambrils la capital gastronòmica de la Costa Daurada.', 'The old fishermen\'s quarter: the 1664 harbour tower, the fleet and its fish market, the yacht club and the promenade of restaurants that has made Cambrils the food capital of the Costa Daurada.'),
+ ('>Torre del Port e historia marinera<', '>Torre del Port i història marinera<', '>Harbour tower and seafaring history<'),
+ ('De la flota de Jaume I en 1229 a la torre de 1664, el temporal de 1911 y el puerto de refugio.', 'De la flota de Jaume I el 1229 a la torre del 1664, el temporal del 1911 i el port de refugi.', 'From James I\'s fleet in 1229 to the 1664 tower, the 1911 storm and the harbour of refuge.'),
+ ('>Lonja y cocina marinera<', '>Llotja i cuina marinera<', '>Fish market and seafood<'),
+ ('La subasta de cada tarde, los arroces, el romesco y los restaurantes que pusieron a Cambrils en las guías.', 'La subhasta de cada tarda, els arrossos, el romesco i els restaurants que van posar Cambrils a les guies.', 'The afternoon auction, the rice dishes, romesco and the restaurants that put Cambrils in the guidebooks.'),
+ ('>Dormir, comer y directorio<', '>Dormir, menjar i directori<', '>Stay, eat and directory<'), ('Hoteles, restaurantes, servicios y todos los negocios del Port.', 'Hotels, restaurants, serveis i tots els negocis del Port.', 'Hotels, restaurants, services and every business in the harbour area.'),
+ ('Todo el capítulo El Port', 'Tot el capítol El Port', 'The full Harbour chapter'),
+ ('Explora Cambrils', 'Explora Cambrils', 'Explore Cambrils'), ('Nueve puertas de entrada, para visitantes y para vecinos.', 'Nou portes d\'entrada, per a visitants i per a veïns.', 'Nine ways in, for visitors and residents alike.'),
+ ('>Visitar<', '>Visitar<', '>Visit<'), ('Parc Samà, la Torre del Port, la Vila, el Molí de les Tres Eres y la villa romana de la Llosa.', 'Parc Samà, la Torre del Port, la Vila, el Molí de les Tres Eres i la vil·la romana de la Llosa.', 'Parc Samà, the harbour tower, the old town, the Tres Eres Mill and the Roman villa of La Llosa.'),
+ ('>Dormir<', '>Dormir<', '>Stay<'), ('Hoteles frente al mar, apartamentos, campings y casas en Vilafortuny.', 'Hotels davant del mar, apartaments, càmpings i cases a Vilafortuny.', 'Seafront hotels, apartments, campsites and houses in Vilafortuny.'),
+ ('>Comer y beber<', '>Menjar i beure<', '>Eat & drink<'), ('Arroces, pescado de la lonja, romesco, tapas, cafés y copas.', 'Arrossos, peix de la llotja, romesco, tapes, cafès i copes.', 'Rice dishes, fish from the market, romesco, tapas, cafés and drinks.'),
+ ('>Playas y ocio<', '>Platges i lleure<', '>Beaches & leisure<'), ('Nueve kilómetros de playa, vela, paseos en barco y el carril bici del paseo marítimo.', 'Nou quilòmetres de platja, vela, passejos en vaixell i el carril bici del passeig marítim.', 'Nine kilometres of beach, sailing, boat trips and the seafront cycle lane.'),
+ ('>Tiendas y negocios<', '>Botigues i negocis<', '>Shops & businesses<'), ('Mercados, supermercados, comercio y servicios del día a día.', 'Mercats, supermercats, comerç i serveis del dia a dia.', 'Markets, supermarkets, shops and everyday services.'),
+ ('CAP, hospitales de Reus y Tarragona, farmacias, dentistas y veterinarios.', 'CAP, hospitals de Reus i Tarragona, farmàcies, dentistes i veterinaris.', 'Health centre, hospitals in Reus and Tarragona, pharmacies, dentists and vets.'),
+ ('>Vivir en Cambrils<', '>Viure a Cambrils<', '>Living in Cambrils<'), ('Vivienda, trabajo, tren y bus, educación, deporte y trámites.', 'Habitatge, treball, tren i bus, educació, esport i tràmits.', 'Housing, work, trains and buses, education, sport and paperwork.'),
+ ('>Agenda<', '>Agenda<', '>What\'s on<'), ('Sant Pere, el Carme, conciertos en Samà, la Mare de Déu del Camí y más.', 'Sant Pere, el Carme, concerts a Samà, la Mare de Déu del Camí i més.', 'Sant Pere, the Carme, concerts at Samà, the Mare de Déu del Camí and more.'),
+ ('>Directorio<', '>Directori<', '>Directory<'), ('Todos los negocios de Cambrils, con buscador, zonas y mapa.', 'Tots els negocis de Cambrils, amb cercador, zones i mapa.', 'Every business in Cambrils, with search, areas and a map.'),
+ ('Fotos de Wikimedia Commons y Unsplash:', 'Fotos de Wikimedia Commons i Unsplash:', 'Photos from Wikimedia Commons and Unsplash:'),
+ ('El tiempo en Cambrils', 'El temps a Cambrils', 'Weather in Cambrils'),
  ('"today":"Hoy","rain":"lluvia","wind":"viento","sea":"Agua del mar","src":"Datos: ","off":"Previsión oficial (Meteocat)"', '"today":"Avui","rain":"pluja","wind":"vent","sea":"Aigua del mar","src":"Dades: ","off":"Previsió oficial (Meteocat)"', '"today":"Today","rain":"rain","wind":"wind","sea":"Sea","src":"Data: ","off":"Official forecast (Meteocat)"'),
  ('"L":"es"', '"L":"ca"', '"L":"en"'), ('ssiwx-es', 'ssiwx-ca', 'ssiwx-en'),
  ('Datos:', 'Dades:', 'Data:'), ('Previsión oficial (Meteocat)', 'Previsió oficial (Meteocat)', 'Official forecast (Meteocat)'),
- ('Próximos actos en Calafell', 'Propers actes a Calafell', 'Coming up in Calafell'), ('Ver toda la agenda →', 'Veure tota l\'agenda →', 'See all events →'),
+ ('Próximos actos en Cambrils', 'Propers actes a Cambrils', 'Coming up in Cambrils'), ('Ver toda la agenda →', 'Veure tota l\'agenda →', 'See all events →'),
  ('Tu opinión', 'La teva opinió', 'Your voice'), ('Esta guía la hacemos entre todos.', 'Aquesta guia la fem entre tots.', 'We make this guide together.'),
  ('Opina, corrige y propone. Cada aportación se revisa antes de publicarse para que la guía sea fiable.', 'Opina, corregeix i proposa. Cada aportació es revisa abans de publicar-se perquè la guia sigui fiable.', 'Comment, correct and suggest. Every contribution is reviewed before it goes live so the guide stays reliable.'),
  ('Opina sobre un sitio', 'Opina sobre un lloc', 'Review a place'), ('Reseñas de usuarios verificados.', 'Ressenyes d\'usuaris verificats.', 'Reviews from verified users.'),
@@ -98,25 +89,25 @@ HOME_TR = [  # (es, ca, en)
  ('Servicios digitales para empresas', 'Serveis digitals per a empreses', 'Digital services for businesses'), ('Web propia, ficha destacada y promoción local.', 'Web pròpia, fitxa destacada i promoció local.', 'Your own website, a featured listing and local promotion.'),
  ('Lo oficial, a un clic', 'Allò oficial, a un clic', 'Official sources, one click away'),
  ('No duplicamos trámites ni información institucional: te llevamos directamente a la fuente.', 'No dupliquem tràmits ni informació institucional: et portem directament a la font.', 'We don\'t duplicate official procedures or information: we take you straight to the source.'),
- ('Visita Calafell ↗', 'Visita Calafell ↗', 'Visit Calafell ↗'), ('Emergencias · 112', 'Emergències · 112', 'Emergencies · 112'),
- ('La playa de Calafell con el paseo marítimo', 'La platja de Calafell amb el passeig marítim', 'Calafell beach and seafront'),
- ('Playa de Calafell', 'Platja de Calafell', 'Calafell beach'),
+ ('Ajuntament de Cambrils ↗', 'Ajuntament de Cambrils ↗', 'Cambrils Town Council ↗'), ('Emergencias · 112', 'Emergències · 112', 'Emergencies · 112'),
+ ('El Port de Cambrils con las barcas de pesca', 'El Port de Cambrils amb les barques de pesca', 'Cambrils harbour with its fishing boats'),
+ ('title="El Port de Cambrils"', 'title="El Port de Cambrils"', 'title="Cambrils harbour"'),
 ]
-HOME_LINKS = {'/farmacia-de-guardia-en-calafell/': 'farmacia', '/vivir-en-calafell/salud/': 'salud', '/agenda/': 'agenda', '/mercados-de-calafell/': 'mercado', '/playas-y-ocio/': 'vino',
-              '/donde-aparcar-en-calafell/': 'aparcar', '/vivir-en-calafell/transporte/': 'transporte', '/vivir-en-calafell/vivienda/': 'vivienda', '/vivir-en-calafell/trabajo/': 'trabajo',
-              '/mapa/': 'mapa', '/visitar/': 'visitar', '/dormir/': 'dormir', '/comer-y-beber/': 'comer', '/tiendas-y-negocios/': 'comprar', '/vivir-en-calafell/': 'vivir', '/directorio/': 'directorio',
+HOME_LINKS = {'/farmacia-de-guardia-en-cambrils/': 'farmacia', '/vivir-en-cambrils/salud/': 'salud', '/agenda/': 'agenda', '/playas-y-ocio/': 'vino',
+              '/donde-aparcar-en-cambrils/': 'aparcar', '/vivir-en-cambrils/transporte/': 'transporte', '/vivir-en-cambrils/vivienda/': 'vivienda', '/vivir-en-cambrils/trabajo/': 'trabajo',
+              '/mapa/': 'mapa', '/visitar/': 'visitar', '/dormir/': 'dormir', '/comer-y-beber/': 'comer', '/tiendas-y-negocios/': 'comprar', '/vivir-en-cambrils/': 'vivir', '/directorio/': 'directorio',
               '/anade-tu-negocio/': 'anade', '/colabora/': 'colabora', '/servicios-digitales-para-empresas/': 'servicios',
-              '/segur-de-calafell/': 'vilaseca', '/segur-de-calafell/historia-y-ciudad-jardin/': 'vs_poble', '/segur-de-calafell/playa-puerto-y-dunas/': 'vs_pineda'}
+              '/el-port/': 'vilaseca', '/el-port/torre-del-port-e-historia-marinera/': 'vs_poble', '/el-port/lonja-y-cocina-marinera/': 'vs_pineda'}
 
 def home(lang):
     m = HOME_ES
     # agenda de la portada
     import agenda_live as AL
     _f, live = AL.load()
-    ev = [EVENTS[i] for i in (0, 2, 6, 8, 10, 12)]
-    mon = {'es': ['Ene', 'Feb', 'Jun', 'Ago', 'Sep', 'Sep'], 'ca': ['Gen', 'Febr', 'Juny', 'Ag', 'Set', 'Set'], 'en': ['Jan', 'Feb', 'Jun', 'Aug', 'Sep', 'Sep']}[lang]
-    day = ['5', '·', '29', '·', '·', '·']
-    kick = {l: ['Calafell', 'Calafell Poble', 'Calafell Platja', 'Calafell Platja', 'Calafell Poble', 'Segur de Calafell'] for l in LANGS}[lang]
+    ev = [EVENTS[i] for i in (0, 4, 5, 6, 8, 10)]
+    mon = {'es': ['Ene', 'Jun', 'Jul', 'Jul', 'Sep', 'Dic'], 'ca': ['Gen', 'Juny', 'Jul', 'Jul', 'Set', 'Des'], 'en': ['Jan', 'Jun', 'Jul', 'Jul', 'Sep', 'Dec']}[lang]
+    day = ['5', '29', '16', '·', '8', '·']
+    kick = {l: ['El Port', 'El Port', 'El Port', 'Parc Samà', 'La Vila', 'La Vila'] for l in LANGS}[lang]
     badge = ['ink', 'sea', 'sun']
     evh = ''.join(f'<article class="ssi-event"><span class="ssi-badge ssi-badge--{badge[i % 3]}" aria-hidden="true"><span>{mon[i]}</span><b>{day[i]}</b></span><div><p class="ssi-kicker">{kick[i]}</p><h3><a href="{U("agenda", lang)}">{tr(e[2], lang)}</a></h3><p class="ssi-meta">{tr(e[1], lang)}</p></div></article>' for i, e in enumerate(ev))
     if live:
@@ -137,14 +128,14 @@ def home(lang):
         if c: pick.append(c[0])
     fr = ''.join(f'<article class="ssi-fresh__item ssi-fresh__item--noimg"><p class="ssi-kicker">{E(sublab(x["sub"], lang))}</p><h3><a href="{UF(x["slug"], lang)}">{E(x["name"])}</a></h3><p class="ssi-meta">{E(x["street"])}</p></article>' for x in pick[:4])
     m = re.sub(r'<div class="ssi-fresh">.*?</div>\n</div></div>', lambda _: f'<div class="ssi-fresh">{fr}</div>\n</div></div>', m, count=1, flags=re.S)
-    m = m.replace('El directorio de Calafell', {'es': 'Del directorio de Calafell', 'ca': 'Del directori de Calafell', 'en': 'From the Calafell directory'}[lang])
-    cr = [k for k in ('hero', 'castell', 'platja2', 'arrossejat', 'segurplatja2', 'vilamar', 'ajuntament', 'estacio', 'havaneres', 'botigues', 'santmiquel', 'segurplatja', 'port') if has(k)]
+    m = m.replace('El directorio de Cambrils', {'es': 'Del directorio de Cambrils', 'ca': 'Del directori de Cambrils', 'en': 'From the Cambrils directory'}[lang])
+    cr = [k for k in ('hero', 'sama', 'platja2', 'arros', 'platja', 'mercat', 'vila', 'estacio', 'festa', 'botigues', 'torreport', 'llotja', 'port') if has(k)]
     seen = set(); cl = []
     for k in cr:
         i = IMG[k]
         if i['page'] in seen: continue
         seen.add(i['page']); cl.append(f'<a href="{E(i["page"])}" rel="noopener">{E(i["artist"])}</a> ({E(i["lic"])})')
-    m = m.replace('@@CREDITS@@', 'Fotos de Wikimedia Commons: ' + ' · '.join(cl))
+    m = m.replace('@@CREDITS@@', 'Fotos de Wikimedia Commons y Unsplash: ' + ' · '.join(cl))
     m = m.replace('Ver directorio →', {'es': 'Ver directorio →', 'ca': 'Veure el directori →', 'en': 'See the directory →'}[lang])
     # búsqueda: al directorio
     m = re.sub(r'<form class="ssi-search"[^>]*action="[^"]*"', f'<form class="ssi-search" role="search" method="get" action="{U("directorio", lang)}"', m)
@@ -153,7 +144,7 @@ def home(lang):
     m = m.replace('<input id="ssi-q" type="search"', '<input id="ssi-q" type="search" enterkeyhint="search" spellcheck="false"')
     # imágenes
     m = m.replace('src="img/', 'src="/img/').replace('url(img/', 'url(/img/')
-    m = m.replace('href="https://calafell.si/', 'href="/')
+    m = m.replace('href="https://cambrils.si/', 'href="/')
     if lang != 'es':
         for es, ca, en in HOME_TR:
             m = m.replace(es, ca if lang == 'ca' else en)
@@ -163,10 +154,10 @@ def home(lang):
         u = mm.group(1)
         return f'href="{U(HOME_LINKS[u], lang)}"' if u in HOME_LINKS else mm.group(0)
     m = re.sub(r'href="(/[^"]*)"', rl, m)
-    title = {'es': 'Calafell Sí · La guía ciudadana de Calafell y Segur de Calafell', 'ca': 'Calafell Sí · La guia ciutadana de Calafell i Segur de Calafell', 'en': 'Calafell Sí · The citizens\' guide to Calafell and Segur de Calafell'}[lang]
-    desc = {'es': 'Guía ciudadana de Calafell y Segur de Calafell: playas, castillo y Ciudadela Ibérica, qué ver, dónde comer y dormir, salud, farmacias de guardia, agenda y directorio de negocios.',
-            'ca': 'Guia ciutadana de Calafell i Segur de Calafell: platges, castell i Ciutadella Ibèrica, què veure, on menjar i dormir, salut, farmàcies de guàrdia, agenda i directori de negocis.',
-            'en': 'Citizens\' guide to Calafell and Segur de Calafell: beaches, the castle and Iberian Citadel, sights, where to eat and stay, health, duty pharmacies, events and business directory.'}[lang]
+    title = {'es': 'Cambrils Sí · La guía ciudadana de Cambrils', 'ca': 'Cambrils Sí · La guia ciutadana de Cambrils', 'en': 'Cambrils Sí · The citizens\' guide to Cambrils'}[lang]
+    desc = {'es': 'Guía ciudadana de Cambrils: el Port y la Torre del Port, playas, Parc Samà, qué ver, dónde comer y dormir, salud, farmacias de guardia, agenda y directorio de negocios.',
+            'ca': 'Guia ciutadana de Cambrils: el Port i la Torre del Port, platges, Parc Samà, què veure, on menjar i dormir, salut, farmàcies de guàrdia, agenda i directori de negocis.',
+            'en': 'Citizens\' guide to Cambrils: the harbour and its tower, beaches, Parc Samà, sights, where to eat and stay, health, duty pharmacies, events and business directory.'}[lang]
     return title, desc, m, None
 
 PAGES = {'home': home, 'vilaseca': vilaseca, 'vs_poble': vs_poble, 'vs_pineda': vs_pineda, 'visitar': visitar, 'dormir': dormir, 'comer': comer, 'vino': vino, 'comprar': comprar, 'vivir': vivir, 'salud': salud,
@@ -254,7 +245,7 @@ if __name__ == '__main__':
         sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{DOMAIN}{u}</loc><lastmod>{__import__('datetime').date.today().isoformat()}</lastmod></url>\n' for u in urls) + '</urlset>\n'
         open(OUT + '/sitemap.xml', 'w').write(sm)
         m404 = '<div class="site-container" style="padding:80px 20px;text-align:center"><h1>Página no encontrada · Pàgina no trobada · Page not found</h1><p><a href="/">Inicio</a> · <a href="/ca/">Inici</a> · <a href="/en/">Home</a> · <a href="/directorio/">Directorio</a></p></div>'
-        open(OUT + '/404.html', 'w').write(page('es', {'es': '/', 'ca': '/ca/', 'en': '/en/'}, 'Página no encontrada', 'calafell.si', m404))
+        open(OUT + '/404.html', 'w').write(page('es', {'es': '/', 'ca': '/ca/', 'en': '/en/'}, 'Página no encontrada', 'cambrils.si', m404))
         open(OUT + '/robots.txt', 'w').write(f'User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n')
         build_search()
     print('páginas', len(urls))

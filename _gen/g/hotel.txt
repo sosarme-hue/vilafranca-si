@@ -1,20 +1,38 @@
-9960030920361798764|4R Miramar Calafell|Hotel|Rambla de la Costa Daurada, 1, 43820 Calafell|+34977694242|https://www.4rhotels.com/|4.0|2524|41.1878124|1.5779574|1
-16062646563276902263|Hotel Canada Palace|Hotel|Av. Mossèn Jaume Soler, 44, 43820 Calafell|+34977691500|http://www.hotelcanadapalace.es/|3.8|1902|41.1892982|1.5765167|1
-5787793650998230795|Hotel Apartamentos Solimar|Hotel;Apartment complex|Carrer de Vilamar, 79, 43820 Calafell|+34977691930|https://hotelapartamentosolimar.com/|4.2|1438|41.1881648|1.573917|1
-6380123360140237707|Hotel Antiga|Hotel;Catalan restaurant|Plaça de Catalunya, 29, 43820 Calafell|+34977690638|http://www.antiga.info/|4.1|823|41.2005904|1.5686509|1
-8409353046857364533|Akquaaa Boutique Hotel|Hotel;Restaurant|Av. Sant Joan de Déu, 119, 43820 Calafell|+34977692300|https://www.akquaaa.com/|4.5|611|41.1878632|1.5800543|1
-13025509433347659731|Hotel Salomé|Hotel|Carrer de Monturiol, 19, 43820 Calafell|+34977690100|https://hotelsalomecalafell.nl/|4.6|381|41.1883082|1.5730195|1
-5619650026804322651|Hotel Victoria|Hotel|Ctra. de Barcelona, 96-98, 43882 Segur de Calafell|+34977162008|http://www.hotelvictoria.cat/|3.8|259|41.1930505|1.6056481|1
-12421655870969745403|Apartaments Costa d'Or|Holiday apartment;Hotel|Carrer de Vilamar, 101, 43820 Calafell|+34977692100|http://www.hacostador.com/|4.1|210|41.1884231|1.5768375|1
-13456418457750585382|Star Bay Hotel|Hotel|Carrer de la Costa Daurada, 9, 43820 Calafell|+34645708090|https://hotelstarbay.com/|4.2|209|41.187339|1.565867|1
-12740237472992115027|Hostal Lleida|Hotel|Ctra. de Barcelona, 68, 43882 Segur de Calafell|+34977162177|http://www.hotellleidamam.com/|4.4|178|41.1922506|1.6027078|1
-11401955296143054450|Hostal El Castell|Hotel|Carrer Baix Penedès, 24, 43820 Calafell|||4.2|297|41.2024772|1.566851|1
-6258239709695757063|Apartamentos Escor 3000|Holiday apartment|Carrer del Po, 9, 43882 Segur de Calafell|+34976101332|https://www.apartamentos3000.com/|3.0|260|41.1919172|1.6148822|1
-13559367030651344108|Apartaments Sol i Mar Segur|Holiday apartment|Pg. Marítim de Sant Joan de Déu, 240-241, 43882 Segur de Calafell|+34977160178|https://www.apartamentos3000.com/|3.0|117|41.1904525|1.6069693|1
-18381961234306132331|Calafell Home Apartments|Hotel;Holiday apartment|Carrer de Vilamar, 73, 43820 Calafell|+34606932974|http://www.calafellhomeapartments.com/|4.8|78|41.187951|1.5735271|1
-2151032438363955654|Apartaments Costamar|Hotel;Holiday apartment|Carrer de Vilamar, 94, 43820 Calafell|+34659578135|https://costamarcalafell.com/|4.2|61|41.188345|1.578663|1
-7978538736828204024|Mandala Apartments|Holiday apartment|Carrer de Vilamar, 33, 43820 Calafell|+34610713147|http://www.mandalapartments.com/|4.8|57|41.1876707|1.5711201|1
-9708903724746870657|Montepinar|Holiday apartment rental|Carrer Dr. Vandellòs, 28, 43820 Calafell|||4.5|22|41.2039604|1.5623826|1
-6150119615857303462|Cal SalMare|Holiday apartment rental|Carrer de Víctor Català, 6, 43820 Calafell|||5|7|41.1892804|1.5896711|1
-18259892136061331483|Calafell Vilamar Apartamentos|Holiday apartment rental;Holiday apartment|Carrer de Vilamar, 42, 43820 Calafell|+34672978845|https://www.instagram.com/apartamentos.calafellvilamar|5|5|41.1876865|1.5726698|1
-7117478204616586803|Pool&Beach Apartment Calafell by VM Group|Holiday apartment rental;Holiday apartment|Carrer de David de Mas, 28, 43882 Segur de Calafell|+34657578212|https://booking.vmgroup.es/|5|3|41.1911784|1.6115465|1
+6574049529849627315|Estival Eldorado Resort|Resort hotel;Fitness center;Massage spa;Wellness hotel|Urbanización Eldorado Playa, Carrer Doppler, 2, 43850 Cambrils|+34977361190|https://www.estivalgroup.com/estival-eldorado-resort.html|4.4|4604|41.0599853|1.0367486|1
+2552115148421092269|Camping Joan|Campground;Bungalow;Resort hotel;RV park|Passeig Marítim, 88, 43850 Cambrils|+34977364604|https://www.campingjoan.com/|4.3|3866|41.0578018|1.026636|1
+1033701196467014646|Camping Platja Cambrils|Campground|Avinguda d'Oleastrum, 12, 43850 Cambrils|+34977361490|http://www.platjacambrils.com/|3.9|3621|41.0668681|1.0829855|1
+1709138642839650560|Camping La Llosa - Camping Cambrils|Campground;Bungalow;Camping farm;RV park|Carrer Camí de les Lloses, 1, 43850 Cambrils|+34977362615|https://www.camping-lallosa.com/|4.1|3320|41.0654924|1.0457028|1
+13216198464731739335|Estival Centurión|Hotel|Av. de la Diputació, 70, 43850 Cambrils|+34977361450|https://www.estivalgroup.com/estival-centurion-cambrils.html|4.5|2886|41.0676196|1.0918633|1
+950434122085769345|H10 Cambrils Playa|Hotel|Av. de la Diputació, 77, 43850 Cambrils|+34977364412|https://www.h10hotels.com/en/salou-hotels/h10-cambrils-playa|4.4|2367|41.0684964|1.0913722|1
+11265253806344139051|Camping Capfun Mirmanda|Campground;Swimming pool|N340 Km 1145, 43850 Cambrils|+34977361211|https://www.capfun.es/camping-espana-catalogne-mirmanda-ES.html|3.6|2351|41.078903|1.066243|1
+4841462297777803015|Sol Port Cambrils|Hotel|Rambla del Regueral, 11, 43850 Cambrils|+34977358600|https://www.melia.com/es/hoteles/espana/cambrils/sol-port-cambrils|4.3|1695|41.069322|1.065626|1
+15818045187730112985|Hotel Port Eugeni 4* Cambrils|Hotel|Pl. d'Aragó, 49, 43850 Cambrils|+34977365261|https://porteugeni.com/|3.8|1451|41.0676143|1.0621558|1
+12333894968113692119|Voramar|Hotel|Av. de la Diputació, 67, 43850 Cambrils|+34977361517|https://www.voramarcambrils.com/|4|1404|41.0672497|1.0890883|1
+15972297109680894562|Hotel Diego's|Hotel|Carrer de Roca i Cornet, 20, 43850 Cambrils|+34977362439|https://www.hoteldiegos.es/|4|976|41.0748482|1.0484016|1
+12464912597936673922|Hotel Rovira|Hotel|Av. de la Diputació, 6, 43850 Cambrils|+34977360900|http://www.hotelrovira.net/|4.3|971|41.0664755|1.0660024|1
+5617444318054382541|Mònica Hotel|Hotel|Carrer de Galceran Marquet, 1, 43850 Cambrils|+34977791000|https://www.monicahotels.com/monica-hotel/|4.4|841|41.0670642|1.0646371|1
+8699856989070402149|Hotel Can Solé|Hotel|Carrer de Ramon Llull, 19, 43850 Cambrils|+34977360236|https://cansole.es/|4.2|806|41.0661909|1.058567|1
+18085291153996564638|El Camí Hotel|Hotel|Calle de Jacinto Verdaguer, 17, 43850 Cambrils|+34977360302|https://www.elcamihotel.com/|4.3|514|41.0721094|1.0534181|1
+10601325554902182251|Hotel Marinada Cambrils|Hotel|Carrer Tarragona, 2, 43850 Cambrils|+34977368062|http://www.hotelmarinadacambrils.com/|4.2|480|41.0712728|1.0531004|1
+3234803380114118270|Casa de Colònies La Marinada|Hostel|Vial de Cavet, S/N, 43850 Cambrils|+34977794680|http://www.lamarinada.com/|4.3|362|41.0708923|1.0800229|1
+6713736791982599158|Hotel Vila Mar|Hotel|Carrer del País Basc, 10, 43850 Cambrils|+34977369600|http://hotelvilamar.top/|4.1|295|41.0680275|1.057476|1
+13678823451441721443|Camping Baix Camp|Campground|Carrer del Cavet de Barenys, S/N, 43850 Cambrils|+34977361242||4|293|41.0730351|1.0832412|1
+5205372145141176128|Hostal Can Joanet|Lodge;Hotel|Carrer Lepanto, 5, 43850 Cambrils|+34977361403|http://hotelcambrils.org/hostal-can-joanet-cambrils/|4.3|191|41.0661556|1.0599236|1
+3001194798038673367|Cambrils Paradise|Hotel|N-340, 1145, 43850 Cambrils|+34965064361|https://www.cambrilsparadiseresort.com/|3.3|173|41.0799559|1.06875|1
+12017508739855743952|Hostal Can Salvadó|Hostel;Guest house|Av josep, Carrer Cardenal Vidal i Barraquer, 4, 1, 43850 Cambrils|+34632925135|http://www.booking.com/Share-cO9fN3|2.9|101|41.070998|1.052403|1
+5663598816029637556|Apartaments La Torre Cambrils|Holiday apartment;Holiday apartment rental|Passeig de Miramar, 29, 43850 Cambrils|+34675742573|https://apartamentoslatorrecambrils.com/|4.9|101|41.0653536|1.0597905|1
+15512947654998197902|Hostal Platja|Hostel|Carrer de Roger de Llúria, 16, 43850 Cambrils|+34977360029|http://www.hostalplatja.es/|4.3|84|41.0666711|1.0625038|1
+13169159115821879229|Instants Boutique Hotel|Hotel|Carrer de Galceran Marquet, 5, 43850 Cambrils|+34977795364|https://www.monicahotels.com/instants-boutique-hotel/|4.3|73|41.0674666|1.0653902|1
+729941491199178903|Apartaments Voramar|Holiday apartment rental;Apartment rental agency;Holiday home|Travessia de l'Àncora, 20, Bloc A Atico, 43850 Cambrils|+34640744448|https://www.apartamentsvoramar.com/|4.7|68|41.0665758|1.0643632|1
+1434868881729023608|Sofía Suites|Holiday apartment rental|Av. Vidal i Barraquer, 7, 43850 Cambrils|+34678135813||4.4|47|41.0711854|1.0531265|1
+12673188467833832021|VESTAL SUITES DOMO|Hotel|Carrer Castlà, 10, 43850 Cambrils|+34699970506|https://vestalsuitesdomo.top/|4.7|32|41.0756194|1.0511974|1
+14041333002984215206|Sleepaway guesthouse|Hotel|Carrer Creus, 45, 43850 Cambrils|+34664194313|http://www.sleepaway.eu/|5|28|41.0750047|1.050627|1
+17181810402563925768|Apartamentos Torresol|Hotel|Carrer Riu Brugent, 8, 43850 Cambrils|+34977365261|https://www.apartamentsarago.com/|4.3|25|41.0658316|1.0846246|1
+10946399252539305062|La Torre Marinada|Holiday apartment rental|Carrer de Lleida, 18, 43850 Cambrils|+34675742573|https://apartamentoslatorrecambrils.com/la-torre-marinada/|4.9|23|41.0673346|1.0695693|1
+12386759337914707214|Golive Deluxe & Golive De Mar|Holiday apartment rental|Carrer del Consolat de Mar, 34, 43850 Cambrils|+34675742573|https://www.golivecambrils.com/|4.8|22|41.0656698|1.0609917|1
+15510204801086230600|Beach House Cambrils|Holiday apartment rental;Holiday home|Av. de la Diputació, 27, 43850 Cambrils|+34646557160|http://beachhousecambrils.com/|4.9|20|41.0671579|1.0724292|1
+11227352457096908827|Can Costelles Cambrils I - Beachfront Penthouse with Sea Views|Holiday apartment rental|Carrer Saturn, 25, ESC-A, 3-1, 43850 Cambrils|+34679017996|http://cancostelles.com/|4.8|18|41.0551177|1.0265296|1
+11424911878302814817|Suites Port Cambrils|Holiday apartment rental|Carrer de Pau Casals, 5, 43850 Cambrils|+34696737966|http://www.suitesportcambrils.com/|5|13|41.066392|1.0586563|1
+12429140327506466091|Apartaments Port Cambrils|Holiday apartment rental;Furnished apartment building|Carrer Sant Antoni, 1, 43850 Cambrils|+34977365261|https://apartamentsarbo.com/es/aquiler-de-pisos-baratos-en-el-puerto-de-cambrils-grup-arbo/|4.8|12|41.0652487|1.0592044|1
+15947722616714069447|Àtic Cambrils Park amb Pàrquing Privat - 114A|Hotel|Avd. Riera Riudecanyes 9 bloque b2, 4º D, 43850 Cambrils|+34977360216|http://www.virtualholidaysapartments.com/|4.9|9|41.0663383|1.0516902|1
+3442219906930764839|APARTAMENTOS COSTA MAR CAMBRILS|Holiday apartment rental|Travessia de l'Àncora, 5, 43850 Cambrils|+34606852183||4.4|8|41.0664558|1.062726|1

@@ -1,12 +1,25 @@
-11921253927578169518|MCB Cinemes Calafell|Movie theater|Centre Comercial, Ctra. C-31, 43820 Calafell|+34977699606|http://www.mcbcinemascalafell.com/|4.0|4283|41.1917435|1.5936938|1|oci
-1511801012374952170|Port Segur Calafell|Marina|Passeig Marítim de Sant Joan de Déu, 43882 Segur de Calafell|+34977159119|http://www.portsegurcalafell.com/|4.4|2773|41.1898248|1.6047563|1|oci
-16717846846261340467|Castell de la Santa Creu de Calafell|Castle;Tourist attraction|Carrer de les Penyes, 11B, 43820 Calafell|+34977690081|https://visit.calafell.cat/|4.4|2547|41.201719|1.5687015|1|culture
-18056835491030725241|Calafell Slide|Amusement park;Summer toboggan run|Camí de Ca la Manela, 43820 Calafell|+34697543727|http://www.calafellslide.com/|4.3|2400|41.1988927|1.5770024|1|oci
-2041008492768830540|Calafell Aventura|Amusement park;Miniature golf course;Playground|Ctra. de l'Estació, 2, 43820 Calafell|+34635247209|http://www.calafellaventura.com/|4.1|2155|41.1901729|1.5748801|1|oci
-13537223888567865081|Ciutadella Ibèrica de Calafell|Museum;Tourist attraction|C-31, km 141, 43820 Calafell|+34977694683|https://visit.calafell.cat/|4.4|1750|41.1902985|1.5811888|1|culture
-3279956617994781628|Mercat Municipal de Calafell|Market|Ctra. del Sanatori, s/n, 43820 Calafell|+34977900389|https://calafell.cat/|4.2|663|41.1895854|1.5688885|1|mercat
-5770603203361284445|Mar1 Watersports|Boat rental service;Water sports|Port de Segur, local H0, 43882 Segur de Calafell|+34662457039|http://www.mar.uno/|4.8|167|41.1891639|1.6065601|1|oci
-16610622359595955884|Escola de Vela Calafell (Port)|Boat rental service;Sailing school|Port de Segur, 43882 Segur de Calafell|+34629213697||4.0|87|41.1876271|1.6056739|1|oci
-15569278654501946125|Escola de Vela Club Nàutic Tennis Calafell|Sailing school;Sports club|Av. Sant Joan de Déu, 43820 Calafell|||4.9|20|41.188134|1.5830153|1|oci
-16923675899702008330|Nàutica Segur|Boat dealer;Boat rental service|Port de Segur, local H2, 43882 Segur de Calafell|+34638004456|http://www.nauticasegur.com/|4.9|14|41.189147|1.605497|1|oci
-7100315259777257010|Vela Calafell|Sailing school|Port de Segur, 43882 Segur de Calafell|+34655345101|https://www.velacalafell.com/|5.0|4|41.1872927|1.6056484|1|oci
+7424643693095094210|Parc del Pescador|Park;Tourist attraction|Rambla de Jaume I, s/n, 43850 Cambrils|+34977794579|http://www.cambrils.cat/ca/serveis/medi-ambient/espais-verds/parcs-i-jardins/parc-del-pescador|4.3|7634|41.0653885|1.0565171|1|oci
+18182394626013989019|Port de Cambrils|Marina|Passeig de Miramar, 44, 43850 Cambrils|+34977360359|https://ports.gencat.cat/en/port-of-cambrils/|4.6|1810|41.0627235|1.0620002|1|oci
+17044334772832010646|Platja del Regueral|Tourist attraction|Av. de la Diputació, 6, 43850 Cambrils|+34977794566|https://cambrils-turisme.com/platja-regueral-prat-den-fores/|4.5|1473|41.0661064|1.0677709|1|oci
+13156612934207463068|Bruixa De Mar|Boat rental service|Puerto de Cambrils, 43850 Cambrils|+34602450713|http://www.bruixademar.com/|4.9|702|41.0647765|1.0599778|1|oci
+6564086048515838261|Rambla de l'Art - Cambrils|Movie theater|Rambla de Jaume I, 35, 43850 Cambrils|+34977793994|https://www.rambladelart-cambrils.com/|4.6|527|41.0674147|1.0604139|1|oci
+17204930444196255900|Castell de Vilafortuny|Event venue;Function room facility;Restaurant|Av. Vilafortuny, 0, 43850 Cambrils|+34977382168|http://www.castelldevilafortuny.com/|4.3|372|41.0724937|1.096475|1|culture
+9344401867063987428|Muralla de Cambrils|Fortress;Tourist attraction|Passeig d'Albert, 1B, 43850 Cambrils|||4.3|267|41.0760669|1.0510105|1|culture
+7574394223033145884|Parc Ardiaca|Park|Passeig Marítim, 72, 43850 Cambrils|||4.4|253|41.0577803|1.0323454|1|oci
+9195307455774866333|BeCharter Cambrils|Boat rental service|Passeig Marítim - Marina, Passeig de les Palmeres, 28, 43850 Cambrils|+34639631149|http://www.becharter.com/|4.9|249|41.0648783|1.0600141|1|oci
+3672719387499822879|BoatSport - Motos de agua & parasailing Cambrils|Boat rental service;Parasailing ride operator|Passeig de les Palmeres, 28, 43850 Cambrils|+34638081344|https://boatsport.es/|4.5|242|41.0649335|1.0602551|1|oci
+12353501561574364036|Llobarrete Charter|Fishing charter;Boat dealer;Boat rental service|Club náutico, Passeig de Miramar, 44, 43850 Cambrils|+34661826156|http://www.fishingcambrils.es/|4.8|241|41.0654887|1.0632037|1|oci
+10658912236168301305|Saltapark Outdoor - Humor Amarillo - Paintball - Wipeout - Karting en Cambrils (Tarragona)|Theme park;Amusement center;Athletic park;Children's party service;Outdoor activity organiser;Playground;Restaurant|Camí de Sant Joan, 43850 Cambrils|+34620168175|http://www.saltapark.com/|4.2|239|41.0750654|1.0649202|1|oci
+6634638281706302504|Sea soul|Boat rental service;Adventure sports center;Balloon ride tour agency|Passeig de Miramar, 43850 Cambrils|+34617505065|http://www.jetskiseasoul.es/|4.9|224|41.0653859|1.0643455|1|oci
+14689967050734335593|Ermita de la Mare de Déu del Camí|Shrine;Tourist attraction|Av. del Baix Camp, 35, 43850 Cambrils|+34977360124||4.2|155|41.0714025|1.0510914|1|culture
+11366710279792240271|Los Loros Water Sports - Centro Náutico Cambrils|Surf school;Children's camp;Canoe & kayak rental service;Fitness center;Tourist attraction|Av. de la Diputació, 37-40, 43850 Cambrils|+34644011412|https://losloroscambrils.base44.app/|4.8|120|41.0644541|1.07773|1|oci
+9785982038277650611|Museu d'Història de Cambrils - Museu Molí de les Tres Eres|Museum;History museum;Tourist attraction|Carrer Via Augusta, 1, 43850 Cambrils|+34977794528|https://www.cambrils.cat/ca/serveis/museu|4.1|107|41.0725116|1.0563651|1|culture
+9850340912839495115|Sail Costa Dorada Alquiler de barcos|Boat rental service|Club náutico, Passeig de Miramar, 44, 43850 Cambrils|+34619064854|https://www.sailcostadorada.com/|5|96|41.0655753|1.0644557|1|oci
+6354313080395396939|Mediterranean Fishing Cambrils|Boat rental service|Passeig de Miramar, 44, 43850 Cambrils|||5|52|41.0648427|1.059887|1|oci
+14531651761958341025|Rent a Boat Cambrils - Alquiler de Barco sin titulación|Boat rental service|Club Nàutic, Passeig de les Palmeres, 28, 43850 Cambrils|+34674117148|https://rentaboatsalou.com/cambrils/|4.6|48|41.0649707|1.059894|1|oci
+13822253576592587339|Marina Cambrils|Boat rental service|Passeig de les Palmeres, s/n, 43850 Cambrils|+34677887583|http://www.marinacambrils.com/|4.7|33|41.0651049|1.0603453|1|oci
+11196931189044406013|CAMBRILS CHARTER|Boat rental service;Tour agency|Club Naútico, Passeig de Miramar, 44, 43850 Cambrils|+34638606072|http://www.cambrilscharter.com/|4.3|32|41.0651468|1.0648314|1|oci
+12491258395222416183|Carrusel del Mar|Tourist attraction|Passeig de les Palmeres, 43850 Cambrils||http://www.carruseldelmar.com/|4|30|41.0639809|1.0563547|1|oci
+2585337415710144276|Cambrils Club Natació|Swim club;Tourist attraction|Platja de Cavet, Av. de la Diputació, 37, 43850 Cambrils|+34633563239|https://www.cambrilscn.com/|4.7|29|41.0646154|1.0770112|1|sport
+1131456478132951920|Museu Agrícola De Cambrils|Museum;Tourist attraction|Carrer del Vi, 43850 Cambrils|||4|26|41.0726184|1.0531425|1|culture
+1724035023462296221|Mercat setmanal (Dimecres)|Market|43850 Cambrils|||4.4|10|41.0753305|1.0527847|1|mercat

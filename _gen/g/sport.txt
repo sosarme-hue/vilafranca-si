@@ -1,5 +1,15 @@
-932230580030240564|VilarencAqua|Gym;Sports club|Av. Vilarenc, 2-4, 43820 Calafell|+34977108180|http://www.vilarenc-aqua.com/|3.9|692|41.19332|1.57126|1
-4245402017271589163|Dojo Arazola Karate|Sports school;Gym|Carrer de Manuel Soler, 27, 43820 Calafell|+34695263628|http://www.arazolakarate.es/|5.0|90|41.1968329|1.5716144|1
-6409506580656111169|Club Esportiu Mescha|Sports complex;Sports club|Passeig Marítim, s/n, 43882 Segur de Calafell|+34977162669|https://meschacalafell.com/|4.3|96|41.1903741|1.595933|1
-8133197744593417805|Bursa Pàdel Vilarenc|Sports club;Padel court|Av. Vilarenc, 6, 43820 Calafell|+34650603903|http://www.bursapadel.com/|4.6|12|41.1929513|1.5704007|1
-9853737427190196570|RD Fitness Gym|Gym|C-31, 147, 43882 Segur de Calafell|+34977916537||4.4|209|41.1944398|1.6121411|1
+623165888981150925|Club Padel Cambrils|Sports club;Bar;Padel club;Padel court;Restaurant;Sporting goods store;Tennis court|Av. Bèlgica, 1, 43850 Cambrils|+34977364320|https://www.clubpadelcambrils.com/|4.3|773|41.0708372|1.0721388|1
+18385973185794454981|Tiburón GYM Cambrils|Gymnastics center;Fitness center;Training center|Carrer de les, Carrer de los Ferreries, 15, B, 43850 Cambrils|+34632785714|https://tiburongym.es/|5|378|41.07587|1.03949|1
+5617937916863163536|Mar Cambrils Club & Big Jump Park|Padel court;Argentinian restaurant;Bar;Live music bar;Playground;Restaurant;Brasserie;Sports club;Tennis court;Theme park|Carrer Valls, 2, 43850 Cambrils|+34659849505|https://marcambrils.com/|4.3|198|41.062585|1.032627|1
+7469754646738740549|VITAMINA Centre d'entrenament i salut|Fitness center;Wellness center|Carrer de Foix, 32, 43850 Cambrils|+34681378512|http://centrevitamina.com/|5|127|41.0728082|1.0546598|1
+14971255654767581475|Bodycam Sports Cambrils|Personal trainer;Fitness center|Rambla de Jaume I, 27, 43850 Cambrils|+34669790506|http://www.bodycamsports.com/|4.9|124|41.0672086|1.059611|1
+407660031832501580|CrossBeach Cambrils Club de Fitness|Gymnastics center;Personal trainer;Sports club|local 5, Carrer Riu Matarranya, 43850 Cambrils|+34676513989|https://www.crossbeachcambrils.es/|4.6|89|41.0668644|1.0874797|1
+16818376020200149920|Club de rem Vent d'estrop Cambrils|Rowing club;Association / Organization;Adaptive sports center;Non-profit organization;Sports club|Moll de Ponent, s/n, 43850 Cambrils|+34638859898|http://www.ventdestrop.com/|4.8|44|41.0640824|1.0580018|1
+2113812485716452419|Padel Beach Cambrils|Fitness center|Av. de la Diputació, 56, 43850 Cambrils|+34621255214|https://padelbeachcambrils.taykus.com/|4.3|39|41.0660915|1.0891629|1
+11955397740098683189|TAEKWONDO SUNDO CAMBRILS|Taekwondo school;Dance school|Carrer de les Tres Eres, 3, 43850 Cambrils|+34622101609||4.5|32|41.073389|1.0573415|1
+10925050035627236976|Estival ElDorado Gimnàs i Spa|Gym|Carrer Auguste Renoir, 2, 43850 Cambrils|+34977791652|https://estivaleldoradoresort.matchpoint.com.es/|4.1|24|41.0603577|1.0385623|1
+6820459902597661015|One More Rep|Gym|Carrer de Galceran Marquet, 4, 43850 Cambrils|+34677276906||4.9|21|41.0669839|1.0651869|1
+1118471098507956918|Gimnàs Cambrils Port|Fitness center|Carrer del País Basc, 2, 43850 Cambrils|+34977791986||4.6|17|41.0674834|1.0575823|1
+4291361128058156266|FootballStarSoccerAcademy FSSA|Sports club|Avinguda de Charles Robert Darwin, 1, 43850 Cambrils|+34612435390|http://instagram.com/zvezdin.coach|4.8|16|41.0817518|1.044355|1
+5485655590970933398|Lambda Beach|Gymnastics center;Sports club|Carrer del Camí del Corralet, 56A, 43850 Cambrils|+34654991599|http://www.crossfitlambda.es/|4.8|11|41.0659982|1.0892925|1
+8415560169555264633|Club Handbol Cambrils|Sports club;Club|Plaça de l'Ajuntament, 1, 43850 Cambrils|+34678721797||4.1|8|41.0715642|1.0569806|1

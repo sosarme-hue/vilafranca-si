@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://calafell.si/sitemap.xml
+Sitemap: https://cambrils.si/sitemap.xml
