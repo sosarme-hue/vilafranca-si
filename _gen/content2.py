@@ -158,16 +158,9 @@ def vivienda(lang):
 
 def barrios(lang):
     T_ = lambda es, ca, en: t3(es, ca, en, lang)
-    rows = [
-        (T_('Centro histórico', 'Centre històric', 'Old town'), T_('Calles estrechas alrededor de la plaça de la Vila, la basílica y las Ramblas. Comercio, restaurantes y el mercado del sábado; poco aparcamiento.', 'Carrers estrets al voltant de la plaça de la Vila, la basílica i les Rambles. Comerç, restaurants i el mercat del dissabte; poc aparcament.', 'Narrow streets around Plaça de la Vila, the basilica and the Ramblas. Shops, restaurants and the Saturday market; little parking.')),
-        (T_('Entorno de la estación', 'Entorn de l\'estació', 'Around the station'), T_('Ideal si trabajas en Barcelona: el tren a pocos minutos y servicios en la plaça del Penedès.', 'Ideal si treballes a Barcelona: el tren a pocs minuts i serveis a la plaça del Penedès.', 'Ideal if you commute to Barcelona: trains a few minutes away and services on Plaça del Penedès.')),
-        (T_('Norte (Espirall, la Girada)', 'Nord (l\'Espirall, la Girada)', 'North (Espirall, la Girada)'), T_('Barrios residenciales con el hospital, el CAP Vilafranca Nord, escuelas y zonas verdes.', 'Barris residencials amb l\'hospital, el CAP Vilafranca Nord, escoles i zones verdes.', 'Residential districts with the hospital, the CAP Vilafranca Nord, schools and green spaces.')),
-        (T_('Oeste y sur', 'Oest i sud', 'West and south'), T_('Zonas más nuevas, con bloques y casas, el Mercat de Sant Salvador, polideportivos y salida rápida a la autopista.', 'Zones més noves, amb blocs i cases, el Mercat de Sant Salvador, poliesportius i sortida ràpida a l\'autopista.', 'Newer areas with apartment blocks and houses, the Sant Salvador market, sports centres and quick motorway access.')),
-        (T_('Núcleos y masías', 'Nuclis i masies', 'Hamlets and farmhouses'), T_('Alrededor del casco urbano, viñas y masías; la vecina Moja pertenece a Olèrdola.', 'Al voltant del nucli urbà, vinyes i masies; la veïna Moja pertany a Olèrdola.', 'Around the town, vineyards and farmhouses; neighbouring Moja belongs to Olèrdola.')),
-    ]
-    b = band(tiles([(k, k, None, p) for k, p in rows]) + '<p class="vf-src">' + T_('Descripción orientativa. En el directorio puedes filtrar por zona (centro, norte, sur, este y oeste).', 'Descripció orientativa. Al directori pots filtrar per zona (centre, nord, sud, est i oest).', 'An informal overview. In the directory you can filter by area (centre, north, south, east and west).') + '</p>' + more_link(ui('dir', lang), U('directorio', lang)))
-    return subpage(lang, 'barrios', T_('Barrios', 'Barris', 'Neighbourhoods'), T_('Barrios de Vilafranca', 'Barris de Vilafranca', 'Neighbourhoods of Vilafranca'),
-        T_('Cómo es cada zona de la ciudad, para visitar o para vivir.', 'Com és cada zona de la ciutat, per visitar o per viure-hi.', 'What each part of town is like, whether you are visiting or moving here.'), 'ajunt', T_('Casa de la Vila', 'Casa de la Vila', 'Town hall'), b)
+    from content5 import barrios_index_body
+    return subpage(lang, 'barrios', T_('Barrios', 'Barris', 'Neighbourhoods'), T_('Barrios de Vilafranca del Penedès', 'Barris de Vilafranca del Penedès', 'Neighbourhoods of Vilafranca del Penedès'),
+        T_('Los ocho barrios de la ciudad, uno a uno: historia, ambiente, servicios y negocios.', 'Els vuit barris de la ciutat, un per un: història, ambient, serveis i negocis.', 'The town\'s eight districts, one by one: history, character, services and businesses.'), 'f-placajaume', T_('Plaça de Jaume I', 'Plaça de Jaume I', 'Plaça de Jaume I'), barrios_index_body(lang))
 
 def trabajo(lang):
     T_ = lambda es, ca, en: t3(es, ca, en, lang)

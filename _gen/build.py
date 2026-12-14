@@ -152,6 +152,10 @@ def build_search():
             if key in ('home', 'legal', 'privacidad', 'cookies', 'normas'): continue
             t, d = fn(lang)[:2]
             out.append([t.split(' · ')[0].split(' | ')[0], U(key, lang), 'page', '', nk(t, d), 4])
+        from content5 import BARRIS, barri_url
+        for b in BARRIS:
+            n = L3(b['name'], lang)
+            out.append([n, barri_url(b, lang), 'place', L3(b['where'], lang), nk(n, 'barrio barri neighbourhood', L3(b['where'], lang)), 5])
         for k, n, yrs, role, bio, born in P:
             out.append([n, U('personajes', lang) + '#' + k, 'person', f'{yrs} · {L3(role, lang)}', nk(n, L3(role, lang)), 3])
         for x in F:
@@ -177,6 +181,14 @@ def main(only=None, fichas_too=True):
                 title, desc, m, active = sight_page(sg, lang)
                 write(salts[lang], page(lang, salts, title, desc, m, active=active))
                 urls.append(salts[lang])
+    if not only or 'barrios' in only:
+        from content5 import BARRIS, barri_page, barri_url
+        for b in BARRIS:
+            balts = {l: barri_url(b, l) for l in LANGS}
+            for lang in LANGS:
+                title, desc, m, active = barri_page(b, lang)
+                write(balts[lang], page(lang, balts, title, desc, m, active=active))
+                urls.append(balts[lang])
     if fichas_too:
         for x in F:
             for lang in LANGS:
