@@ -81,6 +81,8 @@ UI = {
  'sub_vivienda': ('Vivienda', 'Habitatge', 'Housing'), 'sub_barrios': ('Barrios', 'Barris', 'Neighbourhoods'), 'sub_trabajo': ('Trabajo', 'Treball', 'Work'),
  'sub_ninos': ('Niños y jóvenes', 'Infants i joves', 'Children and young people'), 'sub_historia': ('Historia', 'Història', 'History'),
  'sub_personajes': ('Personajes ilustres', 'Personatges il·lustres', 'Notable people'),
+ 'top_vs': ('Segur', 'Segur', 'Segur'), 'top_vino': ('Playas', 'Platges', 'Beaches'), 'top_comprar': ('Comercio', 'Comerç', 'Shops'),
+ 'top_vivir': ('Vivir', 'Viure', 'Live'), 'top_comer': ('Comer', 'Menjar', 'Eat'), 'top_biz': ('Empresas', 'Empreses', 'Business'),
  'nav_agenda': ('Agenda', 'Agenda', 'What\'s on'),
  'nav_historia': ('Historia', 'Història', 'History'),
  'nav_historia_more': (' y curiosidades', ' i curiositats', ' & curiosities'),
@@ -144,8 +146,8 @@ def header(lang, alts, active=None):
     SUB = {'vivir': ['vivir', 'salud', 'farmacia', 'transporte', 'aparcar', 'deporte', 'mercado', 'vivienda', 'barrios', 'trabajo', 'ninos'],
            'vilaseca': ['vilaseca', 'vs_poble', 'vs_pineda'],
            'historia': ['historia', 'personajes']}
-    items = [('vilaseca', 'nav_vs'), ('visitar', 'nav_visitar'), ('vino', 'nav_vino'), ('dormir', 'nav_dormir'), ('comer', 'nav_comer'), ('comprar', 'nav_comprar'),
-             ('vivir', 'nav_vivir'), ('agenda', 'nav_agenda'), ('historia', 'nav_historia')]
+    items = [('vilaseca', 'top_vs'), ('visitar', 'nav_visitar'), ('vino', 'top_vino'), ('dormir', 'nav_dormir'), ('comer', 'top_comer'), ('comprar', 'top_comprar'),
+             ('vivir', 'top_vivir'), ('agenda', 'nav_agenda'), ('historia', 'nav_historia')]
     lis = []
     for k, lab in items:
         cur = ' class="current-menu-item' + (' ssi-nav-vs' if k == 'vilaseca' else '') + '"' if k == active else (' class="ssi-nav-vs"' if k == 'vilaseca' else '')
@@ -161,7 +163,7 @@ def header(lang, alts, active=None):
 {lang_links(lang, alts, 'ssi-lang ssi-lang--bar')}
 <button class="ssi-burger" type="button" aria-expanded="false" aria-controls="ssi-nav"><span class="ssi-burger__bars" aria-hidden="true"></span><span class="ssi-burger__lbl">{ui('menu', lang)}</span></button>
 <div class="ssi-header__panel" id="ssi-nav"><nav class="ssi-nav" aria-label="Principal"><ul class="ssi-nav__list">{"".join(lis)}</ul></nav>
-<div class="ssi-header__tools">{GR.menu_btn(lang)}{lang_links(lang, alts, 'ssi-lang')}<a class="ssi-btn ssi-btn--sea" href="{U('anade', lang)}">{ui('add', lang)}</a></div></div>
+<div class="ssi-header__tools"><a class="gai-biz-btn" href="{E(GR.url('services', lang))}">{ui('top_biz', lang)}</a>{lang_links(lang, alts, 'ssi-lang')}</div></div>
 </div></header>'''
 
 def footer(lang, alts):
