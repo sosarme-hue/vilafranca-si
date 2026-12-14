@@ -19,6 +19,9 @@ R = {  # clave -> (es, ca, en)
  'vivir': ('vivir-en-vilafranca', 'viure-a-vilafranca', 'living-in-vilafranca'),
  'salud': ('vivir-en-vilafranca/salud', 'viure-a-vilafranca/salut', 'living-in-vilafranca/health'),
  'vivienda': ('vivir-en-vilafranca/vivienda', 'viure-a-vilafranca/habitatge', 'living-in-vilafranca/housing'),
+ 'enoturismo': ('vino-y-cava/enoturismo', 'vi-i-cava/enoturisme', 'wine-and-cava/wine-tourism'),
+ 'planifica': ('planifica-tu-visita', 'planifica-la-visita', 'plan-your-visit'),
+ 'castells': ('castells-y-tradiciones', 'castells-i-tradicions', 'castells-and-traditions'),
  'barrios': ('vivir-en-vilafranca/barrios', 'viure-a-vilafranca/barris', 'living-in-vilafranca/neighbourhoods'),
  'trabajo': ('vivir-en-vilafranca/trabajo', 'viure-a-vilafranca/treball', 'living-in-vilafranca/work'),
  'transporte': ('vivir-en-vilafranca/transporte', 'viure-a-vilafranca/transport', 'living-in-vilafranca/transport'),
@@ -57,6 +60,11 @@ def tr(t, lang):
     return t if isinstance(t, str) else t[LI[lang]]
 
 UI = {
+ 'sub_visitar': ('Qué ver', 'Què veure', 'What to see'),
+ 'sub_planifica': ('Planifica tu visita', 'Planifica la visita', 'Plan your visit'),
+ 'sub_castells': ('Castells y tradiciones', 'Castells i tradicions', 'Castells & traditions'),
+ 'sub_vino': ('Bodegas y vinotecas', 'Cellers i vinateries', 'Wineries & wine shops'),
+ 'sub_enoturismo': ('Enoturismo en el Penedès', 'Enoturisme al Penedès', 'Penedès wine tourism'),
  'tag': ('La guía ciudadana de Vilafranca del Penedès', 'La guia ciutadana de Vilafranca del Penedès', 'The citizens\' guide to Vilafranca del Penedès'),
  'menu': ('Menú', 'Menú', 'Menu'),
  'add': ('Añade tu negocio', 'Afegeix el teu negoci', 'Add your business'),
@@ -135,7 +143,7 @@ def lang_links(lang, alts, cls):
     return f'<nav class="{cls}" aria-label="Idioma"><ul>{"".join(li)}</ul></nav>'
 
 def header(lang, alts, active=None):
-    SUB = {'vivir': ['vivir', 'salud', 'farmacia', 'transporte', 'aparcar', 'deporte', 'mercado', 'vivienda', 'barrios', 'trabajo', 'ninos'],
+    SUB = {'vino': ['vino', 'enoturismo'], 'vivir': ['vivir', 'salud', 'farmacia', 'transporte', 'aparcar', 'deporte', 'mercado', 'vivienda', 'barrios', 'trabajo', 'ninos'],
            'historia': ['historia', 'personajes']}
     items = [('visitar', 'nav_visitar'), ('dormir', 'nav_dormir'), ('comer', 'nav_comer'), ('vino', 'nav_vino'),
              ('comprar', 'nav_comprar'), ('vivir', 'nav_vivir'), ('agenda', 'nav_agenda'), ('historia', 'nav_historia')]
@@ -192,7 +200,7 @@ def page(lang, alts, title, desc, main, active=None, body_cls='', canonical=None
 <link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/assets/sitges-si.css"><link rel="stylesheet" href="/assets/global.min.css"><link rel="stylesheet" href="/assets/header.min.css"><link rel="stylesheet" href="/assets/content.min.css"><link rel="stylesheet" href="/assets/footer.min.css"><link rel="stylesheet" href="/assets/gfonts.css">
 <link rel="stylesheet" href="/assets/base-inline.css">
 <style>:root{{--ssi-sea:#7A1F3D;--ssi-sea-d:#561228;--ssi-sun:#E0A93B}}.ssi-btn--sea{{background:#7A1F3D}}</style>
-<link rel="stylesheet" href="/assets/vf.css?v=10">
+<link rel="stylesheet" href="/assets/vf.css?v=11">
 {GR.CSS}{extra_head}
 </head>
 <body class="wp-embed-responsive wp-theme-kadence ssi-site ssi-af2 {body_cls} footer-on-bottom link-style-standard content-title-style-hide content-width-fullwidth content-style-unboxed content-vertical-padding-hide non-transparent-header mobile-non-transparent-header">

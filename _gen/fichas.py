@@ -69,7 +69,8 @@ def card(x, lang):
     rt = ''
     if x['rating'] and x['votes'] >= 5:
         rt = f'<p class="vf-rate">' + l('rate', lang).replace('%r', fmt_r(x['rating'], lang)).replace('%v', fmt_n(x['votes'], lang)) + '</p>'
-    return (f'<article class="vf-card" data-t="{x["sub"]}" data-z="{x["z"]}" data-la="{x["lat"]:.5f}" data-lo="{x["lon"]:.5f}" data-k="{E(sublab(x["sub"], lang))}" data-s="{E(s)}">'
+    tg = ' '.join([x['sub']] + WTAGS.get(x['slug'], []))
+    return (f'<article class="vf-card" data-t="{tg}" data-z="{x["z"]}" data-la="{x["lat"]:.5f}" data-lo="{x["lon"]:.5f}" data-k="{E(sublab(x["sub"], lang))}" data-s="{E(s)}">'
             f'<div class="vf-card__b"><h3><a href="{UF(x["slug"], lang)}">{E(x["name"])}</a></h3><p class="vf-i vf-i--p">{E(a)}</p>{ph}{rt}{btn}</div>'
             f'<div class="vf-card__f"><span>{E(sublab(x["sub"], lang))}</span><a href="{UF(x["slug"], lang)}">{l("see", lang)} →</a></div></article>')
 
@@ -78,13 +79,17 @@ def fmt_n(n, lang):
     s = f'{n:,}'
     return s.replace(',', '.') if lang != 'en' else s
 
-def listing(lang, items, subs=None, page=60, view='list', show_zone=True, cta=True):
+def listing(lang, items, subs=None, page=60, view='list', show_zone=True, cta=True, tags=None):
     """items: lista de fichas; subs: claves de subcategoría para los chips (en orden)"""
     chips = ''
     if subs:
         cnt = {s: sum(1 for x in items if x['sub'] == s) for s in subs}
         chips = f'<div class="vf-chips" role="group"><button type="button" data-t="" aria-pressed="true">{l("all", lang)}</button>' + ''.join(
             f'<button type="button" data-t="{s}" aria-pressed="false">{E(sublab(s, lang))}<small>{cnt[s]}</small></button>' for s in subs if cnt[s]) + '</div>'
+    if tags:
+        tc = {k: sum(1 for x in items if k in WTAGS.get(x['slug'], [])) for k, _ in tags}
+        chips = f'<div class="vf-chips" role="group"><button type="button" data-t="" aria-pressed="true">{l("all", lang)}</button>' + ''.join(
+            f'<button type="button" data-t="{k}" aria-pressed="false">{E(lab[LI[lang]])}<small>{tc[k]}</small></button>' for k, lab in tags if tc[k]) + '</div>'
     zs = sorted({x['z'] for x in items}, key=list(ZONES).index)
     zsel = ''
     if show_zone and len(zs) > 1:
@@ -125,6 +130,7 @@ def fl(k, lang): return FL[k][LI[lang]]
 
 MONTH = ('diciembre de 2026', 'desembre de 2026', 'December 2026')
 import desc2 as D2
+from wtags import WTAGS
 _EDIT = None
 def editorial(x, lang):
     """Texto editorial propio (data/fichas_editorial.json), si existe para esta ficha."""

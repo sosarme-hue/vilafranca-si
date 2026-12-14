@@ -98,6 +98,9 @@ def home(lang):
     # directorio: fichas destacadas (más valoradas con muchas opiniones, de secciones distintas)
     pick = []
     for sub in ('cat', 'bodega', 'tapas', 'hotel', 'fornpa', 'cult'):
+        if sub == 'bodega':  # para el visitante: el centro de visitas, no la sede
+            c = [x for x in F if x['slug'] == 'familia-torres-centre-de-visites-mas-la-plana']
+            if c: pick.append(c[0]); continue
         c = sorted((x for x in F if x['sub'] == sub and x['votes'] >= 80 and x['town'].startswith('Vilafranca')), key=lambda x: (-(x['rating'] or 0), -x['votes']))
         if c: pick.append(c[0])
     fr = ''.join(f'<article class="ssi-fresh__item ssi-fresh__item--noimg"><p class="ssi-kicker">{E(sublab(x["sub"], lang))}</p><h3><a href="{UF(x["slug"], lang)}">{E(x["name"])}</a></h3><p class="ssi-meta">{E(x["street"])}</p></article>' for x in pick[:4])
@@ -132,6 +135,9 @@ PAGES = {'home': home, 'visitar': visitar, 'dormir': dormir, 'comer': comer, 'vi
          'farmacia': farmacia, 'mercado': mercado, 'aparcar': aparcar, 'mapa': mapa, 'agenda': agenda, 'directorio': directorio,
          'historia': historia, 'personajes': personajes, 'acerca': acerca, 'anade': anade, 'voz': voz, 'colabora': colabora, 'normas': normas, 'legal': legal,
          'privacidad': privacidad, 'cookies': cookies, 'servicios': servicios, 'creditos': creditos}
+import guides as GD
+for _hk in GD.HUBS:
+    PAGES[_hk] = (lambda hk: (lambda lang: GD.hub_page(hk, lang)))(_hk)
 
 def build_search():
     import unicodedata
@@ -154,6 +160,9 @@ def build_search():
             if key in ('home', 'legal', 'privacidad', 'cookies', 'normas'): continue
             t, d = fn(lang)[:2]
             out.append([t.split(' · ')[0].split(' | ')[0], U(key, lang), 'page', '', nk(t, d), 4])
+        for pid, (hk, gp) in GD.PAGES.items():
+            t = GD.T3(gp['t'], lang)
+            out.append([t, GD.gurl(pid, lang), 'page', GD.T3(GD.HUBS[hk]['eyebrow'], lang), nk(t, GD.plain(gp['lead'], lang)), 4])
         from content5 import BARRIS, barri_url
         for b in BARRIS:
             n = L3(b['name'], lang)
@@ -183,6 +192,13 @@ def main(only=None, fichas_too=True):
                 title, desc, m, active = sight_page(sg, lang)
                 write(salts[lang], page(lang, salts, title, desc, m, active=active))
                 urls.append(salts[lang])
+    for pid in GD.PAGES:
+        if only and GD.PAGES[pid][0] not in only: continue
+        galts = {l: GD.gurl(pid, l) for l in LANGS}
+        for lang in LANGS:
+            title, desc, m, active = GD.guide_page(pid, lang)
+            write(galts[lang], page(lang, galts, title, desc, m, active=active))
+            urls.append(galts[lang])
     if not only or 'barrios' in only:
         from content5 import BARRIS, barri_page, barri_url
         for b in BARRIS:
