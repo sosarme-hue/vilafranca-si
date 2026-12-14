@@ -14,3 +14,7 @@
 18381961234306132331|Calafell Home Apartments|Hotel;Holiday apartment|Carrer de Vilamar, 73, 43820 Calafell|+34606932974|http://www.calafellhomeapartments.com/|4.8|78|41.187951|1.5735271|1
 2151032438363955654|Apartaments Costamar|Hotel;Holiday apartment|Carrer de Vilamar, 94, 43820 Calafell|+34659578135|https://costamarcalafell.com/|4.2|61|41.188345|1.578663|1
 7978538736828204024|Mandala Apartments|Holiday apartment|Carrer de Vilamar, 33, 43820 Calafell|+34610713147|http://www.mandalapartments.com/|4.8|57|41.1876707|1.5711201|1
+9708903724746870657|Montepinar|Holiday apartment rental|Carrer Dr. Vandellòs, 28, 43820 Calafell|||4.5|22|41.2039604|1.5623826|1
+6150119615857303462|Cal SalMare|Holiday apartment rental|Carrer de Víctor Català, 6, 43820 Calafell|||5|7|41.1892804|1.5896711|1
+18259892136061331483|Calafell Vilamar Apartamentos|Holiday apartment rental;Holiday apartment|Carrer de Vilamar, 42, 43820 Calafell|+34672978845|https://www.instagram.com/apartamentos.calafellvilamar|5|5|41.1876865|1.5726698|1
+7117478204616586803|Pool&Beach Apartment Calafell by VM Group|Holiday apartment rental;Holiday apartment|Carrer de David de Mas, 28, 43882 Segur de Calafell|+34657578212|https://booking.vmgroup.es/|5|3|41.1911784|1.6115465|1

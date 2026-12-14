@@ -8,3 +8,5 @@
 13453901276823527943|Finques Esteve Penedès|Real estate agency|Passeig Marítim de Sant Joan de Déu, 248, 43882 Segur de Calafell|+34977163822|http://www.finquesesteve.com/|4.2|91|41.190587|1.6086992|1
 6974698724644687092|Immobiliària Finques El Prat|Real estate agency|Av. Vilarenc, 9, 43820 Calafell|+34617903981|https://www.finqueselprat.com/|4.7|83|41.1927018|1.5707573|1
 9149358321532860793|Finques Serrano Calafell|Real estate agency|Ctra. Barcelona, 109, Loc L, 43882 Segur de Calafell|+34977045593|https://www.finquesserrano.com/|5.0|82|41.1941668|1.6091755|1
+11750934933819127803|Finques Albert|Apartment rental agency|Av. Sant Joan de Déu, 65, 43820 Calafell|+34977690611|http://www.finquesalbert.com/|4.6|21|41.1870609|1.5721646|1
+9340947232861772599|Inversiones Perfect Deal|Real estate agency;Apartment rental agency|Carrer d'Antoni Almazor, 2, 43882 Segur de Calafell|+34655499400|https://perfectdeal.es/|5|3|41.1905745|1.6077421|1

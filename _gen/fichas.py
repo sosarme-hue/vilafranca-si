@@ -19,8 +19,8 @@ ZONES = {  # clave -> (es, ca, en)
  'platja': ('Calafell Platja', 'Calafell Platja', 'Calafell Platja (beach)'),
  'poble': ('Calafell Poble', 'Calafell Poble', 'Calafell Poble (old town)'),
  'vilarenc': ('El Vilarenc y la estación', 'El Vilarenc i l\'estació', 'El Vilarenc & the station'),
- 'costa': ('Platja est, Bonavista y la Ciutadella', 'Platja est, Bonavista i la Ciutadella', 'East beach, Bonavista & the Iberian citadel'),
- 'masmel': ('Mas Mel y Valldemar', 'Mas Mel i Valldemar', 'Mas Mel & Valldemar'),
+ 'costa': ('Platja este y la Ciutadella', 'Platja est i la Ciutadella', 'East beach & the Iberian citadel'),
+ 'masmel': ('Mas Mel', 'Mas Mel', 'Mas Mel'),
  'segur': ('Segur de Calafell', 'Segur de Calafell', 'Segur de Calafell'),
  'fuera': ('Alrededores', 'Voltants', 'Surroundings'),
 }
@@ -29,7 +29,7 @@ def zone(x):
     t = x['town']; la, lo = x['lat'], x['lon']
     if not t.startswith(LOCAL): return 'fuera'
     if x['cp'] == '43882' or t.startswith('Segur') or lo >= 1.597: return 'segur'
-    if la > 41.198 and lo >= 1.576: return 'masmel'
+    if lo >= 1.586: return 'masmel'
     if lo >= 1.5785: return 'costa'
     if la > 41.1945: return 'poble'
     if la > 41.1902: return 'vilarenc'

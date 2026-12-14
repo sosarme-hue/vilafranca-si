@@ -40,26 +40,26 @@ BARRIS = [
           'Calafell Platja began as a fishing quarter in the late 18th century and is now the liveliest part of town. Passeig Marítim de Sant Joan de Déu is lined with restaurants and terraces; behind it, the pedestrian zone and surrounding streets hold most of the shops, and the Municipal Market is on Carretera del Sanatori.'),
         L('Se llena en verano, pero mantiene vida todo el año gracias a los vecinos que viven en sus pisos. Aquí se celebran Sant Pere, las havaneres y el Carnaval.', 'S\'omple a l\'estiu, però manté vida tot l\'any gràcies als veïns que viuen als seus pisos. Aquí se celebren Sant Pere, les havaneres i el Carnaval.', 'It fills up in summer but stays lively all year thanks to the many residents in its flats. Sant Pere, the havaneres and Carnival are celebrated here.')],
   facts=[(L('Ejes', 'Eixos', 'Main streets'), 'Passeig Marítim de Sant Joan de Déu, Carrer de Sant Pere, Av. de Sant Joan de Déu'), (L('Playa', 'Platja', 'Beach'), L('Playa de Calafell', 'Platja de Calafell', 'Calafell beach'))]),
- dict(key='costa', c=(41.1890, 1.5810), slug=L('bonavista-y-la-ciutadella', 'bonavista-i-la-ciutadella', 'bonavista-and-the-citadel'),
-  name=L('Bonavista y la Ciutadella', 'Bonavista i la Ciutadella', 'Bonavista and the Citadel'),
+ dict(key='costa', c=(41.1890, 1.5810), slug=L('platja-este-y-la-ciutadella', 'platja-est-i-la-ciutadella', 'east-beach-and-the-citadel'),
+  name=L('Platja este y la Ciutadella', 'Platja est i la Ciutadella', 'East beach and the Citadel'),
   where=L('Al este de Calafell Platja', 'A l\'est de Calafell Platja', 'East of Calafell Platja'),
   photos=['ciutadella', 'platja2'], sights=['ciutadella'],
   lead=L('Apartamentos frente al mar, el tramo más tranquilo de la playa de Calafell y la Ciudadela Ibérica de les Toixoneres.', 'Apartaments davant del mar, el tram més tranquil de la platja de Calafell i la Ciutadella Ibèrica de les Toixoneres.', 'Seafront apartments, the quietest stretch of Calafell beach and the Iberian Citadel of Les Toixoneres.'),
-  body=[L('Siguiendo el paseo hacia el este, los edificios de apartamentos dan paso a urbanizaciones como Bonavista. Junto a la carretera C-31 está la Ciudadela Ibérica, y la playa se vuelve más ancha y tranquila.',
-          'Seguint el passeig cap a l\'est, els edificis d\'apartaments donen pas a urbanitzacions com Bonavista. Al costat de la carretera C-31 hi ha la Ciutadella Ibèrica, i la platja es torna més ampla i tranquil·la.',
-          'Following the promenade east, apartment blocks give way to estates such as Bonavista. The Iberian Citadel stands beside the C-31 road, and the beach becomes wider and quieter.'),
+  body=[L('Siguiendo el paseo hacia el este, los edificios de apartamentos se vuelven más bajos y espaciados. Junto a la carretera C-31 está la Ciudadela Ibérica, y la playa se vuelve más ancha y tranquila.',
+          'Seguint el passeig cap a l\'est, els edificis d\'apartaments es tornen més baixos i espaiats. Al costat de la carretera C-31 hi ha la Ciutadella Ibèrica, i la platja es torna més ampla i tranquil·la.',
+          'Following the promenade east, the apartment blocks become lower and more spread out. The Iberian Citadel stands beside the C-31 road, and the beach becomes wider and quieter.'),
         L('Es una zona sobre todo de segunda residencia, muy tranquila fuera del verano.', 'És una zona sobretot de segona residència, molt tranquil·la fora de l\'estiu.', 'It is mostly holiday homes and very quiet outside summer.')],
   facts=[(L('Qué hay', 'Què hi ha', 'Highlights'), L('Ciudadela Ibérica, playa ancha', 'Ciutadella Ibèrica, platja ampla', 'Iberian Citadel, wide beach'))]),
- dict(key='masmel', c=(41.1920, 1.5890), slug=L('mas-mel-y-valldemar', 'mas-mel-i-valldemar', 'mas-mel-and-valldemar'),
-  name=L('Mas Mel y Valldemar', 'Mas Mel i Valldemar', 'Mas Mel and Valldemar'),
+ dict(key='masmel', c=(41.1920, 1.5890), slug=L('mas-mel', 'mas-mel', 'mas-mel'),
+  name=L('Mas Mel', 'Mas Mel', 'Mas Mel'),
   where=L('Entre Calafell y Segur', 'Entre Calafell i Segur', 'Between Calafell and Segur'),
   photos=['estany'], sights=['estany'],
-  lead=L('Urbanizaciones de casas entre la playa y las colinas, con la laguna del Estany Llarg y la playa de Mas Mel.', 'Urbanitzacions de cases entre la platja i els turons, amb la llacuna de l\'Estany Llarg i la platja de Mas Mel.', 'Housing estates between the beach and the hills, with the Estany Llarg lagoon and Mas Mel beach.'),
-  body=[L('Mas Mel, Valldemar y las urbanizaciones vecinas son barrios de casas unifamiliares que suben desde la costa hacia las colinas. Junto al mar está el Estany Llarg, el último resto de las antiguas lagunas litorales, y la playa de l\'Estany-Mas Mel.',
-          'Mas Mel, Valldemar i les urbanitzacions veïnes són barris de cases unifamiliars que pugen des de la costa cap als turons. Arran de mar hi ha l\'Estany Llarg, l\'última resta de les antigues llacunes litorals, i la platja de l\'Estany-Mas Mel.',
-          'Mas Mel, Valldemar and the neighbouring estates are areas of detached houses rising from the coast into the hills. By the sea lies the Estany Llarg, the last remnant of the old coastal lagoons, and l\'Estany-Mas Mel beach.'),
-        L('Es una zona residencial y tranquila, donde casi todo se hace en coche.', 'És una zona residencial i tranquil·la, on gairebé tot es fa en cotxe.', 'It is a quiet residential area where you need a car for most things.')],
-  facts=[(L('Ambiente', 'Ambient', 'Feel'), L('Residencial, casas', 'Residencial, cases', 'Residential, houses'))]),
+  lead=L('El barrio entre Calafell Platja y Segur: casas, la zona comercial de la C-31, la laguna del Estany Llarg y la playa de Mas Mel.', 'El barri entre Calafell Platja i Segur: cases, la zona comercial de la C-31, la llacuna de l\'Estany Llarg i la platja de Mas Mel.', 'The district between Calafell Platja and Segur: houses, the C-31 shopping area, the Estany Llarg lagoon and Mas Mel beach.'),
+  body=[L('Mas Mel, con unos 2.300 vecinos, es un barrio sobre todo de casas que va del mar a la carretera C-31. Junto a la carretera está la principal zona comercial del municipio, con supermercados, tiendas de electrónica y cines. Junto al mar está el Estany Llarg, el último resto de las antiguas lagunas litorales, y la playa de l\'Estany-Mas Mel.',
+          'Mas Mel, amb uns 2.300 veïns, és un barri sobretot de cases que va del mar a la carretera C-31. Al costat de la carretera hi ha la principal zona comercial del municipi, amb supermercats, botigues d\'electrònica i cinemes. Arran de mar hi ha l\'Estany Llarg, l\'última resta de les antigues llacunes litorals, i la platja de l\'Estany-Mas Mel.',
+          'Mas Mel, home to about 2,300 people, is a mostly residential district running from the sea up to the C-31 road. Along the road is the town\'s main shopping area, with supermarkets, electronics stores and a cinema. By the sea lies the Estany Llarg, the last remnant of the old coastal lagoons, and l\'Estany-Mas Mel beach.'),
+        L('Fuera de la zona comercial es un barrio residencial y tranquilo.', 'Fora de la zona comercial és un barri residencial i tranquil.', 'Away from the shopping area it is a quiet residential district.')],
+  facts=[(L('Ambiente', 'Ambient', 'Feel'), L('Residencial y comercial', 'Residencial i comercial', 'Residential and shopping')), (L('Población', 'Població', 'Population'), '2.295 (2025)')]),
  dict(key='segur', c=(41.1940, 1.6100), slug=L('segur-de-calafell', 'segur-de-calafell', 'segur-de-calafell'),
   name=L('Segur de Calafell', 'Segur de Calafell', 'Segur de Calafell'),
   where=L('El este del municipio, hasta Cubelles', 'L\'est del municipi, fins a Cubelles', 'The east of the town, up to Cubelles'),
@@ -133,9 +133,9 @@ def barri_page(b, lang):
 def barrios_index_body(lang):
     T_ = lambda es, ca, en: t3(es, ca, en, lang)
     intro = ('<div class="vf-prose"><p>' + T_(
-        'Calafell tiene tres núcleos y muchas urbanizaciones. Arriba, a 2 km del mar, está Calafell Poble, al pie del castillo; entre el pueblo y la costa, el Vilarenc y la estación; junto al mar, Calafell Platja, el antiguo barrio de pescadores, y hacia el este Bonavista, Mas Mel y, finalmente, Segur de Calafell, que tiene su propia sección.',
-        'Calafell té tres nuclis i moltes urbanitzacions. A dalt, a 2 km del mar, hi ha Calafell Poble, al peu del castell; entre el poble i la costa, el Vilarenc i l\'estació; arran de mar, Calafell Platja, l\'antic barri de pescadors, i cap a l\'est Bonavista, Mas Mel i, finalment, Segur de Calafell, que té la seva pròpia secció.',
-        'Calafell has three main districts and many housing estates. Up top, 2 km from the sea, is Calafell Poble, below the castle; between the village and the coast, El Vilarenc and the station; on the seafront, Calafell Platja, the old fishing quarter, and to the east Bonavista, Mas Mel and finally Segur de Calafell, which has its own section.') +
+        'Calafell tiene tres núcleos y muchas urbanizaciones. Arriba, a 2 km del mar, está Calafell Poble, al pie del castillo; entre el pueblo y la costa, el Vilarenc y la estación; junto al mar, Calafell Platja, el antiguo barrio de pescadores, y hacia el este la Ciutadella, Mas Mel y, finalmente, Segur de Calafell, que tiene su propia sección.',
+        'Calafell té tres nuclis i moltes urbanitzacions. A dalt, a 2 km del mar, hi ha Calafell Poble, al peu del castell; entre el poble i la costa, el Vilarenc i l\'estació; arran de mar, Calafell Platja, l\'antic barri de pescadors, i cap a l\'est la Ciutadella, Mas Mel i, finalment, Segur de Calafell, que té la seva pròpia secció.',
+        'Calafell has three main districts and many housing estates. Up top, 2 km from the sea, is Calafell Poble, below the castle; between the village and the coast, El Vilarenc and the station; on the seafront, Calafell Platja, the old fishing quarter, and to the east the Citadel, Mas Mel and finally Segur de Calafell, which has its own section.') +
         f' <a href="{U("vilaseca", lang)}">' + T_('Ir a Segur de Calafell →', 'Anar a Segur de Calafell →', 'Go to Segur de Calafell →') + '</a></p></div>')
     mapa = band(h2(T_('Mapa de Calafell por zonas', 'Mapa de Calafell per zones', 'Map of Calafell by area')) + bmap(lang, None, None, z=14) +
                 f'<p class="vf-src">{T_("Pulsa una zona para ver su página. Situación aproximada.", "Prem una zona per veure la seva pàgina. Situació aproximada.", "Tap an area to open its page. Approximate locations.")}</p>')

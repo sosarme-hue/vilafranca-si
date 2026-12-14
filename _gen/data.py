@@ -47,6 +47,13 @@ SUB={
 'publ':('salud','Sanidad pública','Sanitat pública','Public health care'),
 'mercat':('comprar','Mercados','Mercats','Markets'),
 'park':('comprar','Aparcamientos','Aparcaments','Car parks'),
+'reform':('comprar','Construcción y reformas','Construcció i reformes','Building & renovations'),
+'admfinc':('comprar','Administradores de fincas','Administradors de finques','Property managers'),
+'gestor':('comprar','Gestorías y asesorías','Gestories i assessories','Accountants & advisers'),
+'electr':('comprar','Electricistas y fontaneros','Electricistes i lampistes','Electricians & plumbers'),
+'neteja':('comprar','Limpieza y mantenimiento','Neteja i manteniment','Cleaning & maintenance'),
+'jardi':('comprar','Jardinería y piscinas','Jardineria i piscines','Gardening & pools'),
+'advoc':('comprar','Abogados y notarías','Advocats i notaries','Lawyers & notaries'),
 }
 def classify(fn,cats,name):
     c=cats.lower(); p=cats.split(';')[0]
@@ -106,7 +113,7 @@ def classify(fn,cats,name):
         if p=='Gas station': return 'motor'
         if p=='Tennis club': return 'esport'
     return 'pro'
-ORDER=['restaurant','bar','hotel','food','health','beauty','shop','sport','edu','pro','realestate','car','misc']
+ORDER=['restaurant','bar','hotel','food','health','beauty','shop','sport','edu','pro','realestate','car','serv','misc']
 def load():
     items={};slugs=set()
     for fn in ORDER:
@@ -116,6 +123,7 @@ def load():
             cid,name,cats,addr,tel,web,rat,votes,lat,lon,cl=p[:11]
             if cid in items: continue
             sub=classify(fn,cats,name)
+            if fn=='serv' and len(p)>11: sub=p[11]
             if fn=='misc' and len(p)>11:
                 g=p[11]
                 if g=='oci':

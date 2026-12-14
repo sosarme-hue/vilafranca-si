@@ -20,3 +20,5 @@
 14542992486147714368|Bar Edu|Bar|Pg. Marítim, 206-207, 43882 Segur de Calafell|+34622290331||4.1|366|41.1895972|1.6000185|1
 10608359474586971924|Bar Restaurant El 75|Bar|Rambla Mossèn Jaume Tobella, 96, 43820 Calafell|+34977692734||4.4|351|41.2013233|1.5658784|1
 3280956109804383140|Bar Coral|Bar|C/ Baixador, 4, 43882 Segur de Calafell||https://www.facebook.com/BarCoralSegur/|4.2|282|41.1923541|1.6035158|1
+1960229155886165631|Don Bocata|Bar & grill;Cafe|Carrer d'Àngel Guimerà, 29, 43820 Calafell|+34685917435||4.1|205|41.1889984|1.5747279|1
+9176922182412378388|Ágora|Bar;Cafe|Av. Catalunya, 4, 43882 Segur de Calafell|+34611454338||4.2|199|41.1938872|1.6060876|1
