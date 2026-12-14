@@ -1,5 +1,5 @@
 # Listados y fichas del directorio (ES/CA/EN)
-import json, math, urllib.parse
+import json, math, os, urllib.parse
 from kit import *  # noqa
 from vtypes import T
 import data as D
@@ -123,35 +123,47 @@ FL = {
 def fl(k, lang): return FL[k][LI[lang]]
 
 MONTH = ('diciembre de 2026', 'desembre de 2026', 'December 2026')
+import desc2 as D2
+_EDIT = None
+def editorial(x, lang):
+    """Texto editorial propio (data/fichas_editorial.json), si existe para esta ficha."""
+    global _EDIT
+    if _EDIT is None:
+        try: _EDIT = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'fichas_editorial.json')))
+        except FileNotFoundError: _EDIT = {}
+    e = _EDIT.get(x['cid'])
+    return e.get(lang, '') if e else ''
+
+def _barri(x):
+    import content5 as C5
+    k = C5.barri_of(x)
+    return next((b for b in C5.BARRIS if b['key'] == k), None), C5.barri_url
+
 def desc(x, lang):
+    """Texto base de la ficha (sin HTML de enlaces): presentación, otras actividades, valoración y contacto."""
     tp = T.get(x['type'], ('un negocio', 'un negoci', 'a business'))[LI[lang]]
     n = E(x['name']); st = E(x['street']); tw = E(x['town'])
-    sl = E(sublab(x['sub'], lang))
+    sl = sublab(x['sub'], lang)
     far = x['town'] and not x['town'].startswith('Vilafranca')
     d = round(x['d']) if x['d'] >= 1.5 else None
-    p = []
-    if lang == 'es':
-        p.append(f'{n} es {tp} situado en {st}, {tw}.' if not far else f'{n} es {tp} situado en {st}, en {tw}, a unos {d} km del centro de Vilafranca.')
-        p.append(f'En esta guía aparece en la categoría «{sl}».')
-        if x['rating'] and x['votes'] >= 5:
-            p.append(f'En Google Maps tiene una valoración media de {fmt_r(x["rating"], lang)} sobre 5 con {fmt_n(x["votes"], lang)} opiniones (datos de {MONTH[0]}).')
-        if x['tel']: p.append(f'Puedes contactar por teléfono en el {tel(x["tel"])[1]}' + (' o a través de su web.' if x['web'] else '.'))
-        p.append('Los horarios pueden cambiar en festivos y en verano: confírmalos antes de ir.')
-    elif lang == 'ca':
-        p.append(f'{n} és {tp} situat a {st}, {tw}.' if not far else f'{n} és {tp} situat a {st}, a {tw}, a uns {d} km del centre de Vilafranca.')
-        p.append(f'En aquesta guia apareix a la categoria «{sl}».')
-        if x['rating'] and x['votes'] >= 5:
-            p.append(f'A Google Maps té una valoració mitjana de {fmt_r(x["rating"], lang)} sobre 5 amb {fmt_n(x["votes"], lang)} opinions (dades de {MONTH[1]}).')
-        if x['tel']: p.append(f'Hi pots contactar per telèfon al {tel(x["tel"])[1]}' + (' o a través del seu web.' if x['web'] else '.'))
-        p.append('Els horaris poden canviar els festius i a l\'estiu: confirma\'ls abans d\'anar-hi.')
+    if far:
+        first = {'es': f'{n} es {tp} situad{"a" if D2.fem(tp, lang) else "o"} en {st}, en {tw}, a unos {d} km del centro de Vilafranca.',
+                 'ca': f'{n} és {tp} situa{"da" if D2.fem(tp, lang) else "t"} a {st}, a {tw}, a uns {d} km del centre de Vilafranca.',
+                 'en': f'{n} is {tp} at {st}, {tw}, about {d} km from the centre of Vilafranca.'}[lang]
     else:
-        p.append(f'{n} is {tp} at {st}, {tw}.' if not far else f'{n} is {tp} at {st}, {tw}, about {d} km from the centre of Vilafranca.')
-        p.append(f'In this guide it is listed under “{sl}”.')
-        if x['rating'] and x['votes'] >= 5:
-            p.append(f'On Google Maps it has an average rating of {fmt_r(x["rating"], lang)} out of 5 from {fmt_n(x["votes"], lang)} reviews (data from {MONTH[2]}).')
-        if x['tel']: p.append(f'You can call them on +34 {tel(x["tel"])[1]}' + (' or visit their website.' if x['web'] else '.'))
-        p.append('Opening hours may change on public holidays and in summer, so check before you go.')
-    return ' '.join(p)
+        b, _ = _barri(x)
+        first = D2.intro(x, lang, tp, n, st, E(b['name'][LI[lang]]) if b else '', b['key'] if b else '')
+    r, nall = D2.rank_info(x, F)
+    parts = [first, D2.extra_cats(x, lang, tp),
+             D2.rating_txt(x, lang, r, nall, E(sl), fmt_r(x['rating'], lang) if x['rating'] else '', fmt_n(x['votes'], lang) if x['votes'] else '', MONTH[LI[lang]]),
+             D2.contact_txt(x, lang, tel(x['tel'])[1] if x['tel'] else '')]
+    return ' '.join(p for p in parts if p)
+
+def context(x, lang):
+    from sights import SIGHTS
+    from content4 import sight_url
+    b, bu = _barri(x)
+    return D2.context_html(x, lang, F, sublab(x['sub'], lang), SIGHTS, sight_url, b, bu)
 
 def sec_key(sec): return {'comer': 'comer', 'dormir': 'dormir', 'vino': 'vino', 'comprar': 'comprar', 'salud': 'salud', 'visitar': 'visitar'}[sec]
 
@@ -195,7 +207,7 @@ def ficha(x, lang):
 <article class="ssi-listing__main"><div class="ssi-listing__meta"><span>{fl("upd", lang)}</span></div>
 <h1 class="ssi-h1 ssi-h1--page">{E(x["name"])}</h1>
 <p class="ssi-listing__kind">{E(sl)} · {E(zonelab(x, lang))} · {E(a)}</p>
-<div class="ssi-listing__desc"><p>{desc(x, lang)}</p></div>{"<ul class=\"vf-tags\">" + tags + "</ul>" if tags else ""}</article>
+<div class="ssi-listing__desc">{"<p>" + editorial(x, lang) + "</p>" if editorial(x, lang) else ""}<p>{desc(x, lang)}</p>{"<p>" + context(x, lang) + "</p>" if context(x, lang) else ""}</div>{"<ul class=\"vf-tags\">" + tags + "</ul>" if tags else ""}</article>
 <aside class="ssi-aside ssi-listing__aside">{"" if pub else GR.box(lang, U("voz", lang, "#ficha"))}
 <div class="ssi-aside-box ssi-facts">{facts}<div class="ssi-map"><iframe title="{fl("mapt", lang)}" loading="lazy" src="{osm}"></iframe></div>
 <div class="ssi-actions"><a class="ssi-btn ssi-btn--line" href="{gmaps(x)}" target="_blank" rel="noopener nofollow">Google Maps ↗</a>{web}</div></div>
@@ -209,6 +221,6 @@ def ficha(x, lang):
     if x['web']: ld['url'] = x['web']
     head = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>'
     title = f"{x['name']} · {sl} en Vilafranca del Penedès" if lang == 'es' else (f"{x['name']} · {sl} a Vilafranca del Penedès" if lang == 'ca' else f"{x['name']} · {sl} in Vilafranca del Penedès")
-    dsc = desc(x, lang)
+    dsc = editorial(x, lang) or desc(x, lang)
     dsc = html.unescape(dsc)[:155]
     return page(lang, alts, title + ' | Vilafranca Sí', dsc, main, active=sk, extra_head=head, body_cls='single-at_biz_dir')
