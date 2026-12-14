@@ -148,3 +148,25 @@
 .vf-walk{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 0;padding:0;list-style:none}
 .vf-walk li{background:#f6efe9;border-radius:10px;padding:8px 12px;font-size:15px}
 .vf-walk b{color:#073F60}
+
+/* Fotos completas en ordenador: sin recortes (14/12/2026) */
+@media (min-width:641px){
+.ssi-hcard__img,.ssi-fresh__img{aspect-ratio:auto!important;height:auto!important}
+.ssi-hcard__img img,.ssi-fresh__img img,.ssi-photo img,.ssi-pagephoto img,.vf-figs img,.vf-sight img,.vf-evc img,.ssi-evc img,.vs-card img{height:auto!important;aspect-ratio:auto!important;object-fit:contain!important}
+.ssi-art--photos .ssi-photo,.ssi-gallery .ssi-photo,.ssi-art--one .ssi-photo:first-child,.ssi-listing__gallery .ssi-photo{height:auto!important}
+.ssi-listing__gallery{grid-template-rows:auto!important;align-items:start}
+}
+
+/* Portada: fotos de las tarjetas completas en ordenador (14/12/2026) */
+@media (min-width:641px){
+.ssi-explore-grid .ssi-card::before{height:auto!important;background-size:100% 100%!important;background-position:center!important}
+.ssi-explore-grid .ssi-c-visit::before{aspect-ratio:1000/636}
+.ssi-explore-grid .ssi-c-stay::before{aspect-ratio:1280/960}
+.ssi-explore-grid .ssi-c-eat::before{aspect-ratio:1280/853}
+.ssi-explore-grid .ssi-c-night::before{aspect-ratio:1280/855}
+.ssi-explore-grid .ssi-c-shop::before{aspect-ratio:1280/960}
+.ssi-explore-grid .ssi-c-health::before{aspect-ratio:960/641}
+.ssi-explore-grid .ssi-c-live::before{aspect-ratio:1280/960}
+.ssi-explore-grid .ssi-c-agenda::before{aspect-ratio:1280/960}
+.ssi-explore-grid .ssi-c-dir::before{aspect-ratio:1280/855}
+}
