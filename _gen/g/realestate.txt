@@ -1,17 +1,8 @@
-5693152712803768972|Inmobiliaria Barnamar Salou|Real estate agency|Carrer de Barcelona, 76|+34977382906|http://www.barnamar.com/|4.9|480|41.0840494|1.1326032|1
-3252088468042580680|Universal Holiday Centre|Vacation home rental agency;Real estate agency|Av. del Batlle Pere Molas, 3|+34977353010|http://www.universalholidaycentre.com/|4.0|443|41.077769|1.1449522|1
-2012427209445783696|Finques Teixidó Salou|Real estate agency|Via Roma, 12|+34977277948|http://www.finquesteixido.com/|4.8|224|41.0790387|1.1333365|1
-5226067723373537387|Domuum Inmobiliaria|Real estate agency|Via Aurèlia, 2|+34977071247|http://www.grupodomuum.com/|4.8|167|41.0784521|1.1296015|1
-1984287049125549725|Finques Europa|Real estate agency|Carrer de Barcelona, 26|+34977351020|http://www.fincaseuropa.com/|4.1|152|41.078207|1.1315564|1
-3013360650429705126|Expohabitat 97 Immobiliària|Real estate agency|Carrer Major, 48|+34977382277|http://www.expohabitat97.com/|4.7|152|41.0760001|1.1395829|1
-17249440609329629052|Credit Vivenda|Real estate agency|Carrer de Barcelona, 52|+34977351254|http://creditvivenda.com/|4.9|102|41.0814181|1.1314739|1
-11240422946805057200|Inmobiliaria Núcleo Salou|Real estate agency|Carrer del Francolí, 1|+34658746094|https://www.inmobiliarianucleo.com/|4.8|80|41.0812861|1.1317424|1
-299781823789090550|Wersal Property Boutique|Real estate agency|Carrer de Berenguer de Palou, 8|+34711217799|https://www.wersalproperty.com/|4.9|77|41.0801353|1.1321889|1
-14394842386468692923|Central Park Inmobiliaria|Real estate agency|Carrer de Terol, 2|+34977381196|http://www.centralparksalou.com/|4.7|74|41.0733257|1.1464934|1
-13679673042286524287|Esalou.com Inmobiliaria|Real estate agent|Carrer de Rosa Sensat, 11|+34659613632|http://www.esalou.com/|4.7|69|41.0802991|1.1256634|1
-9387664986682838722|Fincas Apolo|Real estate agency|Plaça de la Província, 4|+34977384101|http://www.fincasapolo.com/|4.7|69|41.0756873|1.1251086|1
-7006580807645952570|Grupo Saloumar|Real estate agency|Carrer de Barcelona, 45|+34977353527|http://www.gruposaloumar.com/|4.7|64|41.0796844|1.1309805|1
-835369854606601737|MV Home Gestión Alquileres|Real estate agency;Vacation home rental agency|Carrer de Barcelona, 27|+34649774767|https://mvhome.es/|4.5|63|41.0779189|1.1311251|1
-12316662209992254802|M&C Gestión Inmobiliaria|Real estate agency|Carrer de Navarra, 3|+34977382876|https://www.myc-inmobiliaria.com/|4.5|62|41.0760043|1.1457171|1
-16350820978257720933|Vila Inmo|Real estate agency|Carrer de la Ciutat de Reus, 3|+34877073279|https://www.vilainmo.com/|4.9|53|41.0799066|1.1298139|1
-11924651811229803372|donpiso Salou|Real estate agency|Carrer Major, 13|+34977219413|https://www.donpiso.com/|5.0|49|41.076865|1.1348898|1
+16527459270280893444|Immoban|Real estate agency|Av. Sant Joan de Déu, 54, 43820 Calafell|+34977691999|http://www.immoban.com/|4.4|178|41.1870394|1.5713304|1
+12135298235451489137|Finques Vilarenc|Real estate agency|Carrer de Sant Pere, 44, 43820 Calafell|+34977694375|http://www.finquesvilarenc.es/|4.7|138|41.1883873|1.5695043|1
+13545433138993079205|Villaservice|Real estate agency;Apartment rental agency|Av. Sant Joan de Déu, 57, 43820 Calafell|+34977691515|http://www.villaservice.com/|4.1|122|41.1871149|1.5715576|1
+16360431231654624051|Finques Vicenç|Real estate agency|Av. Sant Joan de Déu, 19, 43820 Calafell|+34877440380||4.8|115|41.1867813|1.5685616|1
+9738921835032581751|InmoCalafell|Real estate agency|Av. Sant Joan de Déu, 34, 43820 Calafell|+34977694231|https://www.inmocalafell.com/|4.8|114|41.1869038|1.5697685|1
+6804362123827163412|Merkapiso Calafell|Real estate agency|Ctra. de Barcelona, 99, 43882 Segur de Calafell|+34977161183|https://www.merkapisocalafell.es/|4.5|96|41.1937946|1.6083717|1
+882140490769756960|Immosegur Calafell|Real estate agency|Port de Segur, local D1, 43882 Segur de Calafell|+34653577101|https://www.immosegur.com/|4.9|92|41.1898579|1.6075128|1
+13453901276823527943|Finques Esteve Penedès|Real estate agency|Passeig Marítim de Sant Joan de Déu, 248, 43882 Segur de Calafell|+34977163822|http://www.finquesesteve.com/|4.2|91|41.190587|1.6086992|1

@@ -1,62 +1,10 @@
-6379348626674743346|PortAventura Hotel Gold River|Hotel;Resort hotel|Av. Pere Molas, s/n, 43480 Vila-seca|+34977779090|https://www.portaventuraworld.com/hoteles/gold-river|4.3|12003|41.0918574|1.154127|1
-18176938041470188757|PortAventura Hotel El Paso|Hotel;Resort hotel|Rambla del Parc, s/n, 43480 Vila-seca|+34977779090|https://www.portaventuraworld.com/hoteles/el-paso|3.9|10542|41.0867459|1.1479688|1
-17354175755013584447|Camping & Resort Sangulí Salou|Holiday park;Campground|Vial de Cavet, T-325|+34977381641|https://www.sangulisalou.com/|4.5|9946|41.0800176|1.1117489|1
-16029826498438066318|Hotel PortAventura|Hotel;Resort hotel|Av. Pere Molas, s/n, 43480 Vila-seca|+34977779090|https://www.portaventuraworld.com/hoteles/port-aventura|4.2|8571|41.0842399|1.1545824|1
-17606754228843861116|Hotel Jaime I|Hotel|Carrer de Logronyo, 15|+34977388392|https://www.hoteljaimeprimero.com/|3.6|8025|41.0737801|1.1492189|1
-2441473403091044955|PortAventura Hotel Caribe|Hotel;Resort hotel|Rambla del Parc, s/n|+34977779090|https://www.portaventuraworld.com/hoteles/caribe|3.9|7672|41.082844|1.1462889|1
-9936810399757889399|Hotel Best Cap Salou|Hotel;Resort hotel;Spa|Carrer de la Cala de la Font, 1|+34977371985|https://www.besthotels.es/destinos-y-hoteles/best-cap-salou.html|3.8|5779|41.0594014|1.1636514|1
-6445528095081210098|Sol Costa Daurada|Hotel|Av. dels Països Catalans, s/n|+34977011400|https://www.melia.com/en/hotels/spain/salou/sol-costa-daurada|4.2|4563|41.082481|1.14341|1
-10296937478233448865|MedPlaya Hotel Calypso|Hotel|Av. de Pompeu Fabra, 54|+34951989315|http://www.medplaya.com/|3.9|4195|41.0718994|1.1545575|1
-3399517983994605|Hotel Best Negresco|Hotel;Resort hotel|Carrer dels Replanells, 12|+34977370392|https://www.besthotels.es/destinos-y-hoteles/best-negresco.html|4.1|4015|41.06295|1.1588552|1
-14404485853157165699|Hotel Blaumar|Hotel|Passeig de Jaume I|+34977350048|http://www.blaumarhotel.com/|4.4|3764|41.07599|1.13499|1
-14065883626170087879|Hotel-Aparthotel Dorada Palace|Hotel|Camí de les Pasquales, 6|+34977050828|https://www.doradapalace.com/|4.2|3599|41.0776417|1.1486917|1
-14137606736741449108|Hotel Belvedere|Hotel|Carrer del Terrer, 7|+34977352015|https://www.ohtels.es/ohtels-belvedere.html|4.0|3487|41.0788331|1.1451192|1
-15491389458643998403|Hotel Best Oasis Park|Hotel;Resort hotel|Carrer de Carles Buïgas, 46|+34977381983|https://www.besthotels.es/destinos-y-hoteles/best-oasis-park.html|3.9|3366|41.0706111|1.1522529|1
-5177156391025803465|Hotel htop Molinos Park|Hotel|Carrer del Bosc del Quec, 1-9|+34977371658|https://www.htophotels.com/|3.2|3361|41.062173|1.1640328|1
-13779264897898943739|PortAventura Hotel Colorado Creek|Hotel;Resort hotel|Av. de l'Alcalde Pere Molas, s/n, 43480 Vila-seca|+34977779090|https://www.portaventuraworld.com/hoteles/colorado-creek|4.5|3279|41.0928896|1.157635|1
-13299401756733403473|La Siesta Salou Resort & Camping|Campground|Carrer del Nord, 37|+34977380852|https://www.camping-lasiesta.com/|4.4|3194|41.0783283|1.1389917|1
-15744011833991223956|H10 Salauris Palace|Hotel|Av. dels Països Catalans, s/n|+34977388908|https://www.h10hotels.com/en/salou-hotels/h10-salauris-palace|4.5|3116|41.079393|1.1459627|1
-2220821433190157995|Alannia Salou|Hotel;Resort hotel|Av. de Pompeu Fabra, 37|+34965484945|https://alanniaresorts.com/es/resorts/alannia-salou|4.0|3070|41.0725776|1.1549693|1
-16541955125097298985|Hotel Golden Port Salou & Spa|Hotel|Av. de Pompeu Fabra, 32|+34977382709|https://www.goldenhotels.com/es/hotel-port-salou-spa/|4.4|2780|41.0737495|1.1522937|1
-8287526729170770795|Hotel Eurosalou & Spa|Hotel|Carrer de la Ciutat de Reus, 5|+34977351050|https://www.thepalmexperiencehotels.com/hotel-eurosalou/|3.8|2761|41.080375|1.12988|1
-13500949758852277704|California Garden|Hotel|Autovia de Tarragona a Salou, 13|+34977381100|https://www.hotelescaliforniasalou.com/es/hotel-california-garden|3.5|2704|41.0773402|1.1468781|1
-2736589124700392328|4R Gran Regina|Hotel|Av. de Joan Fuster, 3|+34977353533|https://www.4rhotels.com/es/4r-Gran-Regina/|3.9|2597|41.0796105|1.1400086|1
-12527859399482052859|Hotel Olympus Palace|Hotel|Carrer de Navarra, 6|+34977383051|http://www.hotelolympuspalace.com/|4.4|2363|41.0755936|1.1467877|1
-6563318935912787807|H10 Mediterranean Village|Hotel|Carrer de la Ginesta, s/n|+34977373011|https://www.h10hotels.com/en/salou-hotels/h10-mediterranean-village|4.3|2352|41.0629382|1.1632496|1
-8002074072462230829|Hotel Marinada|Hotel|Carrer de Fra Juníper Serra, 3|+34977050828|http://hotelmarinada.cat/|4.1|2326|41.0718269|1.1534511|1
-14123893013408221953|Magnolia Hotel|Hotel|Carrer de Madrid, 8|+34977351717|https://www.magnoliahotelsalou.com/|4.4|2265|41.0757525|1.1392761|1
-12726356163602931270|H10 Salou Princess|Hotel|Av. del Principat d'Andorra, 15|+34977382201|https://www.h10hotels.com/en/salou-hotels/h10-salou-princess|4.4|2198|41.0758348|1.1440478|1
-11090952540104226753|Hotel Best Los Ángeles|Hotel|Carrer de Falset, 9-17|+34977381462|https://www.besthotels.es/destinos-y-hoteles/best-los-angeles.html|4.0|2173|41.0712233|1.1488011|1
-15112965983460764788|Hotel Cala Font|Hotel|Carrer de les Dunes, 2|+34977370454|https://www.hotelcalafont.com/|4.0|2060|41.0602301|1.1622727|1
-15187622671796035215|Hotel Santa Monica Playa|Hotel|Carrer de Falset, 1|+34977381500|https://www.hotelsantamonicaplayasalou.com/|3.8|2040|41.0715038|1.147447|1
-6871866725944705053|Hotel Best Mediterraneo|Hotel|Carrer del Vendrell, 23|+34977352137|https://www.besthotels.es/destinos-y-hoteles/best-mediterraneo.html|4.0|2013|41.0694245|1.1532738|1
-6630414371727203159|Ohtels Villa Dorada|Hotel|Carrer del Vendrell, 11|+34977385511|https://www.ohtels.es/ohtels-villa-dorada.html|3.9|1975|41.0686031|1.1523236|1
-1531285427822285937|H10 Vintage Salou|Hotel|Carrer de Birmingham, 3|+34977381400|https://www.h10hotels.com/en/salou-hotels/h10-vintage-salou|4.4|1794|41.0780341|1.1430808|1
-9034863535465515043|Hotel Las Vegas|Hotel|Carrer d'Alfons V el Magnànim, 7|+34977380654|http://www.hotellasvegassalou.com/|4.4|1736|41.0712784|1.1465733|1
-11056765998998628358|H10 Delfín|Hotel|Carrer de La Rioja, 4|+34977380308|https://www.h10hotels.com/en/salou-hotels/h10-delfin|4.3|1708|41.0752005|1.1455013|1
-15552874357937513550|4R Casablanca Playa|Hotel|Passeig de Miramar, 12|+34977380107|https://www.4rhotels.com/es/4r-Casablanca-Playa/|4.2|1568|41.0756577|1.1292093|1
-2417309342456446769|Pierre & Vacances Salou|Holiday apartment|Av. de Pompeu Fabra, 25|+34951088951|https://www.pierreetvacances.com/|4.2|1527|41.074402|1.15332|1
-13190117919690320556|Num Hotel|Hotel|Carrer del Nord, 8|+34977352002|https://www.numhotel.com/|4.2|1363|41.0770769|1.1323794|1
-3774420040195880431|Hotel Salou Beach Rentalmar|Hotel;Holiday apartment|Carrer de Valls, 16|+34977900180|https://saloubeachhotel.com/|3.7|1252|41.0707992|1.1516465|1
-10460130693975957349|Hotel Villamarina Club|Hotel|Carrer de la Ciutat de Reus, 42|+34977380504|http://www.hotel-villamarina.com/|3.6|1220|41.084425|1.130515|1
-8196898397453188562|Hotel California Palace|Hotel|Carrer de la Ciutat de Reus, 7|+34977353380|https://www.hotelescaliforniasalou.com/es/hotel-california-palace|3.9|1119|41.0810548|1.1297236|1
-8483362210114403466|Ona Jardines Paraisol|Hotel;Apartment complex|Carrer de la Ciutat de Reus, 19|+34932029611|https://www.onahotels.com/es/apart-hotel-jardines-paraisol-salou/|4.2|1111|41.0829665|1.1299619|1
-11929385203306552686|Aparthotel Cye Holiday Centre|Hotel|Carrer de París, 21|+34977388668|http://www.cyeholidaycentre.com/|4.1|1067|41.078219|1.135767|1
-2432886483250756874|PortAventura Hotel Lucy's Mansion|Hotel;Resort hotel|Av. Pere Molas, s/n, 43480 Vila-seca|+34977779090|https://www.portaventuraworld.com/hoteles/mansion-de-lucy|4.7|1061|41.0922249|1.1566533|1
-12850869462025863739|Hostal Porto Mar|Hostel;Hotel|Carrer de Cambrils, 15|+34689416161|http://hostalportomar.es/|3.6|583|41.0776637|1.1260526|1
-13300615907499448436|Best Punta Dorada|Hotel|Carrer dels Replanells, 15|+34977370875|https://www.besthotels.es/destinos-y-hoteles/best-punta-dorada.html|4.6|1042|41.0627653|1.1594221|1
-17287414848026357467|Estival Park Silmar|Resort hotel;Spa|Carrer del Camí del Racó, 15, 43481 La Pineda|+34977358050|https://www.estivalgroup.com/estival-park-silmar.html|4.2|8789|41.0701306|1.1745668|1
-1720829545226274764|Hotel Palas Pineda|Hotel|Carrer dels Muntanyals, 5, 43481 La Pineda|+34977370808|https://www.palaspineda.com/|4.0|4878|41.0679495|1.1761117|1
-655362242216838559|Gran Hotel La Hacienda|Hotel|Plaça de la Unió Europea, 1, 43481 La Pineda|+34977373111|https://www.ohtels.es/ohtels-la-hacienda.html|4.3|4694|41.0838952|1.1824195|1
-2249298197182988820|Gran Palas 5 Experience|Hotel|Carrer de la Sèquia Major, 5, 43481 La Pineda|+34977374248|https://www.granpalashotel.com/|4.3|3192|41.066346|1.177213|1
-725417426809696644|Golden Donaire Beach Hotel|Hotel|Carrer del Vaporet, s/n, 43481 La Pineda|+34977371066|https://www.goldenhotels.com/es/hotel-donaire-beach/|4.4|2900|41.0660888|1.1782805|1
-12977404548639159485|Hotel Best Sol d'Or|Hotel|Carrer del Camí del Racó, s/n|+34977371000|https://www.besthotels.es/destinos-y-hoteles/best-sol-dor.html|3.9|2873|41.0657053|1.1767226|1
-2713666173006587433|Hotel Best Terramarina|Hotel|Passeig de Pau Casals, 108, 43481 La Pineda|+34977370166|https://www.besthotels.es/destinos-y-hoteles/best-terramarina.html|4.3|2153|41.080142|1.1843257|1
-10096502474734297687|Camping La Pineda de Salou|Campground|Ctra. de la Costa Tarragona a Salou, km 5, 43481 La Pineda|+34977373080|http://www.campinglapineda.com/|3.2|1515|41.088364|1.182352|1
-5686150182260528992|Golden Costa Salou Adults Only|Hotel|Carrer del Vaporet, 2-4|+34977946666|https://www.goldenhotels.com/es/hotel-costa-salou/|4.5|1245|41.0657152|1.1775723|1
-6240242122553742586|SunClub Salou|Hotel|Carrer de la Ginesta, 3|+34977373032|http://www.sunclubsalou.com/|4.0|1052|41.0620715|1.1635207|1
-1225094446968689886|Aparthotel Four Elements Suites|Extended stay hotel|Carrer de la Torre Alta, 15|+34977351105|https://apolosuites.com/|3.7|834|41.0640767|1.1771818|1
-10752834804070863985|Estival Park Almaris|Hotel|Carrer del Camí del Racó, 17, 43481 La Pineda|+34977358050|https://www.estivalgroup.com/estival-park-almaris.html|4.0|800|41.069183|1.174652|1
-15006647395575736261|Festival Village Salou|Hotel;Resort hotel|Ctra. de la Costa, 61|+34977373056|http://www.festivalsalou.com/|4.1|799|41.0615863|1.1682501|1
-8765689021208802930|Hotel Ponient Vila Centric|Hotel|Av. de Ramon d'Olzina, 52, 43480 Vila-seca|+34977050828|http://www.hotelvilacentric.com/|4.1|2940|41.1078503|1.1474225|1
-13283757414491356217|Hotel Raval de la Mar|Hotel|Carrer de la Verge de la Pineda, 21, 43480 Vila-seca|+34977396124|https://www.hotelravaldelamar.com/|4.2|756|41.1103647|1.146148|1
+9960030920361798764|4R Miramar Calafell|Hotel|Rambla de la Costa Daurada, 1, 43820 Calafell|+34977694242|https://www.4rhotels.com/|4.0|2524|41.1878124|1.5779574|1
+16062646563276902263|Hotel Canada Palace|Hotel|Av. Mossèn Jaume Soler, 44, 43820 Calafell|+34977691500|http://www.hotelcanadapalace.es/|3.8|1902|41.1892982|1.5765167|1
+5787793650998230795|Hotel Apartamentos Solimar|Hotel;Apartment complex|Carrer de Vilamar, 79, 43820 Calafell|+34977691930|https://hotelapartamentosolimar.com/|4.2|1438|41.1881648|1.573917|1
+6380123360140237707|Hotel Antiga|Hotel;Catalan restaurant|Plaça de Catalunya, 29, 43820 Calafell|+34977690638|http://www.antiga.info/|4.1|823|41.2005904|1.5686509|1
+8409353046857364533|Akquaaa Boutique Hotel|Hotel;Restaurant|Av. Sant Joan de Déu, 119, 43820 Calafell|+34977692300|https://www.akquaaa.com/|4.5|611|41.1878632|1.5800543|1
+13025509433347659731|Hotel Salomé|Hotel|Carrer de Monturiol, 19, 43820 Calafell|+34977690100|https://hotelsalomecalafell.nl/|4.6|381|41.1883082|1.5730195|1
+5619650026804322651|Hotel Victoria|Hotel|Ctra. de Barcelona, 96-98, 43882 Segur de Calafell|+34977162008|http://www.hotelvictoria.cat/|3.8|259|41.1930505|1.6056481|1
+12421655870969745403|Apartaments Costa d'Or|Holiday apartment;Hotel|Carrer de Vilamar, 101, 43820 Calafell|+34977692100|http://www.hacostador.com/|4.1|210|41.1884231|1.5768375|1
+13456418457750585382|Star Bay Hotel|Hotel|Carrer de la Costa Daurada, 9, 43820 Calafell|+34645708090|https://hotelstarbay.com/|4.2|209|41.187339|1.565867|1
+12740237472992115027|Hostal Lleida|Hotel|Ctra. de Barcelona, 68, 43882 Segur de Calafell|+34977162177|http://www.hotellleidamam.com/|4.4|178|41.1922506|1.6027078|1

@@ -1,115 +1,52 @@
-1422232545082409325|Maradona|Restaurant;Cocktail bar|Carrer de Brussel·les, 6|+34977917398|https://www.blauboat.com/|4.6|3349|41.0722273|1.1452446|1
-2114338806351074389|Morabito Salou Restaurant & Cocktail|Restaurant|Passeig de Miramar, 34|+34977380971||4.7|2885|41.0754217|1.1252368|1
-18183272060421804180|Theatre Town|Restaurant;Cafeteria|Carrer de Barcelona, 43|+34977385773||4.4|2863|41.0793294|1.1309505|1
-7392755039524042623|SexyCat Restaurant & Karaoke|Restaurant;Cocktail bar;Karaoke bar|Carrer de Bilbao, 8|+34977381438|https://www.blauboat.com/|4.5|2445|41.0722467|1.1457136|1
-1806671671823037855|Burger King Salou Jaume I|Fast food restaurant;Hamburger restaurant|Passeig de Jaume I, 21|+34977350375|https://www.burgerking.es/|3.9|4417|41.0748476|1.1394562|1
-11832560863635534994|Burger King Salou Montblanc|Fast food restaurant;Hamburger restaurant|Carrer de Montblanc, 30|+34977354462|https://www.burgerking.es/|4.0|4054|41.0713844|1.1495743|1
-7770279577456012196|El Raconet d'en Manel|Restaurant|Carrer de Colón, 23A|+34877238210|https://elrinconcitogroup.com/|4.6|2005|41.0698988|1.1452416|1
-17335270578234299542|La Goleta Salou|Seafood restaurant;Mediterranean restaurant|Carrer de la Gavina, 2|+34977383566|http://lagoletasalou.com/|4.4|1861|41.0681635|1.149396|1
-11251114143152026983|Restaurant Moss Salou|Mediterranean restaurant;Cocktail bar;Tapas bar|Carrer de Barcelona, 34|+34977381465|http://www.restaurantemoss.es/|4.2|1848|41.0790515|1.1314601|1
-12515227595082154324|Restaurante El Recreo|Pizza restaurant;Italian restaurant;Tapas bar|Carrer de París, 2|+34698486062||4.9|1827|41.0756468|1.1365172|1
-11688055153345782395|Tabaré Gastrobar|Restaurant|Via Roma, 2|+34877401638|https://tabaresalou.com/|4.7|1794|41.078617|1.1304093|1
-14764954450225307463|Boquet Restaurant|Restaurant|Carrer de Berenguer de Palou, 9|+34977002043|http://boquet.carrd.co/|4.6|1781|41.0803515|1.1319015|1
-155444013592211592|Cafè Central Salou|Cafeteria;Cocktail bar;Ice cream shop|Passeig de Miramar, 91|+34977380000|http://www.cafecentralsalou.com/|4.2|1702|41.0742936|1.1179803|1
-14536547936461304848|Restaurant Blue Monkey|Asian restaurant;Sushi restaurant;Cocktail bar|Via Augusta, 8|+34877654952|https://bluemonkeysalou.com/es_es/|4.2|1677|41.0793767|1.1314389|1
-7453134599044890802|Bar Restaurante Aragón|Spanish restaurant;Bar;Mediterranean restaurant|Carrer Major, 36|+34977380668|http://www.barrestaurantearagon.com/|4.0|1650|41.076217|1.1377104|0
-4719331086458058767|Mesón del Segoviano|Castilian restaurant;Spanish restaurant|Via Augusta, 3|+34877017228|https://segoviano.carrd.co/|4.6|1464|41.0794532|1.13059|1
-9505175239182401705|Telepizza Salou|Pizza restaurant;Fast food restaurant|Carrer Major, 26|+34977166766|https://www.telepizza.es/|3.8|1347|41.07637|1.1364059|1
-1401875885921854754|Restaurant Sakura|Japanese restaurant;Sushi restaurant|Carrer de Barbastre, 13|+34977351868|https://sakurasalou.com/|4.1|1157|41.0741657|1.1467895|1
-10224141326502025197|Paioli|Mediterranean restaurant;Bar & grill|Carrer Major, 3|+34977380915||4.1|1156|41.0763356|1.1326231|1
-8459553759032408452|Bar Restaurant Ocean City|Bar & grill;Mediterranean restaurant;Tapas bar|Passeig de Jaume I, 20|+34977469649||4.0|1149|41.0736975|1.1388441|1
-11589712737073637864|Emporio Gastronómico|Pizza restaurant;Italian restaurant|Carrer de Berenguer de Palou, 7|+34656758587|https://tucarta.wixsite.com/emporio|4.8|1144|41.0801768|1.1318451|1
-10391009404817751910|La Venus de Pepe|Italian restaurant;Pizza restaurant;Mediterranean restaurant|Carrer de la Ciutat de Reus, 4|+34977350119||4.5|1114|41.0797049|1.13021|1
-6340402097487804682|Restaurant Córcega|Grill;Mediterranean restaurant|Carrer Major, 31|+34977383951|https://www.corcegarestaurant.com/|4.3|1113|41.0765914|1.138257|1
-7137566936050364947|Sama Sama Veggie|Vegetarian restaurant;Cafeteria;Brunch restaurant|Carrer d'Aragó, 8|+34640652464|https://linktr.ee/samasama.salou|4.8|1078|41.0784987|1.1307063|1
-17023562360814340824|Zebra Park|Pizza restaurant;Playground|Carrer de Barcelona, 85|+34695124901|https://zebraparksalou.com/|4.4|1071|41.084252|1.1322637|1
-13054551900781068514|Carele Restaurant (La Taverna)|Mediterranean restaurant|Plaça de la Província, 8|+34977381885|https://restaurantcarele.eatbu.com/|4.6|1057|41.0760549|1.1246583|1
-10362122374683150996|La Tortillita|Spanish restaurant|Carrer d'Escaladei, 2|+34977384564||4.5|1043|41.081058|1.130754|1
-2234802380632648897|Restaurante Poc a Poc|Belgian restaurant;French steakhouse restaurant|Carrer de la Verge del Pilar, 9|+34645533682||4.6|1015|41.074439|1.1437875|1
-17682565927637793079|Restaurant Cook and Travel|Mediterranean restaurant;Bar & grill|Carrer de Llevant, 5|+34977350707|http://www.restaurantcookandtravel.es/|4.5|970|41.0767708|1.1325285|1
-6646255291129570712|Captain Jack Family Bar & Mini Golf|Miniature golf course;Restaurant;Ice cream shop|Carrer de Carles Buïgas, 67|+34877004596|https://bmonkey.es/capitan-jack-by-blue-monkey/|4.1|963|41.07121|1.151711|1
-13342108344581099115|Oliver's Restaurant|Restaurant|Carrer Major, 68|+34619260336||4.4|939|41.0748457|1.1441112|1
-4422806744677891175|Restaurant Acantilados|Mediterranean restaurant;Seafood restaurant;Tapas bar|Carrer de Colón, 23|||4.4|910|41.0701163|1.1452244|1
-17579411563734762127|Di Mare Beach|Gastropub;Lounge|Platja de Llevant, Carrer de Colón, s/n|+34629977425||4.1|889|41.0725055|1.1435972|0
-14163334145777634361|The Dubliner|Irish restaurant;Irish pub|Autovia de Tarragona a Salou, 6|||4.4|850|41.0766029|1.1452288|1
-14387141560145395681|Taco Bell Salou|Fast food restaurant;Mexican restaurant|Av. del Principat d'Andorra|+34977916204|http://tacobell.es/|3.9|850|41.0734478|1.1444206|1
-15280361756857194844|El Trasto Taberna|Tapas bar;Spanish restaurant;Tavern|Carrer Autovia de Salou, 6|+34977351224|https://www.eltrastotaberna.com/|4.3|845|41.0765519|1.1454253|1
-16725194525473119038|Thalassa Restaurant|Mediterranean restaurant;Seafood restaurant;Tapas restaurant|Espigó del Moll, Port de Salou|+34977351113||3.8|774|41.0743818|1.1321253|1
-6909713217765090545|The GrapeVine|British restaurant;Indian restaurant;Tapas restaurant|Plaça d'Europa, 5|+34977104915||4.4|634|41.0766708|1.1436324|1
-3493607444979036975|Pollastres Maya|Chicken restaurant;Takeout restaurant|Carrer Major, 56|+34977382799|http://www.pollosmaya.com/|3.6|621|41.0753974|1.1424737|1
-16455766596563207207|El Piano|Restaurant|Carrer de la Ciutat de Reus, 1|+34697646474||4.8|616|41.0796667|1.1298788|1
-11245124857618598264|La Gaviota|Spanish restaurant;Mediterranean restaurant;Tapas restaurant|Carrer de Madrid, 9|+34977380059||4.5|608|41.0756266|1.1387691|1
-14177655349385208719|La Teca Salou|Mediterranean restaurant;Tapas restaurant;Wine bar|Carrer de la Ciutat de Reus, 28|+34652322513|http://latecasalou.eatbu.com/|4.7|586|41.0822108|1.1303211|1
-2530980718072774245|Catalunya 92 Bar Restaurant|Restaurant;Bar;Indian restaurant|Carrer del Vendrell, 16|+34631879505|https://restaurantecatalunya92.com/|4.4|582|41.0695244|1.1539499|1
-6978639025452519205|Bufacaldos Restaurant|Mediterranean restaurant;Rice restaurant;Seafood restaurant|Passeig de Miramar, 40|+34613005002||4.5|582|41.0752753|1.124279|1
-10099428831333837965|Honolulu Poke Salou|Hawaiian restaurant|Carrer de Joan Miró, 2|+34691359074|http://www.honolulupoke.es/|4.6|523|41.0758171|1.130851|1
-4477577786619909216|Las Villas|Restaurant|Carrer de París, 11|+34649280399||4.8|523|41.0762012|1.136132|1
-18064093798822858165|La Finezza|Italian restaurant;Pizza restaurant|Carrer de Barcelona, 43|+34977381534||4.4|486|41.0792389|1.131002|1
-7972972138371368731|Restaurant Delfín|Seafood restaurant;Rice restaurant|Passeig de Miramar, 91|+34977385467||4.4|484|41.0742155|1.1177288|1
-2426299067046503256|Malapécora|Mediterranean restaurant;Tapas bar|Via Augusta, 14|+34977383413|https://www.bandarra43840.com/|3.8|481|41.0794043|1.1323453|1
-12828198512798551197|El Totxo Tavern|Tapas bar;Restaurant|Carrer de Barcelona, 40|+34977105888||4.1|470|41.0797176|1.1312355|1
-10174570238574383327|Playa Mero|Mediterranean restaurant;Seafood restaurant|Platja dels Capellans|+34630221034|https://lagoletasalou.com/chiringuito/|4.3|451|41.0687472|1.1491388|1
-8411322027213002662|El Jamón Bar Restaurante|Tapas bar;Mediterranean restaurant|Carrer de València, 14|+34613305056||4.4|438|41.0770333|1.130928|1
-8621073151718800784|Houdini's Attic|Restaurant|Espigó del Moll, s/n|+34977380940|http://houdinisattic.com/|4.5|425|41.0748844|1.1323664|1
-3881919589709977671|Taj Mahal Indian Restaurant|Indian restaurant;Halal restaurant;Pakistani restaurant|Carrer d'Amposta, 9||https://tajmahalindianrestaurantsalouct.com/|4.4|387|41.071422|1.1497386|1
-17317244606420909906|Puto Churro|Churreria;Chocolate cafe|Plaça de Catalunya, 4|+34614870303|https://www.putochurro.com/|4.9|366|41.0763681|1.1399448|1
-4364615457652301830|Petit Racó|Mediterranean restaurant|Carrer de la Ciutat de Reus, 6|||4.5|343|41.0799928|1.1302011|1
-9259802754993812746|Bombay Break Taco|Halal restaurant;Restaurant|Carrer de València, 10|+34612579672||4.4|338|41.0770331|1.1309681|1
-14330609970536679232|Antalya Tacos Pizza Kebab|Kebab shop;Takeout restaurant|Carrer de València, 4|+34612579672||4.3|335|41.0770552|1.1311458|1
-12809250280662629155|El Rincón del Valle|Restaurant|Carrer Major, 52|+34977384514||4.3|334|41.0758153|1.142|1
-13415786791634154776|Restaurant Cano|Bar & grill;Restaurant|Carrer de València, 60|+34977381115||4.1|315|41.0761199|1.1244588|1
-5659091961998695092|Restaurant El Aljibe|Mediterranean restaurant|Plaça de la Província, 8|+34977384621||4.6|304|41.0760549|1.1246583|1
-17126867059387856625|Bar La Masía|Tapas bar;Restaurant|Carrer de Carles Buïgas, 62|+34671193809||4.6|294|41.0698963|1.1542437|1
-14959297181530727280|La Sangria Bar & Grill|Restaurant|Carrer de Carles Buïgas, 26|+34600825120||4.2|292|41.0719261|1.1488346|1
-8177201484230150142|Wissler Salou|Hamburger restaurant;Bar;American restaurant|Carrer de Murillo, 5|+34679600383|https://www.wissler-spain.com/|4.5|275|41.0728617|1.1499411|1
-9797917486402160168|Royal Victoria|Restaurant|Passeig de Miramar, 40|+34631182214||4.7|269|41.0753093|1.1245601|1
-11295504180760845862|Potter's Bar Restaurant|Restaurant;Bar|Carrer de la Burguera, 2|+34681888787||4.2|236|41.0779652|1.1435213|1
-14750701181876261138|Pizza Metro Venus|Pizza restaurant|Plaça de Venus, 2|+34977385696|http://www.pizzeriametro.com/|4.3|219|41.074826|1.1183412|1
-18304928629917943940|El Sabor|Restaurant;Bar|Carrer de Barcelona, 48|+34661151569||4.1|215|41.0806837|1.1312269|1
-5472070148860458585|Mnudo Restaurant|Restaurant|Passeig de Miramar, 6|+34603295798||4.6|211|41.0756207|1.1305893|1
-15799216109860429057|Bluüma Beach Bar|Mediterranean restaurant|Platja de Llevant, Passeig de Jaume I, s/n|+34654774116|https://bluumasalou.com/es/|4.7|204|41.0739718|1.1358328|1
-1976786694294127380|The Corra Linn|Restaurant|Carrer de París, 5|+34977755996||4.4|183|41.0755886|1.1365421|0
-3124965229820006697|La Sardineta Salou|Mediterranean restaurant;Seafood restaurant|Carrer de Colón, 23F|+34695604470|https://www.lasardineta.com/|4.3|177|41.0699448|1.1451343|1
-10512406526529779533|Samui Salou|Hamburger restaurant;Tapas restaurant|Carrer de Serafí Pitarra, 7|+34614728466|http://samui-salou.eatbu.com/|4.8|174|41.0720843|1.1514742|1
-3709118190961102159|La Brisa de Salou|Restaurant;Breakfast restaurant|Passeig de Miramar, 3|+34661405547||4.5|172|41.0754036|1.1310664|1
-6418799538643170184|La Taska GastroBar|Tapas restaurant|Via Roma, 22|+34877028050||4.7|150|41.079328|1.135181|1
-2134420398911996393|Plaza Nexum|Cafe;Breakfast restaurant;Bakery|Av. de Pau Casals, 19|+34617995235||4.4|185|41.0843093|1.1257385|1
-5744179926834471351|Coffee Break Salou|Cafeteria;Brunch restaurant;Bakery|Carrer de Berenguer de Palou, 5|+34977352550|https://coffeebreaksalou.webflow.io/|4.7|1159|41.0798022|1.1319593|1
-9248718593481064062|El Pòsit de La Pineda|Mediterranean restaurant;Seafood restaurant|Plaça de Manuel de Falla, 2, 43481 La Pineda|+34877266464|https://www.elposit.com/|4.8|5506|41.0794554|1.1844546|1
-3413100075509711429|Restaurant Dorado|Mediterranean restaurant;Seafood restaurant;Rice restaurant|Passeig de Pau Casals, 71, 43481 La Pineda|+34977370947|http://www.restaurantedorado.com/|4.3|2620|41.0741639|1.18045|1
-12029087811983377004|La Tagliatella La Pineda|Italian restaurant;Pizza restaurant|Passeig de Pau Casals, 55, 43481 La Pineda|+34977373018|https://www.latagliatella.es/|3.8|2576|41.0703842|1.1780402|1
-14366210228835973941|Mix La Pineda|Mediterranean restaurant;Sushi restaurant;Tapas restaurant|Carrer dels Muntanyals, 5, 43481 La Pineda|+34977371562|http://www.mixlapineda.com/|4.4|2163|41.0681106|1.1767419|1
-16428620468696953882|La Casa Nostra|Pizza restaurant;Italian restaurant|Passeig de Pau Casals, 104, 43481 La Pineda|+34615777040||4.2|1988|41.0789938|1.1835857|1
-17610230558135264872|Hamburguesería Oh la la|Hamburger restaurant;American restaurant|Carrer d'Enrico Caruso, 12, 43481 La Pineda|+34977371507|http://www.hamburgueseriaohlala.com/|4.7|1857|41.0771106|1.1799071|1
-12592746651515001728|Taberna Vasca|Tapas bar;Basque restaurant|Carrer d'Amadeu Vives, 36, 43481 La Pineda|+34977372335|http://latabernavasca.es/|4.0|1425|41.0827244|1.183729|1
-7762577599180909417|Restaurant La Traviata|Italian restaurant;Pizza restaurant|Passeig de Pau Casals, 141, 43481 La Pineda|+34977370727||4.0|1324|41.0831085|1.1835783|1
-16814077699569033986|Casa Arturo|Tapas bar;Pizza restaurant|Carrer de Marcos Redondo, 9, 43481 La Pineda|+34624053023||4.6|1271|41.0753799|1.1791118|1
-18282460427255655449|Fit & Fat by Martin's|Catalonian restaurant;Breakfast restaurant|Carrer de Marcos Redondo, 22, 43481 La Pineda|+34977915916||4.8|1189|41.0771374|1.1768914|1
-13224208863613189898|Wissler La Pineda|Hamburger restaurant;Bar|Ctra. de la Costa, 80|+34681335335|https://www.wissler-spain.com/la-pineda/|4.5|1165|41.0653458|1.1766773|1
-17837900160323572393|Braseria Jacko Grill|Brasserie;Grill|Carrer de Montserrat Caballé, 1, 43481 La Pineda|+34653378164||4.4|1108|41.0770233|1.1811675|1
-535661994141614681|Restaurante Che del Mar|Seafood restaurant;Mediterranean restaurant|Passeig de Pau Casals, 76, 43481 La Pineda|+34620241901||4.2|1026|41.0753598|1.1818298|1
-260254026377238506|Restaurante Cap Salou|Mediterranean restaurant;Rice restaurant|Carrer de la Punta del Cavall, 11|+34977370030||4.1|927|41.0602692|1.1642931|1
-16341738328447944976|Restaurant El Pirata|Restaurant|Carrer de la Cella, 1|+34877402030||4.2|915|41.0646128|1.1782223|1
-5449199503733714214|Soma Bistro La Pineda|Vegetarian restaurant;Restaurant|Passeig de Pau Casals, 51, 43481 La Pineda|+34664552635|http://www.somabistrolapineda.com/|4.4|889|41.0718308|1.1791503|1
-5447193483323941577|Restaurant Ocean La Pineda|Mediterranean restaurant;Seafood restaurant;Rice restaurant|Passeig de Pau Casals, 45, 43481 La Pineda|+34977371078|https://oceanlapineda.com/|3.6|850|41.0689681|1.1773793|1
-9606807285209214541|Route 66 Cap Salou|American restaurant;Bar|Carrer de la Punta del Cavall, 13|+34678696655||4.3|847|41.0598606|1.1647468|1
-4411265218085161118|Il Fornetto da il Gelato|Mediterranean restaurant;Ice cream shop|Passeig de Pau Casals, 53, 43481 La Pineda|+34977372496|https://ilfornetto.es/|4.4|784|41.0705777|1.1781343|1
-1004331728877472172|La Terracita|Mediterranean restaurant;Spanish restaurant|Carrer d'Amadeu Vives, 35, 43481 La Pineda|+34977370870||4.3|777|41.0824021|1.1826906|1
-2413880708669636146|Restaurant 4 Carreteres|Barbecue restaurant;Catalonian restaurant|A-7, km 1150, 43480 Vila-seca|+34977393935|https://www.restaurante4carreteras.es/|4.1|5833|41.1031691|1.1294196|1
-6628365032204706414|Restaurant Melvin|Mediterranean restaurant;Tapas bar|Av. de l'Alcalde Pere Molas, 6, 43480 Vila-seca|+34977396346|http://www.restaurantemelvin.com/|4.1|4462|41.1063508|1.1490964|1
-11185112876755277119|El Pati & Grill|Pizza restaurant;Tapas bar|Av. de la Generalitat, 56, 43480 Vila-seca|+34977395815|http://entretapasypizzas.com/|4.2|3692|41.1127234|1.1424196|1
-1094247813827963393|Theatre Village Vila-seca|Restaurant|Raval de la Mar, 43480 Vila-seca|+34877076429|https://www.grupotheatre.com/|4.5|2646|41.1065961|1.1485106|1
-14447746201956148840|Spaghetti House|Italian restaurant;Pizza restaurant|Carrer de Josep M. Folch i Torres, 4, 43480 Vila-seca|+34877059689|http://www.spaghettihouse.es/|4.4|2450|41.1061998|1.1485601|1
-7503588328152785272|Restaurant Can Robles|Mediterranean restaurant|Parc de la Riera, local 1-2, 43480 Vila-seca|+34663232262||4.1|1303|41.1083325|1.1452369|1
-7194508968213388444|La Taberna de Misti|Bar & grill;Mediterranean restaurant|Av. de l'Alcalde Pere Molas, 19, 43480 Vila-seca|+34877060302||4.4|1227|41.1046303|1.1508805|1
-10939094749360663478|L'Oficina|Bar & grill;Hamburger restaurant;Tapas bar|Plaça de l'Església, 43480 Vila-seca|+34622391050|https://www.wearelaofi.com/|4.1|1177|41.1116106|1.1449159|1
-18435196195120471660|Chai Vila-seca|Indian restaurant|Plaça dels Països Catalans, 2, 43480 Vila-seca|+34977392814|http://www.chaiindiancuisine.com/vilaseca/|4.8|976|41.1074205|1.1484886|1
-11552377542341129281|Umami Sushi|Japanese restaurant;Sushi restaurant|Carrer d'Ausiàs Marc, 4, 43480 Vila-seca|+34877012531||4.6|965|41.1068524|1.1502208|1
-10197906056261363183|Can Tabares Taperia|Tapas restaurant;Mediterranean restaurant|Av. de Ramon d'Olzina, 9, 43480 Vila-seca|+34877211754||4.6|928|41.1082091|1.1429103|1
-7440696324278261826|Las Mil y Una Hamburguesería Gourmet|Hamburger restaurant|Carrer d'Ausiàs Marc, 4, 43480 Vila-seca|||4.4|881|41.106804|1.1502676|1
-8993130900250677753|Restaurant La Poma|Catalonian restaurant;American restaurant|Av. de l'Alcalde Pere Molas, 6, 43480 Vila-seca|+34977396703|https://www.restaurantlapoma.es/|4.5|769|41.1062507|1.1491872|1
-10623119809089889232|Preet Restaurant|Indian restaurant;Kebab shop|Av. de Ramon d'Olzina, 89, 43480 Vila-seca|+34977101591|https://preetrestaurante.com/|4.4|707|41.1095822|1.1528936|1
-1212316626593074561|Braseria Antígona|Grill;Restaurant|Av. de Ramon d'Olzina, 2, 43480 Vila-seca|+34977376251|http://www.braseriaantigona.com/|4.4|684|41.1078101|1.1420476|1
-10485420894422255135|Rampers Cocina Freestyle|Pizza restaurant;Hamburger restaurant|Carrer de Josep M. Folch i Torres, 4, 43480 Vila-seca|+34877440078|http://www.rampers.es/|4.5|629|41.1060867|1.1483916|1
-2998078928240608799|Bon Dia Maria|Mediterranean restaurant|Carrer d'Ausiàs Marc, 4, 43480 Vila-seca|||4.0|543|41.1069365|1.1501324|1
-7365774745763586632|Nueva Época|Chinese restaurant|Carrer de les Eres Altes, 6, 43480 Vila-seca|+34977396493||4.4|462|41.1076103|1.145405|1
+2566824160122223592|McDonald's Calafell|Fast food restaurant|Ctra. C-31, km 56, 43820 Calafell|+34977690034|https://mcdonalds.es/|3.7|3909|41.1917|1.59214|1
+3402705786048041228|La Tagliatella Calafell|Italian restaurant;Pizza restaurant|Av. Sant Joan de Déu, 85, 43820 Calafell|+34977699658|https://www.latagliatella.es/|4.2|3647|41.1872893|1.5742503|1
+16742549917548784796|Pizzeria Giuseppe|Pizza restaurant;Italian restaurant;Mediterranean restaurant|Pg. Marítim Sant Joan de Déu, 43820 Calafell|+34977694664|http://www.pizzeriagiuseppecalafell.com/|4.1|2944|41.187024|1.570515|1
+10629832578158893255|Gelateria La Valenciana|Ice cream shop|Av. Sant Joan de Déu, 91, 43820 Calafell|+34977692710|http://www.lavalenciana-calafell.com/|4.2|2879|41.1873856|1.5749928|1
+13201404137137711942|Restaurant l'Àncora|Mediterranean restaurant;Rice restaurant;Seafood restaurant|Av. Sant Joan de Déu, 2, 43820 Calafell|+34977694777|https://restaurante.covermanager.com/restaurant-lancora/|4.2|2495|41.1865666|1.5673685|1
+10840444227076179121|Bar Restaurant Emperador|Restaurant;Cafe;Spanish restaurant|Carrer Segura, 2, 43882 Segur de Calafell|+34977162550|http://www.restaurantemperador.com/|4.3|2200|41.1930156|1.6102572|1
+3844146301209810323|Hollywood Beach Burger Cocktail|Restaurant;American restaurant;Cocktail bar;Hamburger restaurant|Av. Sant Joan de Déu, 38, 43820 Calafell|+34977699629|http://hollywoodbeach.es/|4.4|1966|41.1869374|1.5700416|1
+1887236004209097873|Restaurant Claudi|Italian restaurant;Mediterranean restaurant;Pizza restaurant|Carrer de Carmen Desvalls, 12, 43882 Segur de Calafell|+34977159088||4.2|1857|41.1907803|1.6027764|1
+13519104019159465373|Restaurant Posta de Sol|Restaurant;Steak house|Passeig Marítim de Sant Joan de Déu, s/n, 43882 Segur de Calafell|+34977164991|https://restaurantepuestadelsol.com/|4.3|1772|41.189286|1.6049895|1
+13099215625318307670|La Porketa|Rice restaurant;Mediterranean restaurant|Carrer Mallorca, 8, 43820 Calafell|+34977695742|https://www.laporketa.com/|4.5|1688|41.18726|1.570817|1
+11796176944094772921|El Veler de Calafell|Restaurant;Fish restaurant;Mediterranean restaurant;Rice restaurant|Av. Sant Joan de Déu, 63, 43820 Calafell|+34977075592|https://mirestaurante.app/el-veler-de-calafell|4.5|1582|41.1870357|1.572039|1
+8303012846731494730|Restaurante Milán Calafell|Italian restaurant;Restaurant|Carrer d'Àngel Guimerà, 7, 43820 Calafell|+34977695719|https://www.restaurantemilancalafell.es/|4.2|1580|41.1880142|1.57507|1
+7472163541953024678|Guingueta Manolo|Mediterranean restaurant;Tapas bar|Carrer del Manzanares, 2, 43882 Segur de Calafell|+34977672056||4.1|1562|41.1909411|1.61276|1
+6645937855657093656|Amazonia|Restaurant;Mediterranean restaurant|Passeig Marítim de Sant Joan de Déu, 43882 Segur de Calafell|||3.9|1540|41.1894021|1.6049775|1
+6707295197406448616|A Cucina 'e Gino|Pizza restaurant;Italian restaurant|Av. Sant Joan de Déu, 22, 43820 Calafell|+34977696491|http://www.ginocalafell.com/|4.0|1532|41.1867196|1.5689378|1
+552538199711194574|Restaurant Òscar|Restaurant;Mediterranean restaurant|Passeig Marítim de Sant Joan de Déu, 236, 43882 Segur de Calafell|+34977164842||3.5|1512|41.1903291|1.6062818|1
+8603047256795239145|Restaurant Masia de la Platja|Catalan restaurant;Tapas restaurant|Carrer de Vilamar, 67, 43820 Calafell|+34977691341|https://masiadelaplatja.com/|4.3|1388|41.1878968|1.5730299|1
+475201418564479411|Oroma Cafè i Esmorzar|Cafe;Breakfast restaurant;Brunch restaurant|Av. Sant Joan de Déu, 35, 43820 Calafell||https://oromacoffee.com/|4.5|1350|41.1869621|1.5697967|1
+2298857811385394773|Restaurant Ca l'Emma|Catalan restaurant;Mediterranean restaurant|Carrer de Vilamar, 89, 43820 Calafell|+34664396044||4.0|1343|41.188174|1.575122|1
+6057587216792986639|L'Espineta|Restaurant;Tapas bar;Cocktail bar|Av. Sant Joan de Déu, 3, 43820 Calafell|+34977693700||4.8|1330|41.1865263|1.5675399|1
+1255227683723430112|Saborea|Restaurant;Tapas bar|Passeig Marítim de Sant Joan de Déu, 231, 43882 Segur de Calafell|+34977175380|http://saborea.net/|3.9|1321|41.1902778|1.6052778|1
+9211240483624074851|Duval|Restaurant;Mediterranean restaurant|Carrer de Montserrat, 32, 43820 Calafell|+34977693903|http://www.duval.restaurant/|4.5|1275|41.1882216|1.572225|1
+6671918645455349067|La Mar de Fons|Mediterranean restaurant|Av. Sant Joan de Déu, 12, 43820 Calafell|+34977692237|https://restaurante.covermanager.com/la-mar-de-fons/|4.3|1234|41.186634|1.5680934|1
+1003730152247794741|Bella Venezia Bar Restaurant|Spanish restaurant;Bar & grill;Tapas restaurant|Av. Sant Joan de Déu, 96, 43820 Calafell|+34977690719||3.7|1090|41.1874424|1.5757782|1
+5603147651865774145|Tikka|Indian restaurant|Av. Sant Joan de Déu, 72, 43820 Calafell|+34602839391||4.2|1089|41.1871409|1.5730015|1
+4087807115486511754|Restaurant Llamas|Mediterranean restaurant;Catalan restaurant|Av. Espanya, 92, 43882 Segur de Calafell|+34977160844||4.4|1076|41.1995019|1.5992197|1
+13419713352649547706|La Patrona Calafell|Mexican restaurant;Taco restaurant|Carrer Mallorca, 5, 43820 Calafell|+34977338704||4.7|1017|41.187273|1.570614|1
+4632795965769722066|La Bodegueta del Pa Torrat|Brasserie;Spanish restaurant|Carrer de Montserrat, 20, 43820 Calafell|+34977695552|https://restaurantepatorratcalafell.com/|4.0|981|41.1879532|1.5723815|1
+18322915951769478159|Restaurant Les Brases Calafell|Restaurant;Mediterranean restaurant|Carrer de Montserrat, 21, 43820 Calafell|+34654839297|https://lasbrasasdecalafell.com/|4.4|915|41.188071|1.5721528|1
+478383154933782660|La Nocciola Calafell|Ice cream shop;Cafeteria;Creperie|Carrer de Sant Pere, 1, 43820 Calafell|+34679296531|https://lanocciolacalafell.com/|3.7|909|41.18682|1.5695529|1
+16241998257379884850|Conrad's|Restaurant;Mediterranean restaurant|Carrer de Vilamar, 6, 43820 Calafell|+34977782726||4.2|838|41.1874371|1.5699264|1
+6579966580613468565|Monsoon Beach|Indian restaurant;Pub;Tapas bar|Av. Sant Joan de Déu, 97, 43820 Calafell|+34631757926||4.2|832|41.187463|1.575958|1
+3294857413767154868|Sushi 2 Segur de Calafell|Japanese restaurant|Passeig Marítim de Sant Joan de Déu, 233, 43882 Segur de Calafell|+34977164294|http://sushiprimero.es/|4.1|781|41.1902857|1.6056007|1
+903453648426530100|Restaurant La Barca de Ca l'Ardet|Restaurant;Mediterranean restaurant;Spanish restaurant|Carrer de la Marinada, 2, 43820 Calafell|+34977691559|http://www.labarcadecalardet.com/|4.6|762|41.1925926|1.5892682|1
+4539275485233394485|Punto de Encuentro|Restaurant;Tapas bar|Av. Sant Joan de Déu, 56, 43820 Calafell|+34977691949||4.2|761|41.1870955|1.5714983|1
+13963112538632674898|Frankfurt Pipol|Hamburger restaurant;Fast food restaurant|Av. de Barcelona, s/n, 43820 Calafell|||3.9|755|41.192032|1.5924692|1
+1746508575637211853|La Gondola|Italian restaurant;Cocktail bar;Pizza restaurant|Port de Segur, local N1, 43882 Segur de Calafell|+34678990280||3.0|751|41.1892891|1.6071177|1
+10098368754825184193|La Vermuteria del Mar|Tapas bar;Vermouth bar|Carrer Mallorca, 16, 43820 Calafell|+34977177136|https://vermuteriadelmar.com/|4.1|739|41.1874498|1.570769|1
+1352471302613467128|Pizzicata Calafell|Pizza restaurant;Tapas restaurant|Av. Sant Joan de Déu, 94, 43820 Calafell|+34977695666|https://www.pizzicatacalafell.com/|4.4|739|41.1874197|1.5754417|1
+11995371664939782034|Wasabi Calafell|Japanese restaurant;Sushi restaurant|Av. Sant Joan de Déu, 14, 43820 Calafell|+34977692925||4.2|727|41.186736|1.5682343|1
+8335539004984000449|Giovanni Restaurant|Mediterranean restaurant;Cafe|Plaça Mediterrani, 43882 Segur de Calafell|+34977160124||3.9|720|41.1936157|1.6057097|1
+17626237363702187018|Can Vicenç|Cafeteria;Bakery;Coffee shop|Passeig Marítim, 149, 43882 Segur de Calafell|+34977673679|http://www.canvicenc.com/|3.6|712|41.1902285|1.605063|1
+13829916320914290695|Restaurant Gran Muralla|Chinese restaurant|Carrer Mallorca, 6, 43820 Calafell|+34977694771||4.4|709|41.1872151|1.5708284|1
+12647178194352948509|EGO Hamburgueseria|Hamburger restaurant|Carrer del Carme, 25, 43820 Calafell|+34629948832||4.7|683|41.1879427|1.5713304|1
+537013252758146806|Il Peccato di Mangiare|Italian restaurant;Pizza restaurant|Carrer d'Antoni Artigas, 1, 43820 Calafell|+34689455242||4.7|679|41.1875608|1.5741422|1
+17656165256071346162|Foix del Port Restaurant & Billar|Restaurant;Mediterranean restaurant|Port de Segur, s/n, 43882 Segur de Calafell|+34685483738||3.8|664|41.1872976|1.6060958|1
+14192542474458284176|Restaurant Vell Papiol|Seafood restaurant;Catalan restaurant|Carrer de Vilamar, 30, 43820 Calafell||http://www.vellpapiol.com/|4.3|663|41.187616|1.571313|1
+17956627395393774048|Restaurant La Concha|Restaurant;Mediterranean restaurant|Carrer del Rin, 10, 43882 Segur de Calafell|+34977164321||4.1|660|41.1909592|1.6047244|1
+4461110182454098137|Lliga Naval de Segur|Restaurant;Pizza restaurant|Passeig Marítim de Sant Joan de Déu, 254, 43882 Segur de Calafell|+34877232703||3.8|654|41.1906967|1.610222|1
+14669937346048099347|Amazonia Restaurante|Restaurant;Steak house|Port de Segur, porta 9H, 43882 Segur de Calafell|+34977159022||4.3|639|41.189448|1.6049939|1
+6339199688754350524|Bella Mar Bar Restaurante|Restaurant;Mediterranean restaurant|Av. Sant Joan de Déu, 97, 43820 Calafell|+34977690719||4.4|635|41.1874476|1.5758826|1
+716053951057168687|Playa Mágica|Restaurant;Bar|Passeig Marítim de Sant Joan de Déu, 193, 43882 Segur de Calafell|+34623365357||4.0|635|41.1896349|1.5975838|1

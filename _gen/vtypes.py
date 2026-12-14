@@ -1,5 +1,15 @@
 # Google primary category -> (es, ca, en) noun phrase with article style "un/una"
 T={
+'Garden center':('un centro de jardinería', 'un centre de jardineria', 'a garden centre'),
+'Bicycle store':('una tienda de bicicletas', 'una botiga de bicicletes', 'a bicycle shop'),
+'Sailing school':('una escuela de vela', 'una escola de vela', 'a sailing school'),
+'Mexican restaurant':('un restaurante mexicano', 'un restaurant mexicà', 'a Mexican restaurant'),
+'Electronics store':('una tienda de electrónica', 'una botiga d’electrònica', 'an electronics shop'),
+'Store':('una tienda', 'una botiga', 'a shop'),
+'Sports school':('una escuela de deportes', 'una escola d’esports', 'a sports school'),
+'Marina':('un puerto deportivo', 'un port esportiu', 'a marina'),
+'Boat dealer':('un concesionario náutico', 'un concessionari nàutic', 'a boat dealer'),
+
 'Restaurant':('un restaurante','un restaurant','a restaurant'),
 'Bar':('un bar','un bar','a bar'),
 'Psychologist':('una consulta de psicología','una consulta de psicologia','a psychology practice'),

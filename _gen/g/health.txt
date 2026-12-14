@@ -1,31 +1,28 @@
-11686850352004838568|Clínica Dental San Pedro Salou|Dental clinic;Dentist;Orthodontist|Via Augusta, 5|+34601995899|http://sanpedrodental.es/|4.9|711|41.0795539|1.1308102|1
-5399628040418689278|Luve Dental|Dentist;Dental clinic;Orthodontist|Carrer de l'Església, 20|+34977006293|https://luvedental.com/|5.0|693|41.0760576|1.1302718|1
-10485597181308755200|Centre Mèdic Salou (Tredic)|Medical Center;Doctor|Via Roma, 11|+34977352235|https://centremedictredic.com/|2.8|417|41.0791534|1.1323526|1
-10175574085387288464|Consulta Ricardo Serra|Physical therapist;Acupuncture clinic|Espigó del Moll, s/n|+34687937720|https://www.ricardoserra.com/|5.0|334|41.0748552|1.1323691|1
-10353336498735452078|Centre Veterinari Salou|Veterinarian|Carrer de Maria Castillo, 2A|+34977350372|https://centreveterinarisalou.com/|4.6|277|41.0799941|1.1294162|1
-1972494304039516809|Clínica Veterinària Godall|Veterinarian;Pet groomer|Carrer del Francolí, 3|+34977947970|http://www.godallveterinaris.com/|4.8|262|41.081215|1.1317693|1
-16507884523824021933|Farmàcia Jaume I|Pharmacy|Passeig de Jaume I, 28|+34977350555|http://www.saloufarmacia.com/|4.0|243|41.0744547|1.1414002|1
-18092157071929525000|Clínica Dental Moreno Montalvo|Dental clinic;Dentist|Via Roma, 23|+34977384890|http://www.clinicadentalmm.com/|4.9|242|41.0795904|1.1339946|1
-9285074882208341334|Centre Òptic Salou|Optician;Optometrist|Via Augusta, 15|+34977384709|https://www.centreopticsalou.com/|4.9|201|41.0795953|1.1321439|1
-9380110198729910017|Farmàcia Piro|Pharmacy|Carrer de Valls, 2|+34977381388|https://www.farmaciapiro.com/|4.3|186|41.0691557|1.1503692|1
-5415392079362654437|Doctor Home Visit|Doctor;Medical Center|Carrer Major, 24|+34622550112|http://dhv24.com/|4.8|182|41.0763978|1.1358531|1
-6429733487243662914|Ara Veterinaris|Veterinarian|Via Roma, 26|+34977383787||4.7|180|41.0796187|1.1356857|1
-18237999106158487018|Farmàcia Arqué|Pharmacy|Passeig de Miramar, 72|+34977381264|https://www.farmaciasalou.com/|4.3|174|41.0749441|1.1214702|1
-17104065179817959376|MS Doctors|Medical Center;General practitioner|Carrer de Valls, 4|+34977383010|https://www.msdoctors.es/|4.7|146|41.0693848|1.1505597|1
-16699472507480595023|Farmàcia Andrea Dahlström|Pharmacy|Carrer de Carles Buïgas, 16|+34977381363|http://adfarmacia.com/|4.4|139|41.0724171|1.1470443|1
-4624010539131806663|Farmàcia Calatayud|Pharmacy|Via Roma, 19|+34640604517|http://www.farmaciasalou.es/|3.9|135|41.079289|1.1332782|1
-11861938251366125399|Clínica Dental Croma|Dental clinic;Dentist|Carrer de la Ciutat de Reus, 11|+34977784194|http://clinicacroma.es/|4.8|123|41.08163|1.12997|1
-7734693466068805233|El Aleph|Physical therapist;Osteopath|Carrer de Guillem de Montcada, 12|+34685826919|https://www.centroelaleph.es/|4.9|111|41.0776511|1.1270172|1
-5727093855851857879|Salauris Veterinaris|Veterinarian|Carrer de Cambrils, 21|+34634442438||4.7|99|41.0775904|1.1251485|0
-1495542503897200055|Farmàcia El Carrilet|Pharmacy|Carrer de la Ciutat de Reus, 3|+34977382223|https://www.farmaciasaloufmas.com/|3.9|94|41.0797431|1.129878|1
-6553291032605820996|Farmàcia del Cap Salou|Pharmacy|Carrer de la Punta del Cavall, 4|+34977371170||4.0|86|41.0601623|1.1635036|1
-12642147969464052619|Port Salou Òptica i Audiologia|Optician;Audiologist|Carrer de Barcelona, 1|+34977380020|https://opticaudioportsalou.com/|3.3|84|41.076231|1.131714|1
-2620290093700130572|Global Medical Care Salou|Medical Center;Emergency care service|Carrer del Francolí, 8|+34977351212|http://www.globalmcsalou.com/|4.5|80|41.0806797|1.1323304|1
-432544438455455639|Farmàcia Coret|Pharmacy|Carrer de les Sínies, 3|+34977380788|https://farmaciacoret.com/|4.7|65|41.081959|1.131052|1
-14206235462695608672|Clínica Saldent|Dentist;Dental clinic|Av. de Pau Casals, 19|+34977353637|http://www.clinicasaldent.com/|4.5|52|41.0844327|1.1257226|1
-18154065302621078181|Òptica Daurada Salou|Optician|Carrer de Barcelona, 56|+34977382706||4.2|48|41.081741|1.1316036|1
-15218013491624839627|Salutissim Clinic|Medical Center;Plastic surgery clinic|Carrer de Barcelona, 68|+34648468550|https://www.ciscar.clinic/|4.8|39|41.0834824|1.1323447|1
-5244956268344227582|Adrià Cabestany Psicologia|Psychologist;Psychotherapist|Carrer del Nord, 12|+34651621597|https://www.adriacabestany.com/|4.9|36|41.0770661|1.1330006|1
-2868014008026831202|Laura Fuentes Psicóloga|Psychologist|Carrer de Barcelona, 21|+34666036746|https://www.laurafuentes-psicologia.com/|5.0|23|41.0771331|1.1313578|1
-8220856842220197968|Fisio Sport Salou|Physical therapist|Carrer de Montserrat, 4|+34628041053||4.4|14|41.0794995|1.1295389|0
-14375666071519336415|Centro de Psicología Tandem|Psychologist|Carrer de Pierre Vilar, 16|+34977272120|http://www.psicotandemsalou.com/|3.4|10|41.0811629|1.1234803|1
+1316169477893422633|Clínica Veterinària Calafell|Animal hospital|Carrer Mallorca, 47, 43820 Calafell|+34977694841|http://www.vidavet.es/|4.1|1026|41.1885709|1.5704371|1
+6810368130556231687|Ardenne Dental|Dentist;Dental clinic;Pediatric dentist|Av. Espanya, 61, 43882 Segur de Calafell|+34977150087|http://www.ardennedental.com/|4.7|365|41.1965502|1.5996818|1
+816816760872775606|Centre Veterinari AmorVet|Veterinarian|Ctra. de Barcelona, s/n (edifici de Correus), 43882 Segur de Calafell|+34977164702|http://amorvet.es/|4.8|215|41.193134|1.6036|1
+8380838433368697064|Equican Veterinaris (a domicili)|Veterinarian|Carrer de Vilamar, 46, 43820 Calafell|+34650578925|http://www.equicanveterinaris.com/|4.9|165|41.1878374|1.5729271|1
+7439745568569024733|Farmàcia-Òptica Josep M. Pujol|Pharmacy;Optician|Av. Sant Joan de Déu, 79, 43820 Calafell|+34977692738|https://www.farmaciapujol.com/|3.8|138|41.1872049|1.5734128|1
+7277371059903841717|Farmàcia Ortopèdia Medrano Mauri|Pharmacy|Carrer de Sant Pere, 44, 43820 Calafell|+34977690308|https://farmaciamedrano.com/|4.2|115|41.1884039|1.5694934|1
+8688708011603983600|Centre Veterinari 4 Potes|Veterinarian;Pet groomer|Ctra. de Barcelona, 99, 43882 Segur de Calafell|+34977164565|http://4potesveterinaria.com/|4.3|111|41.1940736|1.6087311|1
+9487902035683719628|Farmàcia Ortopèdia Carla Plaja|Pharmacy|Av. Mossèn Jaume Soler, 38, 43820 Calafell|+34977078515|https://www.farmaciacarlaplaja.com/|4.0|111|41.1891247|1.5745096|1
+15888095538429838439|Totviu Calafell|Veterinarian|Plaça de Pau Casals, 3, 43882 Segur de Calafell|+34977672969||4.3|100|41.1955747|1.604661|1
+11308541878083533243|Farmàcia del Port|Pharmacy|Passeig Marítim de Sant Joan de Déu, 238, 43882 Segur de Calafell|+34977160255|https://www.farmaciaportsegur.com/|4.1|93|41.1904222|1.6067169|1
+7981034314319205198|Farmàcia Gràcia|Pharmacy|Carrer de Jesús, 48, 43820 Calafell|+34977691639|https://farmaciagraciacalafell.com/|4.2|93|41.1968844|1.5697363|1
+14609300562290015175|Clínica Dental Imagine|Dental clinic|Carrer de Sant Pere, 62, 43820 Calafell|+34977691791|https://clinicadentalimagine.com/|4.5|87|41.1896647|1.5693636|1
+2444892417732769072|María Rosa Blaiotta Psicòloga|Psychologist|Av. Espanya, 100, 43882 Segur de Calafell|+34645446460|https://mariarosablaiottapsicologa.com/|5.0|86|41.2001897|1.5990157|1
+11705550489443980707|Tutto Vision Òptica|Optician|Carrer de Vilamar, 33, 43820 Calafell|+34977699196||3.9|84|41.1876853|1.5710679|1
+14259163280470584501|Farmàcia Ortopèdia Casulleras|Pharmacy|Carrer del Rin, 17, 43882 Segur de Calafell|+34977160181|https://www.farmaciacasullerasonline.es/|4.4|72|41.1914504|1.6042832|1
+9976342024638504582|Clínica Dental Talavera Vallès|Dental clinic|Carrer de les Eres, 18, 43820 Calafell|+34977268243|http://www.talaveravallesdental.com/|4.6|68|41.1985673|1.5680695|1
+5765655297071892195|Clínica Dental Pina|Dental clinic|Carrer de Vilamar, 70, 43820 Calafell|+34977691550|http://www.calafellpina.com/|4.6|67|41.1880232|1.5752615|1
+5982986735945116406|Steldent Clínica Dental|Dental clinic|Av. Mossèn Jaume Soler, 21, 43820 Calafell|+34977694663|http://www.steldent.com/|4.4|67|41.188742|1.5703079|1
+6990141275734149479|Consulta Podològica Ángela Piñeiro|Podiatrist|Carrer de Pablo Neruda, 12, 43882 Segur de Calafell|+34697356102|https://consultapodologicaangelapineiro.com/|5.0|66|41.193342|1.6042128|1
+4234686936443993337|Segur Dental|Dental clinic|Av. de Catalunya, 10, 43882 Segur de Calafell|+34977469600|http://segurdental.net/|4.7|56|41.1943553|1.6057876|1
+11346749013473932921|Farmàcia Fornas Andreu|Pharmacy;Optician|Ctra. de Barcelona, 95, 43882 Segur de Calafell|+34977161350||4.1|53|41.1939171|1.6080877|1
+15843123558254017727|Farmàcia Safont|Pharmacy|Ronda de la Universitat, 1, 43882 Segur de Calafell|+34977160041|https://www.farmaciasafont.com/|4.2|43|41.1934345|1.6042364|1
+10893590086342411118|Evelyn Pauli Psicologia|Psychologist|Edifici Vilarenc Zenit, Port, 43882 Segur de Calafell|+34645445641|https://www.evelynpauli.com/|4.9|34|41.1891145|1.6051898|1
+11429423346999755505|Psicologia Calafell|Psychologist|Carrer de Vilamar, 91, 43820 Calafell|+34683324585|http://www.psicologiacalafell.com/|4.8|33|41.1881984|1.5753963|1
+6056673423990387764|Rabassó Clínica Podològica|Podiatrist|Carrer de Mar, 48, 43820 Calafell|+34611950146||4.9|33|41.1977348|1.5688122|1
+12299655121973926534|Clínica Dental-Mar|Dental clinic|Av. Vinya Llarga, 1, 43820 Calafell|+34977693512||3.6|29|41.1961322|1.5700338|1
+9230590565511079403|Yolanda Medina Psicòloga|Psychologist;Psychotherapist|Passeig de la Unió, s/n, 43820 Calafell|+34644724874||5.0|16|41.1923479|1.5695827|1
+4412498592562225903|Centre Sanitari Villaquet|Medical Center|Carrer del Molí del Blanquet, 24, 43820 Calafell|+34877643360|http://www.villaquet.com/|5.0|8|41.1927166|1.5705672|1

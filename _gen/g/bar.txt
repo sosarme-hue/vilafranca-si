@@ -1,32 +1,9 @@
-8229311838242309258|Bamboo Salou|Bar & grill;Cocktail bar;Mediterranean restaurant|Carrer de Colón, 21|+34977380479|https://www.blauboat.com/|4.7|19110|41.0703672|1.145192|1
-13571769021671159247|The Fox and Hounds|Bar;Family restaurant;Indian restaurant|Carrer de La Rioja|+34631438041|http://foxandhoundssalou.com/|4.7|5015|41.0755239|1.1453914|1
-3506123109403383982|Lunattic Salou|Cocktail bar;Mediterranean restaurant|Carrer de Colón, cantonada Carrer de Bilbao|+34977383111|http://www.lunattic.com/|4.2|4454|41.0722489|1.1447439|1
-9911946875049522542|Rock & Grill Salou|Bar & grill;Cocktail bar;Hamburger restaurant|Carrer de Colón, 11|+34977383112|http://www.rockandgrillsalou.com/|4.2|4144|41.0724677|1.1446092|1
-11798332979263595416|La Ibense Salou|Ice cream shop;Espresso bar|Passeig de Jaume I, 30|+34656319527|http://www.laibense.es/|4.3|3063|41.074195|1.1418824|1
-9301079247306311407|Caffe di Mare|Cafeteria;Cocktail bar;Mediterranean restaurant|Carrer de Colón, 2|+34977381000|https://www.caffedimare.es/es/|3.7|2948|41.071912|1.1448914|1
-17885290386782971534|Orient Express|Spanish restaurant;Cocktail bar;Tapas bar|Carrer de Carles Buïgas, 22|+34977381804||4.6|1368|41.0721847|1.1480344|1
-12665086057582025886|City Hall Salou|Night club;Disco club|Carrer de Murillo, 3|+34636287976|http://www.cityhallsalou.es/|4.1|1296|41.0723826|1.149649|1
-13059607551599015044|La Azotea|Cocktail bar;Mediterranean restaurant|Carrer de Brussel·les, 43|+34615565947|http://www.laazoteasalou.com/|4.5|1197|41.0693266|1.1493752|1
-11203367753986368117|Farggi Brussel·les|Ice cream shop;Espresso bar|Carrer de Brussel·les, 2|||4.0|1190|41.0727224|1.1446591|0
-7672620917912105960|Restaurante Creta|Breakfast restaurant;Ice cream shop;Spanish restaurant|Passeig de Jaume I, 29|+34977354396||3.8|1169|41.0743161|1.141643|1
-13876196770802266069|Cafetería La Xurreria|Espresso bar;Churreria|Carrer de Barcelona, 74|||4.5|1084|41.0840302|1.1326521|1
-5292984743177843074|Robin Hood|Pub|Av. del Principat d'Andorra, 16|+34977382953|https://robinhoodsalou.com/|4.1|1063|41.0748328|1.1447574|1
-2082465726352377616|The Red Lion|Sports bar;Pub|Carrer de Carles Buïgas, 34|+34660133947||4.4|1053|41.0714521|1.1501772|1
-6343793838186376429|Farggi Passeig Jaume I|Ice cream shop;Cafeteria|Passeig de Jaume I, 20|+34977354166|https://www.farggisalou.com/|4.0|1023|41.0748242|1.1390522|1
-2108921192713725787|Oasis Salou Beach Bar|Bar;Cocktail bar|Platja de Llevant, Carrer de Colón, s/n|||4.7|1011|41.0725484|1.1434898|1
-9743804058679401617|La Ibense Edifici Palas|Ice cream shop|Carrer de Barcelona, 48|+34977382833|http://www.laibense.com/|4.3|809|41.0806956|1.1313055|1
-10391434794256183327|Theatre Cocktails & Shishas|Cocktail bar|Carrer de Bilbao, 5|+34608702604|https://www.grupotheatre.com/|4.4|807|41.0725886|1.145796|0
-3126285910512022182|Chapeau|Cafe;Breakfast restaurant|Carrer de Barcelona, 32|+34977352815||4.2|755|41.0790716|1.1313588|0
-9360575484081406125|Chaplins|Bar|Carrer de Falset, 6|+34977380940|http://www.chaplinssalou.com/|4.2|708|41.0710916|1.1478107|1
-16156028581813416430|Mendebal|Basque restaurant;Bar|Carrer de Lleida, 10|+34977448191||3.9|705|41.0752665|1.141388|1
-9609573999277525837|Cafè Bonsái Bar|Cafe|Av. de Pau Casals, 13|||4.0|703|41.0826146|1.1263222|1
-6352032765931158934|Restaurant New Amigos|Bar & grill;Cocktail bar|Carrer Major, 61|+34602028352||3.7|677|41.075472|1.143161|1
-991799623081448002|Temple Bar|Irish pub;Bar|Carrer d'Oscar, 3|||4.3|649|41.0736804|1.1459228|1
-10769798805042025277|Kiss Salou Dance Club|Disco club;Cocktail bar|Carrer de Carles Buïgas, 14|+34610929098|https://www.kissdanceclub.com/|3.6|648|41.0723819|1.1471989|1
-3028528431795574967|The Circus|Brazilian restaurant;Cafeteria;Cocktail bar|Via Roma, 25|+34977385241||4.2|575|41.0794586|1.1342819|1
-3689086625140655774|Gelatia La Pineda|Ice cream shop;Coffee shop|Passeig de Pau Casals, 93, 43481 La Pineda|+34977371370|https://www.gelatia.es/|4.1|1974|41.076863|1.1811547|1
-16833880807957486932|The Waterfront Irish Bar|Irish pub;Sports bar|Passeig de Pau Casals, 53, 43481 La Pineda|+34623347490||4.3|848|41.0706131|1.1781613|1
-4636909394877917234|Snack Bar Edel Mar|Bar|Carrer de Joaquim Serra, 2, 43481 La Pineda|+34669380043||3.8|818|41.08479|1.18672|1
-10671658001601301990|Forn Canvi (antic Can Vicent)|Coffee shop;Bakery|Plaça dels Països Catalans, 1, 43480 Vila-seca|+34977376552||3.9|1359|41.1073731|1.1486235|0
-1574550145456653567|Playoff Gastropub|Bar & grill;Gastropub|Av. de Francesc Macià, 7, 43480 Vila-seca|+34977396328||4.3|488|41.1085064|1.1424924|1
-6502787344250075463|Bar Cafetería del Duende|Tapas bar|Carrer de l'Heura, 43480 Vila-seca|+34877652893||4.3|459|41.1084062|1.146491|1
+8563484062214059506|La Tabernita de la Neia|Bar & grill|Ctra. de Barcelona, 67, 43882 Segur de Calafell|+34977673005||3.9|1270|41.1931446|1.6042885|1
+8420285738033162370|Disco Vip's Calafell|Night club|Carrer de Monturiol, 25, 43820 Calafell|+34648459838|http://www.discovips.cat/|3.8|1160|41.188571|1.5730252|1
+2348291909173174250|Bar Calafell|Bar & grill|Av. Sant Joan de Déu, 46, 43820 Calafell|+34977696073|https://barcalafell.com/|3.4|1084|41.1871147|1.5706731|1
+15738769902757731006|Budasbar|Cocktail bar|Carrer de Monturiol, 21, 43820 Calafell|+34977690829||4.2|762|41.1884362|1.5731044|1
+14106477494434542851|Restaurante Casa Pedro Calafell|Bar & grill|Carrer de Vilamar, 87, 43820 Calafell|+34977691507||4.1|745|41.1881432|1.5747499|1
+12403360193267202029|Bora Bora|Pub|Carrer de Vilamar, 65, 43820 Calafell|+34977690110||4.2|663|41.1878907|1.5729872|1
+10099688325649275187|Moon Bar|Bar|Av. Sant Joan de Déu, 24, 43820 Calafell|||4.3|654|41.1867125|1.5688646|1
+3305539035738303968|Restaurant Els Arcs|Bar & grill;Cafe|Av. de la Cossetània, 15, 43820 Calafell|+34977693955||4.1|647|41.1892069|1.5817833|1
+17082927958004163398|Bar Restaurant Pariente|Bar & grill|Carrer Brasil, 9, 43882 Segur de Calafell|||3.9|646|41.202494|1.603795|1

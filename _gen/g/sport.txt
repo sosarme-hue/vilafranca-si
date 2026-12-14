@@ -1,4 +1,4 @@
-5559214335638464441|Club Tennis Salou|Tennis club;Gym|Carrer de l'Avenc, 37|+34681175602||4.3|508|41.0805006|1.1655171|1
-599120167401785968|Neon Sport Club|Gym|Av. Pere Molas, 36, 43480 Vila-seca|+34645773909|https://neonsportclub.com/|5.0|394|41.0968902|1.1514709|1
-5046412337964839742|Steel Legend Gym Salou|Gym|Carrer de Carles Roig, 17|+34620439685|http://steellegendgym.com/|4.6|262|41.076723|1.1254354|1
-14879684215860876359|Gym For Life|Gym;Personal trainer|Carrer de Serafí Pitarra, 3|+34622486743|https://gymforlifefitness.com/|4.5|148|41.0723126|1.1508367|1
+932230580030240564|VilarencAqua|Gym;Sports club|Av. Vilarenc, 2-4, 43820 Calafell|+34977108180|http://www.vilarenc-aqua.com/|3.9|692|41.19332|1.57126|1
+4245402017271589163|Dojo Arazola Karate|Sports school;Gym|Carrer de Manuel Soler, 27, 43820 Calafell|+34695263628|http://www.arazolakarate.es/|5.0|90|41.1968329|1.5716144|1
+6409506580656111169|Club Esportiu Mescha|Sports complex;Sports club|Passeig Marítim, s/n, 43882 Segur de Calafell|+34977162669|https://meschacalafell.com/|4.3|96|41.1903741|1.595933|1
+8133197744593417805|Bursa Pàdel Vilarenc|Sports club;Padel court|Av. Vilarenc, 6, 43820 Calafell|+34650603903|http://www.bursapadel.com/|4.6|12|41.1929513|1.5704007|1

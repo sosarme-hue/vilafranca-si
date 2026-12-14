@@ -1,13 +1,20 @@
-2241564459628077187|Barbería & Peluquería Salou|Barber shop;Hairdresser|Carrer Major, 50|+34640936799||4.7|463|41.0756223|1.141163|1
-4379490940247066112|Barbería North & West Salou|Barber shop|Carrer de Ponent, 6|+34691034903||4.9|310|41.076622|1.131351|1
-16164294088534338579|Anastasia Beauty Boutique|Nail salon;Beautician|Carrer de Barcelona, 61|+34677227373||4.9|304|41.0814248|1.1311465|1
-11234401350353466874|Barbería Ibrahim|Barber shop|Carrer de La Rioja, 5|+34631604176||4.7|260|41.07572|1.1453081|1
-6683374065041568689|Milano Cosmetics Hairdressers|Hair salon|Carrer de Berenguer de Palou, 7|+34877074078||4.0|248|41.0802731|1.1318941|1
-1202563872841500844|Twins Estilistes|Hairdresser;Beauty salon|Carrer de la Ciutat de Reus, 19|+34977071893|http://www.twinsestilistes.com/|4.7|223|41.0830139|1.1299555|1
-6980510868777486610|Barber Shop Monaco|Barber shop|Carrer Major, 37|+34604871855||4.7|191|41.0763542|1.1389189|0
-11493477253736531357|Anna Beauty Salon|Nail salon;Eyelash salon|Carrer de Salauris, 1|+34677201914||4.9|190|41.0797669|1.1363804|1
-16852761858066888180|Dídac Perruquers|Hair salon;Beauty salon|Via Roma, 25|+34607389877||4.9|187|41.079463|1.134596|1
-18181418384738730988|Flow Coconut Estilistes|Hairdresser;Beauty salon|Carrer del Carrilet, 7|+34977539018||4.7|162|41.0829694|1.1324321|1
-12451729077115843211|Beti Martí Estètica Holística|Beauty salon|Via Augusta, 16|+34679216992|https://www.betimarti.com/|4.9|160|41.0795581|1.1325825|1
-5744394112387461180|Aloha Beauty Center|Nail salon;Beauty salon|Carrer de Barcelona, 65|+34977350986||4.6|149|41.081803|1.1313005|1
-6703925783979929641|Barbería Seven Eleven Salou|Barber shop|Carrer Major, 15|+34666589472||4.8|141|41.0767818|1.1353395|1
+16899245053452345283|Ester Saumell Imatge i Benestar|Massage therapist;Beauty salon|Carrer de Montserrat, 4, 43820 Calafell|+34645424302|http://www.estersaumell.com/|5.0|729|41.1873759|1.5725801|1
+10753831308050908576|New Ibra Barberia|Hairdresser;Barber shop|Carrer d'Àngel Guimerà, 21, 43820 Calafell|+34603265107||4.8|652|41.1889367|1.5747448|1
+15016848093243374355|Moisès Perruquers|Hairdresser;Barber shop;Beauty salon|Carrer de Josep Bargés i Barba, 3, 43820 Calafell|+34672082530||4.9|446|41.1995116|1.5681853|1
+3423566338311872055|Más Que Pelos Estilistas|Hairdresser;Barber shop|Ctra. de Barcelona, 17-19, 43882 Segur de Calafell|+34977673055||4.7|199|41.1922996|1.5980668|1
+12599718146343414635|Barberia 33|Barber shop|Carrer de Montserrat, 39, 43820 Calafell|+34635748809||4.9|155|41.1888279|1.5718928|1
+13461026634600568090|Perruqueria Pep|Hair salon;Beauty salon|Carrer del Carme, 18, 43820 Calafell|+34977691946||4.7|152|41.1876035|1.5716873|1
+6868130920687117491|Barberia Eric|Barber shop|Carrer de Pablo Neruda, 2, 43882 Segur de Calafell|+34617507868||4.7|139|41.1931828|1.6034791|1
+1291001596906023702|Neus Martí Perruqueria|Hairdresser;Beautician;Nail salon|Carrer de Vilamar, 27, 43820 Calafell|+34977695997||4.7|119|41.1877525|1.570876|1
+17757509072812733820|Osito Nails|Nail salon|Carrer del Carme, 2, 43820 Calafell|+34632261337||4.6|117|41.1871431|1.5717916|1
+5355826056923682915|Centre d'Estètica Eva Grífols|Beauty salon;Massage therapist|Carrer de Sant Pere, 39, 43820 Calafell|+34977694755|https://evagrifols.com/|4.8|117|41.18865|1.5691395|1
+422108699581211946|Nou Estil|Hair salon|Av. de Catalunya, 7, 43882 Segur de Calafell|+34600865227||4.5|114|41.1940905|1.6055498|1
+507345305119611504|Saló de Bellesa Velis|Hairdresser;Beauty salon;Nail salon|Passeig Marítim, 235, 43882 Segur de Calafell|+34677612689||4.2|112|41.1903063|1.6058533|1
+5196091954608946806|Inma Rodríguez Estilistes|Hair salon;Beauty salon|Av. Vilarenc, 2, 43820 Calafell|+34685008353||4.6|111|41.1932039|1.5709927|1
+3990836321708952741|Ungles & Nails|Nail salon|Plaça Mediterrani, 6, 43882 Segur de Calafell|+34606276835||4.3|103|41.1936692|1.606562|1
+8999454168161270303|Perruqueria de la Natàlia|Hair salon|Carrer del Doctor Dachs, 14, 43820 Calafell|+34977694293|https://www.laperruqueriadelanatalia.com/|4.6|96|41.1881729|1.5680265|1
+10085699812911434368|Perruqueria Unisex Paradise|Hair salon|Carrer del Llobregat, 18, 43882 Segur de Calafell|+34977673829||4.3|90|41.1932196|1.6063805|1
+3157395756927932783|Ananta Ioga, Meditació i So|Yoga studio|Carrer de Jesús, 50, 43820 Calafell|+34620052397||5.0|23|41.1966071|1.5696606|1
+8184619190609861382|Karana Studio Pilates i Ioga|Yoga studio;Pilates studio|Carrer Mallorca, 25, 43820 Calafell|+34653191933|https://karanayogastudio.com/|5.0|22|41.187882|1.5703987|1
+5110191655606427516|Espai Sauca|Yoga studio;Massage therapist|Carrer Major, 4B, 43820 Calafell|+34607488907|http://espaisauca.com/|5.0|16|41.2016856|1.5689858|1
+9189349470230412832|Spira Pilates|Pilates studio|Av. Mossèn Jaume Soler, 57, 43820 Calafell|+34621030990|https://spira-pilates.es/|5.0|10|41.1897467|1.5815498|1

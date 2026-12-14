@@ -52,7 +52,7 @@ def classify(fn,cats,name):
     c=cats.lower(); p=cats.split(';')[0]
     if fn=='restaurant' or fn=='bar':
         if 'pizza' in c or 'italian' in c: return 'pizza'
-        if any(x in c for x in ('japanese','sushi','ramen','argentin','colombian','latin','mexican','moroccan','halal','kebab','basque')): return 'intl'
+        if any(x in c for x in ('japanese','sushi','ramen','indian','chinese','argentin','colombian','latin','mexican','moroccan','halal','kebab','basque')): return 'intl'
         if any(x in c for x in ('fast food','hamburger','takeout','sandwich')): return 'fast'
         if 'tapas' in c or 'vermouth' in c: return 'tapas'
         if 'catalan' in c or 'mediterranean' in c: return 'cat'
@@ -125,7 +125,7 @@ def load():
             if m:
                 street=addr[:m.start()]; cp=m.group(1); town=m.group(2)
             else:
-                street,cp,town=addr,'43840','Salou'
+                street,cp,town=addr,'43820','Calafell'
             s=slug(name); b=s; i=2
             while s in slugs: s=f'{b}-{i}'; i+=1
             slugs.add(s)

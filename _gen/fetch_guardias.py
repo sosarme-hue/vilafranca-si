@@ -1,65 +1,72 @@
 #!/usr/bin/env python3
-"""Farmacias de guardia de Vila-seca (turno semanal oficial del Ayuntamiento de Vila-seca).
+"""Farmacias de guardia de Calafell (Calafell, Calafell Platja y Segur de Calafell).
 
-Fuente: https://vila-seca.cat/ca/farmacies-de-guardia-vila-seca (calendario del año, por semanas).
+Fuente oficial: buscador de guardias del Col·legi Oficial de Farmacèutics de Tarragona (COFT),
+https://www.coft.cat/font/gpobles.php?CODI=50&MES=<mes>&DIA=<día>  (CODI 50 = Calafell)
+Consulta día a día desde ayer hasta dentro de 6 semanas y agrupa los días seguidos con la misma farmacia.
 Uso: python3 _gen/fetch_guardias.py _gen/data/guardias.json
 Si algo falla, no toca el archivo anterior y sale con código 1.
 """
-import datetime, html, json, re, subprocess, sys
+import datetime, html, json, re, subprocess, sys, time
 
-SRC = 'https://vila-seca.cat/ca/farmacies-de-guardia-vila-seca'
-UA = 'Mozilla/5.0 (compatible; SalouSi/1.0; +https://salou.si)'
-MESOS = {'gener': 1, 'febrer': 2, 'març': 3, 'abril': 4, 'maig': 5, 'juny': 6, 'juliol': 7, 'agost': 8,
-         'setembre': 9, 'octubre': 10, 'novembre': 11, 'desembre': 12}
+SRC = 'https://www.coft.cat/font/guardies.php'
+DAY = 'https://www.coft.cat/font/gpobles.php?CODI=50&MES={m}&DIA={d}'
+UA = 'Mozilla/5.0 (compatible; CalafellSi/1.0; +https://calafell.si)'
 
 def get(url):
-    r = subprocess.run(['curl', '-s', '-f', '-L', '-m', '40', '-A', UA, url], capture_output=True)
-    if r.returncode != 0 or not r.stdout:
-        raise SystemExit(f'No se pudo leer {url}')
-    return r.stdout.decode('utf-8', 'ignore')
+    for i in range(3):
+        r = subprocess.run(['curl', '-s', '-f', '-L', '-m', '40', '-A', UA, url], capture_output=True)
+        if r.returncode == 0 and r.stdout:
+            return r.stdout.decode('utf-8', 'ignore')
+        time.sleep(2 + i * 3)
+    raise SystemExit(f'No se pudo leer {url}')
 
 def text(s):
     s = re.sub(r'<script.*?</script>|<style.*?</style>', '', s, flags=re.S)
-    t = html.unescape(re.sub(r'\s+', ' ', re.sub('<[^>]+>', '|', s)))
-    return re.sub(r'(\s*\|\s*)+', '|', t).replace('’', "'")
+    t = html.unescape(re.sub(r'<[^>]+>', '|', s))
+    t = t.replace('\xa0', ' ')
+    return re.sub(r'\s*\|\s*(\|\s*)*', '|', t)
 
-MES = r"(?:de |d')?(" + '|'.join(MESOS) + r")"
-RX = re.compile(r"\|(?:Del?|De l') ?'?(\d{1,2})(?: " + MES + r"(?: del? (\d{4}))?)? (?:al|a l') ?'?(\d{1,2}) " + MES + r"\.?(?: de (\d{4}))? - ([^|]+)")
+def nice(n):
+    n = n.strip().rstrip(',').strip()
+    return re.sub(r'\s+', ' ', n)
+
+RX = re.compile(r"Servei d'Urgències (Diürn|Nocturn)\|\([^)]*\)\|([^|]+)\|Adreça\|([^|]+?) \(\|veure mapa\|\)\|Població\|([^|]+)\|Telèfon Urgències\|(?:(\d{9})\|)?Telèfon\|(\d{9})")
+
+def day(date):
+    t = text(get(DAY.format(m=date.month, d=date.day)))
+    want = f'({date.day} de '
+    if want not in t: raise SystemExit(f'La fuente no devuelve el día {date}')
+    out = {}
+    for kind, nom, adr, pob, urg, tel in RX.findall(t):
+        pob = pob.replace('(CP: ', '').replace(')', '').strip()
+        m = re.match(r'(.+?) (\d{5})$', pob)
+        loc = f'{m.group(2)} {m.group(1)}' if m else pob
+        out['dia' if kind == 'Diürn' else 'nit'] = {'nom': 'Farmàcia ' + nice(nom), 'adreca': f'{adr.strip()}, {loc}', 'tel': tel, 'urg': urg}
+    if 'dia' not in out: raise SystemExit(f'Sin farmacia de guardia el {date}')
+    return out
 
 def main(out):
-    t = text(get(SRC))
-    i = t.find('Farmàcies de guàrdia a Vila-seca')
-    if i < 0: raise SystemExit('Formato inesperado en la fuente')
-    seg = t[i:t.find('Altres telèfons', i)]
-    # Fichas de las farmacias
-    fx = {}
-    for nom, adr, cp, tel in re.findall(r"\|Farmàcia ([^|]+)\|Adreça\|([^|]+)\|(\d{5} [^|]+)\|Telèfon\|([\d ]{9,})", seg):
-        fx[nom.strip()] = {'nom': 'Farmàcia ' + nom.strip(), 'adreca': adr.strip() + ', ' + cp.strip(), 'tel': tel.replace(' ', '')}
-    m = re.search(r'(\d{4})', t[t.find('Del 29 de desembre'):][:60]) if 'Del 29 de desembre' in t else None
     hoy = datetime.date.today()
-    year = hoy.year
-    setm = {}
-    for d1, m1, y1, d2, m2, y2, nom in RX.findall(seg):
-        mo2 = MESOS[m2]; mo1 = MESOS[m1] if m1 else mo2
-        yy2 = int(y2) if y2 else (int(y1) + 1 if y1 and mo1 > mo2 else year)
-        yy1 = int(y1) if y1 else (yy2 - 1 if mo1 > mo2 else yy2)
-        a = datetime.date(yy1, mo1, int(d1)); b = datetime.date(yy2, mo2, int(d2))
-        if (b - a).days != 6: continue
-        nom = nom.strip().rstrip('.')
-        f = fx.get(nom)
-        if not f: raise SystemExit(f'Farmacia sin ficha: {nom}')
-        setm[a.isoformat()] = dict(desde=a.isoformat(), hasta=b.isoformat(), **f)
-    sem = sorted(setm.values(), key=lambda x: x['desde'])
-    if len(sem) < 20: raise SystemExit(f'Solo {len(sem)} semanas encontradas')
-    if not any(s['desde'] <= hoy.isoformat() <= s['hasta'] for s in sem):
-        raise SystemExit('El calendario no incluye la semana actual')
-    # Horario de la farmacia de La Pineda
-    p = seg.find('Farmàcia de guàrdia a la Pineda'); q = seg.find('Horari de farmàcia a la Plana')
-    pineda = [x for x in seg[p:q].split('|')[1:] if x.strip()] if p > 0 and q > p else []
-    data = {'fetched': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), 'source': SRC, 'setmanes': sem,
-            'pineda': {'farmacia': fx.get('Masot'), 'horari_ca': pineda}}
+    dies = []
+    for i in range(-1, 42):
+        d = hoy + datetime.timedelta(days=i)
+        g = day(d)
+        dies.append(dict(data=d.isoformat(), **g['dia'], nit=g.get('nit', g['dia'])))
+        time.sleep(0.4)
+    # agrupa días seguidos con la misma farmacia (día y noche)
+    per = []
+    for x in dies:
+        k = (x['nom'], x['nit']['nom'])
+        if per and per[-1]['_k'] == k:
+            per[-1]['hasta'] = x['data']
+        else:
+            per.append({'_k': k, 'desde': x['data'], 'hasta': x['data'], 'nom': x['nom'], 'adreca': x['adreca'], 'tel': x['tel'], 'urg': x['urg'],
+                        'nit': x['nit'] if x['nit']['nom'] != x['nom'] else None})
+    for p in per: p.pop('_k')
+    data = {'fetched': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), 'source': SRC, 'setmanes': per}
     json.dump(data, open(out, 'w'), ensure_ascii=False, indent=1)
-    print(f'{len(sem)} semanas ({sem[0]["desde"]} a {sem[-1]["hasta"]}); farmacias: {", ".join(sorted(fx))}')
+    print(f'{len(dies)} días, {len(per)} turnos ({per[0]["desde"]} a {per[-1]["hasta"]}); hoy: {per[0]["nom"] if per[0]["hasta"] >= hoy.isoformat() else per[1]["nom"]}')
 
 if __name__ == '__main__':
     main(sys.argv[1] if len(sys.argv) > 1 else 'guardias.json')

@@ -1,24 +1,15 @@
-17919633225935224856|Supermercat Michelangelo|Supermarket;Bakery|Carrer Major, 55|+34977380908||3.9|1581|41.075734|1.1422881|1
-13876267985036016542|Panadería Granier Salou|Bakery;Cafe|Carrer de Barcelona, 42|+34977383886|http://www.pansgranier.com/|4.0|964|41.0801332|1.1312152|1
-6705741017591551638|Mercadona Salou|Supermarket|Plaça de Sant Jordi, 1|+34977352720|https://www.mercadona.es/|4.0|4857|41.0783408|1.1326852|1
-16321203908593453878|Lidl Salou|Discount supermarket;Supermarket|Carrer d'Alexander Fleming, 2|+34900958311|https://www.lidl.es/|4.1|4077|41.0846692|1.1218753|1
-16681326695978524769|Esclat Salou|Supermarket|Carrer de Victòria dels Àngels, 2|+34977348086|https://www.bonpreuesclat.cat/|4.3|2596|41.085796|1.123588|1
-356428999389461636|Mercadona Vila-seca|Supermarket|Av. Pere Molas, 36, 43480 Vila-seca|+34977325546|https://www.mercadona.es/|4.1|2595|41.0958836|1.1510628|1
-12671405468375324850|Supermercat Michelangelo Plaça d'Europa|Supermarket;Bakery|Plaça d'Europa, 3|+34977350022||4.1|1414|41.0762394|1.1438827|1
-12182319542473324940|Mi Alcampo Logronyo|Supermarket|Carrer de Logronyo, cantonada Carrer de Saragossa|+34913687857|https://www.compraonline.alcampo.es/|4.0|786|41.0755863|1.1475594|1
-8597521096731171863|Bonpreu Salou|Supermarket|Carrer de Barcelona, 81-83|+34977348106|https://www.bonpreuesclat.cat/|4.1|630|41.083698|1.132064|1
-9446707605917948215|Panet|Bakery;Pastry shop|Carrer de Barcelona, 59|+34977323106|http://panet.cat/|4.2|561|41.0812425|1.1311221|1
-17248124528723625976|Supermercats Dia Salou|Supermarket|Carrer del Carrilet, 7|+34912170453|https://www.dia.es/|3.9|533|41.0829734|1.1321862|1
-15775152107459355675|Dulce Tentación|Pastry shop|Carrer del Francolí, 12|+34877059289||4.7|439|41.0800263|1.1333062|1
-7927537313328613969|Spar Terol|Supermarket|Carrer de Terol, 2|+34689900997|http://www.fragadis.es/|3.9|419|41.0733262|1.1466166|1
-4044589946578288027|Supermercat Michelangelo Miramar|Supermarket|Passeig de Miramar, 92|+34977380205||3.9|411|41.074727|1.1177179|1
-15234719699079289206|S-Mart Supermercat|Supermarket|Av. del Batlle Pere Molas, 2|+34977786622||4.0|354|41.0773682|1.1448199|1
-17825851207785124163|bonÀrea Salou|Supermarket;Butcher shop|Carrer de Barcelona, 34|+34977385284|http://www.bonarea.com/|4.2|204|41.0790528|1.1314685|1
-2322710052288195003|Forn de Pa L'Obrador|Bakery;Cake shop|Carrer de Gandesa, 19|+34977383463||4.7|201|41.0784704|1.1260718|1
-7569634914021566050|Can Duran Mini Market|Supermarket;Souvenir store|Carrer de la Penya Tallada, 4|||4.8|145|41.0618038|1.1612444|1
-16410047762404389519|Mi Alcampo La Pineda|Supermarket|Passeig de Pau Casals, 73, 43481 La Pineda|+34913687857|https://www.compraonline.alcampo.es/|4.1|1411|41.0746187|1.180496|1
-2467157401121898345|Supermercat Michelangelo La Pineda|Supermarket;Bakery|Passeig de Pau Casals, 105, 43481 La Pineda|+34977371233||4.0|1050|41.0787064|1.1826649|1
-6931160195735392236|Aldi Vila-seca|Supermarket|Raval de la Mar, 14, 43480 Vila-seca|+34900902466|https://www.aldi.es/|4.2|1928|41.106232|1.1521158|1
-1225405527548881665|Lidl Vila-seca|Discount supermarket|Raval de la Mar, 43480 Vila-seca|+34900958311|https://www.lidl.es/|4.1|1717|41.10765|1.15074|1
-9652346884481503381|Mercadona Ramon d'Olzina|Supermarket|Av. de Ramon d'Olzina, 59, 43480 Vila-seca|+34977392799|https://www.mercadona.es/|4.0|1445|41.1089407|1.1506095|1
-14298035875358150733|Alcampo Salou (Amposta)|Supermarket|Carrer d'Amposta, 16, 43840 Salou|+34913687857|https://www.alcampo.es/|4.0|531|41.0710854|1.1496209|1
+2707271947749524985|Mercadona|Supermarket|Carrer de Sant Pere, 43, 43820 Calafell|+34977594852|https://www.mercadona.es/|3.9|5173|41.1895291|1.5687185|1
+8140931838010862835|Lidl|Discount supermarket;Supermarket|Carrer del Puigmal, 14-28, 43820 Calafell|+34900958311|https://www.lidl.es/|4.1|3738|41.18882|1.56574|1
+4119872680814680940|Condis Segur|Supermarket|Passeig Marítim de Sant Joan de Déu, 260, 43882 Segur de Calafell|+34977163711|http://www.condis.es/|3.8|1398|41.1908712|1.6122187|1
+4581702952122638832|Dia Segur|Supermarket|Ctra. de Barcelona, 90, 43882 Segur de Calafell|+34912170453|https://www.dia.es/|3.9|805|41.1916854|1.5949917|1
+7461390469213622829|Caprabo Calafell|Supermarket|Lateral Ctra. C-31, 246, 43820 Calafell|+34932616060|https://www.caprabo.com/|3.7|798|41.1914832|1.5905132|1
+17345266243415822973|Petisu Sweets & Coffee Lab|Pastry shop;Cafe|Av. Sant Joan de Déu, 34, 43820 Calafell|+34977459690||4.0|732|41.1868366|1.5696589|1
+1570630579201470487|Granier Calafell|Bakery;Cafe|Carrer de Vilamar, 43, 43820 Calafell|+34977895651|http://www.pansgranier.com/|3.7|621|41.1877437|1.5715197|1
+8160227975069067534|Coaliment Segur|Supermarket|Ctra. de Barcelona, 75, 43882 Segur de Calafell|+34977164488||3.8|347|41.193254|1.604801|1
+3015374910016227251|bonÀrea Calafell|Supermarket;Butcher shop|Rambla Nova, 7-8, 43820 Calafell|+34977694361|http://www.bonarea.com/|4.2|311|41.1915404|1.5670727|1
+8300146374768106339|Passions, l'Origen del Pa (Poble)|Bakery|Carrer de Mar, 39, 43820 Calafell|+34977694345|https://www.passionsorigen.com/|4.3|145|41.1974806|1.5690938|1
+5053538639816760581|Coaliment Calafell|Supermarket|Av. Mossèn Jaume Soler, 37, 43820 Calafell|+34931939005||3.8|128|41.189193|1.574229|1
+13972194621920721179|Torras Carnissers 1860|Butcher shop|Carrer de Sant Pere, 13, 43820 Calafell|+34977695761||4.3|109|41.1872428|1.5694766|1
+15727873706303275990|Condis Av. Catalunya|Supermarket|Av. de Catalunya, 9, 43882 Segur de Calafell|+34977538128|http://www.condis.es/|3.9|99|41.194246|1.6055581|1
+2807654575972701026|Carnisseria Xarcuteria Alsina|Butcher shop|Carrer de Pablo Neruda, 2, 43882 Segur de Calafell|+34977163963||4.6|45|41.1930978|1.6032579|1
+15825393537470339391|Passions, l'Origen del Pa (Platja)|Bakery|Carrer de Sant Pere, 46, 43820 Calafell|+34877667553|https://www.passionsorigen.com/|4.1|34|41.1885929|1.5695713|1
