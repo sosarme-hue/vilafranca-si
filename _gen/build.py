@@ -90,7 +90,7 @@ def home(lang):
             if k in seen: continue
             seen.add(k); L6.append(e)
             if len(L6) == 6: break
-        evh = ''.join(f'<article class="ssi-event"><span class="ssi-badge ssi-badge--{badge[i % 3]}" aria-hidden="true"><span>{AL.MON[lang][int(e["start"][5:7])-1]}</span><b>{int(e["start"][8:10])}</b></span><div><p class="ssi-kicker">{E(e["place"][:40])}</p><h3><a href="{E(e["url"])}" rel="noopener">{E(e["title_ca"])}</a></h3><p class="ssi-meta">{AL.when(e, lang)}</p></div></article>' for i, e in enumerate(L6))
+        evh = ''.join(f'<article class="ssi-event"><span class="ssi-badge ssi-badge--{badge[i % 3]}" aria-hidden="true"><span>{AL.MON[lang][int(e["start"][5:7])-1]}</span><b>{int(e["start"][8:10])}</b></span><div><p class="ssi-kicker">{E(e["place"][:40])}</p><h3><a href="{AL.ev_url(e, lang)}">{E(AL.title(e, lang))}</a></h3><p class="ssi-meta">{AL.when(e, lang)}</p></div></article>' for i, e in enumerate(L6))
         m = m.replace('Grandes citas del año en Vilafranca', 'Próximamente en Vilafranca del Penedès')
     m = re.sub(r'<p class="ssi-lead-mute wp-block-paragraph">[^<]*</p><section class="ssi-finde"><div class="ssi-events">.*?</div></section>',
                lambda _: f'<section class="ssi-finde"><div class="ssi-events">{evh}</div></section>', m, count=1, flags=re.S)
@@ -189,6 +189,15 @@ def main(only=None, fichas_too=True):
                 title, desc, m, active = barri_page(b, lang)
                 write(balts[lang], page(lang, balts, title, desc, m, active=active))
                 urls.append(balts[lang])
+    if not only or 'agenda' in only:
+        import agenda_live as AL
+        _f, live = AL.load()
+        for ev in live:
+            ealts = {l: AL.ev_url(ev, l) for l in LANGS}
+            for lang in LANGS:
+                title, desc, m, active = AL.event_page(ev, lang, live)
+                write(ealts[lang], page(lang, ealts, title, desc, m, active=active))
+                urls.append(ealts[lang])
     if fichas_too:
         for x in F:
             for lang in LANGS:
