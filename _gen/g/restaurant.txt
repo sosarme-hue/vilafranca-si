@@ -249,3 +249,44 @@
 1168702397910860084|Frankfurt's by Casa Arturo|Fast food restaurant|Carrer de Marcos Redondo, 9, local 2, 43481 La Pineda|||4.7|140|41.0753075|1.1792581|1
 15956866760720689687|AMA Sports Bar & Pizzeria|Pizza restaurant;Sports bar|Carrer de Montserrat Caballé, 11, 43481 La Pineda|+34877643005||4.9|117|41.0778718|1.1797793|1
 3310845768276150279|My Happy Place|Colombian restaurant|Passeig de Pau Casals, 78, 43481 La Pineda|+34641365458||4.9|116|41.07552|1.1819501|1
+3583662535345448680|XL Burger|Halal restaurant;Hamburger restaurant|Carrer de Saragossa, 3|+34977090949||4.7|1454|41.0733622|1.144944|1
+15060447271018914556|Restaurant El Abuelo|Mediterranean restaurant;Spanish restaurant|Carrer de Saragossa|+34977383454||3.7|1394|41.0735107|1.1450738|1
+12819987403276905137|70's & 80's American Diner|Diner;American restaurant|Carrer de Carles Buïgas, 20|+34877236582||4.5|1369|41.0722277|1.1478266|1
+9811423274938708176|Panorama Tapes & Lounge Bar|Eclectic restaurant;Cocktail bar|Carrer de Brussel·les, 13|+34633498157|http://www.panoramasalou.com/|4.7|1324|41.070707|1.1459206|1
+6275432295711767259|Restaurant Japonès Tempura|Japanese restaurant;Sushi restaurant|Carrer de Terol, 1|+34877211102||4.1|1279|41.0740456|1.1463889|1
+6969742923619485556|Uncle Sam's|Diner|Carrer d'Amposta, 9|+34977350511||4.5|1217|41.0712375|1.1496592|1
+9035766439917126414|ROCE Restaurant Salou|Catalonian restaurant|Carrer de Colón, 23|+34601923640|https://www.micuerpopideroce.com/|4.3|1100|41.0701163|1.1452244|1
+9236818082265635736|Guinness Tavern|Irish restaurant;Pub|Carrer d'Alfons V el Magnànim|+34650435791||4.8|1045|41.0704557|1.1470215|1
+7676857035122301655|Amazon Secret Jungle|Eclectic restaurant;Cocktail bar|Carrer del Penedès, 12|+34977380940|https://www.amazonsecretjungle.com/|4.9|974|41.0703394|1.1485317|1
+7330935999138815796|O Xantar Mediterráneo|Mediterranean restaurant|Carrer de Bilbao, 3|+34977073152|https://o-xantar-mediterraneo.com/|4.5|951|41.0725588|1.1455895|1
+719928139353892997|Restaurante Sapore di Mare|Mediterranean restaurant;Italian restaurant|Carrer de Bilbao, 2|+34977353102||4.2|920|41.0720205|1.1452341|1
+15721600104062456021|Metro Steak Pizza Restaurant|Pizza restaurant;Steak house|Carrer de Carles Buïgas, 36-38|+34977351322|https://metrosteakpizzasalou.com/|4.4|859|41.0712864|1.1506508|1
+8323646182245334605|Bar Restaurant La Trinca 2|Bar & grill;Mediterranean restaurant|Carrer de Colón, 23|+34977383283|https://www.latrinca2.com/|4.3|789|41.0702024|1.1450263|1
+18166432370003437633|Star Grill Salou|Steak house;Indian restaurant|Carrer de Carles Buïgas, 40|+34632103487|https://stargrillsalou.com/|4.5|768|41.0711215|1.1511443|1
+10939377891311144808|Broodje van Kootje|Bar & grill|Carrer de la Verge del Pilar, 2, Loc 7-8|+34977388185||4.6|707|41.0737691|1.1437218|1
+2847135435413139300|Anatolia Restaurant Halal|Halal restaurant;Turkish restaurant|Carrer de Saragossa, 5, Local 60-61|+34977351292|https://www.anatoliaturcosalou.com/|4.0|707|41.0734587|1.1449964|1
+3358453250564273473|Metropolitan Café Salou|Mediterranean restaurant;Romanian restaurant|Carrer de Valls, 16|+34665327371|https://metropolitansalou.com/|4.2|707|41.0707704|1.1518594|1
+14232167807531244299|Mimino Restaurant|Georgian restaurant|Carrer del Penedès, 31|+34611284388|https://restaurantmiminosalou.com/|4.6|675|41.0691773|1.1523889|1
+10935628465401704500|Laurel Hardy's Bar-Restaurant|Family restaurant;Indian restaurant|Carrer de Carles Buïgas, 44, Loc 1|+34692836929||4.7|668|41.0708322|1.1519747|1
+4541533211789684373|La Casa Nostra Capellans|Italian restaurant|Carrer de la Gavina, 1|+34877251710||4.5|645|41.0684013|1.1500785|1
+9524267909987483246|Les Barques|Spanish restaurant;Seafood restaurant|Carrer de Colón, 19|+34977351566||3.9|637|41.0705166|1.1451974|1
+2681040830946554947|Oh! Happy Day Salou|Bar & grill|Carrer d'Amposta, 9|+34664794802||4.8|609|41.0709877|1.1496217|1
+10930617616865528438|Antalya II Grill Kebab|Bar & grill;Kebab shop|Carrer de Fra Juníper Serra, 2|+34631697337||4.5|607|41.0708666|1.1530629|1
+6808824500784915198|Indian Spice Salou|Indian restaurant|Carrer d'Amposta, 9-11|+34631394477||4.4|567|41.0711882|1.1496427|1
+451526216358524358|Koko Beach Club Salou|Bar & grill|Carrer de Brussel·les, 26|+34669950384||4.5|557|41.0700579|1.1457162|1
+8385355199852566407|Gaucho Steakhouse|Steak house|Carrer de Brussel·les, 6|+34977384500||3.8|554|41.0722894|1.1449669|1
+12470196918769105492|Kebabish|Kebab shop;Halal restaurant|Carrer de Barbastre, 19|+34613494264||4.8|509|41.0728096|1.1495743|1
+1728941585132905440|Old Brown Cow|British restaurant|Carrer de La Rioja, 3|+34977384226||4.4|465|41.0752271|1.1450696|1
+12094113024212178849|Dukdo|Pizza restaurant|Carrer de Saragossa, 18|+34670353975||3.0|456|41.0748899|1.1466768|1
+4994746650645463823|La Graille|Halal restaurant|Av. del Principat d'Andorra, 6|+34678621247||4.1|447|41.0738575|1.1446094|1
+7402590663982085817|Dogos Salou|Fast food restaurant;Hot dog restaurant|Carrer de Carles Buïgas, 1|+34618440500||3.9|444|41.0733305|1.1444458|1
+10152364870096477397|Fordies|Family restaurant;Bar|Carrer de Fra Juníper Serra, 17|+34877643055||4.6|439|41.0725206|1.154149|1
+2561691910285543729|T-Bones and Tacos|Grill;Mexican restaurant|Carrer de Barbastre, 9|+34977003864||4.6|437|41.0742936|1.1465142|1
+14259125607050419310|Ós Família Salou|Korean restaurant;Chicken restaurant|Av. del Principat d'Andorra, 6, Local 2|+34627664868||4.6|422|41.0737979|1.1445879|1
+4066113887149300058|Gabbers Bar and Food|Bar & grill|Carrer de Carles Buïgas, 24-26|+34688471003||4.2|416|41.0720105|1.1487099|1
+15746842387429005129|Restaurante Halal Aladino|Halal restaurant|Carrer de Valls, 6|+34877915269||4.2|320|41.0698866|1.1509409|1
+14032853342369042|Central Forest Restaurante|Rice restaurant;Seafood restaurant|Passeig de Miramar, 91|+34647898161|https://www.restaurantcentralforest.es/|4.5|782|41.0742034|1.1176228|1
+17606821508940974644|MEM Pizzeria Italiana|Pizza restaurant|Carrer de València, 110|+34655169136||4.8|437|41.0750849|1.1190872|1
+2563398559368797921|The Harp Bar & Restaurant|Irish restaurant;Irish pub|Passeig de Miramar, 92|+34711015189|https://www.harpbarsalou.com/|4.5|187|41.0745712|1.1173325|1
+12121550300593882234|El Morocho del Abasto|Restaurant;Grill|Passeig de Miramar, 86|+34647267837||4.6|129|41.07473|1.1197507|1
+6585542289227611621|Chillibites Pizza Kebab Grill|Bar & grill|Passeig de Miramar, 86|||4.5|127|41.074685|1.1197798|1

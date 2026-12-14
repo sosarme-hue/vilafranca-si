@@ -135,3 +135,14 @@
 3400160202786508646|Bar Europa Playa|Bar|Passeig de Pau Casals, 114, 43481 La Pineda|+34631223932||3.9|157|41.0811625|1.184107|1
 4503638681118172139|Casa Nostra Beach|Tapas bar|Passeig de Pau Casals, 92, 43481 La Pineda|||4.2|142|41.0771053|1.1830312|1
 5307843214434241261|El Petit de l'Ana|Tapas bar|Carrer de Marcos Redondo, 8, Loc 2, 43481 La Pineda|||4.8|133|41.0752333|1.1799649|1
+6203827145946160910|Bus Stop Salou|Live music bar|Av. del Principat d'Andorra, 3|||4.5|825|41.0737178|1.1442043|1
+5014055686089514793|Fiesta Bar Salou|Cocktail bar|Carrer de Bilbao, 12|+34615576642||3.9|561|41.0723733|1.1461382|1
+8085099291694399410|Shankly's|Sports bar|Carrer d'Amposta, 16|+34977078436||4.3|500|41.0712636|1.1499747|1
+9471381037811713430|Roadhouse Cocktail Lounge|Bar;Cocktail bar|Carrer de Carles Buïgas, 77||http://www.roadhousegroup.es/|4.8|487|41.070215|1.1533891|1
+14765824831899381472|Cocteleria Bohemia Chillout|Cocktail bar|Carrer de Brussel·les, 5|+34977352321|http://bohemiachillout.com/|4.0|429|41.0724202|1.145376|1
+5821615092660202791|Pub Sala Garage|Pub|Carrer de Casp, 3|||4.5|427|41.0761454|1.1472487|1
+18380193016469976353|Flow Salou|Tapas bar;Espresso bar|Carrer de Barbastre, 8, Loc 7|+34632583942||4.5|363|41.0741592|1.1461593|1
+1126122915359556488|Adictoss Açaí Salou|Ice cream shop;Frozen yogurt shop|Av. del Principat d'Andorra|||4.9|350|41.0736565|1.1445177|1
+7622395554898325636|Murphy's Bar & Bistro|Bar & grill;Irish pub|Carrer del Penedès, 19|+34637439960||4.3|326|41.0689682|1.1526224|1
+17868640952516740275|The Butler|Bar|Carrer de Navarra, 11|||4.5|301|41.0759268|1.1471407|1
+14083359571190818356|Flower of Scotland|Bar;Irish pub;Karaoke|Av. del Principat d'Andorra, 5||http://flowersbarsalou.com/|4.2|292|41.0738345|1.144232|1

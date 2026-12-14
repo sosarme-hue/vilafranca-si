@@ -25,3 +25,4 @@
 15994787284529580445|Taller Xapa i Pintura Vidauto|Auto body shop|Pol. Ind. Alba, Av. de la Generalitat, Nau F-63, 43480 Vila-seca|+34727700800|https://www.chapaypintura.org/|4.9|90|41.1188702|1.1506026|1
 16081209525816182481|Oasis del Coche|Car wash|Av. de Ramon d'Olzina, 4, 43480 Vila-seca|+34637980393|https://oasisdelcoche.es/|4.9|90|41.1078106|1.1423935|1
 5365580844644375894|Shell La Pineda|Gas station|Passeig de Pau Casals, 152, 43481 La Pineda|+34699357806||3.8|320|41.0858385|1.1826749|1
+13846143961572358344|Benzinera EsclatOil Salou|Gas station|Carrer de Victòria dels Àngels, 2|+34977348095|https://www.bonpreuesclat.cat/|4.3|1099|41.085796|1.123588|1

@@ -45,3 +45,6 @@
 17401784971802525010|The Room Sala d'Esdeveniments|Function room facility|Carrer del Tenor Josep Forasté, 4, 43480 Vila-seca|+34604102452||5.0|163|41.1127764|1.1485558|1|oci
 9188849271759427610|Bela's Park|Children's amusement center;Indoor playground|Carrer del Mas Calvo, 26, 43480 Vila-seca|+34640747851|http://www.belaspark.com/|4.6|116|41.1101524|1.1403809|1|oci
 9373704178053124561|Pk2 Disco|Night club|Passeig de Pau Casals, 43481 La Pineda|||3.5|300|41.0708763|1.1782972|1|oci
+4537067706026811116|Enjoy Salou|Disco club|Carrer de Murillo, 4|+34635141679|https://enjoysalou.com/|3.6|1123|41.0725135|1.1501604|1|oci
+12516844867715724740|Nikita Salou|Disco club|Carrer de Murillo / Joanot Martorell|+34689952809|http://www.nikitasalou.com/|4.3|308|41.072862|1.1505386|1|oci
+8655945333022095165|Aventura Tour Salou|Outdoor activity organiser;ATV rental service|Camí dels Castellots, 33|+34622357428|http://www.aventuratoursalou.com/|4.5|252|41.0890318|1.1198094|1|oci

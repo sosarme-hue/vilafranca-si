@@ -61,7 +61,6 @@
 7686944598414742550|Bazar Xinès Plaça de Catalunya|Bazar|Plaça de Catalunya, 2|+34638234156||3.6|153|41.07596|1.13987|1
 6280901918932272020|Infocoste Salou|Computer store;Phone repair service|Carrer de Barcelona, 72|+34603272566|http://www.infocostesalou.com/|4.7|150|41.08374|1.13246|1
 2702283617734357792|Thalassa Mascotas|Pet supply store|Carrer del Francolí, 10|+34667750607|http://www.mascotasthalassa.com/|4.7|137|41.08032|1.13294|1
-517366139857019595|Electric Dreams Sex Shop|Adult entertainment store|Via Augusta, 15|+34977352569|http://www.electricbluesexshop.com/|4.9|127|41.0797|1.13235|1
 8259676049419549231|Mobile Repair Shop Salou|Mobile phone repair shop|Via Roma, 3|+34632615437|http://www.reparacionmovilesalou.com/|4.7|119|41.07888|1.13055|1
 8500693807273298834|Marial|Fishing store;Fireworks store|Carrer de Barcelona, 20|+34977352727||4.0|111|41.07745|1.13174|1
 2519135830871890557|Expenedoria Carrer de Barcelona|Tobacco shop|Carrer de Barcelona, 16|||3.5|109|41.07715|1.13173|1
@@ -85,3 +84,6 @@
 17259234495687609458|Hiper China Vila-seca|Bazar|Carrer de la Riera, 86, 43480 Vila-seca|+34977432565||4.5|104|41.1122339|1.1422506|1
 12812802303150017445|Llibreria Vanessa|Book store|Av. de la Verge de Montserrat, 2, 43480 Vila-seca|+34977376045||4.5|87|41.1091993|1.1431967|1
 579820748145683069|R.C.C. Magic Sport|Outdoor sports store|Passeig de Pau Casals, 51, Loc 6-7, 43481 La Pineda|+34662284477||4.9|170|41.0720797|1.1791678|1
+10466681622306972816|RCC Cannabis Store Salou|Cannabis store|Carrer de Carles Buïgas, 36, Loc 8|||4.6|534|41.071275|1.1505737|1
+7890895559349192897|Ale-Hop Salou|Novelty store;Gift shop|Carrer de Saragossa, 15|+34966477347|http://www.ale-hop.org/|4.1|533|41.0747538|1.1461734|1
+8195153429119765276|Cannabis Shop Salou|Cannabis store|Carrer de Carles Buïgas, 20|||4.5|474|41.0720829|1.1481461|1

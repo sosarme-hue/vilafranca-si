@@ -5208,6 +5208,850 @@
 "slug": "my-happy-place"
 },
 {
+"cid": "3583662535345448680",
+"name": "XL Burger",
+"cats": [
+"Halal restaurant",
+"Hamburger restaurant"
+],
+"type": "Halal restaurant",
+"street": "Carrer de Saragossa, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977090949",
+"web": "",
+"rating": 4.7,
+"votes": 1454,
+"lat": 41.0733622,
+"lon": 1.144944,
+"sub": "intl",
+"sec": "comer",
+"slug": "xl-burger"
+},
+{
+"cid": "15060447271018914556",
+"name": "Restaurant El Abuelo",
+"cats": [
+"Mediterranean restaurant",
+"Spanish restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Carrer de Saragossa",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977383454",
+"web": "",
+"rating": 3.7,
+"votes": 1394,
+"lat": 41.0735107,
+"lon": 1.1450738,
+"sub": "cat",
+"sec": "comer",
+"slug": "restaurant-el-abuelo"
+},
+{
+"cid": "12819987403276905137",
+"name": "70's & 80's American Diner",
+"cats": [
+"Diner",
+"American restaurant"
+],
+"type": "Diner",
+"street": "Carrer de Carles Buïgas, 20",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877236582",
+"web": "",
+"rating": 4.5,
+"votes": 1369,
+"lat": 41.0722277,
+"lon": 1.1478266,
+"sub": "rest",
+"sec": "comer",
+"slug": "70-s-80-s-american-diner"
+},
+{
+"cid": "9811423274938708176",
+"name": "Panorama Tapes & Lounge Bar",
+"cats": [
+"Eclectic restaurant",
+"Cocktail bar"
+],
+"type": "Eclectic restaurant",
+"street": "Carrer de Brussel·les, 13",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34633498157",
+"web": "http://www.panoramasalou.com/",
+"rating": 4.7,
+"votes": 1324,
+"lat": 41.070707,
+"lon": 1.1459206,
+"sub": "rest",
+"sec": "comer",
+"slug": "panorama-tapes-lounge-bar"
+},
+{
+"cid": "6275432295711767259",
+"name": "Restaurant Japonès Tempura",
+"cats": [
+"Japanese restaurant",
+"Sushi restaurant"
+],
+"type": "Japanese restaurant",
+"street": "Carrer de Terol, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877211102",
+"web": "",
+"rating": 4.1,
+"votes": 1279,
+"lat": 41.0740456,
+"lon": 1.1463889,
+"sub": "intl",
+"sec": "comer",
+"slug": "restaurant-japones-tempura"
+},
+{
+"cid": "6969742923619485556",
+"name": "Uncle Sam's",
+"cats": [
+"Diner"
+],
+"type": "Diner",
+"street": "Carrer d'Amposta, 9",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977350511",
+"web": "",
+"rating": 4.5,
+"votes": 1217,
+"lat": 41.0712375,
+"lon": 1.1496592,
+"sub": "rest",
+"sec": "comer",
+"slug": "uncle-sam-s"
+},
+{
+"cid": "9035766439917126414",
+"name": "ROCE Restaurant Salou",
+"cats": [
+"Catalonian restaurant"
+],
+"type": "Catalonian restaurant",
+"street": "Carrer de Colón, 23",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34601923640",
+"web": "https://www.micuerpopideroce.com/",
+"rating": 4.3,
+"votes": 1100,
+"lat": 41.0701163,
+"lon": 1.1452244,
+"sub": "rest",
+"sec": "comer",
+"slug": "roce-restaurant-salou"
+},
+{
+"cid": "9236818082265635736",
+"name": "Guinness Tavern",
+"cats": [
+"Irish restaurant",
+"Pub"
+],
+"type": "Irish restaurant",
+"street": "Carrer d'Alfons V el Magnànim",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34650435791",
+"web": "",
+"rating": 4.8,
+"votes": 1045,
+"lat": 41.0704557,
+"lon": 1.1470215,
+"sub": "rest",
+"sec": "comer",
+"slug": "guinness-tavern"
+},
+{
+"cid": "7676857035122301655",
+"name": "Amazon Secret Jungle",
+"cats": [
+"Eclectic restaurant",
+"Cocktail bar"
+],
+"type": "Eclectic restaurant",
+"street": "Carrer del Penedès, 12",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977380940",
+"web": "https://www.amazonsecretjungle.com/",
+"rating": 4.9,
+"votes": 974,
+"lat": 41.0703394,
+"lon": 1.1485317,
+"sub": "rest",
+"sec": "comer",
+"slug": "amazon-secret-jungle"
+},
+{
+"cid": "7330935999138815796",
+"name": "O Xantar Mediterráneo",
+"cats": [
+"Mediterranean restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Carrer de Bilbao, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977073152",
+"web": "https://o-xantar-mediterraneo.com/",
+"rating": 4.5,
+"votes": 951,
+"lat": 41.0725588,
+"lon": 1.1455895,
+"sub": "cat",
+"sec": "comer",
+"slug": "o-xantar-mediterraneo"
+},
+{
+"cid": "719928139353892997",
+"name": "Restaurante Sapore di Mare",
+"cats": [
+"Mediterranean restaurant",
+"Italian restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Carrer de Bilbao, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977353102",
+"web": "",
+"rating": 4.2,
+"votes": 920,
+"lat": 41.0720205,
+"lon": 1.1452341,
+"sub": "pizza",
+"sec": "comer",
+"slug": "restaurante-sapore-di-mare"
+},
+{
+"cid": "15721600104062456021",
+"name": "Metro Steak Pizza Restaurant",
+"cats": [
+"Pizza restaurant",
+"Steak house"
+],
+"type": "Pizza restaurant",
+"street": "Carrer de Carles Buïgas, 36-38",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977351322",
+"web": "https://metrosteakpizzasalou.com/",
+"rating": 4.4,
+"votes": 859,
+"lat": 41.0712864,
+"lon": 1.1506508,
+"sub": "pizza",
+"sec": "comer",
+"slug": "metro-steak-pizza-restaurant"
+},
+{
+"cid": "8323646182245334605",
+"name": "Bar Restaurant La Trinca 2",
+"cats": [
+"Bar & grill",
+"Mediterranean restaurant"
+],
+"type": "Bar & grill",
+"street": "Carrer de Colón, 23",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977383283",
+"web": "https://www.latrinca2.com/",
+"rating": 4.3,
+"votes": 789,
+"lat": 41.0702024,
+"lon": 1.1450263,
+"sub": "cat",
+"sec": "comer",
+"slug": "bar-restaurant-la-trinca-2"
+},
+{
+"cid": "18166432370003437633",
+"name": "Star Grill Salou",
+"cats": [
+"Steak house",
+"Indian restaurant"
+],
+"type": "Steak house",
+"street": "Carrer de Carles Buïgas, 40",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34632103487",
+"web": "https://stargrillsalou.com/",
+"rating": 4.5,
+"votes": 768,
+"lat": 41.0711215,
+"lon": 1.1511443,
+"sub": "rest",
+"sec": "comer",
+"slug": "star-grill-salou"
+},
+{
+"cid": "10939377891311144808",
+"name": "Broodje van Kootje",
+"cats": [
+"Bar & grill"
+],
+"type": "Bar & grill",
+"street": "Carrer de la Verge del Pilar, 2, Loc 7-8",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977388185",
+"web": "",
+"rating": 4.6,
+"votes": 707,
+"lat": 41.0737691,
+"lon": 1.1437218,
+"sub": "rest",
+"sec": "comer",
+"slug": "broodje-van-kootje"
+},
+{
+"cid": "2847135435413139300",
+"name": "Anatolia Restaurant Halal",
+"cats": [
+"Halal restaurant",
+"Turkish restaurant"
+],
+"type": "Halal restaurant",
+"street": "Carrer de Saragossa, 5, Local 60-61",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977351292",
+"web": "https://www.anatoliaturcosalou.com/",
+"rating": 4.0,
+"votes": 707,
+"lat": 41.0734587,
+"lon": 1.1449964,
+"sub": "intl",
+"sec": "comer",
+"slug": "anatolia-restaurant-halal"
+},
+{
+"cid": "3358453250564273473",
+"name": "Metropolitan Café Salou",
+"cats": [
+"Mediterranean restaurant",
+"Romanian restaurant"
+],
+"type": "Mediterranean restaurant",
+"street": "Carrer de Valls, 16",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34665327371",
+"web": "https://metropolitansalou.com/",
+"rating": 4.2,
+"votes": 707,
+"lat": 41.0707704,
+"lon": 1.1518594,
+"sub": "cat",
+"sec": "comer",
+"slug": "metropolitan-cafe-salou"
+},
+{
+"cid": "14232167807531244299",
+"name": "Mimino Restaurant",
+"cats": [
+"Georgian restaurant"
+],
+"type": "Georgian restaurant",
+"street": "Carrer del Penedès, 31",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34611284388",
+"web": "https://restaurantmiminosalou.com/",
+"rating": 4.6,
+"votes": 675,
+"lat": 41.0691773,
+"lon": 1.1523889,
+"sub": "rest",
+"sec": "comer",
+"slug": "mimino-restaurant"
+},
+{
+"cid": "10935628465401704500",
+"name": "Laurel Hardy's Bar-Restaurant",
+"cats": [
+"Family restaurant",
+"Indian restaurant"
+],
+"type": "Family restaurant",
+"street": "Carrer de Carles Buïgas, 44, Loc 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34692836929",
+"web": "",
+"rating": 4.7,
+"votes": 668,
+"lat": 41.0708322,
+"lon": 1.1519747,
+"sub": "rest",
+"sec": "comer",
+"slug": "laurel-hardy-s-bar-restaurant"
+},
+{
+"cid": "4541533211789684373",
+"name": "La Casa Nostra Capellans",
+"cats": [
+"Italian restaurant"
+],
+"type": "Italian restaurant",
+"street": "Carrer de la Gavina, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877251710",
+"web": "",
+"rating": 4.5,
+"votes": 645,
+"lat": 41.0684013,
+"lon": 1.1500785,
+"sub": "pizza",
+"sec": "comer",
+"slug": "la-casa-nostra-capellans"
+},
+{
+"cid": "9524267909987483246",
+"name": "Les Barques",
+"cats": [
+"Spanish restaurant",
+"Seafood restaurant"
+],
+"type": "Spanish restaurant",
+"street": "Carrer de Colón, 19",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977351566",
+"web": "",
+"rating": 3.9,
+"votes": 637,
+"lat": 41.0705166,
+"lon": 1.1451974,
+"sub": "rest",
+"sec": "comer",
+"slug": "les-barques"
+},
+{
+"cid": "2681040830946554947",
+"name": "Oh! Happy Day Salou",
+"cats": [
+"Bar & grill"
+],
+"type": "Bar & grill",
+"street": "Carrer d'Amposta, 9",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34664794802",
+"web": "",
+"rating": 4.8,
+"votes": 609,
+"lat": 41.0709877,
+"lon": 1.1496217,
+"sub": "rest",
+"sec": "comer",
+"slug": "oh-happy-day-salou"
+},
+{
+"cid": "10930617616865528438",
+"name": "Antalya II Grill Kebab",
+"cats": [
+"Bar & grill",
+"Kebab shop"
+],
+"type": "Bar & grill",
+"street": "Carrer de Fra Juníper Serra, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34631697337",
+"web": "",
+"rating": 4.5,
+"votes": 607,
+"lat": 41.0708666,
+"lon": 1.1530629,
+"sub": "intl",
+"sec": "comer",
+"slug": "antalya-ii-grill-kebab"
+},
+{
+"cid": "6808824500784915198",
+"name": "Indian Spice Salou",
+"cats": [
+"Indian restaurant"
+],
+"type": "Indian restaurant",
+"street": "Carrer d'Amposta, 9-11",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34631394477",
+"web": "",
+"rating": 4.4,
+"votes": 567,
+"lat": 41.0711882,
+"lon": 1.1496427,
+"sub": "rest",
+"sec": "comer",
+"slug": "indian-spice-salou"
+},
+{
+"cid": "451526216358524358",
+"name": "Koko Beach Club Salou",
+"cats": [
+"Bar & grill"
+],
+"type": "Bar & grill",
+"street": "Carrer de Brussel·les, 26",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34669950384",
+"web": "",
+"rating": 4.5,
+"votes": 557,
+"lat": 41.0700579,
+"lon": 1.1457162,
+"sub": "rest",
+"sec": "comer",
+"slug": "koko-beach-club-salou"
+},
+{
+"cid": "8385355199852566407",
+"name": "Gaucho Steakhouse",
+"cats": [
+"Steak house"
+],
+"type": "Steak house",
+"street": "Carrer de Brussel·les, 6",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977384500",
+"web": "",
+"rating": 3.8,
+"votes": 554,
+"lat": 41.0722894,
+"lon": 1.1449669,
+"sub": "rest",
+"sec": "comer",
+"slug": "gaucho-steakhouse"
+},
+{
+"cid": "12470196918769105492",
+"name": "Kebabish",
+"cats": [
+"Kebab shop",
+"Halal restaurant"
+],
+"type": "Kebab shop",
+"street": "Carrer de Barbastre, 19",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34613494264",
+"web": "",
+"rating": 4.8,
+"votes": 509,
+"lat": 41.0728096,
+"lon": 1.1495743,
+"sub": "intl",
+"sec": "comer",
+"slug": "kebabish"
+},
+{
+"cid": "1728941585132905440",
+"name": "Old Brown Cow",
+"cats": [
+"British restaurant"
+],
+"type": "British restaurant",
+"street": "Carrer de La Rioja, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977384226",
+"web": "",
+"rating": 4.4,
+"votes": 465,
+"lat": 41.0752271,
+"lon": 1.1450696,
+"sub": "rest",
+"sec": "comer",
+"slug": "old-brown-cow"
+},
+{
+"cid": "12094113024212178849",
+"name": "Dukdo",
+"cats": [
+"Pizza restaurant"
+],
+"type": "Pizza restaurant",
+"street": "Carrer de Saragossa, 18",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34670353975",
+"web": "",
+"rating": 3.0,
+"votes": 456,
+"lat": 41.0748899,
+"lon": 1.1466768,
+"sub": "pizza",
+"sec": "comer",
+"slug": "dukdo"
+},
+{
+"cid": "4994746650645463823",
+"name": "La Graille",
+"cats": [
+"Halal restaurant"
+],
+"type": "Halal restaurant",
+"street": "Av. del Principat d'Andorra, 6",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34678621247",
+"web": "",
+"rating": 4.1,
+"votes": 447,
+"lat": 41.0738575,
+"lon": 1.1446094,
+"sub": "intl",
+"sec": "comer",
+"slug": "la-graille"
+},
+{
+"cid": "7402590663982085817",
+"name": "Dogos Salou",
+"cats": [
+"Fast food restaurant",
+"Hot dog restaurant"
+],
+"type": "Fast food restaurant",
+"street": "Carrer de Carles Buïgas, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34618440500",
+"web": "",
+"rating": 3.9,
+"votes": 444,
+"lat": 41.0733305,
+"lon": 1.1444458,
+"sub": "fast",
+"sec": "comer",
+"slug": "dogos-salou"
+},
+{
+"cid": "10152364870096477397",
+"name": "Fordies",
+"cats": [
+"Family restaurant",
+"Bar"
+],
+"type": "Family restaurant",
+"street": "Carrer de Fra Juníper Serra, 17",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877643055",
+"web": "",
+"rating": 4.6,
+"votes": 439,
+"lat": 41.0725206,
+"lon": 1.154149,
+"sub": "rest",
+"sec": "comer",
+"slug": "fordies"
+},
+{
+"cid": "2561691910285543729",
+"name": "T-Bones and Tacos",
+"cats": [
+"Grill",
+"Mexican restaurant"
+],
+"type": "Grill",
+"street": "Carrer de Barbastre, 9",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977003864",
+"web": "",
+"rating": 4.6,
+"votes": 437,
+"lat": 41.0742936,
+"lon": 1.1465142,
+"sub": "intl",
+"sec": "comer",
+"slug": "t-bones-and-tacos"
+},
+{
+"cid": "14259125607050419310",
+"name": "Ós Família Salou",
+"cats": [
+"Korean restaurant",
+"Chicken restaurant"
+],
+"type": "Korean restaurant",
+"street": "Av. del Principat d'Andorra, 6, Local 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34627664868",
+"web": "",
+"rating": 4.6,
+"votes": 422,
+"lat": 41.0737979,
+"lon": 1.1445879,
+"sub": "rest",
+"sec": "comer",
+"slug": "os-familia-salou"
+},
+{
+"cid": "4066113887149300058",
+"name": "Gabbers Bar and Food",
+"cats": [
+"Bar & grill"
+],
+"type": "Bar & grill",
+"street": "Carrer de Carles Buïgas, 24-26",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34688471003",
+"web": "",
+"rating": 4.2,
+"votes": 416,
+"lat": 41.0720105,
+"lon": 1.1487099,
+"sub": "rest",
+"sec": "comer",
+"slug": "gabbers-bar-and-food"
+},
+{
+"cid": "15746842387429005129",
+"name": "Restaurante Halal Aladino",
+"cats": [
+"Halal restaurant"
+],
+"type": "Halal restaurant",
+"street": "Carrer de Valls, 6",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877915269",
+"web": "",
+"rating": 4.2,
+"votes": 320,
+"lat": 41.0698866,
+"lon": 1.1509409,
+"sub": "intl",
+"sec": "comer",
+"slug": "restaurante-halal-aladino"
+},
+{
+"cid": "14032853342369042",
+"name": "Central Forest Restaurante",
+"cats": [
+"Rice restaurant",
+"Seafood restaurant"
+],
+"type": "Rice restaurant",
+"street": "Passeig de Miramar, 91",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34647898161",
+"web": "https://www.restaurantcentralforest.es/",
+"rating": 4.5,
+"votes": 782,
+"lat": 41.0742034,
+"lon": 1.1176228,
+"sub": "rest",
+"sec": "comer",
+"slug": "central-forest-restaurante"
+},
+{
+"cid": "17606821508940974644",
+"name": "MEM Pizzeria Italiana",
+"cats": [
+"Pizza restaurant"
+],
+"type": "Pizza restaurant",
+"street": "Carrer de València, 110",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34655169136",
+"web": "",
+"rating": 4.8,
+"votes": 437,
+"lat": 41.0750849,
+"lon": 1.1190872,
+"sub": "pizza",
+"sec": "comer",
+"slug": "mem-pizzeria-italiana"
+},
+{
+"cid": "2563398559368797921",
+"name": "The Harp Bar & Restaurant",
+"cats": [
+"Irish restaurant",
+"Irish pub"
+],
+"type": "Irish restaurant",
+"street": "Passeig de Miramar, 92",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34711015189",
+"web": "https://www.harpbarsalou.com/",
+"rating": 4.5,
+"votes": 187,
+"lat": 41.0745712,
+"lon": 1.1173325,
+"sub": "rest",
+"sec": "comer",
+"slug": "the-harp-bar-restaurant"
+},
+{
+"cid": "12121550300593882234",
+"name": "El Morocho del Abasto",
+"cats": [
+"Restaurant",
+"Grill"
+],
+"type": "Restaurant",
+"street": "Passeig de Miramar, 86",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34647267837",
+"web": "",
+"rating": 4.6,
+"votes": 129,
+"lat": 41.07473,
+"lon": 1.1197507,
+"sub": "rest",
+"sec": "comer",
+"slug": "el-morocho-del-abasto"
+},
+{
+"cid": "6585542289227611621",
+"name": "Chillibites Pizza Kebab Grill",
+"cats": [
+"Bar & grill"
+],
+"type": "Bar & grill",
+"street": "Passeig de Miramar, 86",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.5,
+"votes": 127,
+"lat": 41.074685,
+"lon": 1.1197798,
+"sub": "rest",
+"sec": "comer",
+"slug": "chillibites-pizza-kebab-grill"
+},
+{
 "cid": "8229311838242309258",
 "name": "Bamboo Salou",
 "cats": [
@@ -8006,6 +8850,232 @@
 "slug": "el-petit-de-l-ana"
 },
 {
+"cid": "6203827145946160910",
+"name": "Bus Stop Salou",
+"cats": [
+"Live music bar"
+],
+"type": "Live music bar",
+"street": "Av. del Principat d'Andorra, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.5,
+"votes": 825,
+"lat": 41.0737178,
+"lon": 1.1442043,
+"sub": "bar",
+"sec": "comer",
+"slug": "bus-stop-salou"
+},
+{
+"cid": "5014055686089514793",
+"name": "Fiesta Bar Salou",
+"cats": [
+"Cocktail bar"
+],
+"type": "Cocktail bar",
+"street": "Carrer de Bilbao, 12",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34615576642",
+"web": "",
+"rating": 3.9,
+"votes": 561,
+"lat": 41.0723733,
+"lon": 1.1461382,
+"sub": "bar",
+"sec": "comer",
+"slug": "fiesta-bar-salou"
+},
+{
+"cid": "8085099291694399410",
+"name": "Shankly's",
+"cats": [
+"Sports bar"
+],
+"type": "Sports bar",
+"street": "Carrer d'Amposta, 16",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977078436",
+"web": "",
+"rating": 4.3,
+"votes": 500,
+"lat": 41.0712636,
+"lon": 1.1499747,
+"sub": "bar",
+"sec": "comer",
+"slug": "shankly-s"
+},
+{
+"cid": "9471381037811713430",
+"name": "Roadhouse Cocktail Lounge",
+"cats": [
+"Bar",
+"Cocktail bar"
+],
+"type": "Bar",
+"street": "Carrer de Carles Buïgas, 77",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "http://www.roadhousegroup.es/",
+"rating": 4.8,
+"votes": 487,
+"lat": 41.070215,
+"lon": 1.1533891,
+"sub": "bar",
+"sec": "comer",
+"slug": "roadhouse-cocktail-lounge"
+},
+{
+"cid": "14765824831899381472",
+"name": "Cocteleria Bohemia Chillout",
+"cats": [
+"Cocktail bar"
+],
+"type": "Cocktail bar",
+"street": "Carrer de Brussel·les, 5",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977352321",
+"web": "http://bohemiachillout.com/",
+"rating": 4.0,
+"votes": 429,
+"lat": 41.0724202,
+"lon": 1.145376,
+"sub": "bar",
+"sec": "comer",
+"slug": "cocteleria-bohemia-chillout"
+},
+{
+"cid": "5821615092660202791",
+"name": "Pub Sala Garage",
+"cats": [
+"Pub"
+],
+"type": "Pub",
+"street": "Carrer de Casp, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.5,
+"votes": 427,
+"lat": 41.0761454,
+"lon": 1.1472487,
+"sub": "bar",
+"sec": "comer",
+"slug": "pub-sala-garage"
+},
+{
+"cid": "18380193016469976353",
+"name": "Flow Salou",
+"cats": [
+"Tapas bar",
+"Espresso bar"
+],
+"type": "Tapas bar",
+"street": "Carrer de Barbastre, 8, Loc 7",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34632583942",
+"web": "",
+"rating": 4.5,
+"votes": 363,
+"lat": 41.0741592,
+"lon": 1.1461593,
+"sub": "tapas",
+"sec": "comer",
+"slug": "flow-salou"
+},
+{
+"cid": "1126122915359556488",
+"name": "Adictoss Açaí Salou",
+"cats": [
+"Ice cream shop",
+"Frozen yogurt shop"
+],
+"type": "Ice cream shop",
+"street": "Av. del Principat d'Andorra",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.9,
+"votes": 350,
+"lat": 41.0736565,
+"lon": 1.1445177,
+"sub": "cafe",
+"sec": "comer",
+"slug": "adictoss-acai-salou"
+},
+{
+"cid": "7622395554898325636",
+"name": "Murphy's Bar & Bistro",
+"cats": [
+"Bar & grill",
+"Irish pub"
+],
+"type": "Bar & grill",
+"street": "Carrer del Penedès, 19",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34637439960",
+"web": "",
+"rating": 4.3,
+"votes": 326,
+"lat": 41.0689682,
+"lon": 1.1526224,
+"sub": "bar",
+"sec": "comer",
+"slug": "murphy-s-bar-bistro"
+},
+{
+"cid": "17868640952516740275",
+"name": "The Butler",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de Navarra, 11",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.5,
+"votes": 301,
+"lat": 41.0759268,
+"lon": 1.1471407,
+"sub": "bar",
+"sec": "comer",
+"slug": "the-butler"
+},
+{
+"cid": "14083359571190818356",
+"name": "Flower of Scotland",
+"cats": [
+"Bar",
+"Irish pub",
+"Karaoke"
+],
+"type": "Bar",
+"street": "Av. del Principat d'Andorra, 5",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "http://flowersbarsalou.com/",
+"rating": 4.2,
+"votes": 292,
+"lat": 41.0738345,
+"lon": 1.144232,
+"sub": "bar",
+"sec": "comer",
+"slug": "flower-of-scotland"
+},
+{
 "cid": "6379348626674743346",
 "name": "PortAventura Hotel Gold River",
 "cats": [
@@ -9825,6 +10895,147 @@
 "sub": "rural",
 "sec": "dormir",
 "slug": "estival-park-apartamentos"
+},
+{
+"cid": "7206635467101677883",
+"name": "Rentalmar Salou Pacific",
+"cats": [
+"Holiday apartment"
+],
+"type": "Holiday apartment",
+"street": "Carrer del Vendrell, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977383322",
+"web": "https://rentalmar.com/",
+"rating": 2.6,
+"votes": 1274,
+"lat": 41.0686589,
+"lon": 1.1531331,
+"sub": "rural",
+"sec": "dormir",
+"slug": "rentalmar-salou-pacific"
+},
+{
+"cid": "4640807858051211727",
+"name": "4R Salou Park Resort II",
+"cats": [
+"Hotel"
+],
+"type": "Hotel",
+"street": "Carrer d'Amposta, 6",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977385353",
+"web": "https://www.4rhotels.com/",
+"rating": 3.6,
+"votes": 1136,
+"lat": 41.0701932,
+"lon": 1.1498313,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "4r-salou-park-resort-ii"
+},
+{
+"cid": "7451096389685916611",
+"name": "Golden Avenida Family Suites",
+"cats": [
+"Hotel"
+],
+"type": "Hotel",
+"street": "Av. de Pompeu Fabra, 26",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977385929",
+"web": "https://www.goldenhotels.com/",
+"rating": 4.5,
+"votes": 1038,
+"lat": 41.074399,
+"lon": 1.151102,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "golden-avenida-family-suites"
+},
+{
+"cid": "1601852411040433645",
+"name": "Ponient Pirámide Salou",
+"cats": [
+"Hotel"
+],
+"type": "Hotel",
+"street": "Carrer de Viladomat, 9",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977050828",
+"web": "http://www.hotelpiramidesalou.com/",
+"rating": 3.9,
+"votes": 1028,
+"lat": 41.0752202,
+"lon": 1.1489691,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "ponient-piramide-salou"
+},
+{
+"cid": "17811864866410969068",
+"name": "Golden Acqua Salou",
+"cats": [
+"Hotel"
+],
+"type": "Hotel",
+"street": "Carrer d'Alfons V el Magnànim, 9",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977380207",
+"web": "https://www.goldenhotels.com/",
+"rating": 4.3,
+"votes": 909,
+"lat": 41.0709203,
+"lon": 1.147067,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "golden-acqua-salou"
+},
+{
+"cid": "251042461471269405",
+"name": "Seaborn Salou",
+"cats": [
+"Guest house"
+],
+"type": "Guest house",
+"street": "Carrer d'Alfons V el Magnànim, 21",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977380589",
+"web": "https://www.seabornsalou.com/",
+"rating": 3.9,
+"votes": 542,
+"lat": 41.0700388,
+"lon": 1.1487265,
+"sub": "hostal",
+"sec": "dormir",
+"slug": "seaborn-salou"
+},
+{
+"cid": "7498541399993218747",
+"name": "Rentalmar Blue Beach Apartments",
+"cats": [
+"Hotel",
+"Holiday apartment"
+],
+"type": "Hotel",
+"street": "Carrer de Montblanc, 4",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877449829",
+"web": "https://www.bluebeach-salou.com/es/",
+"rating": 3.2,
+"votes": 392,
+"lat": 41.0716993,
+"lon": 1.1466677,
+"sub": "hotel",
+"sec": "dormir",
+"slug": "rentalmar-blue-beach-apartments"
 },
 {
 "cid": "17919633225935224856",
@@ -13360,6 +14571,67 @@
 "slug": "kris-perruqueria"
 },
 {
+"cid": "7304421266408555363",
+"name": "Golden Coast Tattoo Salou",
+"cats": [
+"Tattoo shop"
+],
+"type": "Tattoo shop",
+"street": "Av. del Principat d'Andorra, 7, local 5",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34626875323",
+"web": "",
+"rating": 5.0,
+"votes": 612,
+"lat": 41.0740876,
+"lon": 1.1443703,
+"sub": "bell",
+"sec": "comprar",
+"slug": "golden-coast-tattoo-salou"
+},
+{
+"cid": "5639062072486023443",
+"name": "Tim Buck Tattoo Piercing Salou",
+"cats": [
+"Tattoo artist",
+"Body piercing shop"
+],
+"type": "Tattoo artist",
+"street": "Carrer de Carles Buïgas, 36, local 7",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 5.0,
+"votes": 389,
+"lat": 41.0713548,
+"lon": 1.1505378,
+"sub": "bell",
+"sec": "comprar",
+"slug": "tim-buck-tattoo-piercing-salou"
+},
+{
+"cid": "17641453267863489587",
+"name": "Katana Tattoo",
+"cats": [
+"Tattoo shop"
+],
+"type": "Tattoo shop",
+"street": "Plaça de Venus, 2, Loc 13",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34647039942",
+"web": "",
+"rating": 5.0,
+"votes": 117,
+"lat": 41.07482,
+"lon": 1.11845,
+"sub": "bell",
+"sec": "comprar",
+"slug": "katana-tattoo"
+},
+{
 "cid": "645914230426017966",
 "name": "Barça Botiga Salou",
 "cats": [
@@ -14635,26 +15907,6 @@
 "slug": "thalassa-mascotas"
 },
 {
-"cid": "517366139857019595",
-"name": "Electric Dreams Sex Shop",
-"cats": [
-"Adult entertainment store"
-],
-"type": "Adult entertainment store",
-"street": "Via Augusta, 15",
-"cp": "43840",
-"town": "Salou",
-"tel": "+34977352569",
-"web": "http://www.electricbluesexshop.com/",
-"rating": 4.9,
-"votes": 127,
-"lat": 41.0797,
-"lon": 1.13235,
-"sub": "llar",
-"sec": "comprar",
-"slug": "electric-dreams-sex-shop"
-},
-{
 "cid": "8259676049419549231",
 "name": "Mobile Repair Shop Salou",
 "cats": [
@@ -15119,6 +16371,67 @@
 "slug": "r-c-c-magic-sport"
 },
 {
+"cid": "10466681622306972816",
+"name": "RCC Cannabis Store Salou",
+"cats": [
+"Cannabis store"
+],
+"type": "Cannabis store",
+"street": "Carrer de Carles Buïgas, 36, Loc 8",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.6,
+"votes": 534,
+"lat": 41.071275,
+"lon": 1.1505737,
+"sub": "llar",
+"sec": "comprar",
+"slug": "rcc-cannabis-store-salou"
+},
+{
+"cid": "7890895559349192897",
+"name": "Ale-Hop Salou",
+"cats": [
+"Novelty store",
+"Gift shop"
+],
+"type": "Novelty store",
+"street": "Carrer de Saragossa, 15",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34966477347",
+"web": "http://www.ale-hop.org/",
+"rating": 4.1,
+"votes": 533,
+"lat": 41.0747538,
+"lon": 1.1461734,
+"sub": "llar",
+"sec": "comprar",
+"slug": "ale-hop-salou-2"
+},
+{
+"cid": "8195153429119765276",
+"name": "Cannabis Shop Salou",
+"cats": [
+"Cannabis store"
+],
+"type": "Cannabis store",
+"street": "Carrer de Carles Buïgas, 20",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.5,
+"votes": 474,
+"lat": 41.0720829,
+"lon": 1.1481461,
+"sub": "llar",
+"sec": "comprar",
+"slug": "cannabis-shop-salou"
+},
+{
 "cid": "5559214335638464441",
 "name": "Club Tennis Salou",
 "cats": [
@@ -15384,6 +16697,26 @@
 "sub": "esport",
 "sec": "comprar",
 "slug": "infinitum-golf-lakes"
+},
+{
+"cid": "1789274474775538281",
+"name": "Mediterranean Sports Hub Futbol Salou",
+"cats": [
+"Sports complex"
+],
+"type": "Sports complex",
+"street": "Vial de Cavet",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977389000",
+"web": "https://www.mediterraneansportshub.com/",
+"rating": 4.5,
+"votes": 1502,
+"lat": 41.0840127,
+"lon": 1.116495,
+"sub": "esport",
+"sec": "comprar",
+"slug": "mediterranean-sports-hub-futbol-salou"
 },
 {
 "cid": "198945615038272822",
@@ -17264,6 +18597,26 @@
 "slug": "shell-la-pineda"
 },
 {
+"cid": "13846143961572358344",
+"name": "Benzinera EsclatOil Salou",
+"cats": [
+"Gas station"
+],
+"type": "Gas station",
+"street": "Carrer de Victòria dels Àngels, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977348095",
+"web": "https://www.bonpreuesclat.cat/",
+"rating": 4.3,
+"votes": 1099,
+"lat": 41.085796,
+"lon": 1.123588,
+"sub": "motor",
+"sec": "comprar",
+"slug": "benzinera-esclatoil-salou"
+},
+{
 "cid": "11424375192704865613",
 "name": "Boat Party Salou",
 "cats": [
@@ -18224,5 +19577,66 @@
 "sub": "oci",
 "sec": "vino",
 "slug": "pk2-disco"
+},
+{
+"cid": "4537067706026811116",
+"name": "Enjoy Salou",
+"cats": [
+"Disco club"
+],
+"type": "Disco club",
+"street": "Carrer de Murillo, 4",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34635141679",
+"web": "https://enjoysalou.com/",
+"rating": 3.6,
+"votes": 1123,
+"lat": 41.0725135,
+"lon": 1.1501604,
+"sub": "oci",
+"sec": "vino",
+"slug": "enjoy-salou"
+},
+{
+"cid": "12516844867715724740",
+"name": "Nikita Salou",
+"cats": [
+"Disco club"
+],
+"type": "Disco club",
+"street": "Carrer de Murillo / Joanot Martorell",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34689952809",
+"web": "http://www.nikitasalou.com/",
+"rating": 4.3,
+"votes": 308,
+"lat": 41.072862,
+"lon": 1.1505386,
+"sub": "oci",
+"sec": "vino",
+"slug": "nikita-salou"
+},
+{
+"cid": "8655945333022095165",
+"name": "Aventura Tour Salou",
+"cats": [
+"Outdoor activity organiser",
+"ATV rental service"
+],
+"type": "Outdoor activity organiser",
+"street": "Camí dels Castellots, 33",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34622357428",
+"web": "http://www.aventuratoursalou.com/",
+"rating": 4.5,
+"votes": 252,
+"lat": 41.0890318,
+"lon": 1.1198094,
+"sub": "oci",
+"sec": "vino",
+"slug": "aventura-tour-salou"
 }
 ]

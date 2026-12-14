@@ -76,3 +76,6 @@
 14206503728292301277|Guillén Perruquers|Hairdresser|Carrer de Montserrat Caballé, local 3, 43481 La Pineda|+34977371264|https://peluqueriaguillen.es/|4.6|181|41.0773549|1.1808276|1
 1367352832188473231|Angela Troyano Perruqueria|Hairdresser|Passeig de Pau Casals, 76, 43481 La Pineda|+34977370214||4.8|175|41.0753953|1.1812469|1
 5133290281727763610|Kris Perruqueria|Hair salon;Beauty salon|Carrer d'Enrico Caruso, 20, 43481 La Pineda|+34977372626||4.8|111|41.077951|1.1785955|1
+7304421266408555363|Golden Coast Tattoo Salou|Tattoo shop|Av. del Principat d'Andorra, 7, local 5|+34626875323||5.0|612|41.0740876|1.1443703|1
+5639062072486023443|Tim Buck Tattoo Piercing Salou|Tattoo artist;Body piercing shop|Carrer de Carles Buïgas, 36, local 7|||5.0|389|41.0713548|1.1505378|1
+17641453267863489587|Katana Tattoo|Tattoo shop|Plaça de Venus, 2, Loc 13|+34647039942||5.0|117|41.07482|1.11845|1

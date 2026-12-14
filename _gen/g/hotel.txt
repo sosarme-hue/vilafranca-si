@@ -88,3 +88,10 @@
 10315536363546414636|Pineda Park Apartaments|Apartment complex|Carrer d'Amadeu Vives, 32, 43481 La Pineda|+34977371117|https://www.pinedapark.com/|4.7|165|41.0814365|1.1824954|1
 17448433091238756060|Apartamentos Los Juncos|Apartment complex|Passeig de Pau Casals, 137, 43481 La Pineda|+34649236333|http://www.apartamentosbesasfin.com/|4.4|126|41.0828409|1.1828506|1
 16301193657749621535|Estival Park Apartamentos|Apartment complex;Resort hotel|Carrer del Camí del Racó, 15, 43481 La Pineda|+34977358050|https://www.estivalgroup.com/|4.0|117|41.0692652|1.1746741|1
+7206635467101677883|Rentalmar Salou Pacific|Holiday apartment|Carrer del Vendrell, 10|+34977383322|https://rentalmar.com/|2.6|1274|41.0686589|1.1531331|1
+4640807858051211727|4R Salou Park Resort II|Hotel|Carrer d'Amposta, 6|+34977385353|https://www.4rhotels.com/|3.6|1136|41.0701932|1.1498313|1
+7451096389685916611|Golden Avenida Family Suites|Hotel|Av. de Pompeu Fabra, 26|+34977385929|https://www.goldenhotels.com/|4.5|1038|41.074399|1.151102|1
+1601852411040433645|Ponient Pirámide Salou|Hotel|Carrer de Viladomat, 9|+34977050828|http://www.hotelpiramidesalou.com/|3.9|1028|41.0752202|1.1489691|1
+17811864866410969068|Golden Acqua Salou|Hotel|Carrer d'Alfons V el Magnànim, 9|+34977380207|https://www.goldenhotels.com/|4.3|909|41.0709203|1.147067|1
+251042461471269405|Seaborn Salou|Guest house|Carrer d'Alfons V el Magnànim, 21|+34977380589|https://www.seabornsalou.com/|3.9|542|41.0700388|1.1487265|1
+7498541399993218747|Rentalmar Blue Beach Apartments|Hotel;Holiday apartment|Carrer de Montblanc, 4|+34877449829|https://www.bluebeach-salou.com/es/|3.2|392|41.0716993|1.1466677|1

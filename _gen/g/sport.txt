@@ -11,3 +11,4 @@
 15927814467633156904|Club EuroSport|Fitness center;Sports club|Carrer del Camí del Racó, 15, 43481 La Pineda|+34977370410|http://clubeurosport.cat/|4.4|338|41.069884|1.1758675|1
 2049055501944748038|Infinitum Golf Hills|Golf course;Golf club|Carrer del Camí del Racó, s/n, 43481 La Pineda|+34977129070|https://www.infinitumliving.com/es/golf/campos-golf/hills|4.5|296|41.07643|1.1603313|1
 14217088480058954093|Infinitum Golf Lakes|Golf course;Golf club|Carrer del Camí del Racó, s/n, 43481 La Pineda|+34977129070|https://www.infinitumliving.com/es/golf/campos-golf/lakes|4.5|771|41.0830862|1.1728888|1
+1789274474775538281|Mediterranean Sports Hub Futbol Salou|Sports complex|Vial de Cavet|+34977389000|https://www.mediterraneansportshub.com/|4.5|1502|41.0840127|1.116495|1
