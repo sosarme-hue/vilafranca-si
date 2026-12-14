@@ -14,11 +14,12 @@ def aparcar(lang):
     t, d, m, a = _apa0(lang); return t, d, inject(m, aparcar_extra(lang)), a
 OUT = ROOT
 
+import perf
 def write(path, html_):
     p = OUT + path
     if p.endswith('/'): p += 'index.html'
     os.makedirs(os.path.dirname(p), exist_ok=True)
-    open(p, 'w', encoding='utf-8').write(html_)
+    open(p, 'w', encoding='utf-8').write(perf.optimize(html_))
 
 # ---------------- portada ----------------
 HOME_ES = open(GEN + '/home_main_es.html', encoding='utf-8').read()
@@ -136,7 +137,8 @@ def build_search():
     import unicodedata
     def nk(*xs):
         t = ' '.join(str(x) for x in xs if x)
-        return ' ' + re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFD', t.lower()).encode('ascii', 'ignore').decode()).strip() + ' '
+        w = re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFD', t.lower()).encode('ascii', 'ignore').decode()).split()
+        return ' ' + ' '.join(dict.fromkeys(w)) + ' '  # sin palabras repetidas: índice más ligero
     CNT = {}
     for x in F: CNT[x['sub']] = CNT.get(x['sub'], 0) + 1
     NS = {'es': 'sitios', 'ca': 'llocs', 'en': 'places'}

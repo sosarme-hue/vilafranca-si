@@ -57,19 +57,20 @@ def l(k, lang): return L[k][LI[lang]]
 
 def card(x, lang):
     a = addr(x)
-    s = ' '.join([x['name'], a, sublab(x['sub'], 'es'), sublab(x['sub'], 'ca'), sublab(x['sub'], 'en')] + x['cats'])
+    # El buscador suma este texto al visible de la tarjeta (nombre y dirección ya están ahí)
+    s = ' '.join(dict.fromkeys([sublab(x['sub'], 'es'), sublab(x['sub'], 'ca'), sublab(x['sub'], 'en')] + x['cats']))
     ph = ''
     if x['tel']:
         tl, pretty = tel(x['tel'])
-        ph = f'<p>{PHO}<span>{pretty}</span></p>'
+        ph = f'<p class="vf-i vf-i--t">{pretty}</p>'
         btn = f'<a class="vf-call" href="tel:{x["tel"]}">{l("call", lang)}</a>'
     else:
         btn = f'<a class="vf-call" href="{gmaps(x)}" rel="noopener nofollow" target="_blank">{l("gm", lang)}</a>'
     rt = ''
     if x['rating'] and x['votes'] >= 5:
         rt = f'<p class="vf-rate">' + l('rate', lang).replace('%r', fmt_r(x['rating'], lang)).replace('%v', fmt_n(x['votes'], lang)) + '</p>'
-    return (f'<article class="vf-card" data-t="{x["sub"]}" data-z="{x["z"]}" data-la="{x["lat"]:.6f}" data-lo="{x["lon"]:.6f}" data-k="{E(sublab(x["sub"], lang))}" data-s="{E(s)}">'
-            f'<div class="vf-card__b"><h3><a href="{UF(x["slug"], lang)}">{E(x["name"])}</a></h3><p>{PIN}<span>{E(a)}</span></p>{ph}{rt}{btn}</div>'
+    return (f'<article class="vf-card" data-t="{x["sub"]}" data-z="{x["z"]}" data-la="{x["lat"]:.5f}" data-lo="{x["lon"]:.5f}" data-k="{E(sublab(x["sub"], lang))}" data-s="{E(s)}">'
+            f'<div class="vf-card__b"><h3><a href="{UF(x["slug"], lang)}">{E(x["name"])}</a></h3><p class="vf-i vf-i--p">{E(a)}</p>{ph}{rt}{btn}</div>'
             f'<div class="vf-card__f"><span>{E(sublab(x["sub"], lang))}</span><a href="{UF(x["slug"], lang)}">{l("see", lang)} →</a></div></article>')
 
 def fmt_r(r, lang): return (f'{r:.1f}'.replace('.', ',') if lang != 'en' else f'{r:.1f}')

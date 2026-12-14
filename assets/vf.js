@@ -25,7 +25,7 @@
     function vis(){
       var t=q?norm(q.value.trim()):'',z=zone?zone.value:'',n=0,list=[];var ws=t.split(/\s+/).filter(function(w){return w.length>1}).map(function(w){return w.length>4&&/es$/.test(w)?w.slice(0,-2):(w.length>3&&/s$/.test(w)?w.slice(0,-1):w)});
       cards.forEach(function(c){
-        var ok=(!cur||(' '+c.getAttribute('data-t')+' ').indexOf(' '+cur+' ')>=0)&&(!z||c.getAttribute('data-z')===z)&&(!ws.length||ws.every(function(w){return norm(c.getAttribute('data-s')).indexOf(w)>=0}));
+        var ok=(!cur||(' '+c.getAttribute('data-t')+' ').indexOf(' '+cur+' ')>=0)&&(!z||c.getAttribute('data-z')===z)&&(!ws.length||ws.every(function(w){return (c._s||(c._s=norm(c.getAttribute('data-s')+' '+c.textContent))).indexOf(w)>=0}));
         if(ok){n++;list.push(c);}
         c.classList.toggle('vf-hide',!ok||n>shown);
       });
@@ -93,7 +93,7 @@
   function caption(img){var f=img.closest('figure');var c=f&&f.querySelector('figcaption');if(c)return c.innerHTML;
     var n=img.closest('.ssi-pagephoto,article,.ssi-tile');var cr=n&&(n.nextElementSibling&&n.nextElementSibling.classList.contains('vf-src')?n.nextElementSibling:n.querySelector('.vf-cr'));
     return (img.alt?'<b>'+img.alt.replace(/</g,'&lt;')+'</b>':'')+(cr?' · '+cr.innerHTML:'');}
-  function show(k){i=(k+list.length)%list.length;var g=list[i];im.src=g.currentSrc||g.src;im.alt=g.alt||'';cap.innerHTML=caption(g);cnt.textContent=list.length>1?(i+1)+' / '+list.length:'';lb.classList.toggle('one',list.length<2);}
+  function show(k){i=(k+list.length)%list.length;var g=list[i];im.src=g.dataset.full||g.currentSrc||g.src;im.alt=g.alt||'';cap.innerHTML=caption(g);cnt.textContent=list.length>1?(i+1)+' / '+list.length:'';lb.classList.toggle('one',list.length<2);}
   function open(img){list=[].filter.call(document.querySelectorAll('main img, .ssi-main img, body img'),ok);if(list.indexOf(img)<0)list=[img];
     if(!lb){lb=document.createElement('div');lb.className='vf-lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');
       lb.innerHTML='<button class="vf-lb__x" aria-label="Cerrar">×</button><button class="vf-lb__p" aria-label="Anterior">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="vf-lb__n" aria-label="Siguiente">›</button><span class="vf-lb__c"></span>';
