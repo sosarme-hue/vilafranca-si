@@ -4,6 +4,7 @@ import os as _os
 import guias_red as GR
 GEN=_os.path.dirname(_os.path.abspath(__file__)); ROOT=_os.environ.get('VF_OUT', _os.path.dirname(GEN))
 E = html.escape
+import consent as CONSENT
 LANGS = ['es', 'ca', 'en']
 PFX = {'es': '', 'ca': '/ca', 'en': '/en'}
 HTML_LANG = {'es': 'es-ES', 'ca': 'ca', 'en': 'en-GB'}
@@ -218,6 +219,7 @@ def page(lang, alts, title, desc, main, active=None, body_cls='', canonical=None
 <style>:root{{--ssi-sea:#0A5C8A;--ssi-sea-d:#073F60;--ssi-sun:#F2A541}}.ssi-btn--sea{{background:#0A5C8A}}.ssi-nav__list>li.ssi-nav-vs>a{{background:#F2A541;color:#0b2233!important;border-radius:999px;padding:.35em .85em}}.ssi-nav__list>li.ssi-nav-pa>a{{background:#0A5C8A;color:#fff!important;border-radius:999px;padding:.35em .85em}}@media (min-width:1280px){{.ssi-header__in{{flex-wrap:wrap;row-gap:4px}}.ssi-header__panel{{display:contents}}.ssi-header__tools{{order:2;margin-left:auto}}.ssi-nav{{order:3;flex-basis:100%;border-top:1px solid #e3e9ee;padding-top:4px}}.ssi-nav__list{{flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:4px 12px}}.ssi-nav__list>li>a{{white-space:nowrap}}}}</style>
 <link rel="stylesheet" href="/assets/vf.css?v=9">
 {GR.CSS}{extra_head}
+{CONSENT.head()}
 </head>
 <body class="wp-embed-responsive wp-theme-kadence ssi-site ssi-af2 {body_cls} footer-on-bottom link-style-standard content-title-style-hide content-width-fullwidth content-style-unboxed content-vertical-padding-hide non-transparent-header mobile-non-transparent-header">
 <div id="wrapper" class="site wp-site-blocks">
@@ -230,6 +232,7 @@ def page(lang, alts, title, desc, main, active=None, body_cls='', canonical=None
 <script>window.kadenceConfig={{screenReader:{{expand:"Abrir",expandOf:"Abrir",collapse:"Cerrar",collapseOf:"Cerrar"}},breakPoints:{{desktop:"1024",tablet:768}},scrollOffset:0}};</script><script src="/assets/navigation.min.js" async></script>
 <script src="/assets/vf.js?v=5" defer></script><script src="/assets/search.js?v=3" defer></script>
 {scripts}
+{CONSENT.banner(lang, U('cookies', lang))}
 </body></html>'''
 
 
