@@ -178,7 +178,7 @@ def header(lang, alts, active=None):
 {lang_links(lang, alts, 'ssi-lang ssi-lang--bar')}
 <button class="ssi-burger" type="button" aria-expanded="false" aria-controls="ssi-nav"><span class="ssi-burger__bars" aria-hidden="true"></span><span class="ssi-burger__lbl">{ui('menu', lang)}</span></button>
 <div class="ssi-header__panel" id="ssi-nav"><nav class="ssi-nav" aria-label="Principal"><ul class="ssi-nav__list">{"".join(lis)}</ul></nav>
-<div class="ssi-header__tools">{GR.menu_btn(lang)}{lang_links(lang, alts, 'ssi-lang')}<a class="ssi-btn ssi-btn--sea" href="{U('anade', lang)}">{ui('add', lang)}</a></div></div>
+<div class="ssi-header__tools">{GR.menu_btn(lang)}{lang_links(lang, alts, 'ssi-lang')}</div></div>
 </div></header>'''
 
 def footer(lang, alts):
