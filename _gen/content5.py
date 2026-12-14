@@ -79,7 +79,7 @@ def barri_cards(lang, exclude=None):
     for b in BARRIS:
         if b['key'] == exclude: continue
         k = first_photo(b); n = L3(b['name'], lang); u = barri_url(b, lang)
-        im = f'<a href="{u}" tabindex="-1" aria-hidden="true">{img(k, n)}</a>' if k else ''
+        im = f'<a href="{u}" tabindex="-1" aria-hidden="true">{img(k, n, card=True)}</a>' if k else ''
         cr = f'<p class="vf-cr">{credit(k, lang)}</p>' if k else ''
         h += (f'<article class="vf-sight">{im}<div class="vf-sight__b"><h3><a href="{u}">{E(n)}</a></h3><p class="vf-meta">{E(L3(b["where"], lang))}</p>'
               f'<p>{E(L3(b["lead"], lang))}</p><p class="ssi-more"><a href="{u}">{T_("Conocer la zona", "Coneix la zona", "Explore the area")} →</a></p></div>{cr}</article>')

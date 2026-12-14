@@ -27,9 +27,13 @@ def credit(k, lang):
     i = IMG[k]
     return f'{PH[lang]}: <a href="{E(i["page"])}" rel="noopener">{E(i["artist"])}</a> ({E(i["lic"])})'
 
-def img(k, alt, cls='', eager=False):
+# Versión horizontal (foto entera con fondo difuminado) para tarjetas de fotos verticales
+CARD_SRC = {'torreport': '/img/torreport-h.jpg'}
+
+def img(k, alt, cls='', eager=False, card=False):
     i = IMG[k]
-    return f'<img src="{i["src"]}" alt="{E(alt)}" loading="{"eager" if eager else "lazy"}" decoding="async"{" class=\"" + cls + "\"" if cls else ""}>'
+    src = CARD_SRC.get(k, i['src']) if card else i['src']
+    return f'<img src="{src}" alt="{E(alt)}" loading="{"eager" if eager else "lazy"}" decoding="async"{" class=\"" + cls + "\"" if cls else ""}>'
 
 def fig(k, alt, cap, lang):
     if not has(k): return ''
@@ -72,7 +76,7 @@ def h2(t, id=None, sm=True):
 def sights(lang, items):
     h = ''
     for k, t, meta, p, u in items:
-        im = img(k, t) if has(k) else ''
+        im = img(k, t, card=True) if has(k) else ''
         cr = f'<p class="vf-cr">{credit(k, lang)}</p>' if has(k) else ''
         tt = f'<a href="{u}">{t}</a>' if u else t
         h += f'<article class="vf-sight">{im}<div class="vf-sight__b"><h3>{tt}</h3><p class="vf-meta">{meta}</p><p>{p}</p></div>{cr}</article>'

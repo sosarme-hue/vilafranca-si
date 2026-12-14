@@ -17,7 +17,7 @@ def sight_cards(lang, exclude=None, area=None):
     for s in SIGHTS:
         if s['key'] == exclude or (area and s['area'] != area): continue
         k = first_photo(s); n = L3(s['name'], lang); u = sight_url(s, lang)
-        im = f'<a href="{u}" tabindex="-1" aria-hidden="true">{img(k, n)}</a>' if k else ''
+        im = f'<a href="{u}" tabindex="-1" aria-hidden="true">{img(k, n, card=True)}</a>' if k else ''
         cr = f'<p class="vf-cr">{credit(k, lang)}</p>' if k else ''
         h += (f'<article class="vf-sight">{im}<div class="vf-sight__b"><h3><a href="{u}">{E(n)}</a></h3><p class="vf-meta">{E(L3(s["kind"], lang))} · {E(L3(s["addr"], lang))}</p>'
               f'<p>{E(L3(s["lead"], lang))}</p><p class="ssi-more"><a href="{u}">{T_("Leer la ficha completa", "Llegeix la fitxa completa", "Read the full guide")} →</a></p></div>{cr}</article>')
