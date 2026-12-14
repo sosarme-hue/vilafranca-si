@@ -110,15 +110,26 @@ HIST = [
     'Castells reached Vilafranca from the Camp de Tarragona in the 19th century. In 1948 the Castellers de Vilafranca, the green-shirted team, were founded; in the 1990s and 2000s they completed some of the hardest towers ever built for the first time. The Falcons (1959), Xicots (1982) and Colla Jove Xiquets (2010) followed. In 2010 UNESCO inscribed castells as Intangible Cultural Heritage of Humanity.')]),
 ]
 
+from hist_extra import EXTRA as _HX, NEW as _HN, CRONO
+HIST = [(k, t, ph, list(ps) + _HX.get(k, [])) for k, t, ph, ps in HIST]
+for _k, _t, _ph, _ps, _after in _HN:
+    _i = next((i for i, h in enumerate(HIST) if h[0] == _after), len(HIST) - 1)
+    HIST.insert(_i + 1, (_k, _t, _ph, _ps))
+
+def crono(lang):
+    T_ = lambda es, ca, en: t3(es, ca, en, lang)
+    rows = ''.join(f'<li><b>{E(y)}</b><span>{E(L3(t, lang))}</span></li>' for y, t in CRONO)
+    return band(h2(T_('Cronología', 'Cronologia', 'Timeline'), 'crono') + f'<ol class="vf-crono">{rows}</ol>', soft=True)
+
 def historia_chapters(lang):
     T_ = lambda es, ca, en: t3(es, ca, en, lang)
     toc = '<ol class="vf-toc">' + ''.join(f'<li><a href="#{k}">{E(L3(t, lang))}</a></li>' for k, t, _, _ in HIST) + \
-          f'<li><a href="{U("personajes", lang)}">{T_("Personajes ilustres", "Personatges il·lustres", "Notable people")} →</a></li></ol>'
+          f'<li><a href="#crono">{T_("Cronología", "Cronologia", "Timeline")}</a></li><li><a href="{U("personajes", lang)}">{T_("Personajes ilustres", "Personatges il·lustres", "Notable people")} →</a></li></ol>'
     h = band(h2(T_('La historia, capítulo a capítulo', 'La història, capítol a capítol', 'The story, chapter by chapter')) + toc, soft=True)
     for i, (k, t, ph, ps) in enumerate(HIST):
         f = fig(ph, L3(t, lang), E(L3(t, lang)), lang) if has(ph) else ''
         h += band(h2(E(L3(t, lang)), k) + f'<div class="vf-chapter">{f}' + ''.join(f'<p>{E(L3(p, lang))}</p>' for p in ps) + '</div>', soft=bool(i % 2))
-    return h
+    return h + crono(lang)
 
 # ---------------- PERSONAJES ----------------
 P = [
