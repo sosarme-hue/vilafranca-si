@@ -2,3 +2,6 @@
 599120167401785968|Neon Sport Club|Gym|Av. Pere Molas, 36, 43480 Vila-seca|+34645773909|https://neonsportclub.com/|5.0|394|41.0968902|1.1514709|1
 5046412337964839742|Steel Legend Gym Salou|Gym|Carrer de Carles Roig, 17|+34620439685|http://steellegendgym.com/|4.6|262|41.076723|1.1254354|1
 14879684215860876359|Gym For Life|Gym;Personal trainer|Carrer de Serafí Pitarra, 3|+34622486743|https://gymforlifefitness.com/|4.5|148|41.0723126|1.1508367|1
+3305787388704568490|Valhalla Gym Club Salou|Gym|Carrer del Nord, 12|+34977035032|https://valhallagymclub.com/|4.9|479|41.07707|1.133|1
+13320321114879954450|Salou Pilates Studio|Pilates studio;Yoga studio|Carrer d'Escaladei, 1|+34640779489||4.9|75|41.0809741|1.1304418|1
+13401834826351166385|Bodycam Sports Salou|Personal trainer;Gymnastics center|Via Roma, 18|+34669790506|http://www.bodycamsports.com/|5.0|67|41.0790757|1.1346621|1

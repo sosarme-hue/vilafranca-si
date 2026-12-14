@@ -15,3 +15,9 @@
 12316662209992254802|M&C Gestión Inmobiliaria|Real estate agency|Carrer de Navarra, 3|+34977382876|https://www.myc-inmobiliaria.com/|4.5|62|41.0760043|1.1457171|1
 16350820978257720933|Vila Inmo|Real estate agency|Carrer de la Ciutat de Reus, 3|+34877073279|https://www.vilainmo.com/|4.9|53|41.0799066|1.1298139|1
 11924651811229803372|donpiso Salou|Real estate agency|Carrer Major, 13|+34977219413|https://www.donpiso.com/|5.0|49|41.076865|1.1348898|1
+7601046605348230431|Costa Daurada Apartaments|Real estate rental agency|Carrer Major, 15|+34977942493|http://www.costadauradaapartaments.com/|4.1|235|41.07669|1.13529|1
+617129892761971131|Directinmo|Real estate agent|Via Roma, 29|+34977300376|https://www.directinmo.eu/|4.7|117|41.07959|1.13509|1
+10377203568392587305|Domuum Holidays|Apartment rental agency|Via Aurèlia, 2|+34977071247|http://www.grupodomuum.com/|4.9|90|41.07845|1.1296|1
+5239303248901905105|Saloutrip.com Rent Apartments|Vacation home rental agency||+34654312277|https://www.saloutrip.com/|4.9|76|41.0762018|1.1348333|1
+4512328065294059226|For A Stay Holidays|Vacation home rental agency|Carrer Major, 3, B|+34877266336|http://www.forastay.com/|3.9|67|41.0763545|1.1327896|1
+2127497863462325296|InmoBooking|Real estate agency|Carrer Major, 15, Local 1|+34605947089|https://inmobooking.com/|4.0|65|41.0767031|1.1353395|1

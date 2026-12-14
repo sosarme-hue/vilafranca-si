@@ -22,3 +22,15 @@
 1225405527548881665|Lidl Vila-seca|Discount supermarket|Raval de la Mar, 43480 Vila-seca|+34900958311|https://www.lidl.es/|4.1|1717|41.10765|1.15074|1
 9652346884481503381|Mercadona Ramon d'Olzina|Supermarket|Av. de Ramon d'Olzina, 59, 43480 Vila-seca|+34977392799|https://www.mercadona.es/|4.0|1445|41.1089407|1.1506095|1
 14298035875358150733|Alcampo Salou (Amposta)|Supermarket|Carrer d'Amposta, 16, 43840 Salou|+34913687857|https://www.alcampo.es/|4.0|531|41.0710854|1.1496209|1
+13236249710148845986|Supermercats Michelangelo II|Supermarket;Bakery|Carrer Major, 29|+34977352642||4.0|409|41.07637|1.13873|1
+9234006171965917183|Spar Pau Casals|Supermarket|Av. de Pau Casals, 7|+34689484544|http://www.fragadis.es/|3.9|399|41.08123|1.12676|1
+17696040215583934838|Spar Ponent|Supermarket|Carrer de Ponent, 11|+34648979359|http://www.fragadis.es/|3.8|270|41.07638|1.1302|1
+7764673245111731456|Supermercats Michelangelo XVIII|Supermarket;Bakery|Passeig de Jaume I, 14|+34977384598||3.6|174|41.07542|1.13668|1
+5481710902939738993|Slavic Dom|Russian grocery store|Via Roma, 15|+34977272815||4.4|138|41.07925|1.13293|1
+15310851911738391297|Alimentació L'Inna Botiga de l'Est|Supermarket|Carrer de Berenguer de Palou, 6|+34604958548||4.5|128|41.07979|1.13221|1
+15903593835869935376|Carnicería Halal Salou|Butcher shop|Carrer Major, 9|+34639917585||4.1|123|41.07661|1.1339|1
+4800892413548793799|Peix i Marisc Ataulfo|Fish store|Mercat Municipal, Via Roma, 10|+34977383870||4.4|113|41.0788|1.13236|1
+2086518187124681157|Boucherie Halal Salou Madrid|Butcher shop|Carrer de Madrid, 16|+34661054554||4.2|80|41.07668|1.13942|1
+14682162841652944378|Val Mar Salou Aliments Bulgària|Supermarket|Via Roma, 16|+34605823350|https://www.facebook.com/valmarsalou|4.7|74|41.0788008|1.1341742|1
+10020604769990971608|Caprabo Ciutat de Reus|Supermarket|Carrer de la Ciutat de Reus, 8|+34932616060|https://www.caprabo.com/|3.8|69|41.080372|1.130392|1
+13791212970431208799|Carnisseria Lo Boté|Butcher shop|Carrer de València, 58|+34977352091||4.8|65|41.0762482|1.1255209|1

@@ -11,3 +11,48 @@
 12451729077115843211|Beti Martí Estètica Holística|Beauty salon|Via Augusta, 16|+34679216992|https://www.betimarti.com/|4.9|160|41.0795581|1.1325825|1
 5744394112387461180|Aloha Beauty Center|Nail salon;Beauty salon|Carrer de Barcelona, 65|+34977350986||4.6|149|41.081803|1.1313005|1
 6703925783979929641|Barbería Seven Eleven Salou|Barber shop|Carrer Major, 15|+34666589472||4.8|141|41.0767818|1.1353395|1
+14507384448248801978|Kilauea Tattoo|Tattoo shop|Carrer del Nord, 60|+34665824624|https://www.kilaueatattoosalou.com/|5.0|974|41.07701|1.1414|1
+15591168951134009654|Salou Mono Tattoo|Tattoo shop|Carrer de l'Església, 26|+34642737537|https://instagram.com/salou.monotattoo|4.8|919|41.07585|1.12941|1
+10177234612619437310|Massatges Salou Massagium|Massage therapist|Carrer de Madrid, 17|+34644567057|http://www.massagiumsalou.com/|4.8|535|41.07702|1.13911|1
+8629474083733121917|Volt Tattoo Salou|Tattoo shop;Body piercing shop|Carrer Major, 59|+34669315490|https://voltgallerytattoo.com/|4.9|221|41.07556|1.1428|1
+17135574317854645404|Druni Perfumerías Salou|Perfume store;Cosmetics store|Carrer de Barcelona, 1|+34666416092|https://www.druni.es/|3.7|211|41.07659|1.13188|1
+17683191078220466878|Perruqueria Testa|Hairdresser|Carrer de Rafael Casanova, 5|+34977381631|http://www.peluqueriatesta.es/|4.6|188|41.07677|1.13092|1
+14626938792230992566|Salou Spa Masajes y Bronceado|Spa;Massage therapist|Carrer de Berenguer de Palou, 5|+34611441779||5.0|166|41.07957|1.13199|1
+7811973972786631950|MaestroS Beauty Salon|Hair salon;Beauty salon|Via Augusta, 16|+34618946899||4.5|155|41.07958|1.13271|1
+1549055350959555519|Yobe Micropigmentación Salou|Facial spa|Carrer de Berenguer de Palou, 5|+34633694962|https://yobemicropigmentacion.es/|5.0|152|41.0798|1.13196|1
+5879892779295085905|Pretty Nails 2|Beauty salon;Nail salon|Carrer de Ponent, 1|+34691465541||3.5|144|41.07652|1.13149|1
+8645793003477603972|Maily Latin Beauty|Beauty salon|Via Roma, 24|+34634260169||5.0|139|41.07929|1.13494|1
+10571279796377727252|Duet Perruqueria|Hairdresser|Via Roma, 21|+34977383465||4.8|137|41.07934|1.13373|1
+3947517135243705173|Stigma Tattoo|Tattoo shop|Carrer de Girona, 3|+34631790551||4.1|132|41.07506|1.14003|1
+2980649411716893794|Guillén Perruqueria|Hair salon|Via Roma, 9|+34977380524||4.7|130|41.07909|1.13182|1
+8072723226519583805|Joel Stylo Barbershop|Hairdresser;Barber shop|Plaça d'Europa, 3|+34687327130||4.7|123|41.07655|1.14371|1
+9725068441397543311|Barber Shop London València|Hair salon|Carrer de València, 3|+34632522377||4.5|123|41.07697|1.13125|1
+2483683866603200776|Arkade Tattoo Salou|Tattoo shop|Carrer de Ponent, 10|+34613155583||5.0|122|41.07658|1.13107|1
+46951026454147078|Barber Shop London Major|Barber shop|Carrer Major, 57|+34614380903||4.8|119|41.07553|1.14265|1
+17923553344902748969|AA Nails Studio Ana Marin|Nail salon|Carrer de Barcelona, 62|+34622452815||4.5|117|41.08271|1.13207|1
+3874293232290777293|Fernan's Perfumeria|Perfume store|Carrer de Barcelona, 17|+34977380147|https://www.fernans.es/|4.1|117|41.07721|1.13148|1
+12894695504420340933|Fanny Nails & Barber Shop|Nail salon;Barber shop|Carrer de Ponent, 7|+34672049011||3.9|116|41.07646|1.13093|1
+3254013265744317996|Inkgravity Tattoo Salou|Tattoo shop|Carrer Major, 56|+34678874016||4.9|109|41.07536|1.14259|1
+657927022822514138|Studio 4|Hairdresser;Beauty salon|Carrer de Milà, 2|+34977382885||4.8|109|41.08222|1.13193|1
+1072180476938987475|Salou Thai Massage|Thai massage therapist|Carrer Major, 7|+34687171880|http://salouthaimassage.es/|4.8|108|41.0766|1.13368|1
+6917559576566748821|Kaos Nails Estética Salou|Beauty salon;Nail salon|Carrer de Girona, 6|+34877079490||4.6|108|41.07511|1.14026|1
+9762664438118898602|Salón Revive|Hairdresser;Nail salon|Carrer d'Escaladei, 1|+34611744744||4.9|106|41.08095|1.13051|1
+15368062961225836447|Estética Avanty by Rosane|Beauty salon;Laser hair removal service|Carrer de Barcelona, 49|+34633139811||4.6|103|41.07999|1.13086|1
+10302602407445201908|One World Barbershop|Barber shop|Carrer de Girona, 5|+34641964958||4.9|102|41.07518|1.14006|1
+15459651806741641509|Kreative Coiffure|Hair salon|Carrer de Barcelona, 40|+34977382808||4.8|101|41.0797|1.13122|1
+13790601000573221214|Trasquilón Salou|Hair salon|Carrer de Barcelona, 63|+34977091030|http://www.trasquilon.com/|5.0|92|41.08166|1.13127|1
+7875246015084467426|Yaneris Perruqueria i Estètica|Hairdresser;Massage therapist|Carrer de Ramon Berenguer IV, 4|+34626590104||4.5|91|41.07659|1.14029|1
+13835617957818833128|Inkger Tattoo|Tattoo shop|Carrer de Madrid, 13|+34666375024|http://www.inkgertattoo.com/|5.0|89|41.07667|1.13907|1
+3354804018015514247|Brull Perruquers|Hairdresser|Via Roma, 22|+34977353535|http://www.brullperruquers.com/|4.5|89|41.07933|1.13507|1
+14994524919798195254|Peluquería Europa|Hairdresser|Plaça d'Europa, 6|+34977385315||4.6|85|41.07731|1.14265|1
+9852088514115598988|Brooklyn Barber Shop|Barber shop|Carrer de Barcelona, 28|+34622050876||4.6|83|41.07846|1.13164|1
+8743306481801466478|Barbershop Berlin|Barber shop|Carrer del Francolí, 8|+34742052101||5.0|81|41.08067|1.1324|1
+13458734984208646998|Centro Diodo Depilación Láser|Laser hair removal service|Carrer de la Ciutat de Reus, 14|+34623314472||5.0|80|41.08112|1.13008|1
+11398910745344722460|Belle Allure Salou|Nail salon|Carrer de Barcelona, 24, Loc 10|+34611478465||4.5|79|41.0781558|1.1316666|1
+5357844318098481583|Perruqueria Prestige|Hair salon;Beauty salon|Carrer de Barcelona, 37|+34977351274|http://www.peluqueriaprestige.com/|4.5|72|41.0784749|1.1309008|1
+18205332771521561511|High Quality|Hairdresser|Via Aurèlia, 2|+34674012750||5.0|71|41.0784521|1.1296015|1
+3228457805993360522|Centre d'Estètica Imatge Salou|Beauty salon;Laser hair removal service|Carrer de la Ciutat de Reus, 13|+34678649850|https://www.esteticasalou.com/|4.7|68|41.0818854|1.1299263|1
+11711017552933581489|Salón de Gala|Beautician|Carrer de Barcelona, 63, Loc 2 A|+34677572518||5.0|66|41.0816089|1.1312386|1
+3571688339151192333|Pretty Nails Estètica i Massatges|Beauty salon;Nail salon|Carrer de València, 7|+34691465541||3.4|66|41.0769174|1.1310308|1
+4337795069099029896|Perruqueria Salou Azahara Gijón|Hairdresser;Beauty salon|Av. de Pau Casals, 1, Loc 4-5|+34662112169||4.7|66|41.0795322|1.1272451|1
+2305089189573012936|Barberia Abdrauf|Barber shop||+34666517129||4.3|65|41.0777465|1.1315926|1

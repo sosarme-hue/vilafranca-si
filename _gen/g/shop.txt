@@ -49,3 +49,26 @@
 16648531931510986504|Ferreteria Duart|Hardware store|Carrer del Carril, 4, 43840 Salou|+34977380342||3.8|79|41.0773457|1.1308688|1
 13239811163304015731|Estanc núm. 7 Salou|Tobacco shop|Carrer de Carles Buïgas, 20, 43840 Salou|+34977911100|https://estanc7salou.com/|4.2|70|41.0720829|1.1481461|1
 8265828544904671406|Cotton Botiga Roba de Llar|Home goods store;Bedding store|Carrer de Barcelona, 30, 43840 Salou|+34977385648|https://www.cottonsalou.com/|4.4|64|41.0786458|1.1315095|1
+17578512928030354731|Ale-Hop Salou|Novelty store|Carrer de Barcelona, 14|+34966477347|http://www.ale-hop.org/|4.4|1159|41.07703|1.13187|1
+6238962108767585503|Maslife Telefonia i Mòbils|Cell phone store;Mobile phone repair shop|Via Roma, 5|+34633338930|https://tiendasneksus.es/|5.0|486|41.07893|1.13088|1
+12889139373674512702|Salauris Bookstore|Paper store;Copy shop|Carrer del Francolí, 10|+34977383158|http://www.salauris.com/|4.5|374|41.08027|1.13301|1
+14098129381429738399|Administració de Loteries Doña Pilar|Lottery shop|Carrer de Barcelona, 10|+34695681930|http://www.loteriadesalou.com/|4.3|304|41.07687|1.13187|1
+4494273225203711038|Pokemillon|Trading card store;Hobby store|Carrer Salauris, 2|+34631569550|http://pokemillon.com/|4.4|292|41.07943|1.1361|1
+5438003397239481352|Tienda Movistar Salou|Cell phone store|Via Roma, 8|+34977385344|https://tiendas.movistar.es/tarragona/salou/tienda-movistar-salou|4.3|246|41.07918|1.13034|1
+7586541358808160303|Mobile Shop Salou|Phone repair service|Carrer de Barcelona, 46-48|+34642890492||4.8|230|41.08053|1.13112|1
+14953798313572945327|Hiper China Pau Casals|Bazar|Av. de Pau Casals, 3|||4.2|184|41.08042|1.12695|1
+12276349644653972368|Mobi Salou|Phone repair service|Carrer de Girona, 2|+34611234502||5.0|172|41.07467|1.14012|1
+7686944598414742550|Bazar Xinès Plaça de Catalunya|Bazar|Plaça de Catalunya, 2|+34638234156||3.6|153|41.07596|1.13987|1
+6280901918932272020|Infocoste Salou|Computer store;Phone repair service|Carrer de Barcelona, 72|+34603272566|http://www.infocostesalou.com/|4.7|150|41.08374|1.13246|1
+2702283617734357792|Thalassa Mascotas|Pet supply store|Carrer del Francolí, 10|+34667750607|http://www.mascotasthalassa.com/|4.7|137|41.08032|1.13294|1
+517366139857019595|Electric Dreams Sex Shop|Adult entertainment store|Via Augusta, 15|+34977352569|http://www.electricbluesexshop.com/|4.9|127|41.0797|1.13235|1
+8259676049419549231|Mobile Repair Shop Salou|Mobile phone repair shop|Via Roma, 3|+34632615437|http://www.reparacionmovilesalou.com/|4.7|119|41.07888|1.13055|1
+8500693807273298834|Marial|Fishing store;Fireworks store|Carrer de Barcelona, 20|+34977352727||4.0|111|41.07745|1.13174|1
+2519135830871890557|Expenedoria Carrer de Barcelona|Tobacco shop|Carrer de Barcelona, 16|||3.5|109|41.07715|1.13173|1
+1509631772693022098|Locutori Salou|Call shop|Via Augusta, 1|+34977384624||4.3|107|41.07945|1.13045|1
+9947175809247712957|Electrodomèstics Saiz Tena|Appliance store|Carrer de Ramon Berenguer IV, 16|+34977384489||4.7|105|41.07668|1.14003|1
+8376866982418776944|La Familia CBD Salou|Cannabis store|Carrer de Madrid, 11|+34630314595|http://www.lafamiliacbd.com/|4.5|97|41.07649|1.13904|1
+5787340896369487370|Administració de Loteries Ginés|Lottery shop|Carrer de Barcelona, 46|+34977382456|https://loteriagines.com/|4.6|95|41.0806|1.13128|1
+11056302264566911755|Photo Speed|Photo shop|Carrer de Barcelona, 45|||3.0|73|41.0795978|1.1309415|1
+16465226853475365085|Basar Nou Segle|Store|Carrer de Barcelona, 44|+34692841660||3.6|67|41.0803418|1.131166|1
+16273534035267134921|Mi Electro Electrohogar Gisbert|Household appliance store|Via Roma, 18, Loc 1|+34977354144|http://mielectro.es/|4.2|65|41.0791747|1.1342813|1

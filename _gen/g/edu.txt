@@ -1,3 +1,4 @@
 198945615038272822|Escola Innova|Language school;Tutoring service|Via Augusta, 16|+34671429849|http://www.escolainnova.com/|4.8|176|41.0795351|1.1324578|1
 4981371512317248049|Studium Academy Idiomas|Language school|Via Augusta, 10|+34977384037|https://www.studiumacademy.com/|5.0|82|41.0794505|1.1317191|1
 17157818457854391119|Autoescola Fran|Driving school|Carrer de Barcelona, 35|+34977017165|https://autoescolafransalou.es/|4.9|53|41.0784008|1.1310763|1
+13464694504892873730|Els Nuvolets Salou|Day care center|Carrer del Montsià, 2B|+34685392706||4.9|84|41.08433|1.13206|1

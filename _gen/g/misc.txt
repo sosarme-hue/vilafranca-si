@@ -30,3 +30,15 @@
 2186836446996173496|Celler de Vila-seca|Museum|Carrer dels Castillejos, 21, 43480 Vila-seca|+34977309326|https://celler.vila-seca.cat/|4.7|367|41.1134109|1.1477346|1|culture
 3286754064098925690|Torre Vella de Salou|Cultural center;Historical landmark|Via Aurèlia, s/n|+34977383235|https://www.salou.cat/|4.3|366|41.0781143|1.1288003|0|culture
 8431183980350541992|Parròquia de Santa Maria del Mar|Church|Carrer de l'Església, 22|+34977380173|http://smaria.salou.arqtgn.cat/|4.4|473|41.0760679|1.1298489|1|culture
+1235130041021279440|Jet Ski Tours|Boat rental service|Club Nàutic Salou, Passeig de Miramar, 3|+34685549374|https://jetskitours.es/|4.7|3424|41.0746527|1.1308423|1|oci
+7559482708427521368|Bet Park Salou|Gambling house;Amusement center|Passeig de Jaume I, 14|+34977383868|http://www.betparksalou.es/|4.7|921|41.0751|1.13705|1|oci
+8944355695437132947|Central Games|Video arcade;Amusement center|Passeig de Jaume I, 18|+34977383380|http://soirsa.com/central-games/|4.9|518|41.07477|1.1387|1|oci
+10408085793798199785|Bingo del Club Nàutic|Bingo hall|Passeig de Miramar, 3|||3.3|442|41.07539|1.13119|1|oci
+9135701757319808263|Cap Salou Fishing|Fishing charter|Port Esportiu de Salou|+34626501214|https://capsaloufishing.com/|5.0|427|41.07409|1.13122|1|oci
+10206170093238301207|In & Out Escape Room|Escape room center|Carrer de València, 16|+34658678037|http://www.inoutescape.com/|4.8|403|41.07702|1.1306|1|oci
+11727209423117764154|Salou Rent a Boat|Boat rental service|Port Esportiu de Salou|+34674117148|https://rentaboatsalou.com/|4.5|307|41.07312|1.13183|1|oci
+12785533352537083020|Elvin K-Travel|Sightseeing tour agency;Airport shuttle service|Carrer de Ramon Berenguer IV, 5|+34629305099|https://elvinktravel.com/|4.9|205|41.07683|1.14005|1|oci
+6112409108758089694|Reprisse Motomar|Boat rental service|Espigó del Port, Platja de Llevant|+34639757011||4.7|205|41.07379|1.13289|1|oci
+9342809190711347419|ZAS Ceramics|Pottery classes;Art center|Carrer de Ponent, 7|+34977663540|https://www.zasceramics.com/|4.9|165|41.07647|1.13098|1|oci
+3023714516150510062|Dunna Taller de Artesania|Handicraft workshop|Carrer de Ponent, 3|+34977002869|http://www.dunnasalou.com/|5.0|119|41.0765|1.13127|1|oci
+10969966678871344818|Atracción Láser Salou|Laser tag center|Carrer de Pere III el Gran, 10|+34650309272|http://www.atraccionsalou.es/|4.5|76|41.0779645|1.1342387|1|oci

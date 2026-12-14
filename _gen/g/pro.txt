@@ -1,1 +1,19 @@
 4508018158480293347|Mapfre Vila-seca|Insurance agency|Av. de Ramon d'Olzina, 35, 43480 Vila-seca|+34977390904|https://www.mapfre.es/|4.9|970|41.108207|1.146558|1
+12544899488179984637|RO Asesoría Financiera|Financial advisor|Carrer del Carril, 6|+34640658198|https://www.roafinan.com/|5.0|307|41.07727|1.1303|1
+5314625315013585266|Oficina Endesa Instal·lacions Parera|Electric utility company|Via Roma, 18|+34977384135||4.6|239|41.07917|1.13414|1
+8494318693227951908|Mare Nostrum Cup|Event management company|Carrer de Berlín, 20|+34698926108|http://www.marenostrumcup.com/|4.0|228|41.07749|1.13709|1
+13978776919814304717|Bugaderia Autoservei|Laundromat|Carrer Major, 24|+34605232097||4.4|203|41.0764|1.13571|1
+4297399256951498333|Hernández Cerrajeros Salou 24/7|Locksmith|Salou|+34613557333|https://hernandez-cerrajeros-salou.localo.site/|5.0|169|41.0762|1.13483|1
+9224317085327709056|Seguros Ocaso Salou|Insurance agency|Plaça del Carrilet, 9|+34977082305|https://www.ocaso.es/|5.0|153|41.07782|1.13028|1
+6897908483360333503|Rápido Gil|Key duplication service;Locksmith|Via Roma, 12|+34640388565|http://rapidogil.es/|4.6|123|41.07905|1.13343|1
+6867796009747518046|Alcolor Fotografía & Vídeo|Wedding photographer|Via Roma, 12-14|+34637485132|http://www.alcolor35.com/|4.6|107|41.07903|1.13338|1
+4670575393748274947|BBVA Salou|Bank|Via Roma, 23|+34977383113|https://www.bbva.es/|2.4|102|41.07939|1.13397|1
+2942549826243527230|Ecobiocen Control de Plagas|Pest control service|Carrer del Nord, 6||http://www.ecobiocen.es/|4.8|101|41.07711|1.13219|1
+7780389409990106745|CaixaBank Store Salou|Bank|Via Roma, 9|+34600404090|https://www.caixabank.es/|1.7|101|41.07896|1.13173|1
+9766764564018879086|Gestoría Gestram|Legal services;Tax consultant|Autovia de Salou a Reus, 4|+34977388369|https://www.gestram.org/|4.7|101|41.07878|1.14096|1
+9347240512939504050|SegurCaixa Adeslas Salou|Insurance agency|Carrer del Francolí, 5|+34877662318|https://oficinas.segurcaixaadeslas.es/|5.0|98|41.08121|1.13185|1
+11893236098938829947|Instal·lacions i Reformes Bermejo|Remodeler;Electrician;Plumber|Carrer de Guillem de Montcada, 19|+34636710080|https://instalacionesyreformasbermejo.com/|4.5|94|41.07709|1.12573|1
+1637695850470671676|Clean Master Bugaderies Autoservei|Laundry|Carrer de la Ciutat de Reus, 28|+34933397625|http://www.cleanmas.com/|4.4|78|41.0820371|1.1302939|1
+327629626727165615|Karina Tours|Tour operator|Passeig de Jaume I, 10, Piso 601-602|+34680848459|http://www.karinatours.com/es/|4.6|74|41.0753057|1.1357446|1
+5603804122554471504|Mr Perkins Limpiezas|Cleaners;House cleaning service|Carrer de València, 19|+34613638229|https://mrperkins.es/|4.7|71|41.0764536|1.1292174|1
+1909531939875201414|BusPlana|Bus tour agency;Bus company|Carrer de la Ciutat de Reus, 6|+34977553680|http://www.busplana.com/|3.2|66|41.0798804|1.1302056|1

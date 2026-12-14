@@ -60,3 +60,21 @@
 15006647395575736261|Festival Village Salou|Hotel;Resort hotel|Ctra. de la Costa, 61|+34977373056|http://www.festivalsalou.com/|4.1|799|41.0615863|1.1682501|1
 8765689021208802930|Hotel Ponient Vila Centric|Hotel|Av. de Ramon d'Olzina, 52, 43480 Vila-seca|+34977050828|http://www.hotelvilacentric.com/|4.1|2940|41.1078503|1.1474225|1
 13283757414491356217|Hotel Raval de la Mar|Hotel|Carrer de la Verge de la Pineda, 21, 43480 Vila-seca|+34977396124|https://www.hotelravaldelamar.com/|4.2|756|41.1103647|1.146148|1
+81410431835199415|Planas Hotel|Hotel|Plaça de Bonet, 3|+34977380108|https://hotelplanas.net/|3.8|867|41.07588|1.13158|1
+14735136760853174891|Terra Àurea Aparthotel|Hotel|Carrer de Ponent, 24|+34650588487|https://www.aparthotelterraaurea.com/|4.9|681|41.07627|1.12891|1
+3799760604428206843|Hotel Tolosa|Hotel|Via Augusta, 18|+34977381407|http://www.hoteltolosa.com/|4.0|573|41.07964|1.13315|1
+14477293866778760155|Hotel President|Hotel|Carrer de Ponent, 1|+34977351114|http://www.hotelpresidentsalou.com/|3.9|421|41.07653|1.13149|1
+16322388561738091885|Áncora Salou La Siesta Apartments|Holiday apartment rental|Autovia de Salou a Reus, 3|+34977351199|https://www.ancorasalou.com/|4.4|308|41.07756|1.14174|1
+6936426737916959156|Ona Club Novelty|Holiday apartment rental|Carrer de Berlín, 5||https://noveltysalou.com/|4.2|267|41.07535|1.13714|1
+7151367563853544118|La Dorada Club Riviera|Hotel|Autovia de Salou a Reus, 4|+34640566094||3.8|215|41.07884|1.14072|1
+13620887673516581202|Apartamentos Best Michelangelo|Furnished apartment building;Hotel|Carrer de Lleida, 16|+34977385214|https://www.besthotels.es/|4.0|211|41.07607|1.14181|1
+8613514896021544320|Hostal Montsant|Hotel|Carrer de Barcelona, 33|+34977384713|http://www.hostalsalou.es/|3.4|201|41.07821|1.13111|1
+5525813688033657203|Apartamentos Córcega|Hotel;Holiday apartment rental|Carrer Major, 31|+34977380201|http://www.fincaspalmyra.com/|3.4|172|41.07659|1.13826|1
+14789269454160272546|Hotel Niza Salou|Hotel|Carrer de Barcelona, 23|+34977381391|http://www.hotelnizasalou.com/|3.3|162|41.07743|1.13143|1
+10793132482397896987|Apartamentos Imperial|Holiday apartment|Via Augusta, 28|+34977382214|https://www.apartmentsimperial.com/|4.2|148|41.07976|1.13422|1
+13135011026908918379|Rentalmar Alboran Apartaments|Holiday apartment rental|Carrer de Josep Carner, 18|+34977350315|https://rentalmar.com/|3.7|107|41.07608|1.14284|1
+15720421990905035440|Ona Suites Salou|Hotel|Carrer de Berlín, 11|+34932029611|https://www.onahotels.com/es/apart-hotel-suites-salou/|4.2|100|41.07614|1.13699|1
+18107827739216268713|Apartamentos Salou Center|Holiday apartment|Passatge de Brumar, 8|+34977350055||3.9|91|41.07861|1.13349|1
+13929090595047005887|Vora Salou Apartaments turístics|Holiday apartment|Carrer de València, 1|+34650588487|https://www.booking.com/hotel/es/vora-salou.es.html|4.9|78|41.0769878|1.131415|1
+15049669688752880601|Apartamentos Indasol|Apartment complex|Carrer de la Ciutat de Reus, 4|+34977382286|http://www.apartamentosindasol.com/|3.9|78|41.0797452|1.1302249|1
+11153030568849614839|Apartbeach Costa Dorada|Holiday apartment;Apartment rental agency|Carrer del Nord, 4|+34640960567|https://apartbeach.com/|4.2|75|41.0771003|1.1320744|1

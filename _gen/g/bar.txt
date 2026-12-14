@@ -30,3 +30,64 @@
 10671658001601301990|Forn Canvi (antic Can Vicent)|Coffee shop;Bakery|Plaça dels Països Catalans, 1, 43480 Vila-seca|+34977376552||3.9|1359|41.1073731|1.1486235|0
 1574550145456653567|Playoff Gastropub|Bar & grill;Gastropub|Av. de Francesc Macià, 7, 43480 Vila-seca|+34977396328||4.3|488|41.1085064|1.1424924|1
 6502787344250075463|Bar Cafetería del Duende|Tapas bar|Carrer de l'Heura, 43480 Vila-seca|+34877652893||4.3|459|41.1084062|1.146491|1
+8821337439136814438|Petit Bar|Tapas bar|Plaça d'Europa, 6|+34669968709||4.6|2012|41.0771765|1.1426848|1
+4873993630542384114|El Tapeo de Pepe|Tapas bar|Carrer de Berenguer de Palou, 6|+34675798196||4.6|780|41.07992|1.13221|1
+14636216286841556468|No Pasa Nada Cocktail Bar|Lounge bar|Carrer de Rodríguez Pomatta|+34667250716||4.9|707|41.07505|1.14337|1
+99162830734316809|La Palmera de Salou|Bar & grill;Tapas restaurant|Carrer de Berenguer de Palou, 8|+34643059428||4.4|686|41.08009|1.13216|1
+11778830072469535904|Xiringuito Elektra|Snack bar|Passeig de Miramar, 40|+34656498111|https://xiringuitoelektra.com/|4.3|672|41.07501|1.12442|1
+16795956098352514965|Circus Beach|Bar & grill|Carrer Major, 7|+34977942653|https://circusbeachsalou.es/|4.4|650|41.07665|1.13373|1
+14903016529166088129|Belvedere|Cocktail bar|Passeig de Jaume I, 33|+34977383935||4.3|509|41.07341|1.14262|1
+729083810131444756|Heladería Hi Cream|Ice cream shop|Passeig de Jaume I, 10|+34640990145|https://www.hicream.net/|4.4|473|41.07525|1.13577|1
+1486312326001559144|Yayo Morabito|Bar|Passeig de Miramar, 38|||4.2|435|41.0755|1.12662|1
+4380012512509891531|Bar Parada Tapas|Bar|Carrer de Barcelona, 45|+34630627068||4.5|433|41.0797|1.13089|1
+7168623807423702609|La Industrial Salou|Bar & grill|Via Roma, 22-24|+34653095469|http://laindustrialsalou.com/|4.6|432|41.07933|1.13518|1
+11911282471095668020|Cafetería Lo Ioguret|Cafe|Plaça del Carrilet|||4.3|390|41.0783|1.13028|1
+14244437576474198891|Oasis Lounge Heladería|Ice cream shop;Cafeteria|Passeig de Miramar, 10|+34611802618||4.4|343|41.07557|1.12961|1
+12972735141961349058|Can Vicenç|Coffee shop|Carrer de Barcelona, 8|+34977384443|https://canvicenc.com/|3.7|307|41.07674|1.13189|1
+11567610490849935595|Cafè Capuccino|Coffee shop;Cafe|Via Roma, 5|+34677802134||4.6|306|41.07902|1.13099|1
+2228754992102893662|Cafè Tip-Top|Cafe|Carrer Major, 41|||3.6|300|41.07625|1.13978|1
+926097731295070781|Gelateria Gelatium|Ice cream shop|Passeig de Miramar, 1|||4.4|289|41.07545|1.13163|1
+4514055048500783355|Sala de Festes El Jardín de las Delicias|Dance hall|Carrer de Barcelona, 41|+34977352320||3.9|283|41.07908|1.13105|1
+15553837865382278170|La Ibense Chic!|Ice cream shop;Espresso bar|Passeig de Jaume I, 1|+34656319385|http://www.laibense.es/|4.1|276|41.07499|1.13255|1
+2658483964903624599|Bar Mallorca|Bar|Carrer de Barcelona, 70|+34607333204||4.6|268|41.08371|1.13244|1
+10498593167657975960|365 Obrador Salou|Espresso bar;Bakery|Carrer de Barcelona, 50|+34677808179|https://365obrador.com/|4.1|262|41.08104|1.13145|1
+9944835050305933975|Huma Cafeteria|Espresso bar;Sandwich shop|Carrer de Barcelona, 62|+34977384177|http://www.cafeteriahuma.es/|4.7|259|41.08287|1.13213|1
+12593755426364319148|Dark Rhum Way Café|Bar|Carrer de París, 9|||4.9|256|41.07602|1.13617|1
+816566448298302465|M7 Lounge|Cocktail bar;Lounge bar|Carrer Major, 7|+34682078809||4.7|243|41.07643|1.13362|1
+15404723212491132566|Charo Cafetería Argentina|Espresso bar|Via Augusta, 16|+34667823204||5.0|241|41.07956|1.13259|1
+15150035646715720975|L'amour Cafe|Bar;Cocktail bar|Passeig de Jaume I, 1|+34665327371||3.6|221|41.07488|1.13236|1
+16871402148696147176|Cafè Sol|Bar|Carrer de la Ciutat de Reus, 4|||4.0|220|41.07945|1.13024|1
+7876411066989645123|Pasión & Nata|Ice cream shop|Passeig de Jaume I|+34696287349||4.6|218|41.07493|1.13847|1
+14032673175605069265|Cafetería Rai Salou|Espresso bar|Passeig de Jaume I, 18|+34678804671||4.3|217|41.07495|1.13832|1
+16549295055355285397|Elite Bar|Cafe|Av. de Pau Casals, 11|+34646059588||4.5|213|41.08227|1.1264|1
+4741459579032609377|44 Beach Club|Bar|Passeig de Miramar, 10|+34627156875||3.8|212|41.07556|1.12949|1
+7304373549477351782|Morabito Beach|Bar|Passeig de Miramar, 20|||4.0|212|41.07529|1.12947|1
+4425761859207773118|Bar Juanjo|Tapas bar|Plaça del Carrilet|||4.3|209|41.07853|1.13023|1
+16311492334513658312|Heladería Jordimar|Ice cream shop|Passeig de Jaume I, 20|||3.4|206|41.07482|1.13905|1
+16850352253598099604|Ciano Coffee Roasters|Espresso bar;Coffee store|Via Roma, 32|+34697558017|http://ciano.coffee/|4.6|196|41.08036|1.13659|1
+9500735456566165107|Jijonenca|Ice cream shop|Carrer de València, 2|||3.7|188|41.07709|1.13141|1
+831960542213134740|Guingueta Fornés|Stand bar|Platja de Llevant, Espigó del Moll|+34696509678|https://majubeachsalou.com/|4.2|176|41.07379|1.13317|1
+10853448464059994862|Vermutería New Mos|Cafe|Carrer de Cambrils, 23|+34652059622||4.4|173|41.07748|1.12495|1
+13964238962795490581|Bar Pascual|Bar|Carrer de Barcelona, 27|+34660316127||4.3|167|41.07794|1.13119|1
+11611881599515293830|Niko's Beach Restaurant & Cocktails|Stand bar;Mediterranean restaurant|Platja de Llevant, Passeig de Jaume I|+34722406626||4.1|162|41.07399|1.13447|1
+14349553548462839827|The Rose and Crown|Pub|Carrer Major, 55|||4.7|150|41.07588|1.14182|1
+11541280631304047968|Bar La Romareda|Bar|Via Aurèlia, 3|+34657450879||4.1|148|41.0782|1.12949|1
+6243078436807465738|Ducksurfer Salou|Stand bar;Cocktail bar|Passeig de Jaume I|+34722843628||4.4|133|41.0739|1.13768|1
+1929530454682317753|El Rinconcito del Teide|Bar|Carrer del Francolí, 1|+34977277105||4.5|132|41.08129|1.13174|1
+18126284855641964882|Bar Rembrandt|Bar|Carrer Major, 52|||4.0|130|41.07561|1.14151|1
+10997959859362617516|Bar La Tapa|Tapas bar|Carrer de València, 5|+34977382921||3.7|128|41.07693|1.13117|1
+506372885433153239|Cafeteria Bar 56|Cafe|Carrer Major, 56|||4.0|128|41.07535|1.14264|1
+8802160566511265361|Bar Patch|Bar|Carrer de Joan Miró, 3|||4.3|127|41.07628|1.13073|1
+3259507012892543307|Tiquismiquis|Espresso bar;Brunch restaurant|Carrer de València, 2|+34626936616||4.3|124|41.07709|1.13141|1
+15398566224192719340|Bar Frankfurt Manuel|Bar|Carrer de Carles Riba, 5|||4.4|118|41.07664|1.14093|1
+8015028199339251564|Marino Beach|Bar|Passeig de Miramar, 46|+34619744476||4.2|114|41.07516|1.12348|1
+11576243073740397739|Cafetería Guay Salou|Cafeteria|Carrer del Carrilet, 7|+34636108539||4.3|108|41.0828|1.13257|1
+17823331888793123561|El Rocío|Bar|Carrer de Berenguer de Palou, 1|||4.1|103|41.07932|1.13204|1
+11230258485600442284|Pepe's Bar|Bar|Carrer de Colón, 11|||3.0|101|41.07308|1.14136|1
+2998612207139594994|Saoko Beach|Stand bar|Passeig de Miramar, 18|||4.4|100|41.07534|1.12948|1
+2916649732324469435|El Patio Latino|Bar & grill|Carrer Major, 61|+34623253006||3.6|97|41.07548|1.14312|1
+5165638830469967262|Costa '95|Bar|Carrer de Montserrat|+34635641561||4.3|94|41.07941|1.12955|1
+16499494929459434568|Triskel|Cafe|Carrer de Barcelona, 61||http://triskelsalou.es/|4.7|92|41.08138|1.13117|1
+11848586540458928865|Drink Paradise|Bar & grill|Carrer de la Ciutat de Reus, 4|+34638510421||4.4|88|41.07996|1.12984|1
+13006271368635390959|Sweet & Beach|Ice cream shop|Passeig de Jaume I, 15|+34696699036||4.3|87|41.07501|1.13763|1
+1161135777885918005|Q Quality Soft by Marc Piqué|Ice cream shop|Carrer de Barcelona, 13|||4.0|66|41.07698|1.1315205|1

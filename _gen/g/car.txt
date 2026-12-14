@@ -4,3 +4,6 @@
 6586172727349357545|Bike Rent Salou|Bicycle rental service|Passeig de Jaume I, 14|+34603306953|https://bikerentsalou.com/|4.0|179|41.0750028|1.1368668|1
 14113538697212322211|Amigo24 Salou|Bicycle rental service;Scooter rental service|Carrer de València, 110|+34977300505|https://amigo24salou-cambrils.es/|4.3|112|41.0751113|1.1189826|1
 5263157065415695196|Europcar Salou|Car rental agency|Hotel Belvedere, Carrer del Terrer, 7|+34654297681|https://www.europcar.es/|4.1|108|41.078962|1.145169|1
+14947130484139566523|Taxis Salou Oficial|Taxi service|Carrer de Louis Braille, 1|+34977385050|http://www.saloutaxi.es/|3.3|553|41.07868|1.14157|1
+11913946647366918723|BusPlana|Bus tour agency;Bus company|Carrer del Nord, 82|+34977553680|https://www.busplana.com/|3.1|248|41.07673|1.14322|1
+4777812132665631344|Transfers VIP Luxe|Taxi service|Av. de Pau Casals, 11|+34623587488|https://transfersvipluxe.com/|4.9|246|41.08227|1.1264|1

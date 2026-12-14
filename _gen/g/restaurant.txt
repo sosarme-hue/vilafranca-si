@@ -113,3 +113,82 @@
 10485420894422255135|Rampers Cocina Freestyle|Pizza restaurant;Hamburger restaurant|Carrer de Josep M. Folch i Torres, 4, 43480 Vila-seca|+34877440078|http://www.rampers.es/|4.5|629|41.1060867|1.1483916|1
 2998078928240608799|Bon Dia Maria|Mediterranean restaurant|Carrer d'Ausiàs Marc, 4, 43480 Vila-seca|||4.0|543|41.1069365|1.1501324|1
 7365774745763586632|Nueva Época|Chinese restaurant|Carrer de les Eres Altes, 6, 43480 Vila-seca|+34977396493||4.4|462|41.1076103|1.145405|1
+3968834271643818496|McDonald's|Fast food restaurant|Passeig de Jaume I, 22|+34977350200|https://mcdonalds.es/|3.7|8555|41.0748|1.13959|1
+7782529704613877132|Restaurant Goretti Salou|Pizza restaurant;Italian restaurant;Mediterranean restaurant|Passeig de Jaume I, 14|+34977380224|https://gorettisalou.com/|4.4|4564|41.0749631|1.1373652|1
+1385783274812065422|Pizza Sapri|Pizza restaurant;Italian restaurant;Pizza delivery|Carrer de Barcelona, 39|+34977350404|https://www.pizzasaprisalou.com/|4.2|2908|41.0787119|1.13109|1
+12732565957216963603|Famous Daves|Hamburger restaurant;Fast food restaurant|Via Roma, 28|+34977007751|http://www.roadhousegroup.es/|4.8|2696|41.0796412|1.1357454|1
+6146385494585765958|Restaurant Hanaki Salou|Japanese restaurant|Carrer Major, 6|+34613261135|http://hanakisalou.com/|4.2|2002|41.0761866|1.1332142|1
+3826343066109025247|Zaza Pizza & Co|Pizza restaurant;Italian restaurant|Carrer de Barcelona, 40|+34610033269|https://www.zazapizza.es/|4.8|1777|41.0796151|1.1313293|1
+9301368091243296207|d'Albert|Mediterranean restaurant;Seafood restaurant;Pizza restaurant|Edificio Miramar Puerto, s/n|+34977382767|http://www.dalbert.es/|3.9|1387|41.0749726|1.1321374|1
+18439942972702543809|Austin's BBQ by Roadhouse|Barbecue restaurant|Carrer de Josep Carner, 22|+34977017806|https://www.roadhousegroup.es/|4.9|1341|41.0760564|1.1428968|1
+8048581259433964327|Sofia Brunch & Còctel|Brunch restaurant;Espresso bar;Vegetarian restaurant|Passeig de Miramar, 10|+34605102655|https://instagram.com/sofiabrunch_|4.7|1247|41.075555|1.1297592|1
+10179174039987660329|Pizzeria La Dolce Vita|Pizza restaurant|Carrer de Lleida, 14|||4.8|1224|41.0773614|1.1423823|1
+9820643916553065639|Sisters Cafe|Eclectic restaurant;Russian restaurant|Carrer de Girona, 9|+34877067420|https://www.facebook.com/SistersCafeRestaurant/|4.8|1205|41.0756985|1.1402771|1
+15796927473495212850|Hollandalús|Spanish restaurant;Mediterranean restaurant|Carrer de València, 100|+34977381960|http://restaurantehollandaluz.eatbu.com/|4.7|1201|41.0755111|1.1208722|1
+139144633971902011|Restaurant Las Brasas|Brasserie;Grill;Castilian restaurant|Via Augusta, 32|+34671059696|http://www.lasbrasassalou.com/|4.5|1184|41.0799155|1.1350283|1
+3118542295664372597|Restaurant Palermo 1962|Mediterranean restaurant|Passeig de Jaume I, 32|+34977380006|https://palermo-1962.es/|4.3|1213|41.0738798|1.1430368|1
+17766495864415266241|La Gresca|Hamburger restaurant;Tapas bar|Carrer del Camí Reial, 2|+34977075866|https://www.facebook.com/LaGrescaFoodDrinks/|4.6|1110|41.07985|1.13685|1
+10873626906085734706|Hokusai Sushi Buffet Libre (Hanaki II)|Japanese restaurant|Carrer del Carrilet, 9|+34622015996|http://hokusaisalou.com/|4.5|1108|41.08278|1.13261|1
+6095740640359481645|Pizzeria Restaurant Cheers|Pizza restaurant;Italian restaurant|Carrer del Carrilet, 10|+34877216664||4.3|1075|41.08334|1.13249|1
+3257505319790722117|Restaurant Capri|Mediterranean restaurant|Passeig de Jaume I, 27|+34977380019||3.9|1063|41.07452|1.14082|1
+8950921596113101463|Bar Restaurant El Galeón|Bar & grill;Rice restaurant;Seafood restaurant|Via Roma, 26|+34877006935||4.7|994|41.07962|1.13583|1
+8364059301354030350|Restaurante El Toro|Steak house;Hamburger restaurant|Passeig de Jaume I, 24|+34977007628|https://eltorosalou.com/|4.0|964|41.07459|1.14017|1
+7462618453476355599|La Taberna del Áncora|Mediterranean restaurant;Rice restaurant;Tapas bar|Autovia de Salou a Reus, 3|+34683170942|https://www.latabernadelancora.com/|4.4|925|41.07757|1.14177|1
+17506409118283875792|4R Casablanca Restaurant|Mediterranean restaurant|Passeig de Miramar, 12|+34977380009|http://www.4rcasablancarestaurant.com/|4.5|904|41.07566|1.12921|1
+9239103353006261479|Arena Restaurant|Restaurant|Passeig de Jaume I|+34977384000|http://www.arenarestaurant.com/|4.3|900|41.07583|1.13514|1
+17940036203734905298|Restaurant La Morera|Mediterranean restaurant|Carrer de Berenguer de Palou, 10|+34977385763||4.8|886|41.08061|1.13219|1
+11954483143670667173|La Parrilla de Salou|Grill|Carrer de Lleida, 15|+34614201748|https://linktr.ee/laparrilladesalou|4.8|822|41.07562|1.14116|1
+17210735641931481429|New Kebab House|Kebab shop;Fast food restaurant|Via Roma, 1|+34977351374||4.2|821|41.07881|1.13032|1
+17130254070805630371|Sunset St.|Restaurant;Hamburger restaurant;Mexican restaurant|Carrer de Barcelona, 49|+34640535134|https://beacons.ai/s.st|4.5|755|41.08013|1.13084|1
+882061421999965095|Restaurante La Pasión|Restaurant;Mediterranean restaurant|Via Roma, 13|+34666102314||4.4|735|41.0792|1.13259|1
+6481268779185778265|Deliranto|Fine dining restaurant;Mediterranean restaurant|Carrer de Llevant, 7|+34977380942|http://www.deliranto.com/|4.7|721|41.07678|1.13268|1
+12815820265561837852|Bar Napoli|Restaurant;Tapas bar|Carrer de Guillem de Montcada, 25|+34697206527|https://www.facebook.com/barnapolisalou|4.0|717|41.07705|1.12507|1
+1231407013117302381|Mrkt Showcooking Restaurant|Restaurant|Carrer del Francolí, 8|+34608513689|http://www.gastrobarmrkt.com/|4.8|704|41.08053|1.13262|1
+10633664914587613438|Ruby Tuesdays|American restaurant|Carrer de Lleida, 6|+34619637795|http://www.rubysalou.com/|4.4|650|41.07701|1.14296|1
+13047784270374639296|Naioh Cafè & Brunch|Brunch restaurant|Plaça del Carrilet|||4.8|642|41.07843|1.13025|1
+17174072036561810429|L'Estació Braseria|Restaurant;Grill|Carrer d'Aragó, 7|+34977352031|https://lestaciobraseria.com/|4.4|641|41.07818|1.13034|1
+11473604470888830620|Restaurant VistaMar Salou|Restaurant;Mediterranean restaurant|Passeig de Miramar, 16|+34877070099||4.6|639|41.07566|1.12799|1
+16406331611956789691|Fu Lin Chinese Restaurant|Chinese restaurant|Carrer de Barcelona, 29|+34977124661||3.9|624|41.07802|1.13119|1
+10629790194176901215|Zelva Salou|Fusion restaurant|Via Roma, 24|+34634892384|https://zelvasalou.wixsite.com/zelva-salou|4.9|494|41.07929|1.13494|1
+2233068595308563690|Altaglio Pizza al Tall|Italian restaurant;Pizza restaurant|Carrer de Ponent, 4|+34977351636|http://www.altagliopizza.com/|4.5|458|41.0767|1.1315|1
+7043757137841094634|Restaurant Club Nàutic Salou|Mediterranean restaurant;Wedding venue|Espigó del Moll, s/n|+34977382168|https://www.restauranteclubnauticosalou.com/|4.4|451|41.07495|1.13114|1
+18332096381651033778|Hamburg|Hot dog restaurant|Via Roma, 26|+34603676435||4.3|445|41.07955|1.13567|1
+11322479817869625655|Olio Restaurante Salou|Italian restaurant;Mediterranean restaurant|Carrer de Barcelona, 40|+34675188234|https://restauranteolio.es/|4.4|419|41.07962|1.13133|1
+13234967987481943923|Restaurant Rigoletto|Mediterranean restaurant;Pizza restaurant|Passeig de Jaume I, 18|||4.1|392|41.07488|1.13853|1
+10784031871026028768|L'Estrella|Family restaurant|Carrer de Joan Miró, 4|||4.6|391|41.07618|1.13079|1
+13161140415808650845|Al Mediterraneo|Pizza restaurant|Carrer de Ramon Berenguer IV, 1|+34977109621||4.8|355|41.07654|1.14001|1
+11192811521555976988|Hamburguesería Classic's|Hamburger restaurant;American restaurant|Via Augusta, 11|+34698439877||4.5|348|41.07966|1.13185|1
+13436364859571211116|Taste of India Salou|North Indian restaurant|Carrer de Josep Carner, 17|+34642146555||4.6|347|41.07609|1.14251|1
+28238934206568479|Tajine House|Moroccan restaurant|Via Aurèlia, 4|+34654798564|http://tajinehouse.es/|4.4|345|41.07839|1.12941|1
+8994904669528483508|Ararat Salou|Turkish restaurant|Carrer de Barcelona, 39|+34634844259||4.4|315|41.07864|1.13103|1
+11653126212133215399|Mintxo Restaurant|Navarraise restaurant;Mediterranean restaurant|Via Augusta, 17|+34977350110|http://www.mintxorestaurant.com/|4.7|312|41.07971|1.13245|1
+6241444818098696195|Restaurante Oriental|Asian restaurant;Chinese restaurant|Plaça d'Europa, 3|+34977350912|http://www.restauranteorientalsalou.es/|4.3|298|41.07636|1.14377|1
+9064788820962459888|Sushi Kai Salou|Sushi restaurant;Japanese restaurant|Carrer de València, 4|+34977354298||4.3|295|41.07707|1.13122|1
+2281822997533797369|El Morro|Mediterranean restaurant;Cuban restaurant|Via Roma, 3|+34977036783|https://tucarta.wixsite.com/elmorro|4.6|271|41.07887|1.13055|1
+15371026399252430290|Bocatería Panino|Sandwich shop|Passeig de Miramar|+34977382417||4.3|262|41.07542|1.13127|1
+5835233851357882011|El Racó de Nico|Mediterranean restaurant|Via Augusta, 19|+34616039043|https://www.instagram.com/racodenicorestaurante|4.8|255|41.07984|1.13287|1
+13866998579013301762|La Pizzeria Salou|Pizza restaurant|Carrer de Girona, 7|+34603272179||4.5|205|41.07564|1.14021|1
+12911914286247778853|Pizzeria L'Autentica Salou|Pizza restaurant|Carrer de la Ciutat de Reus, 8|+34655934231|https://pizzeriaautentica.eatbu.com/|4.1|192|41.08037|1.13039|1
+688124002507204521|Mabel Restaurante Pizzeria Lounge|Mediterranean restaurant;Pizza restaurant|Carrer de París, 2|+34659284324||4.7|191|41.07565|1.13652|1
+809917196644612533|Costa Blava|Family restaurant;Cafe|Carrer de Barcelona, 58|+34977382626||4.3|184|41.08208|1.13175|1
+1345766713959577108|Mario's Salou|Argentinian restaurant|Carrer de la Ciutat de Reus, 19|+34601860102||4.8|182|41.08303|1.12999|1
+3598628060692899414|Shinkō|Japanese restaurant;Ramen restaurant|Carrer de la Ciutat de Reus, 28|+34977597958||4.9|180|41.08221|1.13029|1
+11944332203127690755|Pizza 11|Pizza takeaway|Av. de Pau Casals, 11|+34625696205||4.9|176|41.08238|1.12635|1
+12837804703552063995|Creps & Nata|Creperie|Carrer de València, 10|+34672448638||4.4|175|41.07703|1.13097|1
+2895504135539987637|Pollastres Àngel|Chicken restaurant|Carrer del Carrilet, 10|+34638718918||4.7|168|41.08326|1.13255|1
+16170313055829453979|Pizzas Da Gino|Pizza restaurant;Pizza takeaway|Carrer de València, 39|+34977383003|http://www.pizzasdagino.es/|4.6|140|41.0763|1.1271|1
+3125375439235622277|Pollos Maya Via Roma|Chicken restaurant|Via Roma, 8|+34977385794|http://www.pollosmaya.com/|3.7|139|41.07878|1.13161|1
+4104256368720087930|Let's Eat|Bar & grill|Carrer de l'Església|+34643536645||4.4|129|41.07623|1.13142|1
+17024850979992954708|Bar Caminito|Restaurant;Bar;Pizza restaurant|Carrer de la Ciutat de Reus, 19|||4.3|123|41.08308|1.13|1
+14620251641994183948|Pakistani Restaurante|Halal restaurant|Via Aurèlia, 1|+34602027170||4.6|113|41.07818|1.12972|1
+1533811805988169219|Hello Salou Kebab & Pizzeria|Kebab shop;Pizza restaurant|Carrer de Josep Carner, 17|+34877643682||4.6|108|41.07606|1.14253|1
+12576048901798068840|Low Cost Bar Kebab & Curry House|Doner kebab restaurant|Carrer de Barcelona, 40|+34632459970||4.2|102|41.07976|1.13122|1
+11030311578121531621|Casa Ramon|Restaurant|Carrer de València, 14A|||4.4|99|41.07702|1.13076|1
+4561099019144772295|+bo|Restaurant;Tapas restaurant|Passeig de Miramar|+34622557296||3.7|99|41.07469|1.13256|1
+6335982731648056169|Asador Arnedo|Carvery|Carrer Major, 61|+34877011686||4.7|89|41.07547|1.14316|1
+14581734451804821705|Break Tacos Halal HFC|Halal restaurant|Carrer de València, 10|+34977045857||3.5|80|41.07703|1.13097|1
+9467353919066325188|Sunday's|Restaurant|Passeig de Jaume I, 14|||3.6|79|41.0739065|1.1371962|1
+1492103339251506006|Roadhouse Delivery|Fast food restaurant;American restaurant|Via Roma, 28|+34662125203|http://www.rh-menus.es/|4.0|76|41.079629|1.1357537|1
+836220031792285258|Bon Appetit MJ|Restaurant|Carrer de la Ciutat de Reus, 1, Loc 8|+34661151569||4.7|72|41.0794581|1.1298591|1
+17583399826723530322|Restaurante Porto Mar|Restaurant|Carrer de Cambrils, 15|+34674400541||5.0|70|41.0777262|1.1261091|1
+189043627722285734|Pollastres a l'Ast Mag-Da|Chicken restaurant|Carrer de València, 58|+34877642874||4.0|66|41.0761872|1.125399|1

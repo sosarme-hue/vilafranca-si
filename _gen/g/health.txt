@@ -29,3 +29,6 @@
 2868014008026831202|Laura Fuentes Psicóloga|Psychologist|Carrer de Barcelona, 21|+34666036746|https://www.laurafuentes-psicologia.com/|5.0|23|41.0771331|1.1313578|1
 8220856842220197968|Fisio Sport Salou|Physical therapist|Carrer de Montserrat, 4|+34628041053||4.4|14|41.0794995|1.1295389|0
 14375666071519336415|Centro de Psicología Tandem|Psychologist|Carrer de Pierre Vilar, 16|+34977272120|http://www.psicotandemsalou.com/|3.4|10|41.0811629|1.1234803|1
+6624682990878510872|Residència Colisée Salou|Retirement home;Senior citizen center|Av. de Pau Casals, 4|+34977385403|https://colisee.es/centros/tarragona/residencia-colisee-salou/|4.0|74|41.0805932|1.1277283|1
+15732881714740001859|Clínica Dorsia Salou|Plastic surgery clinic;Nutritionist|Carrer de Barcelona, 72|+34977385497|https://www.dorsia.es/clinicas-dorsia/salou/|4.1|73|41.0837858|1.1325154|1
+11334951555876674867|Farmàcia Jordi Besora Mallafré|Pharmacy|Plaça de Bonet, 2|+34977380343|http://www.farmaciabesora.com/|4.0|68|41.0754658|1.1317722|1
