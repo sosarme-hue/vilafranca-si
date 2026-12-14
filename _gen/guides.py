@@ -131,3 +131,4 @@ def all_pages():
     for pid in PAGES: yield pid
 
 import guides_eno  # noqa: E402,F401
+import guides_castells  # noqa: E402,F401
