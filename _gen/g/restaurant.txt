@@ -121,3 +121,19 @@
 12833495022699099453|Ali Baba Kebab & Pizzeria|Halal restaurant;Kebab shop|Avinguda de Tarragona, 74B|+34935344932||4.2|314|41.3423717|1.6955561|1
 13574742877219781828|Fiero Pizzeria|Pizza restaurant|Carrer de la Muralla de Sant Magí, 6|+34931312528|https://fieropizzeria.com/|4.6|268|41.3466266|1.7012062|1
 13948288704779553999|Tataki Sushi|Japanese restaurant;Sushi restaurant|Passatge Camp dels Rolls, 7|+34622636263||4.4|260|41.3437154|1.7022248|1
+12650964974121678384|SushiHe Casino|Japanese restaurant|Rambla de Sant Francesc, 25|+34938921259|https://www.sushiherestaurant.com/|4.3|251|41.3454765|1.6987927|1
+1541740148203535782|El Patrón|Pan-Latin restaurant;Mexican restaurant;Ecuadorian restaurant|Rambla de la Girada, 2|+34657602199||4.8|219|41.340197|1.7016414|1
+682930084700729624|El Follet Golafre|Creperie|Carrer de Sant Bernat, 17|+34938923247||4.3|207|41.3462834|1.6966737|0
+3024842186697371820|Restaurant Munster|Indian restaurant|Rambla de la Girada, 23|+34931396956||4.6|205|41.3390854|1.7021764|0
+17313860052313550192|Ca L'Àvia|Chicken restaurant;Takeout restaurant|Carrer de Torrelles de Foix, 34|+34938903980||4.7|178|41.3499503|1.6963191|1
+15269660898238199369|D'Itàlia Pizza i Pasta|Pizza restaurant|Plaça del Vall del Castell, 16|+34938170221||4.5|177|41.3478514|1.6967526|1
+13510119007207351603|Bar-restaurant Jawhara|Moroccan restaurant|Carrer de Gelida, 3|+34936894960||4.6|157|41.354069|1.7012756|1
+242516648591132032|Frankfurt Munster 3|Fast food restaurant|Rambla de la Girada, 27|+34936691819||3.6|154|41.3389355|1.7022697|1
+7534480045016470119|Ioyi Ramen|Japanese restaurant|Carrer de la Indústria, 7|+34644645938||4.7|150|41.3465579|1.6986971|1
+7918714091187227596|Safaia Sushi|Sushi restaurant|Avinguda de Tarragona, 58|+34938915743|https://safaiasushivilafrancadelpenedes.com/|3.8|145|41.342881|1.6962593|1
+11040865853031253281|Turco Kebab|Kebab shop|Carrer dels Consellers, 18|+34645483673||3.9|144|41.3459175|1.6978224|1
+10883423599161341389|Vibe Vilafranca|Hamburger restaurant|Carrer del Coll, 3|+34936576096||4.8|137|41.3459473|1.6974746|1
+1344150072539206014|Restaurant El Barco II|Spanish restaurant|Avinguda Ronda de Mar, 49|+34937822526||4.2|131|41.3352615|1.7008758|1
+862876764651719554|Frankfurt La Cava|Snack bar;Sandwich shop|Carrer de la Palma, 22|+34938920704||4.2|127|41.3453482|1.6992801|1
+17416692539357662175|Bar Restaurant Bon Menjar|Restaurant|Carrer de Pere Alegret, 132|+34931408898||4.7|121|41.3517993|1.707507|1
+2933927057198857785|El Racó di Napoli|Pizza takeaway|Carrer de Sant Pau, 10|+34610117862|http://elracodinapoli.com/|4.8|117|41.3481946|1.6966149|1

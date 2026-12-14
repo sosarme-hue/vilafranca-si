@@ -2514,6 +2514,330 @@
 "slug": "tataki-sushi"
 },
 {
+"cid": "12650964974121678384",
+"name": "SushiHe Casino",
+"cats": [
+"Japanese restaurant"
+],
+"type": "Japanese restaurant",
+"street": "Rambla de Sant Francesc, 25",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938921259",
+"web": "https://www.sushiherestaurant.com/",
+"rating": 4.3,
+"votes": 251,
+"lat": 41.3454765,
+"lon": 1.6987927,
+"sub": "intl",
+"sec": "comer",
+"slug": "sushihe-casino"
+},
+{
+"cid": "1541740148203535782",
+"name": "El Patrón",
+"cats": [
+"Pan-Latin restaurant",
+"Mexican restaurant",
+"Ecuadorian restaurant"
+],
+"type": "Pan-Latin restaurant",
+"street": "Rambla de la Girada, 2",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34657602199",
+"web": "",
+"rating": 4.8,
+"votes": 219,
+"lat": 41.340197,
+"lon": 1.7016414,
+"sub": "intl",
+"sec": "comer",
+"slug": "el-patron"
+},
+{
+"cid": "682930084700729624",
+"name": "El Follet Golafre",
+"cats": [
+"Creperie"
+],
+"type": "Creperie",
+"street": "Carrer de Sant Bernat, 17",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938923247",
+"web": "",
+"rating": 4.3,
+"votes": 207,
+"lat": 41.3462834,
+"lon": 1.6966737,
+"sub": "rest",
+"sec": "comer",
+"slug": "el-follet-golafre"
+},
+{
+"cid": "3024842186697371820",
+"name": "Restaurant Munster",
+"cats": [
+"Indian restaurant"
+],
+"type": "Indian restaurant",
+"street": "Rambla de la Girada, 23",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34931396956",
+"web": "",
+"rating": 4.6,
+"votes": 205,
+"lat": 41.3390854,
+"lon": 1.7021764,
+"sub": "rest",
+"sec": "comer",
+"slug": "restaurant-munster"
+},
+{
+"cid": "17313860052313550192",
+"name": "Ca L'Àvia",
+"cats": [
+"Chicken restaurant",
+"Takeout restaurant"
+],
+"type": "Chicken restaurant",
+"street": "Carrer de Torrelles de Foix, 34",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938903980",
+"web": "",
+"rating": 4.7,
+"votes": 178,
+"lat": 41.3499503,
+"lon": 1.6963191,
+"sub": "fast",
+"sec": "comer",
+"slug": "ca-l-avia"
+},
+{
+"cid": "15269660898238199369",
+"name": "D'Itàlia Pizza i Pasta",
+"cats": [
+"Pizza restaurant"
+],
+"type": "Pizza restaurant",
+"street": "Plaça del Vall del Castell, 16",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938170221",
+"web": "",
+"rating": 4.5,
+"votes": 177,
+"lat": 41.3478514,
+"lon": 1.6967526,
+"sub": "pizza",
+"sec": "comer",
+"slug": "d-italia-pizza-i-pasta"
+},
+{
+"cid": "13510119007207351603",
+"name": "Bar-restaurant Jawhara",
+"cats": [
+"Moroccan restaurant"
+],
+"type": "Moroccan restaurant",
+"street": "Carrer de Gelida, 3",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34936894960",
+"web": "",
+"rating": 4.6,
+"votes": 157,
+"lat": 41.354069,
+"lon": 1.7012756,
+"sub": "intl",
+"sec": "comer",
+"slug": "bar-restaurant-jawhara"
+},
+{
+"cid": "242516648591132032",
+"name": "Frankfurt Munster 3",
+"cats": [
+"Fast food restaurant"
+],
+"type": "Fast food restaurant",
+"street": "Rambla de la Girada, 27",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34936691819",
+"web": "",
+"rating": 3.6,
+"votes": 154,
+"lat": 41.3389355,
+"lon": 1.7022697,
+"sub": "fast",
+"sec": "comer",
+"slug": "frankfurt-munster-3"
+},
+{
+"cid": "7534480045016470119",
+"name": "Ioyi Ramen",
+"cats": [
+"Japanese restaurant"
+],
+"type": "Japanese restaurant",
+"street": "Carrer de la Indústria, 7",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34644645938",
+"web": "",
+"rating": 4.7,
+"votes": 150,
+"lat": 41.3465579,
+"lon": 1.6986971,
+"sub": "intl",
+"sec": "comer",
+"slug": "ioyi-ramen"
+},
+{
+"cid": "7918714091187227596",
+"name": "Safaia Sushi",
+"cats": [
+"Sushi restaurant"
+],
+"type": "Sushi restaurant",
+"street": "Avinguda de Tarragona, 58",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938915743",
+"web": "https://safaiasushivilafrancadelpenedes.com/",
+"rating": 3.8,
+"votes": 145,
+"lat": 41.342881,
+"lon": 1.6962593,
+"sub": "intl",
+"sec": "comer",
+"slug": "safaia-sushi"
+},
+{
+"cid": "11040865853031253281",
+"name": "Turco Kebab",
+"cats": [
+"Kebab shop"
+],
+"type": "Kebab shop",
+"street": "Carrer dels Consellers, 18",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34645483673",
+"web": "",
+"rating": 3.9,
+"votes": 144,
+"lat": 41.3459175,
+"lon": 1.6978224,
+"sub": "intl",
+"sec": "comer",
+"slug": "turco-kebab"
+},
+{
+"cid": "10883423599161341389",
+"name": "Vibe Vilafranca",
+"cats": [
+"Hamburger restaurant"
+],
+"type": "Hamburger restaurant",
+"street": "Carrer del Coll, 3",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34936576096",
+"web": "",
+"rating": 4.8,
+"votes": 137,
+"lat": 41.3459473,
+"lon": 1.6974746,
+"sub": "fast",
+"sec": "comer",
+"slug": "vibe-vilafranca"
+},
+{
+"cid": "1344150072539206014",
+"name": "Restaurant El Barco II",
+"cats": [
+"Spanish restaurant"
+],
+"type": "Spanish restaurant",
+"street": "Avinguda Ronda de Mar, 49",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34937822526",
+"web": "",
+"rating": 4.2,
+"votes": 131,
+"lat": 41.3352615,
+"lon": 1.7008758,
+"sub": "rest",
+"sec": "comer",
+"slug": "restaurant-el-barco-ii"
+},
+{
+"cid": "862876764651719554",
+"name": "Frankfurt La Cava",
+"cats": [
+"Snack bar",
+"Sandwich shop"
+],
+"type": "Snack bar",
+"street": "Carrer de la Palma, 22",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938920704",
+"web": "",
+"rating": 4.2,
+"votes": 127,
+"lat": 41.3453482,
+"lon": 1.6992801,
+"sub": "fast",
+"sec": "comer",
+"slug": "frankfurt-la-cava"
+},
+{
+"cid": "17416692539357662175",
+"name": "Bar Restaurant Bon Menjar",
+"cats": [
+"Restaurant"
+],
+"type": "Restaurant",
+"street": "Carrer de Pere Alegret, 132",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34931408898",
+"web": "",
+"rating": 4.7,
+"votes": 121,
+"lat": 41.3517993,
+"lon": 1.707507,
+"sub": "rest",
+"sec": "comer",
+"slug": "bar-restaurant-bon-menjar"
+},
+{
+"cid": "2933927057198857785",
+"name": "El Racó di Napoli",
+"cats": [
+"Pizza takeaway"
+],
+"type": "Pizza takeaway",
+"street": "Carrer de Sant Pau, 10",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34610117862",
+"web": "http://elracodinapoli.com/",
+"rating": 4.8,
+"votes": 117,
+"lat": 41.3481946,
+"lon": 1.6966149,
+"sub": "pizza",
+"sec": "comer",
+"slug": "el-raco-di-napoli"
+},
+{
 "cid": "10421869982284957862",
 "name": "Bodega Emilia",
 "cats": [
@@ -3470,6 +3794,270 @@
 "sub": "bar",
 "sec": "comer",
 "slug": "ibericus"
+},
+{
+"cid": "13172345414861667274",
+"name": "Bar Pana",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de Torrelles de Foix, 45",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34698987348",
+"web": "",
+"rating": 4.3,
+"votes": 224,
+"lat": 41.348864,
+"lon": 1.693889,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-pana"
+},
+{
+"cid": "246632069312893482",
+"name": "L'Àngelus",
+"cats": [
+"Wine bar"
+],
+"type": "Wine bar",
+"street": "Plaça de Santa Maria, 3",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938906404",
+"web": "",
+"rating": 4.4,
+"votes": 219,
+"lat": 41.3467,
+"lon": 1.6971887,
+"sub": "bar",
+"sec": "comer",
+"slug": "l-angelus"
+},
+{
+"cid": "4545323819166708837",
+"name": "Sisters coffee",
+"cats": [
+"Espresso bar"
+],
+"type": "Espresso bar",
+"street": "Plaça l'Era Enrajolada, 1",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34604201935",
+"web": "http://www.sisterscoffee.es/",
+"rating": 4.9,
+"votes": 205,
+"lat": 41.3463719,
+"lon": 1.6945598,
+"sub": "bar",
+"sec": "comer",
+"slug": "sisters-coffee"
+},
+{
+"cid": "640618825342458576",
+"name": "Bar Tívoli",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer dels Boters, 6",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938172720",
+"web": "",
+"rating": 3.5,
+"votes": 184,
+"lat": 41.3420081,
+"lon": 1.6977736,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-tivoli"
+},
+{
+"cid": "9190926163836175227",
+"name": "Anfi Vilafranca",
+"cats": [
+"Cafe",
+"Breakfast restaurant"
+],
+"type": "Cafe",
+"street": "Plaça de Jaume I, 4",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938174711",
+"web": "",
+"rating": 3.8,
+"votes": 177,
+"lat": 41.3471783,
+"lon": 1.6966911,
+"sub": "cafe",
+"sec": "comer",
+"slug": "anfi-vilafranca"
+},
+{
+"cid": "264239068687158832",
+"name": "Bar de la Neus",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Rambla de Nostra Senyora, 10B",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34935012577",
+"web": "",
+"rating": 3.6,
+"votes": 166,
+"lat": 41.3453572,
+"lon": 1.6999318,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-de-la-neus"
+},
+{
+"cid": "440159632120191048",
+"name": "Xocomania",
+"cats": [
+"Chocolate cafe",
+"Pastry shop"
+],
+"type": "Chocolate cafe",
+"street": "Carrer de la Parellada, 31",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34931359303",
+"web": "",
+"rating": 4.3,
+"votes": 168,
+"lat": 41.3464553,
+"lon": 1.6996046,
+"sub": "bar",
+"sec": "comer",
+"slug": "xocomania"
+},
+{
+"cid": "3700516986367194134",
+"name": "Bar Sant Pau",
+"cats": [
+"Bar & grill",
+"Tapas bar"
+],
+"type": "Bar & grill",
+"street": "Avinguda de Barcelona, 2",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34932497453",
+"web": "",
+"rating": 4.2,
+"votes": 162,
+"lat": 41.3458038,
+"lon": 1.7018371,
+"sub": "tapas",
+"sec": "comer",
+"slug": "bar-sant-pau"
+},
+{
+"cid": "4300342549009714619",
+"name": "Bar Fred i Calent",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de Francesc Macià, 6",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34931694361",
+"web": "",
+"rating": 4.1,
+"votes": 158,
+"lat": 41.3418849,
+"lon": 1.6935441,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-fred-i-calent"
+},
+{
+"cid": "2893854048757003365",
+"name": "Jijonenca Orxateria",
+"cats": [
+"Ice cream shop",
+"Dessert shop"
+],
+"type": "Ice cream shop",
+"street": "Carrer del Carme, 10",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34672971858",
+"web": "",
+"rating": 4.0,
+"votes": 154,
+"lat": 41.3471454,
+"lon": 1.699961,
+"sub": "cafe",
+"sec": "comer",
+"slug": "jijonenca-orxateria"
+},
+{
+"cid": "5383201417527752189",
+"name": "Bar Nostra Terra",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer de Sant Antoni, 8",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938199004",
+"web": "",
+"rating": 4.5,
+"votes": 134,
+"lat": 41.3448957,
+"lon": 1.6964646,
+"sub": "bar",
+"sec": "comer",
+"slug": "bar-nostra-terra"
+},
+{
+"cid": "13775285194912322765",
+"name": "Bar Pica Pica",
+"cats": [
+"Tapas bar"
+],
+"type": "Tapas bar",
+"street": "Rambla de Sant Francesc, 4",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34935387994",
+"web": "",
+"rating": 3.8,
+"votes": 127,
+"lat": 41.3453346,
+"lon": 1.697465,
+"sub": "tapas",
+"sec": "comer",
+"slug": "bar-pica-pica"
+},
+{
+"cid": "8176186233847613712",
+"name": "Guti's",
+"cats": [
+"Bar"
+],
+"type": "Bar",
+"street": "Carrer del General Cortijo, 1",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34671127931",
+"web": "",
+"rating": 4.5,
+"votes": 120,
+"lat": 41.3436401,
+"lon": 1.6991862,
+"sub": "bar",
+"sec": "comer",
+"slug": "guti-s"
 },
 {
 "cid": "7957684444163725175",
@@ -5403,6 +5991,188 @@
 "slug": "la-sirena"
 },
 {
+"cid": "12594804824515113567",
+"name": "Rostisseria Ca la Vicky",
+"cats": [
+"Chicken shop"
+],
+"type": "Chicken shop",
+"street": "Carrer d'Amàlia Soler, 149",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938175608",
+"web": "https://www.instagram.com/rostisseriacalavicky/",
+"rating": 4.3,
+"votes": 215,
+"lat": 41.340586,
+"lon": 1.6958531,
+"sub": "food",
+"sec": "comprar",
+"slug": "rostisseria-ca-la-vicky"
+},
+{
+"cid": "720827883822493887",
+"name": "Catànies Cudié Vilafranca",
+"cats": [
+"Chocolate shop"
+],
+"type": "Chocolate shop",
+"street": "Carrer de la Cort, 43",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34666142477",
+"web": "http://www.bombonscudie.com/",
+"rating": 4.5,
+"votes": 178,
+"lat": 41.3455332,
+"lon": 1.6974411,
+"sub": "food",
+"sec": "comprar",
+"slug": "catanies-cudie-vilafranca"
+},
+{
+"cid": "12679487780772991588",
+"name": "La Balança",
+"cats": [
+"Natural goods store"
+],
+"type": "Natural goods store",
+"street": "Carrer de Sant Pere, 10",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34930172974",
+"web": "https://xn--labalana-y0a.cat/",
+"rating": 4.7,
+"votes": 163,
+"lat": 41.3451724,
+"lon": 1.6970652,
+"sub": "food",
+"sec": "comprar",
+"slug": "la-balanca"
+},
+{
+"cid": "18260434336930233649",
+"name": "Codo con Codo",
+"cats": [
+"Party planner",
+"Pastry shop"
+],
+"type": "Party planner",
+"street": "Carrer de Montblanc, 3",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34677162043",
+"web": "",
+"rating": 4.7,
+"votes": 160,
+"lat": 41.3411522,
+"lon": 1.6948497,
+"sub": "food",
+"sec": "comprar",
+"slug": "codo-con-codo"
+},
+{
+"cid": "18353566602054371544",
+"name": "bonÀrea",
+"cats": [
+"Supermarket",
+"Butcher shop"
+],
+"type": "Supermarket",
+"street": "Avinguda de Tarragona, 22",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938172462",
+"web": "http://www.bonarea.com/",
+"rating": 3.9,
+"votes": 149,
+"lat": 41.3437666,
+"lon": 1.6973131,
+"sub": "food",
+"sec": "comprar",
+"slug": "bonarea-2"
+},
+{
+"cid": "7046077286281184853",
+"name": "Spar Sant Jordi",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Carrer de Sant Jordi, 9",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34660909906",
+"web": "http://www.fragadis.es/",
+"rating": 4.0,
+"votes": 142,
+"lat": 41.3487671,
+"lon": 1.6948792,
+"sub": "food",
+"sec": "comprar",
+"slug": "spar-sant-jordi"
+},
+{
+"cid": "8969936195750864814",
+"name": "Pastisseria Trens",
+"cats": [
+"Bakery"
+],
+"type": "Bakery",
+"street": "Carrer de Sant Joan, 9",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938920155",
+"web": "",
+"rating": 4.6,
+"votes": 145,
+"lat": 41.345553,
+"lon": 1.6994456,
+"sub": "fornpa",
+"sec": "comprar",
+"slug": "pastisseria-trens"
+},
+{
+"cid": "56590627033797213",
+"name": "Pastisseria Amine 2",
+"cats": [
+"Cake shop"
+],
+"type": "Cake shop",
+"street": "Avinguda Ronda de Mar, 45",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34930325798",
+"web": "",
+"rating": 4.2,
+"votes": 119,
+"lat": 41.3353206,
+"lon": 1.7008708,
+"sub": "food",
+"sec": "comprar",
+"slug": "pastisseria-amine-2"
+},
+{
+"cid": "1513720889900427297",
+"name": "Can Caneló",
+"cats": [
+"Deli"
+],
+"type": "Deli",
+"street": "Carrer de Menéndez y Pelayo, 34",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34937428504",
+"web": "http://www.cancanelo.cat/",
+"rating": 4.6,
+"votes": 116,
+"lat": 41.3403818,
+"lon": 1.6993525,
+"sub": "food",
+"sec": "comprar",
+"slug": "can-canelo"
+},
+{
 "cid": "10089216259924409937",
 "name": "Òptica Universitària",
 "cats": [
@@ -7145,6 +7915,188 @@
 "slug": "cal-fregues-vilafranca"
 },
 {
+"cid": "6051755714863005894",
+"name": "Centre Sens",
+"cats": [
+"Sports massage therapist"
+],
+"type": "Sports massage therapist",
+"street": "Carrer d'Eugeni d'Ors, 33",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34600410251",
+"web": "https://centresens.com/",
+"rating": 4.9,
+"votes": 207,
+"lat": 41.3437067,
+"lon": 1.6926888,
+"sub": "clinic",
+"sec": "salud",
+"slug": "centre-sens"
+},
+{
+"cid": "10795665517970216063",
+"name": "Odontoline",
+"cats": [
+"Dental clinic"
+],
+"type": "Dental clinic",
+"street": "Carrer del General Cortijo, 42",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34935385397",
+"web": "https://odontolinevilafranca.es/",
+"rating": 4.9,
+"votes": 194,
+"lat": 41.34283,
+"lon": 1.6996,
+"sub": "dent",
+"sec": "salud",
+"slug": "odontoline"
+},
+{
+"cid": "16579286328801374965",
+"name": "Quirofitvila",
+"cats": [
+"Massage therapist",
+"Acupuncture clinic"
+],
+"type": "Massage therapist",
+"street": "Carrer de Ferran, 33",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34658370345",
+"web": "",
+"rating": 4.9,
+"votes": 192,
+"lat": 41.3480375,
+"lon": 1.6941142,
+"sub": "clinic",
+"sec": "salud",
+"slug": "quirofitvila"
+},
+{
+"cid": "14029094233666301936",
+"name": "GAES Vilafranca del Penedès",
+"cats": [
+"Audiologist",
+"Hearing aid store"
+],
+"type": "Audiologist",
+"street": "Carrer de la Parellada, 55",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938174383",
+"web": "https://www.gaes.es/",
+"rating": 4.9,
+"votes": 175,
+"lat": 41.3461541,
+"lon": 1.7007219,
+"sub": "clinic",
+"sec": "salud",
+"slug": "gaes-vilafranca-del-penedes"
+},
+{
+"cid": "3462689301804956505",
+"name": "Clínica Dorsia Vilafranca",
+"cats": [
+"Plastic surgeon"
+],
+"type": "Plastic surgeon",
+"street": "Avinguda de Barcelona, 77",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "",
+"web": "https://www.dorsia.es/",
+"rating": 4.7,
+"votes": 153,
+"lat": 41.3464551,
+"lon": 1.7035422,
+"sub": "clinic",
+"sec": "salud",
+"slug": "clinica-dorsia-vilafranca"
+},
+{
+"cid": "10702401775080369300",
+"name": "Clinicaudio Vilafranca",
+"cats": [
+"Audiologist"
+],
+"type": "Audiologist",
+"street": "Avinguda de Tarragona, 3",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34601908287",
+"web": "https://clinicaudio.es/",
+"rating": 5.0,
+"votes": 144,
+"lat": 41.3440191,
+"lon": 1.6983157,
+"sub": "clinic",
+"sec": "salud",
+"slug": "clinicaudio-vilafranca"
+},
+{
+"cid": "3180509399822671260",
+"name": "Clínica Dental Orthodontic Vilafranca",
+"cats": [
+"Dental clinic"
+],
+"type": "Dental clinic",
+"street": "Carrer de Misser Rufet, 1",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938199850",
+"web": "https://orthodontic.es/",
+"rating": 4.9,
+"votes": 139,
+"lat": 41.3457945,
+"lon": 1.7027881,
+"sub": "dent",
+"sec": "salud",
+"slug": "clinica-dental-orthodontic-vilafranca"
+},
+{
+"cid": "3376230781608391275",
+"name": "Clínica Oftalmològica del Penedès",
+"cats": [
+"Ophthalmology clinic"
+],
+"type": "Ophthalmology clinic",
+"street": "Rambla de la Girada, 65",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938198074",
+"web": "http://copenedes.com/",
+"rating": 4.9,
+"votes": 123,
+"lat": 41.3373597,
+"lon": 1.7021551,
+"sub": "clinic",
+"sec": "salud",
+"slug": "clinica-oftalmologica-del-penedes"
+},
+{
+"cid": "9581229628794962344",
+"name": "Embody Emotions",
+"cats": [
+"Massage therapist"
+],
+"type": "Massage therapist",
+"street": "Carrer del Parlament, 7",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34647626889",
+"web": "http://www.embodyemotions.com/",
+"rating": 5.0,
+"votes": 117,
+"lat": 41.3422116,
+"lon": 1.6966318,
+"sub": "clinic",
+"sec": "salud",
+"slug": "embody-emotions"
+},
+{
 "cid": "1001984077185736970",
 "name": "Ester Estilista Perruqueria Unisex",
 "cats": [
@@ -8163,6 +9115,307 @@
 "sub": "bell",
 "sec": "comprar",
 "slug": "centre-d-estetica-carla-nogues"
+},
+{
+"cid": "17337320148445526057",
+"name": "Orinete Barber",
+"cats": [
+"Barber shop"
+],
+"type": "Barber shop",
+"street": "Carrer d'Eugeni d'Ors, 58",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34601188167",
+"web": "",
+"rating": 5.0,
+"votes": 193,
+"lat": 41.3420426,
+"lon": 1.6911461,
+"sub": "bell",
+"sec": "comprar",
+"slug": "orinete-barber"
+},
+{
+"cid": "4527073469867082679",
+"name": "Viladep",
+"cats": [
+"Beauty salon",
+"Laser hair removal service"
+],
+"type": "Beauty salon",
+"street": "Carrer del General Vallès, 1",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34684418704",
+"web": "http://www.viladep.com/",
+"rating": 4.9,
+"votes": 193,
+"lat": 41.341862,
+"lon": 1.7029914,
+"sub": "bell",
+"sec": "comprar",
+"slug": "viladep"
+},
+{
+"cid": "8939155416417919196",
+"name": "Galán Barbers",
+"cats": [
+"Barber shop"
+],
+"type": "Barber shop",
+"street": "Rambla de Nostra Senyora, 29",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34695969211",
+"web": "",
+"rating": 4.9,
+"votes": 176,
+"lat": 41.3453292,
+"lon": 1.7006474,
+"sub": "bell",
+"sec": "comprar",
+"slug": "galan-barbers"
+},
+{
+"cid": "16074085093403210669",
+"name": "Llongueras Vilafranca",
+"cats": [
+"Hairdresser"
+],
+"type": "Hairdresser",
+"street": "Carrer de Tossa de Mar, 3",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938174603",
+"web": "https://llongueras.com/",
+"rating": 4.6,
+"votes": 165,
+"lat": 41.341656,
+"lon": 1.6956991,
+"sub": "bell",
+"sec": "comprar",
+"slug": "llongueras-vilafranca"
+},
+{
+"cid": "3597151927410732033",
+"name": "QUVI by Jordi Vizcaíno",
+"cats": [
+"Hairdresser"
+],
+"type": "Hairdresser",
+"street": "Carrer de Santa Clara, 38",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938926587",
+"web": "http://www.quvi.cat/",
+"rating": 4.5,
+"votes": 164,
+"lat": 41.3470252,
+"lon": 1.7021161,
+"sub": "bell",
+"sec": "comprar",
+"slug": "quvi-by-jordi-vizcaino"
+},
+{
+"cid": "3881838439364059437",
+"name": "Por Amor al Arte",
+"cats": [
+"Tattoo shop"
+],
+"type": "Tattoo shop",
+"street": "Carrer de Sant Pau, 19",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938904295",
+"web": "http://www.poramoralartetattoo.com/",
+"rating": 4.9,
+"votes": 163,
+"lat": 41.3487172,
+"lon": 1.6962266,
+"sub": "bell",
+"sec": "comprar",
+"slug": "por-amor-al-arte"
+},
+{
+"cid": "6691018883051888569",
+"name": "Barberia 809",
+"cats": [
+"Barber shop"
+],
+"type": "Barber shop",
+"street": "Carrer de la Granada, 48",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34935175329",
+"web": "",
+"rating": 4.5,
+"votes": 156,
+"lat": 41.3517249,
+"lon": 1.702135,
+"sub": "bell",
+"sec": "comprar",
+"slug": "barberia-809"
+},
+{
+"cid": "15806712583385329147",
+"name": "Estètica Olga Guasch",
+"cats": [
+"Beauty salon"
+],
+"type": "Beauty salon",
+"street": "Carrer de Santa Clara, 10",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938920738",
+"web": "https://esteticaolgaguasch.com/",
+"rating": 4.9,
+"votes": 135,
+"lat": 41.3463772,
+"lon": 1.7015532,
+"sub": "bell",
+"sec": "comprar",
+"slug": "estetica-olga-guasch"
+},
+{
+"cid": "5018555320603208547",
+"name": "Élite Centre d'Estètica",
+"cats": [
+"Beauty salon"
+],
+"type": "Beauty salon",
+"street": "Carrer d'Ignasi Iglesias, 31",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34611449400",
+"web": "https://elitevilafranca.com/",
+"rating": 4.8,
+"votes": 134,
+"lat": 41.3394279,
+"lon": 1.6974176,
+"sub": "bell",
+"sec": "comprar",
+"slug": "elite-centre-d-estetica"
+},
+{
+"cid": "5306918163457382552",
+"name": "Barberia Santó",
+"cats": [
+"Barber shop"
+],
+"type": "Barber shop",
+"street": "Carrer de Puigmoltó, 13",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34662931248",
+"web": "",
+"rating": 4.7,
+"votes": 134,
+"lat": 41.3470908,
+"lon": 1.6999643,
+"sub": "bell",
+"sec": "comprar",
+"slug": "barberia-santo"
+},
+{
+"cid": "6838819277154282513",
+"name": "Perruqueria Rya",
+"cats": [
+"Hairdresser"
+],
+"type": "Hairdresser",
+"street": "Carrer de la Palma, 6",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34616738312",
+"web": "",
+"rating": 4.6,
+"votes": 130,
+"lat": 41.3460265,
+"lon": 1.700063,
+"sub": "bell",
+"sec": "comprar",
+"slug": "perruqueria-rya"
+},
+{
+"cid": "12981397380950972298",
+"name": "Perruqueria Dani Liñán",
+"cats": [
+"Hairdresser"
+],
+"type": "Hairdresser",
+"street": "Carrer de Sant Jocund, 3",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938181408",
+"web": "",
+"rating": 4.8,
+"votes": 129,
+"lat": 41.3482589,
+"lon": 1.7006613,
+"sub": "bell",
+"sec": "comprar",
+"slug": "perruqueria-dani-linan"
+},
+{
+"cid": "6333523648299394324",
+"name": "Unique Estilistes",
+"cats": [
+"Hair salon"
+],
+"type": "Hair salon",
+"street": "Carrer d'Amàlia Soler, 42",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34600470951",
+"web": "https://uniqueestilistes.com/",
+"rating": 4.6,
+"votes": 119,
+"lat": 41.3428435,
+"lon": 1.6996138,
+"sub": "bell",
+"sec": "comprar",
+"slug": "unique-estilistes"
+},
+{
+"cid": "2189859766338519351",
+"name": "Pels Pèls Vilafranca",
+"cats": [
+"Hair salon"
+],
+"type": "Hair salon",
+"street": "Carrer del Bisbe Morgades, 7",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938175285",
+"web": "",
+"rating": 4.7,
+"votes": 114,
+"lat": 41.3432014,
+"lon": 1.6977974,
+"sub": "bell",
+"sec": "comprar",
+"slug": "pels-pels-vilafranca"
+},
+{
+"cid": "18145676897608260311",
+"name": "Perruqueria Magda",
+"cats": [
+"Hair salon"
+],
+"type": "Hair salon",
+"street": "Rambla de Sant Francesc, 19",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938924380",
+"web": "https://perruqueriamagda.com/",
+"rating": 4.5,
+"votes": 112,
+"lat": 41.3455539,
+"lon": 1.6982626,
+"sub": "bell",
+"sec": "comprar",
+"slug": "perruqueria-magda"
 },
 {
 "cid": "10023388178459356837",
@@ -9565,6 +10818,792 @@
 "slug": "vodafone"
 },
 {
+"cid": "5947047198782753226",
+"name": "Milar Morató",
+"cats": [
+"Appliance store"
+],
+"type": "Appliance store",
+"street": "Avinguda de Tarragona, 4",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938902394",
+"web": "",
+"rating": 4.2,
+"votes": 238,
+"lat": 41.3442942,
+"lon": 1.6982478,
+"sub": "llar",
+"sec": "comprar",
+"slug": "milar-morato"
+},
+{
+"cid": "7675159940627019126",
+"name": "JYSK Vilafranca del Penedès",
+"cats": [
+"Furniture store"
+],
+"type": "Furniture store",
+"street": "Avinguda de Tarragona, 104",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34931938020",
+"web": "https://jysk.es/",
+"rating": 3.9,
+"votes": 233,
+"lat": 41.33674,
+"lon": 1.686692,
+"sub": "llar",
+"sec": "comprar",
+"slug": "jysk-vilafranca-del-penedes"
+},
+{
+"cid": "12042100984324405533",
+"name": "Pintures Janer",
+"cats": [
+"Paint store"
+],
+"type": "Paint store",
+"street": "Carrer de Melió, 25",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938172159",
+"web": "https://www.pinturesjaner.com/",
+"rating": 4.4,
+"votes": 225,
+"lat": 41.3427806,
+"lon": 1.7044348,
+"sub": "llar",
+"sec": "comprar",
+"slug": "pintures-janer"
+},
+{
+"cid": "7453431128210812876",
+"name": "Agrinovavila",
+"cats": [
+"Pet store"
+],
+"type": "Pet store",
+"street": "Carrer d'Oriol, 22",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938900059",
+"web": "http://www.agrinovavila.com/",
+"rating": 4.5,
+"votes": 208,
+"lat": 41.3462055,
+"lon": 1.6946927,
+"sub": "llar",
+"sec": "comprar",
+"slug": "agrinovavila"
+},
+{
+"cid": "1966387297268135318",
+"name": "Farhat Telefonia Mòbils",
+"cats": [
+"Cell phone store"
+],
+"type": "Cell phone store",
+"street": "Carrer de la Font, 8",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938920313",
+"web": "",
+"rating": 4.7,
+"votes": 206,
+"lat": 41.3471051,
+"lon": 1.6991977,
+"sub": "llar",
+"sec": "comprar",
+"slug": "farhat-telefonia-mobils"
+},
+{
+"cid": "17073852458177334563",
+"name": "Tsimplifica",
+"cats": [
+"Security system supplier"
+],
+"type": "Security system supplier",
+"street": "Carrer La Munia, 56",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34664360406",
+"web": "http://www.tsimplifica.com/",
+"rating": 4.9,
+"votes": 237,
+"lat": 41.3382363,
+"lon": 1.6856757,
+"sub": "llar",
+"sec": "comprar",
+"slug": "tsimplifica"
+},
+{
+"cid": "3623037047429240079",
+"name": "Vilafranca Descans",
+"cats": [
+"Mattress store"
+],
+"type": "Mattress store",
+"street": "Carrer Hermenegild Clascar, 13",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938170419",
+"web": "https://shop.vilafrancadescans.net/ca/",
+"rating": 4.9,
+"votes": 182,
+"lat": 41.3463234,
+"lon": 1.695602,
+"sub": "llar",
+"sec": "comprar",
+"slug": "vilafranca-descans"
+},
+{
+"cid": "11655321029947166454",
+"name": "BEEP Informàtica",
+"cats": [
+"Computer store",
+"Cell phone store"
+],
+"type": "Computer store",
+"street": "Carrer Balcó de les Clotes, 37",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34931287888",
+"web": "https://www.beep.es/",
+"rating": 4.5,
+"votes": 178,
+"lat": 41.349966,
+"lon": 1.6957528,
+"sub": "llar",
+"sec": "comprar",
+"slug": "beep-informatica"
+},
+{
+"cid": "11195154188295662570",
+"name": "MRE Electrònica",
+"cats": [
+"Appliance store"
+],
+"type": "Appliance store",
+"street": "Avinguda de Tarragona, 109",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34937428461",
+"web": "http://www.electromre.com/",
+"rating": 4.2,
+"votes": 173,
+"lat": 41.340792,
+"lon": 1.6940258,
+"sub": "llar",
+"sec": "comprar",
+"slug": "mre-electronica"
+},
+{
+"cid": "3501243200984394571",
+"name": "La Panxamama",
+"cats": [
+"Baby store"
+],
+"type": "Baby store",
+"street": "Plaça de l'Oli, 14",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938904372",
+"web": "http://www.lapanxamama.com/",
+"rating": 4.7,
+"votes": 172,
+"lat": 41.3477564,
+"lon": 1.6960036,
+"sub": "llar",
+"sec": "comprar",
+"slug": "la-panxamama"
+},
+{
+"cid": "2501863356366189779",
+"name": "Foto Penedès",
+"cats": [
+"Photo shop"
+],
+"type": "Photo shop",
+"street": "Carrer de Santa Maria, 5",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938902981",
+"web": "http://www.fotopenedes.cat/",
+"rating": 4.2,
+"votes": 170,
+"lat": 41.346687,
+"lon": 1.6977262,
+"sub": "llar",
+"sec": "comprar",
+"slug": "foto-penedes"
+},
+{
+"cid": "18105414954749334476",
+"name": "Cal Diego Guarnicioneria",
+"cats": [
+"Equestrian store",
+"Leather goods store"
+],
+"type": "Equestrian store",
+"street": "Carrer de Bonaire, 13",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938920397",
+"web": "",
+"rating": 4.5,
+"votes": 169,
+"lat": 41.3492897,
+"lon": 1.7012355,
+"sub": "llar",
+"sec": "comprar",
+"slug": "cal-diego-guarnicioneria"
+},
+{
+"cid": "6123583004004780140",
+"name": "Amm Aerografia",
+"cats": [
+"Custom t-shirt store"
+],
+"type": "Custom t-shirt store",
+"street": "Rambla de la Generalitat, 11",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938198287",
+"web": "https://ammaerografia.com/",
+"rating": 4.9,
+"votes": 165,
+"lat": 41.3365725,
+"lon": 1.703634,
+"sub": "llar",
+"sec": "comprar",
+"slug": "amm-aerografia"
+},
+{
+"cid": "13138847390561304569",
+"name": "La Casa de las Carcasas",
+"cats": [
+"Cell phone accessory store"
+],
+"type": "Cell phone accessory store",
+"street": "Carrer de la Parellada, 11",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34936098985",
+"web": "https://lacasadelascarcasas.es/",
+"rating": 4.8,
+"votes": 163,
+"lat": 41.3467964,
+"lon": 1.6989843,
+"sub": "llar",
+"sec": "comprar",
+"slug": "la-casa-de-las-carcasas"
+},
+{
+"cid": "12089369269249272036",
+"name": "Cuines El Triangle",
+"cats": [
+"Kitchen furniture store",
+"Interior designer"
+],
+"type": "Kitchen furniture store",
+"street": "Carrer de Mossèn Coy, 6",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938180589",
+"web": "http://www.cuinestriangle.es/",
+"rating": 4.8,
+"votes": 162,
+"lat": 41.3511295,
+"lon": 1.7023046,
+"sub": "llar",
+"sec": "comprar",
+"slug": "cuines-el-triangle"
+},
+{
+"cid": "1200788903958997449",
+"name": "Farré Accessibilitat",
+"cats": [
+"Elevator service"
+],
+"type": "Elevator service",
+"street": "Carrer d'Eugeni d'Ors, 7b",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34609314500",
+"web": "https://farre.es/",
+"rating": 4.8,
+"votes": 157,
+"lat": 41.3458798,
+"lon": 1.6938771,
+"sub": "llar",
+"sec": "comprar",
+"slug": "farre-accessibilitat"
+},
+{
+"cid": "2682475842435871913",
+"name": "Sia Biosca Vilafranca",
+"cats": [
+"Bathroom supply store",
+"Wholesaler"
+],
+"type": "Bathroom supply store",
+"street": "Carrer de Cubelles, 7",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938901611",
+"web": "",
+"rating": 4.3,
+"votes": 146,
+"lat": 41.3378504,
+"lon": 1.690794,
+"sub": "llar",
+"sec": "comprar",
+"slug": "sia-biosca-vilafranca"
+},
+{
+"cid": "116016635244827831",
+"name": "VB Sports Penedès",
+"cats": [
+"Bicycle store",
+"Bicycle repair shop"
+],
+"type": "Bicycle store",
+"street": "Carrer de la Múnia, 68",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938903314",
+"web": "https://vbsports.bike/",
+"rating": 4.7,
+"votes": 143,
+"lat": 41.3379118,
+"lon": 1.6851717,
+"sub": "llar",
+"sec": "comprar",
+"slug": "vb-sports-penedes"
+},
+{
+"cid": "13022658179168601633",
+"name": "Neksus Vilafranca",
+"cats": [
+"Cell phone store"
+],
+"type": "Cell phone store",
+"street": "Carrer de la Parellada, 7-9",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34633600211",
+"web": "https://tiendasneksus.es/",
+"rating": 4.9,
+"votes": 138,
+"lat": 41.3468818,
+"lon": 1.6986795,
+"sub": "llar",
+"sec": "comprar",
+"slug": "neksus-vilafranca"
+},
+{
+"cid": "9201931038601550304",
+"name": "Llibreria Anna",
+"cats": [
+"Book store"
+],
+"type": "Book store",
+"street": "Carrer de Baltà de Cela, 13",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938923173",
+"web": "",
+"rating": 4.6,
+"votes": 137,
+"lat": 41.3534064,
+"lon": 1.7019808,
+"sub": "regal",
+"sec": "comprar",
+"slug": "llibreria-anna"
+},
+{
+"cid": "14958982826470721428",
+"name": "Viladomèstics",
+"cats": [
+"Appliance store"
+],
+"type": "Appliance store",
+"street": "Carrer de Santa Clara, 13",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938926188",
+"web": "http://www.viladomestics.com/",
+"rating": 4.1,
+"votes": 136,
+"lat": 41.3467181,
+"lon": 1.701643,
+"sub": "llar",
+"sec": "comprar",
+"slug": "viladomestics"
+},
+{
+"cid": "6142416344794677976",
+"name": "Floristeria Art Tupiari",
+"cats": [
+"Florist"
+],
+"type": "Florist",
+"street": "Carrer d'Ignasi Iglesias, 30",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938900645",
+"web": "",
+"rating": 4.6,
+"votes": 136,
+"lat": 41.3399404,
+"lon": 1.6978332,
+"sub": "regal",
+"sec": "comprar",
+"slug": "floristeria-art-tupiari"
+},
+{
+"cid": "8302125464658510179",
+"name": "Estanc la Girada",
+"cats": [
+"Tobacco shop"
+],
+"type": "Tobacco shop",
+"street": "Carrer de Josep Tarradellas, 18",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34647375066",
+"web": "",
+"rating": 4.4,
+"votes": 136,
+"lat": 41.3396749,
+"lon": 1.7012631,
+"sub": "llar",
+"sec": "comprar",
+"slug": "estanc-la-girada"
+},
+{
+"cid": "742832298266874414",
+"name": "Gràfiques Kerpe",
+"cats": [
+"Print shop"
+],
+"type": "Print shop",
+"street": "Carrer de Pere el Gran, 16",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938902306",
+"web": "http://www.kerpe.cat/",
+"rating": 4.6,
+"votes": 133,
+"lat": 41.342681,
+"lon": 1.69378,
+"sub": "regal",
+"sec": "comprar",
+"slug": "grafiques-kerpe"
+},
+{
+"cid": "13491984628470031321",
+"name": "Dana Bebès",
+"cats": [
+"Baby store"
+],
+"type": "Baby store",
+"street": "Carrer d'Eugeni d'Ors, 6-12",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938172975",
+"web": "http://bebesdana.net/",
+"rating": 4.4,
+"votes": 132,
+"lat": 41.3445799,
+"lon": 1.6926837,
+"sub": "llar",
+"sec": "comprar",
+"slug": "dana-bebes"
+},
+{
+"cid": "12108366738155368969",
+"name": "Phone House Vilafranca",
+"cats": [
+"Cell phone store"
+],
+"type": "Cell phone store",
+"street": "Carrer de la Parellada, 3",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34661958012",
+"web": "https://www.phonehouse.es/",
+"rating": 3.3,
+"votes": 129,
+"lat": 41.3470755,
+"lon": 1.6986424,
+"sub": "llar",
+"sec": "comprar",
+"slug": "phone-house-vilafranca"
+},
+{
+"cid": "6911719899642308348",
+"name": "Cicles Catalunya",
+"cats": [
+"Bicycle store"
+],
+"type": "Bicycle store",
+"street": "Carrer d'Igualada, 55",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938925175",
+"web": "https://ciclescatalunya.cat/",
+"rating": 4.6,
+"votes": 129,
+"lat": 41.3511579,
+"lon": 1.7055474,
+"sub": "llar",
+"sec": "comprar",
+"slug": "cicles-catalunya"
+},
+{
+"cid": "7849881145590913110",
+"name": "Mobles Morató",
+"cats": [
+"Furniture store"
+],
+"type": "Furniture store",
+"street": "Avinguda de Tarragona, 25",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938902388",
+"web": "http://www.moblesmorato.com/",
+"rating": 4.6,
+"votes": 129,
+"lat": 41.3435911,
+"lon": 1.6976366,
+"sub": "llar",
+"sec": "comprar",
+"slug": "mobles-morato"
+},
+{
+"cid": "16131715379618307163",
+"name": "Cerrajería Masip",
+"cats": [
+"Locksmith"
+],
+"type": "Locksmith",
+"street": "Carrer del Bisbe Morgades, 13",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34937378860",
+"web": "https://cerrajeriamasip.com/",
+"rating": 4.9,
+"votes": 125,
+"lat": 41.3430616,
+"lon": 1.6978546,
+"sub": "llar",
+"sec": "comprar",
+"slug": "cerrajeria-masip"
+},
+{
+"cid": "6412342755036815901",
+"name": "Bazar Vilafranca",
+"cats": [
+"Store"
+],
+"type": "Store",
+"street": "Carrer de Germanor, 13",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34691343860",
+"web": "",
+"rating": 4.1,
+"votes": 124,
+"lat": 41.3419258,
+"lon": 1.69666,
+"sub": "llar",
+"sec": "comprar",
+"slug": "bazar-vilafranca"
+},
+{
+"cid": "9198433782729482002",
+"name": "Eva Sofàs",
+"cats": [
+"Sofa store"
+],
+"type": "Sofa store",
+"street": "Avinguda Ronda de Mar, 85",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938198263",
+"web": "",
+"rating": 3.5,
+"votes": 121,
+"lat": 41.3355599,
+"lon": 1.7037271,
+"sub": "llar",
+"sec": "comprar",
+"slug": "eva-sofas"
+},
+{
+"cid": "3087615821617227867",
+"name": "Electrònica Mitjans",
+"cats": [
+"Solar energy equipment supplier",
+"Antenna service"
+],
+"type": "Solar energy equipment supplier",
+"street": "Carrer d'Igualada, 68",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938921301",
+"web": "http://www.electronicamitjans.com/",
+"rating": 4.1,
+"votes": 117,
+"lat": 41.350183,
+"lon": 1.704953,
+"sub": "llar",
+"sec": "comprar",
+"slug": "electronica-mitjans"
+},
+{
+"cid": "13922982029281687918",
+"name": "Teixits Roca",
+"cats": [
+"Fabric store"
+],
+"type": "Fabric store",
+"street": "Carrer dels Ferrers, 25",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938923961",
+"web": "",
+"rating": 4.7,
+"votes": 116,
+"lat": 41.3476821,
+"lon": 1.6989434,
+"sub": "llar",
+"sec": "comprar",
+"slug": "teixits-roca"
+},
+{
+"cid": "3690170537039714955",
+"name": "Lavanda Laundry",
+"cats": [
+"Laundromat"
+],
+"type": "Laundromat",
+"street": "Carrer de Sant Sadurní, 2-4",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34669663915",
+"web": "",
+"rating": 3.8,
+"votes": 115,
+"lat": 41.3510083,
+"lon": 1.7054903,
+"sub": "llar",
+"sec": "comprar",
+"slug": "lavanda-laundry"
+},
+{
+"cid": "8499089837849260565",
+"name": "Locutori Josselyn",
+"cats": [
+"Store"
+],
+"type": "Store",
+"street": "Carrer del Cid, 1",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34935386284",
+"web": "",
+"rating": 4.1,
+"votes": 113,
+"lat": 41.3474803,
+"lon": 1.7027802,
+"sub": "llar",
+"sec": "comprar",
+"slug": "locutori-josselyn"
+},
+{
+"cid": "2035253369023293163",
+"name": "Somnis Descans Vilafranca",
+"cats": [
+"Mattress store"
+],
+"type": "Mattress store",
+"street": "Plaça Josep Anselm Clavé, 12",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34930428166",
+"web": "https://somnisdescans.com/",
+"rating": 5.0,
+"votes": 112,
+"lat": 41.3468451,
+"lon": 1.7009973,
+"sub": "llar",
+"sec": "comprar",
+"slug": "somnis-descans-vilafranca"
+},
+{
+"cid": "7286568994359055160",
+"name": "Blue Valley Store",
+"cats": [
+"Swimming pool supply store"
+],
+"type": "Swimming pool supply store",
+"street": "Avinguda Catalunya, 16",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34931943533",
+"web": "https://bluevalleystore.es/",
+"rating": 5.0,
+"votes": 112,
+"lat": 41.3476351,
+"lon": 1.6910196,
+"sub": "llar",
+"sec": "comprar",
+"slug": "blue-valley-store"
+},
+{
+"cid": "10003371570644267229",
+"name": "Tevi Cerrajero",
+"cats": [
+"Locksmith"
+],
+"type": "Locksmith",
+"street": "Carrer de Mossèn Coy, 28",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34629175524",
+"web": "",
+"rating": 4.9,
+"votes": 107,
+"lat": 41.3522,
+"lon": 1.70351,
+"sub": "llar",
+"sec": "comprar",
+"slug": "tevi-cerrajero"
+},
+{
+"cid": "12074615292193728736",
+"name": "Bureau Vallée",
+"cats": [
+"Office supply store"
+],
+"type": "Office supply store",
+"street": "Rambla de Nostra Senyora, 9",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34933935516",
+"web": "https://www.bureau-vallee.es/",
+"rating": 3.9,
+"votes": 106,
+"lat": 41.3457013,
+"lon": 1.701384,
+"sub": "llar",
+"sec": "comprar",
+"slug": "bureau-vallee"
+},
+{
 "cid": "4372995404465900935",
 "name": "Complex Aquàtic de Vilafranca",
 "cats": [
@@ -10033,6 +12072,47 @@
 "sub": "esport",
 "sec": "comprar",
 "slug": "ecoturismo-penedes"
+},
+{
+"cid": "14066967816622514147",
+"name": "Pavelló Municipal d'Hoquei",
+"cats": [
+"Sports complex"
+],
+"type": "Sports complex",
+"street": "",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "",
+"web": "",
+"rating": 4.0,
+"votes": 186,
+"lat": 41.3471534,
+"lon": 1.6833732,
+"sub": "esport",
+"sec": "comprar",
+"slug": "pavello-municipal-d-hoquei"
+},
+{
+"cid": "14866096126851829199",
+"name": "Espai d'Sport & Pilates",
+"cats": [
+"Pilates studio",
+"Gymnastics center"
+],
+"type": "Pilates studio",
+"street": "Carrer d'Igualada, 63",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938926412",
+"web": "http://www.eds.cat/",
+"rating": 4.5,
+"votes": 115,
+"lat": 41.3514617,
+"lon": 1.705717,
+"sub": "esport",
+"sec": "comprar",
+"slug": "espai-d-sport-pilates"
 },
 {
 "cid": "3371034045653506",
@@ -10537,6 +12617,26 @@
 "sub": "edu",
 "sec": "comprar",
 "slug": "mes-gimdans"
+},
+{
+"cid": "8037545107941981175",
+"name": "Fundació Mas Albornà",
+"cats": [
+"Foundation"
+],
+"type": "Foundation",
+"street": "Carrer Verema, 1",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938921050",
+"web": "http://www.masalborna.org/",
+"rating": 4.5,
+"votes": 120,
+"lat": 41.35038,
+"lon": 1.698321,
+"sub": "edu",
+"sec": "comprar",
+"slug": "fundacio-mas-alborna"
 },
 {
 "cid": "10038846285061457979",
@@ -11127,6 +13227,86 @@
 "slug": "galofre-corredor-d-assegurances"
 },
 {
+"cid": "13960610135514361167",
+"name": "NouDret Advocats",
+"cats": [
+"Law firm"
+],
+"type": "Law firm",
+"street": "Carrer d'Amàlia Soler, 101",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34936884883",
+"web": "http://www.noudretadvocats.com/",
+"rating": 4.8,
+"votes": 200,
+"lat": 41.3417009,
+"lon": 1.6979778,
+"sub": "pro",
+"sec": "comprar",
+"slug": "noudret-advocats"
+},
+{
+"cid": "6126416050845991204",
+"name": "Mapfre Vilafranca",
+"cats": [
+"Insurance agency"
+],
+"type": "Insurance agency",
+"street": "Rambla de la Girada, 1",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34930182025",
+"web": "https://www.mapfre.es/",
+"rating": 5.0,
+"votes": 160,
+"lat": 41.3401873,
+"lon": 1.7021543,
+"sub": "pro",
+"sec": "comprar",
+"slug": "mapfre-vilafranca"
+},
+{
+"cid": "1002918537537121545",
+"name": "Gestoria De Cara Assessors",
+"cats": [
+"Tax preparation"
+],
+"type": "Tax preparation",
+"street": "Rambla de Nostra Senyora, 25",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938902552",
+"web": "http://www.gestdecara.com/",
+"rating": 4.8,
+"votes": 128,
+"lat": 41.3453213,
+"lon": 1.7007694,
+"sub": "pro",
+"sec": "comprar",
+"slug": "gestoria-de-cara-assessors"
+},
+{
+"cid": "6748614528159908624",
+"name": "Tanatori de Vilafranca del Penedès",
+"cats": [
+"Funeral home"
+],
+"type": "Funeral home",
+"street": "Carrer Balcó de les Clotes, 18",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938920105",
+"web": "http://www.altima-sfi.com/",
+"rating": 3.9,
+"votes": 110,
+"lat": 41.3513298,
+"lon": 1.6989006,
+"sub": "pro",
+"sec": "comprar",
+"slug": "tanatori-de-vilafranca-del-penedes"
+},
+{
 "cid": "10647967260883530749",
 "name": "Casas & Raluy",
 "cats": [
@@ -11450,6 +13630,26 @@
 "slug": "housfy-serra-immobiliaria"
 },
 {
+"cid": "4517611293634109034",
+"name": "Finques Sip",
+"cats": [
+"Real estate agency"
+],
+"type": "Real estate agency",
+"street": "Avinguda de Tarragona, 28",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938900433",
+"web": "http://www.finquessip.com/",
+"rating": 4.0,
+"votes": 223,
+"lat": 41.343504,
+"lon": 1.697124,
+"sub": "immo",
+"sec": "comprar",
+"slug": "finques-sip"
+},
+{
 "cid": "16150267045601073616",
 "name": "Norauto Vilafranca",
 "cats": [
@@ -11474,7 +13674,7 @@
 },
 {
 "cid": "10689534864508682852",
-"name": "AUTOCAM",
+"name": "AUTOCAM (Kia, Škoda, Ebro, Omoda i Jaecoo)",
 "cats": [
 "Car dealer",
 "Appraiser",
@@ -11493,7 +13693,7 @@
 "lon": 1.6897400999999999,
 "sub": "motor",
 "sec": "comprar",
-"slug": "autocam"
+"slug": "autocam-kia-skoda-ebro-omoda-i-jaecoo"
 },
 {
 "cid": "5305156209081466553",
@@ -11540,28 +13740,6 @@
 "sub": "motor",
 "sec": "comprar",
 "slug": "vilamobil-vilafranca-del-penedes-concessionari-oficial-volks"
-},
-{
-"cid": "11728532593703292148",
-"name": "AUTOCAM / Exposició i Vendes KIA / Vilafranca del Penedès",
-"cats": [
-"Car dealer",
-"Kia dealer",
-"Motor vehicle dealer"
-],
-"type": "Car dealer",
-"street": "Avinguda de Tarragona, 92",
-"cp": "08720",
-"town": "Vilafranca del Penedès",
-"tel": "+34938199674",
-"web": "https://www.kia.com/es/concesionarios/autocamsport/",
-"rating": 4.8,
-"votes": 500,
-"lat": 41.3389747,
-"lon": 1.6902215999999999,
-"sub": "motor",
-"sec": "comprar",
-"slug": "autocam-exposicio-i-vendes-kia-vilafranca-del-penedes"
 },
 {
 "cid": "7228201520133864216",
@@ -11725,29 +13903,6 @@
 "slug": "concesionario-mercedes-benz-y-smart-quadis-autolica"
 },
 {
-"cid": "10820484542531691661",
-"name": "AUTOCAM / Exposició i Vendes ŠKODA / Vilafranca del Penedès",
-"cats": [
-"Car dealer",
-"Motor vehicle dealer",
-"Skoda dealer",
-"Used car dealer"
-],
-"type": "Car dealer",
-"street": "Carretera de Sant Jaume, 3",
-"cp": "08720",
-"town": "Vilafranca del Penedès",
-"tel": "+34938199672",
-"web": "https://www.skoda.es/apps/retailers/dealer/572-00964",
-"rating": 4.7,
-"votes": 218,
-"lat": 41.338965699999996,
-"lon": 1.6897307,
-"sub": "motor",
-"sec": "comprar",
-"slug": "autocam-exposicio-i-vendes-skoda-vilafranca-del-penedes"
-},
-{
 "cid": "10609711323924230916",
 "name": "Carglass",
 "cats": [
@@ -11792,29 +13947,6 @@
 "sub": "motor",
 "sec": "comprar",
 "slug": "torrallardona-s-a"
-},
-{
-"cid": "14460015495697820003",
-"name": "AUTOCAM MOTOR / Exposició i Vendes OMODA i JAECOO / Vilafranca del Penedès",
-"cats": [
-"Car dealer",
-"Car repair and maintenance service",
-"Electric motor vehicle dealer",
-"Motor vehicle dealer"
-],
-"type": "Car dealer",
-"street": "Avinguda de Tarragona, 92 bis",
-"cp": "08720",
-"town": "Vilafranca del Penedès",
-"tel": "+34938199680",
-"web": "http://www.autocam.cat/omoda",
-"rating": 4.9,
-"votes": 175,
-"lat": 41.3388603,
-"lon": 1.690003,
-"sub": "motor",
-"sec": "comprar",
-"slug": "autocam-motor-exposicio-i-vendes-omoda-i-jaecoo-vilafranca-d"
 },
 {
 "cid": "7381545174229166537",
@@ -11949,27 +14081,6 @@
 "slug": "citroen-l-penedescar-l-vilafranca-del-penedes"
 },
 {
-"cid": "4750294016334912621",
-"name": "AUTOCAM BUSINESS / Vehicles per a EMPRESES",
-"cats": [
-"Car dealer",
-"Motor vehicle dealer"
-],
-"type": "Car dealer",
-"street": "Avinguda de Tarragona, 92 bis",
-"cp": "08720",
-"town": "Vilafranca del Penedès",
-"tel": "+34938199682",
-"web": "https://www.autocam.cat/empreses/",
-"rating": 5.0,
-"votes": 140,
-"lat": 41.3389922,
-"lon": 1.6897981,
-"sub": "motor",
-"sec": "comprar",
-"slug": "autocam-business-vehicles-per-a-empreses"
-},
-{
 "cid": "14748290365208602111",
 "name": "Torrallardona",
 "cats": [
@@ -12013,26 +14124,6 @@
 "slug": "taller-mecanic-a-vilafranca-del-penedes-lambda-motors-del-pe"
 },
 {
-"cid": "9040087035053223613",
-"name": "Remm Guitart - Dacia - Vilafranca del Penedès",
-"cats": [
-"Car dealer"
-],
-"type": "Car dealer",
-"street": "Avinguda de Tarragona, 141",
-"cp": "08720",
-"town": "Vilafranca del Penedès",
-"tel": "+34938170102",
-"web": "https://dacia.remmguitart.com/",
-"rating": 4.7,
-"votes": 116,
-"lat": 41.335605699999995,
-"lon": 1.6864074999999998,
-"sub": "motor",
-"sec": "comprar",
-"slug": "remm-guitart-dacia-vilafranca-del-penedes"
-},
-{
 "cid": "8647631369552948325",
 "name": "Serviclima Soluciones Integrales - Vilafranca del Penedès",
 "cats": [
@@ -12054,27 +14145,6 @@
 "sub": "llar",
 "sec": "comprar",
 "slug": "serviclima-soluciones-integrales-vilafranca-del-penedes"
-},
-{
-"cid": "10003371570644267229",
-"name": "Tevi Cerrajero",
-"cats": [
-"Locksmith",
-"Lock Store"
-],
-"type": "Locksmith",
-"street": "Carrer de Mossèn Coy, 28, Loc 2",
-"cp": "08720",
-"town": "Vilafranca del Penedès",
-"tel": "+34629175524",
-"web": "http://www.wwwtevicerrajero.cat/",
-"rating": 4.9,
-"votes": 100,
-"lat": 41.352199999999996,
-"lon": 1.7035099999999999,
-"sub": "llar",
-"sec": "comprar",
-"slug": "tevi-cerrajero"
 },
 {
 "cid": "4957001349526163367",
@@ -12161,51 +14231,6 @@
 "slug": "autotaller-centre"
 },
 {
-"cid": "6100133100797751437",
-"name": "AUTOCAM / Taller i recanvis KIA / Vilafranca del Penedès",
-"cats": [
-"Car dealer",
-"Auto machine shop",
-"Auto parts store",
-"Auto repair shop"
-],
-"type": "Car dealer",
-"street": "Avinguda de Tarragona, 104",
-"cp": "08720",
-"town": "Vilafranca del Penedès",
-"tel": "+34938199674",
-"web": "https://www.kia.com/es/concesionarios/autocamsport/",
-"rating": 4.1,
-"votes": 91,
-"lat": 41.3367781,
-"lon": 1.6869112,
-"sub": "motor",
-"sec": "comprar",
-"slug": "autocam-taller-i-recanvis-kia-vilafranca-del-penedes"
-},
-{
-"cid": "36553738747878743",
-"name": "AUTOCAM / Exposició i Vendes EBRO / Vilafranca del Penedès",
-"cats": [
-"Car dealer",
-"ATV dealer",
-"Motor vehicle dealer"
-],
-"type": "Car dealer",
-"street": "Avinguda de Tarragona, 92B",
-"cp": "08720",
-"town": "Vilafranca del Penedès",
-"tel": "+34938199998",
-"web": "https://www.autocam.cat/es/",
-"rating": 4.8,
-"votes": 85,
-"lat": 41.3387161,
-"lon": 1.6900551,
-"sub": "motor",
-"sec": "comprar",
-"slug": "autocam-exposicio-i-vendes-ebro-vilafranca-del-penedes"
-},
-{
 "cid": "7055823908773276952",
 "name": "Casanovas i Casanovas",
 "cats": [
@@ -12264,29 +14289,6 @@
 "sub": "llar",
 "sec": "comprar",
 "slug": "mudances-i-guardamobles-detectrans"
-},
-{
-"cid": "10039750210052377876",
-"name": "AUTOCAM / Taller i recanvis ŠKODA / Vilafranca del Penedès",
-"cats": [
-"Car dealer",
-"Auto machine shop",
-"Auto parts store",
-"Car repair and maintenance service"
-],
-"type": "Car dealer",
-"street": "Avinguda de Tarragona, 102",
-"cp": "08720",
-"town": "Vilafranca del Penedès",
-"tel": "+34936550921",
-"web": "https://www.autocam.cat/cita-previa/",
-"rating": 4.8,
-"votes": 54,
-"lat": 41.3371773,
-"lon": 1.6867063,
-"sub": "motor",
-"sec": "comprar",
-"slug": "autocam-taller-i-recanvis-skoda-vilafranca-del-penedes"
 },
 {
 "cid": "10579753304462222444",
@@ -12400,7 +14402,7 @@
 },
 {
 "cid": "1853664412474072874",
-"name": "Renault Remm Guitart",
+"name": "Remm Guitart (Renault i Dacia)",
 "cats": [
 "Renault dealer"
 ],
@@ -12416,7 +14418,7 @@
 "lon": 1.6863576,
 "sub": "motor",
 "sec": "comprar",
-"slug": "renault-remm-guitart"
+"slug": "remm-guitart-renault-i-dacia"
 },
 {
 "cid": "4273265090578047273",
@@ -12498,6 +14500,268 @@
 "sub": "motor",
 "sec": "comprar",
 "slug": "sb-racing-kawasaki-yamaha-voge-kymco"
+},
+{
+"cid": "9784392029290588640",
+"name": "Recanvis Penedès",
+"cats": [
+"Car accessories store"
+],
+"type": "Car accessories store",
+"street": "Carrer d'Eugeni d'Ors, 23",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938901811",
+"web": "http://www.recanvispenedes.com/",
+"rating": 4.4,
+"votes": 250,
+"lat": 41.3450285,
+"lon": 1.6933377,
+"sub": "motor",
+"sec": "comprar",
+"slug": "recanvis-penedes"
+},
+{
+"cid": "14741152841808383725",
+"name": "Plenergy Vilafranca del Penedès",
+"cats": [
+"Gas station"
+],
+"type": "Gas station",
+"street": "Carrer Pla del Viver, 4",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34910600796",
+"web": "https://plenergy.es/",
+"rating": 4.8,
+"votes": 240,
+"lat": 41.3357932,
+"lon": 1.6830886,
+"sub": "motor",
+"sec": "comprar",
+"slug": "plenergy-vilafranca-del-penedes"
+},
+{
+"cid": "9024644790216354404",
+"name": "Penedescar",
+"cats": [
+"Auto body shop",
+"Auto repair shop"
+],
+"type": "Auto body shop",
+"street": "Carrer de Castellet, 6",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938173484",
+"web": "http://www.jounou.es/",
+"rating": 4.4,
+"votes": 210,
+"lat": 41.3356121,
+"lon": 1.6872965,
+"sub": "motor",
+"sec": "comprar",
+"slug": "penedescar"
+},
+{
+"cid": "4843894266263611734",
+"name": "Benzineres Montoil",
+"cats": [
+"Gas station"
+],
+"type": "Gas station",
+"street": "Avinguda de Tarragona, 107",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938900184",
+"web": "",
+"rating": 4.1,
+"votes": 181,
+"lat": 41.341239,
+"lon": 1.694344,
+"sub": "motor",
+"sec": "comprar",
+"slug": "benzineres-montoil"
+},
+{
+"cid": "14340460181408159255",
+"name": "Taxi Vilafranca del Penedès",
+"cats": [
+"Taxi service"
+],
+"type": "Taxi service",
+"street": "Plaça de l'Estació, 2",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34623262697",
+"web": "http://www.taximaxvilafranca.com/",
+"rating": 4.8,
+"votes": 173,
+"lat": 41.344533,
+"lon": 1.7024895,
+"sub": "motor",
+"sec": "comprar",
+"slug": "taxi-vilafranca-del-penedes"
+},
+{
+"cid": "5894056138444451677",
+"name": "Autocars Vendrell",
+"cats": [
+"Bus charter"
+],
+"type": "Bus charter",
+"street": "Plaça de Sant Joan, 13",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938922544",
+"web": "https://www.autocarsvendrell.com/",
+"rating": 4.7,
+"votes": 153,
+"lat": 41.346084,
+"lon": 1.6983365,
+"sub": "motor",
+"sec": "comprar",
+"slug": "autocars-vendrell"
+},
+{
+"cid": "8639637011016453514",
+"name": "Taxi Vilafranca Fernando",
+"cats": [
+"Taxi service"
+],
+"type": "Taxi service",
+"street": "",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34722408820",
+"web": "",
+"rating": 4.9,
+"votes": 153,
+"lat": 41.3461654,
+"lon": 1.6968692,
+"sub": "motor",
+"sec": "comprar",
+"slug": "taxi-vilafranca-fernando"
+},
+{
+"cid": "7903812621527728578",
+"name": "Autopreu",
+"cats": [
+"Auto repair shop",
+"Car accessories store"
+],
+"type": "Auto repair shop",
+"street": "Carrer de la Múnia, 37",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938906960",
+"web": "",
+"rating": 4.3,
+"votes": 146,
+"lat": 41.3375732,
+"lon": 1.6856741,
+"sub": "motor",
+"sec": "comprar",
+"slug": "autopreu"
+},
+{
+"cid": "15038440290803693404",
+"name": "NC Automobils",
+"cats": [
+"Used car dealer"
+],
+"type": "Used car dealer",
+"street": "Carrer de la Múnia, 40",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34659293474",
+"web": "https://www.ncautomobils.es/",
+"rating": 4.3,
+"votes": 141,
+"lat": 41.3387145,
+"lon": 1.6863044,
+"sub": "motor",
+"sec": "comprar",
+"slug": "nc-automobils"
+},
+{
+"cid": "16886453486027919863",
+"name": "By Energy Vilafranca",
+"cats": [
+"Gas station"
+],
+"type": "Gas station",
+"street": "Avinguda Ronda de Mar, 30",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "",
+"web": "http://www.byenergy.es/",
+"rating": 3.4,
+"votes": 121,
+"lat": 41.334878,
+"lon": 1.7001194,
+"sub": "motor",
+"sec": "comprar",
+"slug": "by-energy-vilafranca"
+},
+{
+"cid": "5743072692138822090",
+"name": "Taller Sanber",
+"cats": [
+"Auto repair shop"
+],
+"type": "Auto repair shop",
+"street": "Carrer de Melió, 107",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938915969",
+"web": "",
+"rating": 4.7,
+"votes": 119,
+"lat": 41.3469319,
+"lon": 1.707633,
+"sub": "motor",
+"sec": "comprar",
+"slug": "taller-sanber"
+},
+{
+"cid": "17500657404640355800",
+"name": "Factory Moto",
+"cats": [
+"Motorcycle shop"
+],
+"type": "Motorcycle shop",
+"street": "Carrer de Cortina, 12",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34935386575",
+"web": "",
+"rating": 4.4,
+"votes": 114,
+"lat": 41.3432729,
+"lon": 1.7040278,
+"sub": "motor",
+"sec": "comprar",
+"slug": "factory-moto"
+},
+{
+"cid": "12771514048401994728",
+"name": "Plenergy Vilafranca del Penedès II",
+"cats": [
+"Gas station"
+],
+"type": "Gas station",
+"street": "Carrer Pau 2 - Pous d'en Rossell",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "",
+"web": "https://plenergy.es/",
+"rating": 4.6,
+"votes": 106,
+"lat": 41.350503,
+"lon": 1.6880259,
+"sub": "motor",
+"sec": "comprar",
+"slug": "plenergy-vilafranca-del-penedes-ii"
 },
 {
 "cid": "15046296319679002555",
@@ -13129,5 +15393,266 @@
 "sub": "park",
 "sec": "comprar",
 "slug": "parc-del-tivoli"
+},
+{
+"cid": "5579033104158134616",
+"name": "Roomia Room Escape",
+"cats": [
+"Escape room center"
+],
+"type": "Escape room center",
+"street": "Carrer de Cortina, 18",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34680588410",
+"web": "http://www.roomiaescape.com/",
+"rating": 4.9,
+"votes": 243,
+"lat": 41.34299,
+"lon": 1.704666,
+"sub": "cult",
+"sec": "visitar",
+"slug": "roomia-room-escape"
+},
+{
+"cid": "14043462723193286144",
+"name": "Fes-te la Festa Vilafranca",
+"cats": [
+"Event venue"
+],
+"type": "Event venue",
+"street": "Avinguda de Tarragona, 133",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34722408305",
+"web": "http://www.festelafestavilafranca.cat/",
+"rating": 4.4,
+"votes": 235,
+"lat": 41.3372244,
+"lon": 1.6882633,
+"sub": "cult",
+"sec": "visitar",
+"slug": "fes-te-la-festa-vilafranca"
+},
+{
+"cid": "16024693305371968945",
+"name": "Claustre de Sant Francesc",
+"cats": [
+"Cultural center"
+],
+"type": "Cultural center",
+"street": "Carrer de Sant Pere, 3",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938180654",
+"web": "",
+"rating": 4.5,
+"votes": 200,
+"lat": 41.3448093,
+"lon": 1.6969551,
+"sub": "cult",
+"sec": "visitar",
+"slug": "claustre-de-sant-francesc"
+},
+{
+"cid": "2806499598059602925",
+"name": "Oficina d'expedició del DNI",
+"cats": [
+"Government office"
+],
+"type": "Government office",
+"street": "Avinguda Ronda de Mar, 109-117",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "",
+"web": "",
+"rating": 4.2,
+"votes": 220,
+"lat": 41.3385782,
+"lon": 1.7068415,
+"sub": "publ",
+"sec": "salud",
+"slug": "oficina-d-expedicio-del-dni"
+},
+{
+"cid": "12305081477506754690",
+"name": "Club Royale",
+"cats": [
+"Disco club"
+],
+"type": "Disco club",
+"street": "Rambla de Sant Francesc, 25",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34600555533",
+"web": "http://www.salaroyale.cat/",
+"rating": 4.2,
+"votes": 174,
+"lat": 41.3454132,
+"lon": 1.6987011,
+"sub": "cult",
+"sec": "visitar",
+"slug": "club-royale"
+},
+{
+"cid": "3326729226803543674",
+"name": "Muntanya de Sant Pau i Santuari de Sant Jordi",
+"cats": [
+"Park"
+],
+"type": "Park",
+"street": "",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "",
+"web": "http://www.poblesdecatalunya.cat/element.php?e=7620",
+"rating": 4.5,
+"votes": 168,
+"lat": 41.3588566,
+"lon": 1.6826203,
+"sub": "park",
+"sec": "comprar",
+"slug": "muntanya-de-sant-pau-i-santuari-de-sant-jordi"
+},
+{
+"cid": "6746573309227511317",
+"name": "Penedès Ecotours",
+"cats": [
+"Sightseeing tour agency",
+"Bicycle rental service"
+],
+"type": "Sightseeing tour agency",
+"street": "Carrer de Montserrat, 22",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34622619870",
+"web": "https://www.penedesecotours.com/",
+"rating": 4.9,
+"votes": 157,
+"lat": 41.3496404,
+"lon": 1.7014077,
+"sub": "cult",
+"sec": "visitar",
+"slug": "penedes-ecotours"
+},
+{
+"cid": "1760694755610763657",
+"name": "Biblioteca Torras i Bages",
+"cats": [
+"Public library"
+],
+"type": "Public library",
+"street": "Plaça de l'Oli, 20",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938904030",
+"web": "http://biblioteca.vilafranca.cat/",
+"rating": 4.1,
+"votes": 125,
+"lat": 41.3474663,
+"lon": 1.695816,
+"sub": "cult",
+"sec": "visitar",
+"slug": "biblioteca-torras-i-bages"
+},
+{
+"cid": "8786562541459177790",
+"name": "L'Escorxador",
+"cats": [
+"Cultural center"
+],
+"type": "Cultural center",
+"street": "",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34938900459",
+"web": "https://cultura.vilafranca.cat/associacions/lescorxador",
+"rating": 4.3,
+"votes": 109,
+"lat": 41.3493797,
+"lon": 1.6968116,
+"sub": "cult",
+"sec": "visitar",
+"slug": "l-escorxador"
+},
+{
+"cid": "15720372776516123879",
+"name": "El Celler 1890",
+"cats": [
+"Escape room center"
+],
+"type": "Escape room center",
+"street": "Carrer del Bisbe Estalella, 9",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "",
+"web": "http://www.elceller1890.com/",
+"rating": 4.8,
+"votes": 123,
+"lat": 41.3455765,
+"lon": 1.7060145,
+"sub": "cult",
+"sec": "visitar",
+"slug": "el-celler-1890"
+},
+{
+"cid": "15918702239759722711",
+"name": "TopWineExperience",
+"cats": [
+"Sightseeing tour agency"
+],
+"type": "Sightseeing tour agency",
+"street": "Avinguda d'Europa",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "+34630240671",
+"web": "http://www.topwineexperience.com/",
+"rating": 5.0,
+"votes": 121,
+"lat": 41.3387346,
+"lon": 1.6996456,
+"sub": "cult",
+"sec": "visitar",
+"slug": "topwineexperience"
+},
+{
+"cid": "10823584871527950446",
+"name": "Centre d'Espiritualitat Mare Ràfols",
+"cats": [
+"Religious destination"
+],
+"type": "Religious destination",
+"street": "Barri Molí d'en Rovira",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "",
+"web": "https://residenciamarerafols.wordpress.com/",
+"rating": 4.5,
+"votes": 111,
+"lat": 41.3373515,
+"lon": 1.710297,
+"sub": "cult",
+"sec": "visitar",
+"slug": "centre-d-espiritualitat-mare-rafols"
+},
+{
+"cid": "12265433007111717511",
+"name": "Parc de la Rambla de la Generalitat",
+"cats": [
+"City park"
+],
+"type": "City park",
+"street": "Rambla de la Generalitat",
+"cp": "08720",
+"town": "Vilafranca del Penedès",
+"tel": "",
+"web": "",
+"rating": 4.1,
+"votes": 112,
+"lat": 41.3368717,
+"lon": 1.7032912,
+"sub": "park",
+"sec": "comprar",
+"slug": "parc-de-la-rambla-de-la-generalitat"
 }
 ]

@@ -21,3 +21,5 @@
 8562485042188312148|Camp de futbol municipal de l'Espirall|Soccer field|Carrer de Francesc Candel, 4|||3.9|294|41.3542417|1.6999643|0
 3993395905536438336|Pavelló Poliesportiu Nou|Sports complex|Zona esportiva|+34938170341||4.0|257|41.3472799|1.6869525|0
 17317114777446760373|Ecoturismo Penedès|Horse rental service|Granja Hort del Conot, Riera de l'Adoberia|+34609208795|https://ecoturismopenedes.com/|5.0|258|41.3408906|1.7148589|1
+14066967816622514147|Pavelló Municipal d'Hoquei|Sports complex||||4|186|41.3471534|1.6833732|0
+14866096126851829199|Espai d'Sport & Pilates|Pilates studio;Gymnastics center|Carrer d'Igualada, 63|+34938926412|http://www.eds.cat/|4.5|115|41.3514617|1.705717|1

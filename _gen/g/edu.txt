@@ -23,3 +23,4 @@
 700273883711224673|Golden Dance Lab|Dance school|Carrer del Bisbe Morgades, 34|+34607282892|http://www.goldendancelab.com/|4.8|53|41.3409157|1.69944|1
 7958359355161561641|Fania Dance Studio|Dance school|Avinguda de Tarragona, 131|+34634381855|https://faniadancestudio.com/|4.9|100|41.3375916|1.6894424|1
 8075546043402412534|Més Gimdans|Dance school;Gymnastics|Carrer de Pau Benach, 5|+34667921275|https://www.mesgimdans.com/|4.8|40|41.3435128|1.6940736|1
+8037545107941981175|Fundació Mas Albornà|Foundation|Carrer Verema, 1|+34938921050|http://www.masalborna.org/|4.5|120|41.35038|1.698321|1

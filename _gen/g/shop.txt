@@ -67,3 +67,42 @@
 11191500104414647134|Euronics Vabenic|Appliance store|Plaça Josep Anselm Clavé, 10|+34693016786|https://www.mielectro.es/|4.9|287|41.347028|1.7008589|1
 6485148921189345444|Wafa Inu|Pet supply store|Rambla de la Girada, 89-91|+34931164812|http://wafainu.com/|4.8|276|41.3358555|1.7021446|1
 14667679566206324406|Vodafone|Cell phone store|Carrer de la Cort, 6|+34673919897|https://tiendas.vodafone.es/|3.5|267|41.346833|1.698231|1
+5947047198782753226|Milar Morató|Appliance store|Avinguda de Tarragona, 4|+34938902394||4.2|238|41.3442942|1.6982478|1
+7675159940627019126|JYSK Vilafranca del Penedès|Furniture store|Avinguda de Tarragona, 104|+34931938020|https://jysk.es/|3.9|233|41.33674|1.686692|1
+12042100984324405533|Pintures Janer|Paint store|Carrer de Melió, 25|+34938172159|https://www.pinturesjaner.com/|4.4|225|41.3427806|1.7044348|1
+7453431128210812876|Agrinovavila|Pet store|Carrer d'Oriol, 22|+34938900059|http://www.agrinovavila.com/|4.5|208|41.3462055|1.6946927|1
+1966387297268135318|Farhat Telefonia Mòbils|Cell phone store|Carrer de la Font, 8|+34938920313||4.7|206|41.3471051|1.6991977|1
+17073852458177334563|Tsimplifica|Security system supplier|Carrer La Munia, 56|+34664360406|http://www.tsimplifica.com/|4.9|237|41.3382363|1.6856757|1
+3623037047429240079|Vilafranca Descans|Mattress store|Carrer Hermenegild Clascar, 13|+34938170419|https://shop.vilafrancadescans.net/ca/|4.9|182|41.3463234|1.695602|1
+11655321029947166454|BEEP Informàtica|Computer store;Cell phone store|Carrer Balcó de les Clotes, 37|+34931287888|https://www.beep.es/|4.5|178|41.349966|1.6957528|1
+11195154188295662570|MRE Electrònica|Appliance store|Avinguda de Tarragona, 109|+34937428461|http://www.electromre.com/|4.2|173|41.340792|1.6940258|1
+3501243200984394571|La Panxamama|Baby store|Plaça de l'Oli, 14|+34938904372|http://www.lapanxamama.com/|4.7|172|41.3477564|1.6960036|1
+2501863356366189779|Foto Penedès|Photo shop|Carrer de Santa Maria, 5|+34938902981|http://www.fotopenedes.cat/|4.2|170|41.346687|1.6977262|1
+18105414954749334476|Cal Diego Guarnicioneria|Equestrian store;Leather goods store|Carrer de Bonaire, 13|+34938920397||4.5|169|41.3492897|1.7012355|1
+6123583004004780140|Amm Aerografia|Custom t-shirt store|Rambla de la Generalitat, 11|+34938198287|https://ammaerografia.com/|4.9|165|41.3365725|1.703634|1
+13138847390561304569|La Casa de las Carcasas|Cell phone accessory store|Carrer de la Parellada, 11|+34936098985|https://lacasadelascarcasas.es/|4.8|163|41.3467964|1.6989843|1
+12089369269249272036|Cuines El Triangle|Kitchen furniture store;Interior designer|Carrer de Mossèn Coy, 6|+34938180589|http://www.cuinestriangle.es/|4.8|162|41.3511295|1.7023046|1
+1200788903958997449|Farré Accessibilitat|Elevator service|Carrer d'Eugeni d'Ors, 7b|+34609314500|https://farre.es/|4.8|157|41.3458798|1.6938771|1
+2682475842435871913|Sia Biosca Vilafranca|Bathroom supply store;Wholesaler|Carrer de Cubelles, 7|+34938901611||4.3|146|41.3378504|1.690794|1
+116016635244827831|VB Sports Penedès|Bicycle store;Bicycle repair shop|Carrer de la Múnia, 68|+34938903314|https://vbsports.bike/|4.7|143|41.3379118|1.6851717|1
+13022658179168601633|Neksus Vilafranca|Cell phone store|Carrer de la Parellada, 7-9|+34633600211|https://tiendasneksus.es/|4.9|138|41.3468818|1.6986795|1
+9201931038601550304|Llibreria Anna|Book store|Carrer de Baltà de Cela, 13|+34938923173||4.6|137|41.3534064|1.7019808|1
+14958982826470721428|Viladomèstics|Appliance store|Carrer de Santa Clara, 13|+34938926188|http://www.viladomestics.com/|4.1|136|41.3467181|1.701643|0
+6142416344794677976|Floristeria Art Tupiari|Florist|Carrer d'Ignasi Iglesias, 30|+34938900645||4.6|136|41.3399404|1.6978332|1
+8302125464658510179|Estanc la Girada|Tobacco shop|Carrer de Josep Tarradellas, 18|+34647375066||4.4|136|41.3396749|1.7012631|1
+742832298266874414|Gràfiques Kerpe|Print shop|Carrer de Pere el Gran, 16|+34938902306|http://www.kerpe.cat/|4.6|133|41.342681|1.69378|1
+13491984628470031321|Dana Bebès|Baby store|Carrer d'Eugeni d'Ors, 6-12|+34938172975|http://bebesdana.net/|4.4|132|41.3445799|1.6926837|1
+12108366738155368969|Phone House Vilafranca|Cell phone store|Carrer de la Parellada, 3|+34661958012|https://www.phonehouse.es/|3.3|129|41.3470755|1.6986424|1
+6911719899642308348|Cicles Catalunya|Bicycle store|Carrer d'Igualada, 55|+34938925175|https://ciclescatalunya.cat/|4.6|129|41.3511579|1.7055474|1
+7849881145590913110|Mobles Morató|Furniture store|Avinguda de Tarragona, 25|+34938902388|http://www.moblesmorato.com/|4.6|129|41.3435911|1.6976366|1
+16131715379618307163|Cerrajería Masip|Locksmith|Carrer del Bisbe Morgades, 13|+34937378860|https://cerrajeriamasip.com/|4.9|125|41.3430616|1.6978546|1
+6412342755036815901|Bazar Vilafranca|Store|Carrer de Germanor, 13|+34691343860||4.1|124|41.3419258|1.69666|1
+9198433782729482002|Eva Sofàs|Sofa store|Avinguda Ronda de Mar, 85|+34938198263||3.5|121|41.3355599|1.7037271|1
+3087615821617227867|Electrònica Mitjans|Solar energy equipment supplier;Antenna service|Carrer d'Igualada, 68|+34938921301|http://www.electronicamitjans.com/|4.1|117|41.350183|1.704953|1
+13922982029281687918|Teixits Roca|Fabric store|Carrer dels Ferrers, 25|+34938923961||4.7|116|41.3476821|1.6989434|1
+3690170537039714955|Lavanda Laundry|Laundromat|Carrer de Sant Sadurní, 2-4|+34669663915||3.8|115|41.3510083|1.7054903|1
+8499089837849260565|Locutori Josselyn|Store|Carrer del Cid, 1|+34935386284||4.1|113|41.3474803|1.7027802|1
+2035253369023293163|Somnis Descans Vilafranca|Mattress store|Plaça Josep Anselm Clavé, 12|+34930428166|https://somnisdescans.com/|5|112|41.3468451|1.7009973|1
+7286568994359055160|Blue Valley Store|Swimming pool supply store|Avinguda Catalunya, 16|+34931943533|https://bluevalleystore.es/|5|112|41.3476351|1.6910196|1
+10003371570644267229|Tevi Cerrajero|Locksmith|Carrer de Mossèn Coy, 28|+34629175524||4.9|107|41.3522|1.70351|1
+12074615292193728736|Bureau Vallée|Office supply store|Rambla de Nostra Senyora, 9|+34933935516|https://www.bureau-vallee.es/|3.9|106|41.3457013|1.701384|1

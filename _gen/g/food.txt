@@ -55,3 +55,12 @@
 8165834656230381343|Carrefour Express|Supermarket|Carrer dels Ferrers, 38|+34914908900|https://www.carrefour.es/|3.6|286|41.3478492|1.6992881|1
 6298081112442403714|La Cuina de la Girada|Box lunch supplier;Deli|Av. Mediterrània, 14|+34938901466|https://lacuinadelagirada.com/|4.2|285|41.3393029|1.7032224|1
 7645739103810173317|La Sirena|Frozen food store;Grocery store|Carrer de Francesc Macià, 2|+34938904102|https://www.lasirena.es/|4.2|264|41.34143|1.6940232|1
+12594804824515113567|Rostisseria Ca la Vicky|Chicken shop|Carrer d'Amàlia Soler, 149|+34938175608|https://www.instagram.com/rostisseriacalavicky/|4.3|215|41.340586|1.6958531|1
+720827883822493887|Catànies Cudié Vilafranca|Chocolate shop|Carrer de la Cort, 43|+34666142477|http://www.bombonscudie.com/|4.5|178|41.3455332|1.6974411|1
+12679487780772991588|La Balança|Natural goods store|Carrer de Sant Pere, 10|+34930172974|https://xn--labalana-y0a.cat/|4.7|163|41.3451724|1.6970652|1
+18260434336930233649|Codo con Codo|Party planner;Pastry shop|Carrer de Montblanc, 3|+34677162043||4.7|160|41.3411522|1.6948497|1
+18353566602054371544|bonÀrea|Supermarket;Butcher shop|Avinguda de Tarragona, 22|+34938172462|http://www.bonarea.com/|3.9|149|41.3437666|1.6973131|1
+7046077286281184853|Spar Sant Jordi|Supermarket|Carrer de Sant Jordi, 9|+34660909906|http://www.fragadis.es/|4|142|41.3487671|1.6948792|1
+8969936195750864814|Pastisseria Trens|Bakery|Carrer de Sant Joan, 9|+34938920155||4.6|145|41.345553|1.6994456|1
+56590627033797213|Pastisseria Amine 2|Cake shop|Avinguda Ronda de Mar, 45|+34930325798||4.2|119|41.3353206|1.7008708|1
+1513720889900427297|Can Caneló|Deli|Carrer de Menéndez y Pelayo, 34|+34937428504|http://www.cancanelo.cat/|4.6|116|41.3403818|1.6993525|1

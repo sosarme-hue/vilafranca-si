@@ -82,3 +82,12 @@
 2177464336868368792|Salut Dental Penedès|Dental clinic|Carrer del General Prim, 7|+34938199110|http://www.salutdental.com/|4.9|611|41.3456554|1.6970337|1
 5559589171142041794|Cal Fregues Vilafranca|Physical therapy clinic|Carrer d'Eugeni d'Ors, 2|+34930044449|http://www.calfregues.com/|4.9|497|41.3453262|1.6931024|1
 10520874233960525107|Serveis Mèdics Penedès (SMP)|Medical Center|Plaça de la Creu de Santa Digna, 1|+34938172299|http://www.smp.cat/|2.4|523|41.3430765|1.701754|1
+6051755714863005894|Centre Sens|Sports massage therapist|Carrer d'Eugeni d'Ors, 33|+34600410251|https://centresens.com/|4.9|207|41.3437067|1.6926888|1
+10795665517970216063|Odontoline|Dental clinic|Carrer del General Cortijo, 42|+34935385397|https://odontolinevilafranca.es/|4.9|194|41.34283|1.6996|1
+16579286328801374965|Quirofitvila|Massage therapist;Acupuncture clinic|Carrer de Ferran, 33|+34658370345||4.9|192|41.3480375|1.6941142|1
+14029094233666301936|GAES Vilafranca del Penedès|Audiologist;Hearing aid store|Carrer de la Parellada, 55|+34938174383|https://www.gaes.es/|4.9|175|41.3461541|1.7007219|1
+3462689301804956505|Clínica Dorsia Vilafranca|Plastic surgeon|Avinguda de Barcelona, 77||https://www.dorsia.es/|4.7|153|41.3464551|1.7035422|1
+10702401775080369300|Clinicaudio Vilafranca|Audiologist|Avinguda de Tarragona, 3|+34601908287|https://clinicaudio.es/|5|144|41.3440191|1.6983157|1
+3180509399822671260|Clínica Dental Orthodontic Vilafranca|Dental clinic|Carrer de Misser Rufet, 1|+34938199850|https://orthodontic.es/|4.9|139|41.3457945|1.7027881|1
+3376230781608391275|Clínica Oftalmològica del Penedès|Ophthalmology clinic|Rambla de la Girada, 65|+34938198074|http://copenedes.com/|4.9|123|41.3373597|1.7021551|1
+9581229628794962344|Embody Emotions|Massage therapist|Carrer del Parlament, 7|+34647626889|http://www.embodyemotions.com/|5|117|41.3422116|1.6966318|1

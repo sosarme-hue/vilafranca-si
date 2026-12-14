@@ -157,7 +157,7 @@ def sec_key(sec): return {'comer': 'comer', 'dormir': 'dormir', 'vino': 'vino', 
 
 PUBLIC_NAMES = ('Alberg Municipal de Joventut', 'Pavelló Firal', 'Camp de futbol municipal', 'Pavelló Poliesportiu Nou', 'Centre de Normalització Lingüística',
     'VINSEUM', 'Fòrum Berger Balaguer', 'Oficina de Turisme', 'Consorci de Promoció Turística', 'Auditori Maria Rosa Juncosa', 'Teatre Municipal Cal Bolet',
-    'Casa de la Festa Major', 'Parc del Tívoli')
+    'Casa de la Festa Major', 'Parc del Tívoli', 'Pavelló Municipal', 'Muntanya de Sant Pau', 'Claustre de Sant Francesc', "Oficina d'expedició del DNI", 'Biblioteca Torras i Bages', "L'Escorxador", 'Parc de la Rambla')
 
 def is_public(x):
     """Centros e instituciones públicas: sin «¿Es tu negocio?» ni baja."""

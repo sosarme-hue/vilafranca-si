@@ -31,3 +31,16 @@
 3851834166915302210|Flipping Park|Theme park;Bowling|Avinguda de Tarragona, 131|+34937681101|https://www.flippingpark.com/|4.0|325|41.3373621|1.6893243|1|culture
 13790750993435058590|Oficina de Correos|Post office|Avinguda de Tarragona, 89|+34938903106|http://www.correos.es/|2.2|278|41.3419685|1.6957027|1|publ
 12194910533828337125|Parc del Tívoli|Park|Carrer del Bisbe Morgades, 8|||4.1|275|41.3426105|1.6978773|0|park
+5579033104158134616|Roomia Room Escape|Escape room center|Carrer de Cortina, 18|+34680588410|http://www.roomiaescape.com/|4.9|243|41.34299|1.704666|1|culture
+14043462723193286144|Fes-te la Festa Vilafranca|Event venue|Avinguda de Tarragona, 133|+34722408305|http://www.festelafestavilafranca.cat/|4.4|235|41.3372244|1.6882633|1|culture
+16024693305371968945|Claustre de Sant Francesc|Cultural center|Carrer de Sant Pere, 3|+34938180654||4.5|200|41.3448093|1.6969551|0|culture
+2806499598059602925|Oficina d'expedició del DNI|Government office|Avinguda Ronda de Mar, 109-117|||4.2|220|41.3385782|1.7068415|1|publ
+12305081477506754690|Club Royale|Disco club|Rambla de Sant Francesc, 25|+34600555533|http://www.salaroyale.cat/|4.2|174|41.3454132|1.6987011|1|culture
+3326729226803543674|Muntanya de Sant Pau i Santuari de Sant Jordi|Park|||http://www.poblesdecatalunya.cat/element.php?e=7620|4.5|168|41.3588566|1.6826203|0|park
+6746573309227511317|Penedès Ecotours|Sightseeing tour agency;Bicycle rental service|Carrer de Montserrat, 22|+34622619870|https://www.penedesecotours.com/|4.9|157|41.3496404|1.7014077|1|culture
+1760694755610763657|Biblioteca Torras i Bages|Public library|Plaça de l'Oli, 20|+34938904030|http://biblioteca.vilafranca.cat/|4.1|125|41.3474663|1.695816|1|culture
+8786562541459177790|L'Escorxador|Cultural center||+34938900459|https://cultura.vilafranca.cat/associacions/lescorxador|4.3|109|41.3493797|1.6968116|0|culture
+15720372776516123879|El Celler 1890|Escape room center|Carrer del Bisbe Estalella, 9||http://www.elceller1890.com/|4.8|123|41.3455765|1.7060145|1|culture
+15918702239759722711|TopWineExperience|Sightseeing tour agency|Avinguda d'Europa|+34630240671|http://www.topwineexperience.com/|5|121|41.3387346|1.6996456|1|culture
+10823584871527950446|Centre d'Espiritualitat Mare Ràfols|Religious destination|Barri Molí d'en Rovira||https://residenciamarerafols.wordpress.com/|4.5|111|41.3373515|1.710297|1|culture
+12265433007111717511|Parc de la Rambla de la Generalitat|City park|Rambla de la Generalitat|||4.1|112|41.3368717|1.7032912|0|park

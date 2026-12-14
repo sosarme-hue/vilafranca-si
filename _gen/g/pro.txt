@@ -27,3 +27,7 @@
 2941487613424274632|Àngel Gallego Gómez, advocat|Lawyer|Carrer de Francesc Macià, 12|+34938906133||3.8|13|41.3424251|1.6927132|1
 3079933580080055640|Joan Mateu Advocats|Family law attorney;Real estate attorney|Carrer del Cid, 2|+34938920008|http://www.joanmateuadvocats.com/|4.9|9|41.3474187|1.7026616|1
 3127831883214954751|Galofré Corredor d'Assegurances|Insurance broker|Rambla de Nostra Senyora, 21|+34938173806||5|9|41.3454696|1.7009108|0
+13960610135514361167|NouDret Advocats|Law firm|Carrer d'Amàlia Soler, 101|+34936884883|http://www.noudretadvocats.com/|4.8|200|41.3417009|1.6979778|1
+6126416050845991204|Mapfre Vilafranca|Insurance agency|Rambla de la Girada, 1|+34930182025|https://www.mapfre.es/|5|160|41.3401873|1.7021543|1
+1002918537537121545|Gestoria De Cara Assessors|Tax preparation|Rambla de Nostra Senyora, 25|+34938902552|http://www.gestdecara.com/|4.8|128|41.3453213|1.7007694|1
+6748614528159908624|Tanatori de Vilafranca del Penedès|Funeral home|Carrer Balcó de les Clotes, 18|+34938920105|http://www.altima-sfi.com/|3.9|110|41.3513298|1.6989006|1

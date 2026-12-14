@@ -14,3 +14,4 @@
 17229405579574026194|Immobiliària Totpenedès|Real estate agency|Av. de Catalunya, 18|+34938173920|https://totpenedes.com/|5|48|41.3477604|1.6906082|1
 4311526967550039391|Urbenorte|Real estate agency|Rambla de la Girada, 97|+34935389322|http://urbenorte.cat/|2.3|61|41.3355947|1.7022533|1
 4975912188857691439|Housfy Serra Immobiliària|Real estate agency|Avinguda de Tarragona, 8|+34938915591|https://serra.immo/|4.6|359|41.3440703|1.6978408|1
+4517611293634109034|Finques Sip|Real estate agency|Avinguda de Tarragona, 28|+34938900433|http://www.finquessip.com/|4|223|41.343504|1.697124|1
