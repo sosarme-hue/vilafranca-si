@@ -205,6 +205,19 @@ def main(only=None, fichas_too=True):
                 title, desc, m, active = barri_page(b, lang)
                 write(balts[lang], page(lang, balts, title, desc, m, active=active))
                 urls.append(balts[lang])
+    if not only or 'agenda' in only:
+        import agenda_live as AL
+        _, live = AL.load()
+        for lang in LANGS:  # borra fichas de eventos ya pasados
+            base = OUT + U('agenda', lang)
+            for dn in os.listdir(base) if os.path.isdir(base) else []:
+                if os.path.isfile(os.path.join(base, dn, 'index.html')): shutil.rmtree(os.path.join(base, dn))
+        for e in live:
+            ealts = {l: AL.ev_url(e, l) for l in LANGS}
+            for lang in LANGS:
+                title, desc, m, active = event_page(e, lang)
+                write(ealts[lang], page(lang, ealts, title, desc, m, active=active))
+                urls.append(ealts[lang])
     if fichas_too:
         for x in F:
             for lang in LANGS:

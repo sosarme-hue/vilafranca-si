@@ -1,6 +1,7 @@
 # Agenda, historia, directorio, páginas de participación y legales
 from content2 import *  # noqa
 import agenda_live as AL
+import urllib.parse
 
 EVENTS = [  # (mes es/ca/en, fecha, título, texto, foto)
  (('Enero', 'Gener', 'January'), ('17 de enero', '17 de gener', '17 January'), ('Sant Antoni en Vila-seca', 'Sant Antoni a Vila-seca', 'Sant Antoni in Vila-seca'),
@@ -223,3 +224,21 @@ def creditos(lang):
         rows += f'<tr><td><img src="{i["src"]}" alt="" loading="lazy" style="width:96px;height:64px;object-fit:cover;border-radius:6px"></td><td><a href="{E(i["page"])}" rel="noopener">{E(i["title"].replace("File:", "") if i["lic"] != "Unsplash" else "Unsplash")}</a></td><td>{E(i["artist"])}</td><td>{E(i["lic"])}</td></tr>'
     b = band(f'<table class="vf-table"><thead><tr><th></th><th>{T_("Imagen", "Imatge", "Image")}</th><th>{T_("Autor", "Autor", "Author")}</th><th>{T_("Licencia", "Llicència", "Licence")}</th></tr></thead><tbody>{rows}</tbody></table>')
     return simple(lang, 'creditos', T_('Legal', 'Legal', 'Legal'), T_('Créditos de las fotos', 'Crèdits de les fotos', 'Photo credits'), T_('Gracias a quienes comparten sus fotos con licencias libres en Wikimedia Commons y Unsplash.', 'Gràcies a qui comparteix les seves fotos amb llicències lliures a Wikimedia Commons i Unsplash.', 'Thanks to everyone who shares their photos under free licences on Wikimedia Commons and Unsplash.'), b)
+
+def event_page(e, lang):
+    T_ = lambda es, ca, en: t3(es, ca, en, lang)
+    A = T_('Agenda', 'Agenda', 'What\'s on')
+    t = AL.title(e, lang); ab = AL.abstract(e, lang)
+    place = e.get('place') or ''
+    q = place.replace(' · ', ', ')
+    head = pagehead(lang, [(A, U('agenda', lang)), (t, None)], T_('Agenda · Vila-seca y La Pineda', 'Agenda · Vila-seca i la Pineda', 'What\'s on · Vila-seca and La Pineda'), t, E(AL.when(e, lang)))
+    rows = [(T_('Cuándo', 'Quan', 'When'), E(AL.when(e, lang)))]
+    if place:
+        rows.append((T_('Dónde', 'On', 'Where'), E(place) + f' · <a href="https://www.google.com/maps/search/?api=1&query={urllib.parse.quote(q)}" rel="noopener">{T_("Cómo llegar", "Com arribar-hi", "Directions")} ↗</a>'))
+    dl = '<dl class="vf-evd" style="display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0 0 18px">' + ''.join(f'<dt style="font-weight:700">{k}</dt><dd style="margin:0">{v}</dd>' for k, v in rows) + '</dl>'
+    body = (f'<p>{E(ab)}</p>' if ab else '')
+    src = '<p class="vf-src">' + T_('Fuente: agenda oficial del Ayuntamiento de Vila-seca (texto original en catalán, traducido por Salou Sí). Confirma horarios, precios y entradas en la ', 'Font: agenda oficial de l\'Ajuntament de Vila-seca. Confirma horaris, preus i entrades a la ', 'Source: Vila-seca Town Council\'s official listings (original in Catalan, translated by Salou Sí). Check times, prices and tickets on the ') + f'<a href="{E(e["url"])}" rel="noopener">{T_("ficha oficial", "fitxa oficial", "official page")} ↗</a>.</p>'
+    back = f'<p><a href="{U("agenda", lang)}#proximos">← {T_("Toda la agenda", "Tota l’agenda", "All events")}</a></p>'
+    m = head + band(dl + body + src + back)
+    desc = (ab or t)[:155]
+    return (f'{t} · {AL.when(e, lang)} | Salou Sí', desc, m, 'agenda')

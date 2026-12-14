@@ -1,6 +1,7 @@
 # Agenda semanal: eventos leídos de Ajuntament de Vila-seca (data/agenda_raw.json)
 import json, datetime, os, html
 E = html.escape
+TP = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'agenda_tr.json')
 P = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'agenda_raw.json')
 MON = {'es': ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'], 'ca': ['gen','febr','març','abr','maig','juny','jul','ag','set','oct','nov','des'], 'en': ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']}
 WD = {'es': ['lun','mar','mié','jue','vie','sáb','dom'], 'ca': ['dl','dt','dc','dj','dv','ds','dg'], 'en': ['Mon','Tue','Wed','Thu','Fri','Sat','Sun']}
@@ -20,14 +21,39 @@ def when(e, lang):
         s += {'es': ' – ', 'ca': ' – ', 'en': ' – '}[lang] + dfmt(e['end'], lang)
     if e.get('time') and e['time'] not in ('00:00',): s += f' · {e["time"]} h'
     return s
-NOTE = {'es': 'Información en catalán', 'ca': 'Més informació', 'en': 'Details in Catalan'}
+NOTE = {'es': 'Ver ficha', 'ca': 'Veure fitxa', 'en': 'Details'}
+_TR = None
+def trd():
+    global _TR
+    if _TR is None:
+        _TR = json.load(open(TP, encoding='utf-8')) if os.path.exists(TP) else {}
+    return _TR
+def slug(e): return e['url'].rstrip('/').split('/')[-1]
+def cut(t):
+    # el texto oficial llega recortado a 300 caracteres: cortamos en una palabra y añadimos …
+    if len(t) >= 300 and not t.endswith(('.', '…')): t = t[:t.rfind(' ')].rstrip(',;:') + '…'
+    return t
+def title(e, lang):
+    if lang == 'ca': return e['title_ca']
+    t = trd().get(slug(e), {}).get(lang)
+    return t[0] if t else e['title_ca']
+def abstract(e, lang):
+    if lang == 'ca': return cut(e.get('abstract_ca') or '')
+    t = trd().get(slug(e), {}).get(lang)
+    return t[1] if t else ''
+def ev_url(e, lang):
+    from vsite import U
+    return U('agenda', lang) + slug(e) + '/'
 def cards(lang, ev, limit=None, img=False):
     h = ''
     for e in ev[:limit]:
         im = f'<img src="{E(e["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' if img and e.get('img') else ''
-        ab = f'<p>{E(e["abstract_ca"])}</p>' if e.get('abstract_ca') and lang == 'ca' else ''
+        a = abstract(e, lang)
+        if len(a) > 160: a = a[:a.rfind(' ', 0, 160)].rstrip(',;:.') + '…'
+        ab = f'<p>{E(a)}</p>' if a else ''
+        u = ev_url(e, lang)
         pl = f'<p class="vf-src">📍 {E(e["place"])}</p>' if e.get('place') else ''
-        h += f'<article class="vf-evc">{im}<div class="vf-evc__b"><p class="vf-evc__d">{when(e, lang)}</p><h3><a href="{E(e["url"])}" rel="noopener">{E(e["title_ca"])}</a></h3>{ab}{pl}<p class="vf-src"><a href="{E(e["url"])}" rel="noopener">{NOTE[lang]} ↗</a></p></div></article>'
+        h += f'<article class="vf-evc">{im}<div class="vf-evc__b"><p class="vf-evc__d">{when(e, lang)}</p><h3><a href="{u}">{E(title(e, lang))}</a></h3>{ab}{pl}<p class="vf-src"><a href="{u}">{NOTE[lang]} →</a></p></div></article>'
     return h
 def by_month(lang, ev):
     out = ''; cur = None; buf = []
