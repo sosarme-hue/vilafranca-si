@@ -143,7 +143,7 @@ def lang_links(lang, alts, cls):
     return f'<nav class="{cls}" aria-label="Idioma"><ul>{"".join(li)}</ul></nav>'
 
 def header(lang, alts, active=None):
-    SUB = {'visitar': ['visitar', 'castells'], 'vino': ['vino', 'enoturismo'], 'vivir': ['vivir', 'salud', 'farmacia', 'transporte', 'aparcar', 'deporte', 'mercado', 'vivienda', 'barrios', 'trabajo', 'ninos'],
+    SUB = {'visitar': ['visitar', 'planifica', 'castells'], 'vino': ['vino', 'enoturismo'], 'vivir': ['vivir', 'salud', 'farmacia', 'transporte', 'aparcar', 'deporte', 'mercado', 'vivienda', 'barrios', 'trabajo', 'ninos'],
            'historia': ['historia', 'personajes']}
     items = [('visitar', 'nav_visitar'), ('dormir', 'nav_dormir'), ('comer', 'nav_comer'), ('vino', 'nav_vino'),
              ('comprar', 'nav_comprar'), ('vivir', 'nav_vivir'), ('agenda', 'nav_agenda'), ('historia', 'nav_historia')]

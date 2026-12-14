@@ -14,7 +14,9 @@ def visitar(lang):
         'f-placajaume', T_('Plaça de Jaume I con el Palau Baltà y la basílica de Santa Maria', 'Plaça de Jaume I amb el Palau Baltà i la basílica de Santa Maria', 'Plaça de Jaume I with Palau Baltà and the basilica of Santa Maria'),
         chips=[(T_('Imprescindibles', 'Imprescindibles', 'Must-sees'), '#imprescindibles'), (T_('Ruta a pie', 'Ruta a peu', 'Walking route'), '#ruta'),
                (T_('Fiestas y castells', 'Festes i castells', 'Festivals & castells'), '#fiestas'), (T_('Alrededores', 'Voltants', 'Nearby'), '#alrededores'),
-               (T_('Museos', 'Museus', 'Museums'), '#museos'), (T_('Información turística', 'Informació turística', 'Tourist information'), '#info')])
+               (T_('Museos', 'Museus', 'Museums'), '#museos'), (T_('Información turística', 'Informació turística', 'Tourist information'), '#info'),
+               (T_('Planifica tu visita', 'Planifica la visita', 'Plan your visit') + ' →', U('planifica', lang)), (T_('Castells y tradiciones', 'Castells i tradicions', 'Castells & traditions') + ' →', U('castells', lang)),
+               (T_('Enoturismo', 'Enoturisme', 'Wine tourism') + ' →', U('enoturismo', lang))])
     S = [
      ('vinseum', 'VINSEUM · ' + T_('Museo de las Culturas del Vino', 'Museu de les Cultures del Vi', 'Museum of Wine Cultures'), T_('Plaça de Jaume I, 1-7', 'Plaça de Jaume I, 1-7', 'Plaça de Jaume I, 1-7'),
       T_('Ocupa el antiguo Palau Reial, donde murió el rey Pere el Gran en 1285. Cuenta la historia del vino en Cataluña, tiene arte y arqueología, y una terraza con catas de vinos del Penedès.',
@@ -127,7 +129,11 @@ def comer(lang):
 
 def vino(lang):
     T_ = lambda es, ca, en: t3(es, ca, en, lang)
-    intro = band('<div class="vf-prose"><p>' + T_('Vilafranca es la capital de la DO Penedès y está a diez minutos de Sant Sadurní d\'Anoia, capital del cava. La comarca vive de la viña desde hace siglos: xarel·lo, macabeu y parellada son las uvas blancas de siempre, y hoy muchas bodegas trabajan en ecológico. Aquí tienes bodegas y cavas que reciben visitas, y vinotecas para comprar o tomar una copa en la ciudad.',
+    eno = band(tiles([(T_('Guía', 'Guia', 'Guide'), T_('Enoturismo en el Penedès', 'Enoturisme al Penedès', 'Penedès wine tourism'), U('enoturismo', lang),
+                       T_('Bodegas visitables, catas, rutas, idiomas, transporte, restaurantes y alojamientos entre viñas: 15 páginas para organizar tu visita.',
+                          'Cellers visitables, tastos, rutes, idiomes, transport, restaurants i allotjaments entre vinyes: 15 pàgines per organitzar la visita.',
+                          'Wineries to visit, tastings, routes, languages, transport, restaurants and vineyard stays: 15 pages to plan your trip.'))]), soft=True)
+    intro = eno + band('<div class="vf-prose"><p>' + T_('Vilafranca es la capital de la DO Penedès y está a diez minutos de Sant Sadurní d\'Anoia, capital del cava. La comarca vive de la viña desde hace siglos: xarel·lo, macabeu y parellada son las uvas blancas de siempre, y hoy muchas bodegas trabajan en ecológico. Aquí tienes bodegas y cavas que reciben visitas, y vinotecas para comprar o tomar una copa en la ciudad.',
         'Vilafranca és la capital de la DO Penedès i és a deu minuts de Sant Sadurní d\'Anoia, capital del cava. La comarca viu de la vinya des de fa segles: xarel·lo, macabeu i parellada són els raïms blancs de sempre, i avui molts cellers treballen en ecològic. Aquí tens cellers i caves que reben visites, i vinateries per comprar o fer una copa a la ciutat.',
         'Vilafranca is the capital of the Penedès wine region and ten minutes from Sant Sadurní d\'Anoia, the home of cava. The area has lived off the vine for centuries: xarel·lo, macabeu and parellada are the classic white grapes, and many wineries now farm organically. Here are wineries and cava houses that welcome visitors, plus wine shops and bars in town.') + '</p></div>' +
         figs(lang, [('f-vinyestardor', T_('Viñas en otoño', 'Vinyes a la tardor', 'Vineyards in autumn'), T_('Viñas en otoño, Alt Penedès', 'Vinyes a la tardor, Alt Penedès', 'Autumn vineyards, Alt Penedès')),

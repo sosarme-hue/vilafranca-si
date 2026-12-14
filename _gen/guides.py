@@ -132,3 +132,4 @@ def all_pages():
 
 import guides_eno  # noqa: E402,F401
 import guides_castells  # noqa: E402,F401
+import guides_plan  # noqa: E402,F401
