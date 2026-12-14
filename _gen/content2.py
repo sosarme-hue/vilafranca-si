@@ -1,7 +1,9 @@
 # Vivir en Salou y subpáginas, salud, farmacia, mercados, aparcar, mapa y Vila-seca y La Pineda
 from content1 import *  # noqa
 
-COFT = 'https://www.coft.org'
+COFT = 'https://www.coft.cat'
+SALOU_PDF = 'https://www.salou.cat/ca/la-ciutat-per-temes/medi-ambient-platges-i-salut/equipaments-de-salut/salou-2026-farmacies-de-guardia.pdf'
+VS_GU = 'https://vila-seca.cat/ca/farmacies-de-guardia-vila-seca'
 
 def vivir(lang):
     T_ = lambda es, ca, en: t3(es, ca, en, lang)
@@ -60,22 +62,55 @@ def salud(lang):
         (T_('Urgente pero no vital', 'Urgent però no vital', 'Urgent, not life-threatening'), T_('CAP Salou, 24 horas', 'CAP Salou, 24 hores', 'CAP Salou, 24 hours'), None, T_('Cortes, fiebre, picaduras o golpes: el CAP atiende urgencias a cualquier hora.', 'Talls, febre, picades o cops: el CAP atén urgències a qualsevol hora.', 'Cuts, fever, stings or knocks: the CAP handles urgent cases at any hour.')),
         (T_('Tengo dudas', 'Tinc dubtes', 'Not sure'), T_('Llama al 061', 'Truca al 061', 'Call 061'), None, T_('Profesionales sanitarios te orientan las 24 horas.', 'Professionals sanitaris t\'orienten les 24 hores.', 'Health professionals will advise you 24 hours a day.')),
         (T_('Salud mental', 'Salut mental', 'Mental health'), T_('Línea 024', 'Línia 024', '024 helpline'), None, T_('Atención a la conducta suicida, gratuita y confidencial, las 24 horas.', 'Atenció a la conducta suïcida, gratuïta i confidencial, les 24 hores.', 'Free, confidential support for people in suicidal crisis, 24 hours a day.'))], four=True))
+    em = em + band(guardia_block(lang, compact=True), soft=True)
     lst = band(h2(T_('Farmacias, dentistas, clínicas y más', 'Farmàcies, dentistes, clíniques i més', 'Pharmacies, dentists, clinics and more')) + listing(lang, sec_items('salud'), subs_of('salud')), soft=True)
     return subpage(lang, 'salud', T_('Salud', 'Salut', 'Health'), T_('Salud en Salou', 'Salut a Salou', 'Health in Salou'),
         T_('CAP 24 horas, hospitales de referencia, farmacias y qué hacer en cada situación.', 'CAP 24 hores, hospitals de referència, farmàcies i què fer en cada situació.', '24-hour health centre, hospitals, pharmacies and what to do in each situation.'), None, '', em + lst)
 
+def guardia_block(lang, compact=False):
+    """Farmacia de guardia de Vila-seca de esta semana (turno oficial del Ayuntamiento), elegida en el navegador."""
+    import os as _o, json as _j, datetime as _dt
+    T_ = lambda es, ca, en: t3(es, ca, en, lang)
+    p = _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), 'data', 'guardias.json')
+    if not _o.path.exists(p): return ''
+    d = _j.load(open(p, encoding='utf-8'))
+    hoy = _dt.date.today().isoformat()
+    sem = [x for x in d['setmanes'] if x['hasta'] >= (_dt.date.today() - _dt.timedelta(days=7)).isoformat()][:7]
+    js = _j.dumps([{'a': x['desde'], 'b': x['hasta'], 'n': x['nom'], 'd': x['adreca'], 't': x['tel']} for x in d['setmanes'] if x['hasta'] >= hoy], ensure_ascii=False).replace('</', '<\\/')
+    MON = {'es': ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'], 'ca': ['gen','febr','març','abr','maig','juny','jul','ag','set','oct','nov','des'], 'en': ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']}[lang]
+    f = lambda iso: f'{int(iso[8:])} {MON[int(iso[5:7])-1]}'
+    tel = lambda t: f'{t[:3]} {t[3:5]} {t[5:7]} {t[7:]}'
+    now = ('<div id="vf-gu" class="vf-gu" data-lang="' + lang + '"><span class="vf-gu-badge">' + T_('De guardia esta semana en Vila-seca', 'De guàrdia aquesta setmana a Vila-seca', 'On duty this week in Vila-seca') + '</span>'
+           '<article class="vf-gu-c vf-gu-c--main"><h3 class="vf-gu-n"></h3><p class="vf-gu-a"></p><p class="vf-gu-w"></p>'
+           '<div class="vf-gu-b"><a class="vf-gu-tel" href="#">' + T_('Llamar', 'Truca', 'Call') + '</a><a class="vf-gu-map is-line" href="#" target="_blank" rel="noopener">' + T_('Cómo llegar', 'Com arribar-hi', 'Directions') + '</a></div></article>'
+           f'<script type="application/json" id="vf-gu-data">{js}</script></div><script src="/assets/guardia.js?v=1" defer></script>')
+    if compact:
+        return now + f'<p class="ssi-more"><a href="{U("farmacia", lang)}">' + T_('Turnos de las próximas semanas y farmacias de Salou', 'Torns de les properes setmanes i farmàcies de Salou', 'Upcoming weeks and Salou pharmacies') + ' →</a></p>'
+    rows = ''.join(f'<tr data-a="{x["desde"]}" data-b="{x["hasta"]}"><th>{f(x["desde"])} – {f(x["hasta"])}</th><td><strong>{E(x["nom"])}</strong><br>{E(x["adreca"])}</td><td><a href="tel:+34{x["tel"]}">{tel(x["tel"])}</a></td></tr>' for x in sem)
+    tab = (h2(T_('Turnos de Vila-seca de las próximas semanas', 'Torns de Vila-seca de les properes setmanes', 'Vila-seca rota for the coming weeks')) +
+           '<div class="vf-tablewrap"><table class="vf-gu-t"><thead><tr><th>' + T_('Semana', 'Setmana', 'Week') + '</th><th>' + T_('Farmacia', 'Farmàcia', 'Pharmacy') + '</th><th>' + T_('Teléfono', 'Telèfon', 'Phone') + '</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+           '<p class="vf-gu-note">' + T_('Fuente: calendario oficial de farmacias de guardia del Ayuntamiento de Vila-seca', 'Font: calendari oficial de farmàcies de guàrdia de l\'Ajuntament de Vila-seca', 'Source: Vila-seca Town Council\'s official duty pharmacy calendar') + f' (<a href="{VS_GU}" rel="noopener">vila-seca.cat ↗</a>). ' + T_('Lo actualizamos cada lunes.', 'L\'actualitzem cada dilluns.', 'We update it every Monday.') + '</p>')
+    pin = d.get('pineda', {}); pf = pin.get('farmacia')
+    pl = ''
+    if pf:
+        hh = pin.get('horari_ca', []); pairs = [(hh[k], hh[k + 1]) for k in range(0, len(hh) - 1, 2)]
+        pl = (h2(T_('La Pineda', 'La Pineda', 'La Pineda')) + '<div class="vf-gu-c"><h3>' + E(pf['nom']) + '</h3><p>' + E(pf['adreca']) + f' · <a href="tel:+34{pf["tel"]}">{tel(pf["tel"])}</a></p>' +
+              '<p>' + T_('Calendario de aperturas especiales publicado por el Ayuntamiento (en catalán):', 'Calendari d\'obertures especials publicat per l\'Ajuntament:', 'Special opening calendar published by the Town Council (in Catalan):') + '</p><ul>' +
+              ''.join(f'<li><strong>{E(a)}</strong>: {E(b)}</li>' for a, b in pairs) + '</ul></div>')
+    return now + tab + pl
+
 def farmacia(lang):
     T_ = lambda es, ca, en: t3(es, ca, en, lang)
     head = pagehead(lang, [(T_('Salud', 'Salut', 'Health'), U('salud', lang)), (T_('Farmacia de guardia', 'Farmàcia de guàrdia', 'Duty pharmacy'), None)], T_('Salud', 'Salut', 'Health'),
-        T_('Farmacia de guardia en Salou', 'Farmàcia de guàrdia a Salou', 'Duty pharmacy in Salou'),
-        T_('Las farmacias de Salou, Vila-seca y La Pineda hacen turnos de guardia. El turno oficial lo publica el Col·legi de Farmacèutics de Tarragona. En una emergencia, llama al 112.', 'Les farmàcies de Salou, Vila-seca i la Pineda fan torns de guàrdia. El torn oficial el publica el Col·legi de Farmacèutics de Tarragona. En una emergència, truca al 112.', 'Pharmacies in Salou, Vila-seca and La Pineda take turns on duty. The official rota is published by the Tarragona College of Pharmacists. In an emergency, call 112.'))
-    b = band('<div class="vf-alert"><strong>' + T_('¿Qué farmacia está de guardia hoy?', 'Quina farmàcia és de guàrdia avui?', 'Which pharmacy is on duty today?') + '</strong><br>' +
-        T_('Consulta el buscador oficial del Col·legi de Farmacèutics de Tarragona: elige Salou o Vila-seca y la fecha. Cada farmacia cerrada también cuelga en la puerta la de guardia.', 'Consulta el cercador oficial del Col·legi de Farmacèutics de Tarragona: tria Salou o Vila-seca i la data. Cada farmàcia tancada també penja a la porta la de guàrdia.', 'Use the official finder of the Tarragona College of Pharmacists: choose Salou or Vila-seca and the date. Every closed pharmacy also posts the duty pharmacy on its door.') +
-        f' <a href="{COFT}" rel="noopener"><b>coft.org ↗</b></a></div>' +
-        info([(T_('De noche', 'De nit', 'At night'), T_('Si es urgente y la farmacia de guardia está cerrada al público, el CAP Salou atiende las 24 horas.', 'Si és urgent i la farmàcia de guàrdia és tancada al públic, el CAP Salou atén les 24 hores.', 'If it is urgent and the duty pharmacy is closed to the public, CAP Salou is open 24 hours.')),
-              (T_('Si es grave', 'Si és greu', 'If it is serious'), T_('Llama al 061 o al 112.', 'Truca al 061 o al 112.', 'Call 061 or 112.'))]) +
-        h2(T_('Farmacias de Salou, Vila-seca y La Pineda', 'Farmàcies de Salou, Vila-seca i la Pineda', 'Pharmacies in Salou, Vila-seca and La Pineda')) + listing(lang, [x for x in F if x['sub'] == 'farm'], None, cta=False))
-    return T_('Farmacia de guardia en Salou', 'Farmàcia de guàrdia a Salou', 'Duty pharmacy in Salou') + ' | Salou Sí', T_('Dónde consultar la farmacia de guardia de hoy en Salou, Vila-seca y La Pineda, y lista de farmacias.', 'On consultar la farmàcia de guàrdia d\'avui a Salou, Vila-seca i la Pineda, i llista de farmàcies.', 'Where to check today\'s duty pharmacy in Salou, Vila-seca and La Pineda, plus a list of pharmacies.'), head + b, 'vivir'
+        T_('Farmacia de guardia en Salou y Vila-seca', 'Farmàcia de guàrdia a Salou i Vila-seca', 'Duty pharmacy in Salou and Vila-seca'),
+        T_('La farmacia de guardia de esta semana en Vila-seca, según el turno oficial del Ayuntamiento, que actualizamos cada lunes, y dónde ver el calendario de Salou. En una emergencia, llama al 112.', 'La farmàcia de guàrdia d\'aquesta setmana a Vila-seca, segons el torn oficial de l\'Ajuntament, que actualitzem cada dilluns, i on veure el calendari de Salou. En una emergència, truca al 112.', 'This week\'s duty pharmacy in Vila-seca, from the Town Council\'s official rota, updated every Monday, and where to find Salou\'s calendar. In an emergency, call 112.'))
+    gu = band(guardia_block(lang))
+    b = gu + band('<div class="vf-alert"><strong>' + T_('Farmacias de guardia de Salou', 'Farmàcies de guàrdia de Salou', 'Salou duty pharmacies') + '</strong><br>' +
+        T_('El Ayuntamiento de Salou publica el calendario de guardias de 2026 en PDF. También lo tiene el buscador del Col·legi de Farmacèutics de Tarragona, y cada farmacia cerrada cuelga en la puerta la que está de guardia.', 'L\'Ajuntament de Salou publica el calendari de guàrdies del 2026 en PDF. També el té el cercador del Col·legi de Farmacèutics de Tarragona, i cada farmàcia tancada penja a la porta la que és de guàrdia.', 'Salou Town Council publishes the 2026 duty calendar as a PDF. The Tarragona College of Pharmacists\' finder has it too, and every closed pharmacy posts the duty one on its door.') +
+        f' <a href="{SALOU_PDF}" rel="noopener"><b>' + T_('Calendario de Salou 2026 (PDF)', 'Calendari de Salou 2026 (PDF)', 'Salou 2026 calendar (PDF)') + f' ↗</b></a> · <a href="{COFT}" rel="noopener"><b>coft.cat ↗</b></a></div>' +
+        info([(T_('Si es grave', 'Si és greu', 'If it is serious'), T_('Llama al 061 o al 112.', 'Truca al 061 o al 112.', 'Call 061 or 112.'))]) +
+        h2(T_('Farmacias de Salou, Vila-seca y La Pineda', 'Farmàcies de Salou, Vila-seca i la Pineda', 'Pharmacies in Salou, Vila-seca and La Pineda')) + listing(lang, [x for x in F if x['sub'] == 'farm'], None, cta=False), soft=True)
+    return T_('Farmacia de guardia en Salou y Vila-seca', 'Farmàcia de guàrdia a Salou i Vila-seca', 'Duty pharmacy in Salou and Vila-seca') + ' | Salou Sí', T_('Farmacia de guardia de esta semana en Vila-seca, calendario de guardias de Salou y lista de farmacias de Salou, Vila-seca y La Pineda.', 'Farmàcia de guàrdia d\'aquesta setmana a Vila-seca, calendari de guàrdies de Salou i llista de farmàcies de Salou, Vila-seca i la Pineda.', 'This week\'s duty pharmacy in Vila-seca, Salou\'s duty calendar and a list of pharmacies in Salou, Vila-seca and La Pineda.'), head + b, 'vivir'
 
 def mercado(lang):
     T_ = lambda es, ca, en: t3(es, ca, en, lang)

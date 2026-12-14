@@ -1,0 +1,616 @@
+{
+ "fetched": "2026-12-14",
+ "source": "https://vila-seca.cat/ca/actualitat-ajuntament/agenda-desdeveniments/vista-llistat-desdeveniments",
+ "events": [
+  {
+   "title_ca": "Taller de Nadal",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "time": "17:00",
+   "place": "Centre Cívic i Cultural de la Plana · Vila-seca",
+   "abstract_ca": "A càrrec de Miki Pérez.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/taller-de-nadal",
+   "img": ""
+  },
+  {
+   "title_ca": "Club de lectura per a infants de 2n i 3r de primària",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "time": "17:00",
+   "place": "Biblioteca Pública · Vila-seca",
+   "abstract_ca": "",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/club-de-lectura-per-a-infants-de-2n-i-3r-de-primaria-3",
+   "img": ""
+  },
+  {
+   "title_ca": "Club de lectura per a infants de 4rt i 5è de primària",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "time": "18:15",
+   "place": "Biblioteca Pública · Vila-seca",
+   "abstract_ca": "",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/club-de-lectura-per-a-infants-de-4rt-i-5e-de-primaria-3",
+   "img": ""
+  },
+  {
+   "title_ca": "Taller de Nadal",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "time": "17:00",
+   "place": "Biblioteca Pública · Vila-seca",
+   "abstract_ca": "A càrrec de Miki Pérez.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/taller-de-nadal-1",
+   "img": ""
+  },
+  {
+   "title_ca": "Taller Salut bucodental. Binomi mare-nadó",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "time": "11:30",
+   "place": "Centre de Salut · Vila-seca",
+   "abstract_ca": "",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/taller-salut-bucodental-binomi-mare-nado",
+   "img": ""
+  },
+  {
+   "title_ca": "Cinema: Jackie",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "time": "19:00",
+   "place": "Celler de Vila-seca · Vila-seca",
+   "abstract_ca": "A partir de 12 anys. Versió en castellà",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/cinema-jackie",
+   "img": ""
+  },
+  {
+   "title_ca": "Felicitació de Nadal i tradicional brou",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "time": "19:30",
+   "place": "Pl. de l’Església · Vila-seca",
+   "abstract_ca": "A càrrec dels cors Petits Cantors, Allegro i Toldrà de l’Escola i el Conservatori de Música de Vila-seca. Tradiconal brou i productes de proximitat.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/felicitacio-de-nadal-i-tradicional-brou-1",
+   "img": ""
+  },
+  {
+   "title_ca": "Recollida de cartes, a la Pineda",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "time": "10:00",
+   "place": "Parc del Pinar de Perruquet de la Pineda · Vila-seca",
+   "abstract_ca": "A la Haima Reial de Ses Majestats els Reis Mags d’Orient.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/recollida-de-cartes-a-la-pineda",
+   "img": ""
+  },
+  {
+   "title_ca": "El Poema de Nadal",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "time": "19:00",
+   "place": "Teatre El Centru · Vila-seca",
+   "abstract_ca": "De Josep Maria de Sagarra, a càrrec del Grup de Teatre La Tramoia. Entrada gratuïta. Reserva d’entrades: latramoiadevila.seca@gmail.com",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/el-poema-de-nadal",
+   "img": ""
+  },
+  {
+   "title_ca": "Magnificat de Bach",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "time": "20:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "El Magnificat de Johan Sebastian Bach serà l'obra central d'un concert profundament vinculat a l'esperit nadalenc. Escrit sobre el càntic de Maria, expressa alegria, l'esperança i la llum que envolten el misteri de Nadal. Per altra part, Albert Guinovart actualitza, amb el seu llenguatge fresc i tra",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/magnificat-de-bach",
+   "img": ""
+  },
+  {
+   "title_ca": "Mitja Marató",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "time": "09:00",
+   "place": "Diversos espais · Vila-seca",
+   "abstract_ca": "",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/mitja-marato",
+   "img": ""
+  },
+  {
+   "title_ca": "Recollida de cartes, a la Plana",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "time": "11:00",
+   "place": "La Plana · Vila-seca",
+   "abstract_ca": "A la Haima Reial de Ses Majestats els Reis Mags d’Orient.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/recollida-de-cartes-a-la-plana",
+   "img": ""
+  },
+  {
+   "title_ca": "Concert per La Marató",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "time": "18:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/concert-per-la-marato-1",
+   "img": ""
+  },
+  {
+   "title_ca": "Concert. Cant de la Sibil·la",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "time": "21:00",
+   "place": "ESGLÉSIA PARROQUIAL DE SANT ESTEVE",
+   "abstract_ca": "A càrrec del Cor DaCapo i Mireia Tarragó. Aforament limitat",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/concert-cant-de-la-sibilla",
+   "img": ""
+  },
+  {
+   "title_ca": "Recollida de cartes, a Vila-seca",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "time": "10:00",
+   "place": "Castell de Vila-seca · Vila-seca",
+   "abstract_ca": "A l’Oficina Màgica de Ses Majestats els Reis Mags d’Orient.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/recollida-de-cartes-a-vila-seca",
+   "img": ""
+  },
+  {
+   "title_ca": "Festa del Tió",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "time": "17:00",
+   "place": "Pl. de l’Església · Vila-seca",
+   "abstract_ca": "A càrrec de l’Esplai l’Esclop de Vila-seca",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/festa-del-tio-1",
+   "img": ""
+  },
+  {
+   "title_ca": "Els Pastorets",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "time": "19:00",
+   "place": "Teatre El Centru · Vila-seca",
+   "abstract_ca": "De Josep M. Folch i Torres.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/els-pastorets",
+   "img": ""
+  },
+  {
+   "title_ca": "Recollida de cartes, a Vila-seca",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "time": "10:00",
+   "place": "Castell de Vila-seca · Vila-seca",
+   "abstract_ca": "A l’Oficina Màgica de Ses Majestats els Reis Mags d’Orient.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/recollida-de-cartes-a-vila-seca-1",
+   "img": ""
+  },
+  {
+   "title_ca": "Un mag per Nadal: els nadals passats",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "time": "12:00",
+   "place": "Castell de Vila-seca · Vila-seca",
+   "abstract_ca": "A càrrec d’Aleix Vidal. Màgia per a tots els públics. Al Jardí del Castell.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/un-mag-per-nadal-els-nadals-passats",
+   "img": ""
+  },
+  {
+   "title_ca": "Concert de Sant Esteve amb la Coral Nova Unió i Orquestra Händel",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "time": "19:30",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "Un any més, la coral Nova Unió i l'Orquestra Händel mantenen viu el tradicional concert de Sant Esteve, que des de fa 54 anys se celebra a Vila-seca resseguint la llarga tradició de concerts de Nadal que s'organitzen arreu de Catalunya per a aquesta festivitat. El repertori del concert de Sant Estev",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/concert-de-sant-esteve-amb-la-coral-nova-unio-i-orquestra-haendel",
+   "img": ""
+  },
+  {
+   "title_ca": "Recollida de cartes, a Vila-seca",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "time": "10:00",
+   "place": "Castell de Vila-seca · Vila-seca",
+   "abstract_ca": "A l’Oficina Màgica de Ses Majestats els Reis Mags d’Orient",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/recollida-de-cartes-a-vila-seca-2",
+   "img": ""
+  },
+  {
+   "title_ca": "Els Pastorets",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "time": "19:00",
+   "place": "Teatre El Centru · Vila-seca",
+   "abstract_ca": "De Josep M. Folch i Torres.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/els-pastorets-1",
+   "img": ""
+  },
+  {
+   "title_ca": "Recollida de cartes, a Vila-seca",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "time": "10:00",
+   "place": "Castell de Vila-seca · Vila-seca",
+   "abstract_ca": "A l’Oficina Màgica de Ses Majestats els Reis Mags d’Orient.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/recollida-de-cartes-a-vila-seca-3",
+   "img": ""
+  },
+  {
+   "title_ca": "Nadal amb la JOIC: Jove Orquestra Intercomarcal - JOIC",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "time": "20:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "Aquest any us proposem \"Nadal amb la JOIC\", un concert simfònic dirigit per Mario Sevilla que convida el públic a endinsar-se en la màgia dels contes a través de la música. Un programa que inclou els contes a través de la música. Un programa que inclou els Contes de Hoffmann - Barcarola de J. Offenb",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/nadal-amb-la-joic-jove-orquestra-intercomarcal-joic",
+   "img": ""
+  },
+  {
+   "title_ca": "Recollida de cartes, a Vila-seca",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "10:00",
+   "place": "Castell de Vila-seca · Vila-seca",
+   "abstract_ca": "A l’Oficina Màgica de Ses Majestats els Reis Mags d’Orient.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/recollida-de-cartes-a-vila-seca-4",
+   "img": ""
+  },
+  {
+   "title_ca": "Bany de Sant Silvestre",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "12:00",
+   "place": "Parc del Pinar de Perruquet de la Pineda · Vila-seca",
+   "abstract_ca": "31a EDICIÓ DEL TRADICIONAL BANY DE SANT SILVESTRE Organitzat per l’Associació de Veïns de la Pineda.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/bany-de-sant-silvestre",
+   "img": ""
+  },
+  {
+   "title_ca": "L'Home dels Nassos",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "17:45",
+   "place": "Pl. de l’Església · Vila-seca",
+   "abstract_ca": "17.45 h Plaça de l'Església Concentració amb els Gegants i grallers de Vila-seca. Per anar al Castell de Vila-seca. 18.17 h Castell de Vila-seca Arribada de l'Home dels Nassos. Cercavila: Jardí del Castell, c. del Comte de Sicart, pl. de Voltes, c. Major i pl. de l’Església. Discurs des del balcó de",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/lhome-dels-nassos-1",
+   "img": ""
+  },
+  {
+   "title_ca": "Cap d'Any Jove",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "time": "01:00",
+   "place": "Pavelló Municipal d'Esports de Vila-seca · Vila-seca",
+   "abstract_ca": "",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/cap-dany-jove-1",
+   "img": ""
+  },
+  {
+   "title_ca": "Els Pastorets (versió infantil)",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "time": "11:00",
+   "place": "Teatre El Centru · Vila-seca",
+   "abstract_ca": "De Josep M. Folch i Torres (versió infantil).",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/els-pastorets-2",
+   "img": ""
+  },
+  {
+   "title_ca": "Els Pastorets (versió infantil)",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "time": "11:00",
+   "place": "Teatre El Centru · Vila-seca",
+   "abstract_ca": "De Josep M. Folch i Torres (versió infantil).",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/els-pastorets-2-1",
+   "img": ""
+  },
+  {
+   "title_ca": "Nit de Reis",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "time": "17:00",
+   "place": "Diversos espais · Vila-seca",
+   "abstract_ca": "VILA-SECA 17.00 h CAVALCADA. Pels carrers de la vila fins al Castell de Vila-seca 18.00 h ADORACIÓ del Nen Jesús 18.30 h ESPECTACLE AUDIOVISUAL I SALUTACIÓ des del balcó LA PINEDA 18.30 h Parc del Pinar de Perruquet de la Pineda, al costat del Pessebre de Sorra. RETRANSMISSIÓ EN DIRECTE DEL MÀPING D",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/nit-de-reis",
+   "img": ""
+  },
+  {
+   "title_ca": "Cinema: Tenemos que hablar de Kevin",
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "time": "19:00",
+   "place": "Celler de Vila-seca · Vila-seca",
+   "abstract_ca": "A partir de 16 anys. Versió en castellà",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/cinema-tenemos-que-hablar-de-kevin",
+   "img": ""
+  },
+  {
+   "title_ca": "Manu Guix en acústic",
+   "start": "2027-02-12",
+   "end": "2027-02-12",
+   "time": "20:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "Us presentem un concert solidari molt especial a favor de PortAventura Dreams Village, un espai lúdic i d'interacció familiar per acollir i acompanyar emocionalment nens i joves, i les seves famílies, que estan vivint un procés de tractament i de recuperació de malalties greus. Una vegada més la mús",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/manu-guix-en-acustic",
+   "img": ""
+  },
+  {
+   "title_ca": "El lladre de llibretes",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "time": "20:00",
+   "place": "Celler de Vila-seca · Vila-seca",
+   "abstract_ca": "En Davide és un noi coix que viu en un petit poble del sud d'Itàlia durant els anys de la dictadura feixista de Mussolini. Fills d'un criador de porcs violent i analfabet, creix en un entorn rural dur i limitat. Fascinant pel coneixement i amb un desig profund de comprendre el món, Davide roba llibr",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/el-lladre-de-llibretes",
+   "img": ""
+  },
+  {
+   "title_ca": "Clara Schumann i l'Encís Femení al classicisme Bach Collegium Barcelona i Megumi Tanno",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "time": "19:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "La violinista catalana Adriana Alcaide i la fortepianista japonesa Megumi Tanno us presentem un programa on la dona n'és la protagonista. Molt sovint oblidada la figura femenina dins de la història de la música, on tindreu l'oportunitat de gaudir tant de l'encís de la gran pianista/compositora Clara",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/clara-schumann-i-lencis-femeni-al-classicisme-bach-collegium-barcelona-i-megumi-tanno",
+   "img": ""
+  },
+  {
+   "title_ca": "Cinema: La Juventud",
+   "start": "2027-02-18",
+   "end": "2027-02-18",
+   "time": "19:00",
+   "place": "Celler de Vila-seca · Vila-seca",
+   "abstract_ca": "A partir de 16 anys. Versió en castellà.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/cinema-la-juventud",
+   "img": ""
+  },
+  {
+   "title_ca": "Pla Educatiu d'Entorn per a famílies. Musicoteràpia",
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "time": "17:00",
+   "place": "Conservatori Municipal de Música · Vila-seca",
+   "abstract_ca": "A càrrec de Mar Martori, professora de música i musicoterapeuta. Taller de 1r a 3r Educació Primària (infants nascuts entre 2020 i 2018): Divendres 6 de novembre de 2026, a les 17 h. Divendres 13 de novembre de 2026, a les 17 h. Divendres 20 de novembre de 2026, a les 17 h. Divendres 27 de novembre ",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/pla-educatiu-dentorn-per-a-families-musicoterapia-6",
+   "img": ""
+  },
+  {
+   "title_ca": "Mite i Identitat: Arrel",
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "time": "20:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "L'Alba Valdivieso i en Carlos Bujosa ens conviden a un viatge musical i poètic pels mites i la riquesa de la identitat. A la primera part, ens endinsarem en el lied alemany de Schubert, Mahler i Zemlinsky: un món de llegendes i folclore. A la segona, recorrerem la nostra península, per descobrir els",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/mite-i-identitat-arrel",
+   "img": ""
+  },
+  {
+   "title_ca": "On hi ha Silenci | MUOM - Overtone Singing Choir",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "time": "19:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "On hi ha Silenci és un projecte d'obra de gran format per a cor de cant d'harmònics del compositor Ramon Humet que farà la seva estrena mundial a Vila-seca, amb moviments amb participació d'instruments i de solistes. Es planteja en forma de diferents paisatges sonors que efectuen un viatge interior,",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/on-hi-ha-silenci-muom-overtone-singing-choir",
+   "img": ""
+  },
+  {
+   "title_ca": "Cinema: Retorno a Seúl",
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "time": "19:00",
+   "place": "Celler de Vila-seca · Vila-seca",
+   "abstract_ca": "A partir de 12 anys. Versió en castellà",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/cinema-retorno-a-seul",
+   "img": ""
+  },
+  {
+   "title_ca": "Pla Educatiu d'Entorn per a famílies. Musicoteràpia",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "time": "17:00",
+   "place": "Conservatori Municipal de Música · Vila-seca",
+   "abstract_ca": "A càrrec de Mar Martori, professora de música i musicoterapeuta. Taller de 1r a 3r Educació Primària (infants nascuts entre 2020 i 2018): Divendres 6 de novembre de 2026, a les 17 h. Divendres 13 de novembre de 2026, a les 17 h. Divendres 20 de novembre de 2026, a les 17 h. Divendres 27 de novembre ",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/pla-educatiu-dentorn-per-a-families-musicoterapia-7",
+   "img": ""
+  },
+  {
+   "title_ca": "Bach, Haydn & Mozart",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "time": "20:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "Judith Jáuregui protagonitzarà una vetllada ben especial assumint la doble funció de pianista i directora al capdavant de la Franz Schubert filharmonia. El programa reuneix tres pilars de la música: Bach, Haydn i Mozart. El Concert de Brandeburg núm. 3 de Bach obrirà la tarda amb la seva arquitectur",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/bach-haydn-mozart",
+   "img": ""
+  },
+  {
+   "title_ca": "Cicle \"Els teus clàssics\" | Sospirs. Dames del Vallès",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "time": "19:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "És un fet quasi desconegut que les primeres cançons cultes compostes amb text en català que es coneixen hagin estat escrites l'any 1877 per la sabadellenca Agnès Armengol. Aquesta artista fou una figura rellevant no tan sols com a escriptora i compositora sinó també com a incentivadora de la partici",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/cicle-els-teus-classics-sospirs-dames-del-valles",
+   "img": ""
+  },
+  {
+   "title_ca": "Pla Educatiu d'Entorn per a famílies. Musicoteràpia",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "time": "17:00",
+   "place": "Conservatori Municipal de Música · Vila-seca",
+   "abstract_ca": "A càrrec de Mar Martori, professora de música i musicoterapeuta. Taller de 1r a 3r Educació Primària (infants nascuts entre 2020 i 2018): Divendres 6 de novembre de 2026, a les 17 h. Divendres 13 de novembre de 2026, a les 17 h. Divendres 20 de novembre de 2026, a les 17 h. Divendres 27 de novembre ",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/pla-educatiu-dentorn-per-a-families-musicoterapia-8",
+   "img": ""
+  },
+  {
+   "title_ca": "Concert Monk en su Rumba",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "time": "20:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "Pepe Rivero presenta un trio de piano, contrabaix i bateria que ofereix una lectura original de l’obra de Thelonious Monk des d’una perspectiva afrocubana. El projecte fusiona el llenguatge del jazz amb els ritmes de la rumba i altres músiques del Carib, creant un diàleg entre el jazz i les arrels d",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/concert-monk-en-su-rumba",
+   "img": ""
+  },
+  {
+   "title_ca": "Jazz Vila-seca. Mompou Revisited: Intimate Impressions",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "time": "19:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "Lluís Capdevila, pianista i compositor presenta el seu treball més recent en format de trio, fruit d'una beca Leonardo de la Fundació BBVA. En aquest sentit, revisita l’univers poètic de Frederic Mompou a partir de la seva primera obra publicada, Impressions íntimes , combinant la seva música amb la",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/jazz-vila-seca-mompou-revisited-intimate-impressions",
+   "img": ""
+  },
+  {
+   "title_ca": "Pla Educatiu d'Entorn per a famílies. Musicoteràpia",
+   "start": "2027-03-12",
+   "end": "2027-03-12",
+   "time": "17:00",
+   "place": "Conservatori Municipal de Música · Vila-seca",
+   "abstract_ca": "A càrrec de Mar Martori, professora de música i musicoterapeuta. Taller de 1r a 3r Educació Primària (infants nascuts entre 2020 i 2018): Divendres 6 de novembre de 2026, a les 17 h. Divendres 13 de novembre de 2026, a les 17 h. Divendres 20 de novembre de 2026, a les 17 h. Divendres 27 de novembre ",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/pla-educatiu-dentorn-per-a-families-musicoterapia-9",
+   "img": ""
+  },
+  {
+   "title_ca": "Alhambrisme i Antillanisme: Quartet Vivancos.",
+   "start": "2027-03-12",
+   "end": "2027-03-12",
+   "time": "20:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "El concert repassa la influència de l’Alhambrisme i l’exotisme en la música, amb obres d’Albéniz i Joaquim Cassadó inspirades en la cultura àrab de Granada. El programa es completa amb el Cuarteto Indiano de Xavier Montsalvatge, que combina ritmes antillans, jazz i influències de la música francesa.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/alhambrisme-i-antillanisme-quartet-vivancos",
+   "img": ""
+  },
+  {
+   "title_ca": "Orquestra Simfònica de la Universitat Rovira i Virgili",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "time": "19:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "Dues grans obres de la música russa del segle XX protagonitzen aquest programa: Romeu i Julieta, de Prokófiev, marcada per la intensitat teatral, i el Concert per a piano núm. 2, de Rakhmàninov, interpretat pel jove solista Daniel Bertomeu, guanyador del Concurs de Joves Solistes de l’orquestra.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/orquestra-simfonica-de-la-universitat-rovira-i-virgili",
+   "img": ""
+  },
+  {
+   "title_ca": "5 Elements",
+   "start": "2027-04-02",
+   "end": "2027-04-02",
+   "time": "20:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "Quatre cantants i un pianista presenten un programa poc habitual per a quartet vocal amb piano, amb obres de Schubert, Brahms i Carlos Guastavino .",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/5-elements",
+   "img": ""
+  },
+  {
+   "title_ca": "Concert Any Subirachs",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "time": "19:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "L’Ensemble O Vos Omnes estrena una nova obra de Ramon Humet, un encàrrec de la Fundació Auditori Josep Carreras amb motiu de l’Any Subirachs. El concert combina la creació contemporània amb obres renaixentistes de compositors com Lassus, Certon i Byrd. Una proposta que crea un diàleg entre passat i ",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/concert-any-subirachs",
+   "img": ""
+  },
+  {
+   "title_ca": "Quartet Gerhard. BEETHOVEN ÚLTIMS QUARTETS II. Equilibris",
+   "start": "2027-04-09",
+   "end": "2027-04-09",
+   "time": "20:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "El Quartet Gerhard presenta Equilibris, un programa que combina l’arquitectura musical de Caroline Shaw amb el virtuosisme romàntic de Mendelssohn i la profunditat humana de Beethoven. Un recorregut sonor que uneix tradició clàssica, contrastos i emoció.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/quartet-gerhard-beethoven-ultims-quartets-ii-equilibris",
+   "img": ""
+  },
+  {
+   "title_ca": "Orquestra Camerata XXI. MEMÒRIA VIVA: UN LLEGAT SIMFÒNIC CATALÀ. ANY JOAQUIM CASSADÓ",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "time": "19:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "L’Orquestra Camerata XXI, dirigida per Xavier Puig, presenta un programa dedicat a la recuperació del patrimoni musical català del tombant del segle XX, amb obres d’Isaac Albéniz i Enric Morera. La vetllada culmina amb l’estrena mundial del Concert per a violí i orquestra de Joaquim Cassadó, dedicat",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/orquestra-camerata-xxi-memoria-viva-un-llegat-simfonic-catala-any-joaquim-cassado",
+   "img": ""
+  },
+  {
+   "title_ca": "LES QUATRE ESTACIONS DE VIVALDI",
+   "start": "2027-04-16",
+   "end": "2027-04-16",
+   "time": "20:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "La concertino de la Franz Schubert Filharmonia, Maria Florea, oferirà una interpretació de Les Quatre Estacions de Vivaldi, destacant-ne la força descriptiva i la riquesa melòdica. El programa es completarà amb dos concerts de Bach, interpretats amb Miguel Ángel Castillo i Pau Roca, i La notte de Vi",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/les-quatre-estacions-de-vivaldi",
+   "img": ""
+  },
+  {
+   "title_ca": "Cor Sant Esteve. AMB COR I ÀNIMA.",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "time": "20:00",
+   "place": "Celler de Vila-seca · Vila-seca",
+   "abstract_ca": "El Cor Sant Esteve presenta Amb Cor i Ànima, un concert especial amb la soprano georgiana Tatiana Sekashvili al Celler de Vila-seca. La vetllada combinarà música, emoció i sorpreses en el projecte més ambiciós de la història del cor.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/cor-sant-esteve-amb-cor-i-anima",
+   "img": ""
+  },
+  {
+   "title_ca": "MEDITACIONS. Daniel Ariño",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "time": "19:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "El pianista Daniel Ariño oferirà un recital de caràcter contemplatiu amb obres de diferents èpoques i estils, concebudes per afavorir l’atenció i la serenitat. El programa destacarà l’estrena mundial de U, Cinc meditacions sobre el Shin Jin Mei, de Ramon Humet, una obra inspirada en la tradició zen ",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/meditacions-daniel-arino",
+   "img": ""
+  },
+  {
+   "title_ca": "Carles Marigó. COM UN ESTOL",
+   "start": "2027-05-28",
+   "end": "2027-05-28",
+   "time": "20:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "Un concert per a piano i l’Orquestra de Cordes Camerata XXI que combina música clàssica, improvisació, minimalisme i músiques d’arrel. Un concert sense director, on el piano i els músics interactuen a través de l’escolta i la improvisació, creant una experiència íntima, orgànica i plena de sensibili",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/carles-marigo-com-un-estol",
+   "img": ""
+  },
+  {
+   "title_ca": "MOLTS LLENGUATGES, UN SOL VEHICLE. Orquestra Händel i Bratia Extravaganza",
+   "start": "2027-05-30",
+   "end": "2027-05-30",
+   "time": "19:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "L’Orquestra Händel presenta un projecte conjunt amb Bratia Extravaganza que fusiona música clàssica, jazz, folk i música dels Balcans. La proposta busca enriquir-se de la diversitat musical i explorar noves formes d’expressió artística.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/molts-llenguatges-un-sol-vehicle-orquestra-haendel-i-bratia-extravaganza",
+   "img": ""
+  },
+  {
+   "title_ca": "24 PRELUDIS PER A PIANO DE CLAUDE DEBUSSY. Jordi Camell",
+   "start": "2027-06-04",
+   "end": "2027-06-04",
+   "time": "20:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "Els 24 Préludes de Debussy són una obra emblemàtica del repertori pianístic que obre les portes a la modernitat musical. Escrits entre 1909 i 1913, evoquen la natura, el silenci i les atmosferes sonores, i ret homenatge a compositors com Bach i Chopin.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/24-preludis-per-a-piano-de-claude-debussy-jordi-camell",
+   "img": ""
+  },
+  {
+   "title_ca": "VIRTUOSISME SIMFÒNIC. Orquestra Franz Schubert Filharmonia",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "time": "20:00",
+   "place": "Celler de Vila-seca · Vila-seca",
+   "abstract_ca": "Stefan Dohr, trompa solista de la Filharmònica de Berlín, interpretarà el Concert per a trompa núm. 2 de Benet Casablancas, que s’estrenarà a Catalunya. A la segona part, s’unirà al pianista Maxim Lando, que debuta al país, per interpretar el monumental Concert per a piano núm. 2 de Brahms.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/virtuosisme-simfonic-orquestra-franz-schubert-filharmonia",
+   "img": ""
+  },
+  {
+   "title_ca": "LUIS COJAL & GUESTS",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "time": "19:00",
+   "place": "Auditori Josep Carreras · Vila-seca",
+   "abstract_ca": "Luis Cojal presenta un concert exclusiu per a l’Auditori Josep Carreras de Vila-seca, amb artistes convidats que han marcat la seva trajectòria musical. Les col·laboracions combinaran diferents cultures, llengües i improvisacions en una celebració de l’amistat i la creació compartida.",
+   "url": "https://vila-seca.cat/ca/esdeveniments-a-vila-seca/luis-cojal-guests",
+   "img": ""
+  }
+ ]
+}

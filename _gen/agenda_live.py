@@ -1,4 +1,4 @@
-# Agenda semanal: eventos leídos de Turismo de Vilafranca (data/agenda_raw.json)
+# Agenda semanal: eventos leídos de Ajuntament de Vila-seca (data/agenda_raw.json)
 import json, datetime, os, html
 E = html.escape
 P = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'agenda_raw.json')

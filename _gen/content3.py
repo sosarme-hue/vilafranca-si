@@ -40,6 +40,10 @@ def agenda(lang):
         im = img(ph, tr(t, lang)) if ph and has(ph) else ''
         cr = f'<p class="vf-cr">{credit(ph, lang)}</p>' if ph and has(ph) else ''
         cards += f'<article class="vf-evc">{im}<div class="vf-evc__b"><p class="vf-evc__d">{tr(d, lang)}</p><h3>{tr(t, lang)}</h3><p>{tr(p, lang)}</p></div>{cr}</article>'
+    fetched, live = AL.load()
+    up = ''
+    if live:
+        up = band(h2(T_('Próximos eventos en Vila-seca y La Pineda', 'Propers esdeveniments a Vila-seca i la Pineda', 'Coming up in Vila-seca and La Pineda'), 'proximos') + '<p class="vf-src">' + T_('Actualizado cada lunes a partir de la agenda oficial del Ayuntamiento de Vila-seca', 'Actualitzat cada dilluns a partir de l\'agenda oficial de l\'Ajuntament de Vila-seca', 'Updated every Monday from Vila-seca Town Council\'s official listings') + f' ({fetched}). ' + T_('Confirma horarios y entradas en el enlace de cada acto.', 'Confirma horaris i entrades a l\'enllaç de cada acte.', 'Check times and tickets at each event link.') + '</p>' + AL.by_month(lang, live[:40]), soft=True)
     b = band(h2(T_('El año en Salou y Vila-seca', 'L\'any a Salou i Vila-seca', 'The year in Salou and Vila-seca')) + f'<div class="vf-ev">{cards}</div>')
     off = band(h2(T_('Agenda oficial', 'Agenda oficial', 'Official listings')) + info([
         (T_('Ajuntament de Salou', 'Ajuntament de Salou', 'Salou town council'), T_('Agenda municipal y programas de fiestas.', 'Agenda municipal i programes de festes.', 'Municipal events and festival programmes.'), '<a href="https://www.salou.cat" rel="noopener">salou.cat ↗</a>'),
@@ -48,7 +52,7 @@ def agenda(lang):
         (T_('¿Organizas un acto?', 'Organitzes un acte?', 'Organising an event?'), T_('Envíanoslo y lo publicaremos en la agenda.', 'Envia\'ns-el i el publicarem a l\'agenda.', 'Send it to us and we will add it to the listings.'), f'<a href="{U("voz", lang, "#evento")}">' + T_('Proponer un evento →', 'Proposar un esdeveniment →', 'Suggest an event →') + '</a>')]), soft=True)
     return (A + ' · ' + T_('fiestas y eventos', 'festes i esdeveniments', 'festivals and events') + ' | Salou Sí',
             T_('Cós Blanc, Nits Daurades, Festa de la Segregació, Sant Antoni, Festa Major de Vila-seca y más citas en Salou, Vila-seca y La Pineda.', 'Cós Blanc, Nits Daurades, Festa de la Segregació, Sant Antoni, Festa Major de Vila-seca i més cites a Salou, Vila-seca i la Pineda.', 'Cós Blanc, Nits Daurades, Segregation Day, Sant Antoni, Vila-seca\'s Festa Major and more in Salou, Vila-seca and La Pineda.'),
-            head + b + off, 'agenda')
+            head + up + b + off, 'agenda')
 
 def historia(lang):
     T_ = lambda es, ca, en: t3(es, ca, en, lang)
