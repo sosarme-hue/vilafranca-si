@@ -155,6 +155,14 @@ def desc(x, lang):
 
 def sec_key(sec): return {'comer': 'comer', 'dormir': 'dormir', 'vino': 'vino', 'comprar': 'comprar', 'salud': 'salud', 'visitar': 'visitar'}[sec]
 
+PUBLIC_NAMES = ('Alberg Municipal de Joventut', 'Pavelló Firal', 'Camp de futbol municipal', 'Pavelló Poliesportiu Nou', 'Centre de Normalització Lingüística',
+    'VINSEUM', 'Fòrum Berger Balaguer', 'Oficina de Turisme', 'Consorci de Promoció Turística', 'Auditori Maria Rosa Juncosa', 'Teatre Municipal Cal Bolet',
+    'Casa de la Festa Major', 'Parc del Tívoli')
+
+def is_public(x):
+    """Centros e instituciones públicas: sin «¿Es tu negocio?» ni baja."""
+    return x['sub'] in ('publ', 'mercat') or any(x['name'].startswith(n) for n in PUBLIC_NAMES)
+
 def ficha(x, lang):
     sec = x['sec']; sk = sec_key(sec)
     alts = {l2: UF(x['slug'], l2) for l2 in LANGS}
@@ -178,6 +186,9 @@ def ficha(x, lang):
     if len(near) < 4:
         near += sorted((y for y in F if y['sec'] == sec and y['sub'] != x['sub'] and y['slug'] != x['slug']), key=lambda y: km(x['lat'], x['lon'], y['lat'], y['lon']))[:4 - len(near)]
     nt = ''.join(f'<div class="ssi-tile"><p class="ssi-kicker">{E(sublab(y["sub"], lang))}</p><h3><a href="{UF(y["slug"], lang)}">{E(y["name"])}</a></h3><p>{E(addr(y))}</p></div>' for y in near)
+    pub = is_public(x)
+    claim = f'''<div class="ssi-aside-box ssi-claim"><h2 class="ssi-aside-h">{fl("claim_h", lang)}</h2><p>{fl("claim_p", lang)}</p><a class="ssi-btn ssi-btn--ink" href="{U("voz", lang, "#ficha")}">{fl("claim_b", lang)}</a><p class="ssi-more ssi-claim__more"><a href="{U("servicios", lang)}">{fl("claim_m", lang)} →</a></p></div>'''
+    baja = f'''<p class="ssi-more ssi-baja" style="margin-top:-.6rem"><a href="{U("voz", lang)}?baja=1&amp;{E(q)}#ficha" rel="nofollow" style="color:#5b6b75">{fl("baja", lang)} →</a></p>'''
     main = f'''<div class="ssi-listing">
 <section class="ssi-band ssi-soft"><div class="ssi-in ssi-listing__head">{cr}</div></section>
 <div class="ssi-band"><div class="ssi-in ssi-listing__body">
@@ -185,11 +196,11 @@ def ficha(x, lang):
 <h1 class="ssi-h1 ssi-h1--page">{E(x["name"])}</h1>
 <p class="ssi-listing__kind">{E(sl)} · {E(zonelab(x, lang))} · {E(a)}</p>
 <div class="ssi-listing__desc"><p>{desc(x, lang)}</p></div>{"<ul class=\"vf-tags\">" + tags + "</ul>" if tags else ""}</article>
-<aside class="ssi-aside ssi-listing__aside">{GR.box(lang, U("voz", lang, "#ficha"))}
+<aside class="ssi-aside ssi-listing__aside">{"" if pub else GR.box(lang, U("voz", lang, "#ficha"))}
 <div class="ssi-aside-box ssi-facts">{facts}<div class="ssi-map"><iframe title="{fl("mapt", lang)}" loading="lazy" src="{osm}"></iframe></div>
 <div class="ssi-actions"><a class="ssi-btn ssi-btn--line" href="{gmaps(x)}" target="_blank" rel="noopener nofollow">Google Maps ↗</a>{web}</div></div>
-<div class="ssi-aside-box ssi-claim"><h2 class="ssi-aside-h">{fl("claim_h", lang)}</h2><p>{fl("claim_p", lang)}</p><a class="ssi-btn ssi-btn--ink" href="{U("voz", lang, "#ficha")}">{fl("claim_b", lang)}</a><p class="ssi-more ssi-claim__more"><a href="{U("servicios", lang)}">{fl("claim_m", lang)} →</a></p></div>
-<p class="ssi-more"><a href="{U("voz", lang, "#ficha")}">{fl("fix", lang)} →</a></p><p class="ssi-more ssi-baja" style="margin-top:-.6rem"><a href="{U("voz", lang)}?baja=1&amp;{E(q)}#ficha" rel="nofollow" style="color:#5b6b75">{fl("baja", lang)} →</a></p>
+{"" if pub else claim}
+<p class="ssi-more"><a href="{U("voz", lang, "#ficha")}">{fl("fix", lang)} →</a></p>{"" if pub else baja}
 </aside></div></div>
 <section class="ssi-band ssi-soft"><div class="ssi-in"><div class="ssi-row"><h2 class="ssi-h2 ssi-h2--sm">{fl("more", lang).replace("%s", E(sl))}</h2><p class="ssi-more"><a href="{caturl}">{E(sl)} →</a></p></div><div class="ssi-tiles">{nt}</div></div></section>
 </div>'''
