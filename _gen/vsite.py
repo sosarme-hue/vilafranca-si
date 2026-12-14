@@ -1,6 +1,7 @@
 # Rutas, textos de interfaz y plantilla común (cabecera / pie) de vilafranca.si
 import html, re, json
 import os as _os
+import guias_red as GR
 GEN=_os.path.dirname(_os.path.abspath(__file__)); ROOT=_os.environ.get('VF_OUT', _os.path.dirname(GEN))
 E = html.escape
 LANGS = ['es', 'ca', 'en']
@@ -153,7 +154,7 @@ def header(lang, alts, active=None):
 {lang_links(lang, alts, 'ssi-lang ssi-lang--bar')}
 <button class="ssi-burger" type="button" aria-expanded="false" aria-controls="ssi-nav"><span class="ssi-burger__bars" aria-hidden="true"></span><span class="ssi-burger__lbl">{ui('menu', lang)}</span></button>
 <div class="ssi-header__panel" id="ssi-nav"><nav class="ssi-nav" aria-label="Principal"><ul class="ssi-nav__list">{"".join(lis)}</ul></nav>
-<div class="ssi-header__tools">{lang_links(lang, alts, 'ssi-lang')}<a class="ssi-btn ssi-btn--sea" href="{U('anade', lang)}">{ui('add', lang)}</a></div></div>
+<div class="ssi-header__tools">{GR.menu_btn(lang)}{lang_links(lang, alts, 'ssi-lang')}<a class="ssi-btn ssi-btn--sea" href="{U('anade', lang)}">{ui('add', lang)}</a></div></div>
 </div></header>'''
 
 def footer(lang, alts):
@@ -167,7 +168,7 @@ def footer(lang, alts):
     cc = {'es': 'deed.es', 'ca': 'deed.ca', 'en': 'deed.en'}[lang]
     langs = ' · '.join(f'<a href="{alts[x]}" lang="{x}"{" aria-current=\"true\"" if x == lang else ""}>{n}</a>' for x, n in (('es', 'Español'), ('ca', 'Català'), ('en', 'English')))
     pills = ''.join(f'<a class="gsi-gx__pill" href="https://{d}/">{n}</a>' for d, n in (('sitges.si', 'Sitges'), ('vilanova.si', 'Vilanova i la Geltrú'), ('santcugat.si', 'Sant Cugat'), ('castelldefels.si', 'Castelldefels'), ('santperederibes.si', 'Sant Pere de Ribes'), ('garraf.si', 'Garraf')))
-    return f'''<section class="gsi-gx" aria-label="{ui('gx_k', lang)}"><div class="gsi-gx__in"><div class="gsi-gx__txt"><p class="gsi-gx__k">{ui('gx_k', lang)}</p><p class="gsi-gx__h">{ui('gx_h', lang)}</p><p class="gsi-gx__p">{ui('gx_p', lang)}</p><p class="gsi-gx__o"><span>{ui('gx_o', lang)}</span> {pills}</p></div><a class="gsi-gx__btn" href="https://garraf.si/">{ui('gx_btn', lang)} &rarr;</a></div></section>
+    return GR.net(lang) + f'''<section class="gsi-gx" aria-label="{ui('gx_k', lang)}"><div class="gsi-gx__in"><div class="gsi-gx__txt"><p class="gsi-gx__k">{ui('gx_k', lang)}</p><p class="gsi-gx__h">{ui('gx_h', lang)}</p><p class="gsi-gx__p">{ui('gx_p', lang)}</p><p class="gsi-gx__o"><span>{ui('gx_o', lang)}</span> {pills}</p></div><a class="gsi-gx__btn" href="https://garraf.si/">{ui('gx_btn', lang)} &rarr;</a></div></section>
 <footer id="colophon" class="ssi-footer" role="contentinfo"><div class="ssi-wrap ssi-footer__in">
 <div class="ssi-footer__about"><span class="ssi-footer__name">Vilafranca Sí</span><p>{ui('f_about', lang)}</p><p class="ssi-footer__who" style="margin:-4px 0 6px"><a href="{U('acerca', lang)}" style="font-weight:600;text-decoration:underline;text-underline-offset:3px">{ui('who', lang)} →</a></p></div>
 {col(ui('f_guide', lang), g)}{col(ui('sub_vivir', lang), [(U(x, lang), ui('sub_' + x, lang)) for x in ('salud', 'farmacia', 'transporte', 'aparcar', 'deporte', 'mercado', 'personajes')])}{col(ui('f_part', lang), p)}{col(ui('f_legal', lang), l)}
@@ -177,6 +178,7 @@ def page(lang, alts, title, desc, main, active=None, body_cls='', canonical=None
     hl = ''.join(f'<link rel="alternate" href="{DOMAIN}{alts[l]}" hreflang="{HTML_LANG[l]}">' for l in LANGS)
     hl += f'<link rel="alternate" href="{DOMAIN}{alts["es"]}" hreflang="x-default">'
     can = DOMAIN + (canonical or alts[lang])
+    gai_band = GR.plans(lang) if alts[lang] == U('anade', lang) else (GR.biz(lang) if alts[lang] == U('servicios', lang) else '')
     return f'''<!doctype html>
 <html lang="{HTML_LANG[lang]}">
 <head>
@@ -191,14 +193,14 @@ def page(lang, alts, title, desc, main, active=None, body_cls='', canonical=None
 <link rel="stylesheet" href="/assets/base-inline.css">
 <style>:root{{--ssi-sea:#7A1F3D;--ssi-sea-d:#561228;--ssi-sun:#E0A93B}}.ssi-btn--sea{{background:#7A1F3D}}</style>
 <link rel="stylesheet" href="/assets/vf.css?v=7">
-{extra_head}
+{GR.CSS}{extra_head}
 </head>
 <body class="wp-embed-responsive wp-theme-kadence ssi-site ssi-af2 {body_cls} footer-on-bottom link-style-standard content-title-style-hide content-width-fullwidth content-style-unboxed content-vertical-padding-hide non-transparent-header mobile-non-transparent-header">
 <div id="wrapper" class="site wp-site-blocks">
 {header(lang, alts, active)}
 <main id="inner-wrap" class="wrap kt-clear" role="main"><div id="primary" class="content-area"><div class="content-container site-container"><div id="main" class="site-main"><div class="content-wrap"><article class="entry content-bg single-entry page"><div class="entry-content-wrap"><div class="entry-content single-content">
 {main}
-</div></div></article></div></div></div></div></main>
+</div></div></article></div></div></div></div>{gai_band}</main>
 {footer(lang, alts)}
 </div>
 <script>window.kadenceConfig={{screenReader:{{expand:"Abrir",expandOf:"Abrir",collapse:"Cerrar",collapseOf:"Cerrar"}},breakPoints:{{desktop:"1024",tablet:768}},scrollOffset:0}};</script><script src="/assets/navigation.min.js" async></script>
