@@ -69,4 +69,4 @@ def main(out):
     print(f'{len(dies)} días, {len(per)} turnos ({per[0]["desde"]} a {per[-1]["hasta"]}); hoy: {per[0]["nom"] if per[0]["hasta"] >= hoy.isoformat() else per[1]["nom"]}')
 
 if __name__ == '__main__':
-    main(sys.argv[1] if len(sys.argv) > 1 else 'guardias.json')
+    main(sys.argv[1] if len(sys.argv) > 1 else __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), 'data', 'guardias.json'))

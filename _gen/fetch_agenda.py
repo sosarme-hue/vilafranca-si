@@ -71,5 +71,5 @@ except Exception as ex:
     print('visit.calafell.cat:', ex)
 ev.sort(key=lambda e: (e['start'], e['time']))
 if not ev: sys.exit('0 eventos: no se actualiza')
-json.dump(dict(fetched=today.isoformat(), source=LIST, events=ev), open(sys.argv[1] if len(sys.argv) > 1 else 'data/agenda_raw.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(dict(fetched=today.isoformat(), source=LIST, events=ev), open(sys.argv[1] if len(sys.argv) > 1 else __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), 'data', 'agenda_raw.json'), 'w'), ensure_ascii=False, indent=1)
 print(len(ev), 'eventos', ev[0]['start'], '→', ev[-1]['start'])
