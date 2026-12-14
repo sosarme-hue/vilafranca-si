@@ -148,3 +148,15 @@
 .vf-walk{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 0;padding:0;list-style:none}
 .vf-walk li{background:#f6efe9;border-radius:10px;padding:8px 12px;font-size:15px}
 .vf-walk b{color:#073F60}
+
+/* Fotos completas en ordenador: sin recortes (petición de Alex, 14-12-2026) */
+@media (min-width:782px){
+.ssi-pagephoto{text-align:center;background:none!important}
+.ssi-pagephoto img,.ssi-pagephoto--eat img,.ssi-pagephoto--vivir img,.ssi-pagephoto--comprar img,.ssi-pagephoto--transporte img,.ssi-pagephoto--trabajo img,.ssi-pagephoto--aparcar img,.ssi-pagephoto--deporte img{aspect-ratio:auto!important;width:auto!important;max-width:100%;height:auto!important;max-height:72vh;object-fit:contain!important;margin:0 auto;border-radius:16px}
+.ssi-photo,.ssi-photo:first-child,.ssi-photo:not(:first-child){height:auto!important}
+.ssi-photo img{height:auto!important;object-fit:contain!important}
+.vf-figs img,.vf-sight img,.vf-evc img{aspect-ratio:auto!important;height:auto!important;object-fit:contain!important}
+.ssi-hcard__img{aspect-ratio:auto!important}
+.ssi-hcard__img img{height:auto!important;object-fit:contain!important}
+.vf-person__ph img{object-fit:contain!important;background:#eef2f5}
+}

@@ -199,7 +199,7 @@ def page(lang, alts, title, desc, main, active=None, body_cls='', canonical=None
 <link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/assets/sitges-si.css"><link rel="stylesheet" href="/assets/global.min.css"><link rel="stylesheet" href="/assets/header.min.css"><link rel="stylesheet" href="/assets/content.min.css"><link rel="stylesheet" href="/assets/footer.min.css"><link rel="stylesheet" href="/assets/gfonts.css">
 <link rel="stylesheet" href="/assets/base-inline.css">
 <style>:root{{--ssi-sea:#0A5C8A;--ssi-sea-d:#073F60;--ssi-sun:#F2A541}}.ssi-btn--sea{{background:#0A5C8A}}.ssi-nav__list>li.ssi-nav-vs>a{{background:#F2A541;color:#0b2233!important;border-radius:999px;padding:.35em .85em}}</style>
-<link rel="stylesheet" href="/assets/vf.css?v=7">
+<link rel="stylesheet" href="/assets/vf.css?v=8">
 {GR.CSS}{extra_head}
 </head>
 <body class="wp-embed-responsive wp-theme-kadence ssi-site ssi-af2 {body_cls} footer-on-bottom link-style-standard content-title-style-hide content-width-fullwidth content-style-unboxed content-vertical-padding-hide non-transparent-header mobile-non-transparent-header">
