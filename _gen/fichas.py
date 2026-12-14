@@ -3,6 +3,7 @@ import json, math, urllib.parse
 from kit import *  # noqa
 from vtypes import T
 import data as D
+import guias_red as GR
 SUB = D.SUB
 F = json.load(open(GEN + '/fichas.json', encoding='utf-8'))
 F.sort(key=lambda x: x['name'].lower())
@@ -91,7 +92,10 @@ def listing(lang, items, subs=None, page=60, view='list', show_zone=True, cta=Tr
     bar = (f'<form class="vf-list__bar" role="search"><p class="vf-list__count" data-l="{n}">{n.replace("%n", str(len(items)))}</p>'
            f'<input type="search" placeholder="{l("word", lang)}" aria-label="{l("search", lang)}">{zsel}'
            f'<div class="vf-toggle"><button type="button" data-v="list" aria-pressed="true">{l("list", lang)}</button><button type="button" data-v="map" aria-pressed="false">{l("map", lang)}</button></div></form>')
-    cards = ''.join(card(x, lang) for x in items)
+    cards = [card(x, lang) for x in items]
+    if len(cards) > 6:
+        cards.insert(6, GR.ad(lang))
+    cards = ''.join(cards)
     c = ''
     if cta:
         c = f'<div class="vf-cta"><div><h2>{l("cta_h", lang)}</h2><p>{l("cta_p", lang)}</p></div><a class="ssi-btn ssi-btn--ink" href="{U("anade", lang)}">{ui("add", lang)}</a></div>'
@@ -181,7 +185,7 @@ def ficha(x, lang):
 <h1 class="ssi-h1 ssi-h1--page">{E(x["name"])}</h1>
 <p class="ssi-listing__kind">{E(sl)} · {E(zonelab(x, lang))} · {E(a)}</p>
 <div class="ssi-listing__desc"><p>{desc(x, lang)}</p></div>{"<ul class=\"vf-tags\">" + tags + "</ul>" if tags else ""}</article>
-<aside class="ssi-aside ssi-listing__aside">
+<aside class="ssi-aside ssi-listing__aside">{GR.box(lang, U("voz", lang, "#ficha"))}
 <div class="ssi-aside-box ssi-facts">{facts}<div class="ssi-map"><iframe title="{fl("mapt", lang)}" loading="lazy" src="{osm}"></iframe></div>
 <div class="ssi-actions"><a class="ssi-btn ssi-btn--line" href="{gmaps(x)}" target="_blank" rel="noopener nofollow">Google Maps ↗</a>{web}</div></div>
 <div class="ssi-aside-box ssi-claim"><h2 class="ssi-aside-h">{fl("claim_h", lang)}</h2><p>{fl("claim_p", lang)}</p><a class="ssi-btn ssi-btn--ink" href="{U("voz", lang, "#ficha")}">{fl("claim_b", lang)}</a><p class="ssi-more ssi-claim__more"><a href="{U("servicios", lang)}">{fl("claim_m", lang)} →</a></p></div>
