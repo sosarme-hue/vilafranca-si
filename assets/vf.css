@@ -160,3 +160,5 @@
 .ssi-hcard__img img{height:auto!important;object-fit:contain!important}
 .vf-person__ph img{object-fit:contain!important;background:#eef2f5}
 }
+/* Tarjetas de la portada: foto completa, sin recortes */
+.ssi-explore-grid .ssi-card::before,.ssi-card[class*="ssi-c-"]::before{height:auto!important;aspect-ratio:3/2;background-size:contain!important;background-position:center!important;background-color:#eef3f6!important}
