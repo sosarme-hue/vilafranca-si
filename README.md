@@ -1,11 +1,10 @@
-# salou.si
+# calafell.si
 
-Guía ciudadana de Salou, Vila-seca y La Pineda (ES / CA / EN). Web estática generada con Python.
+Guía ciudadana de Calafell y Segur de Calafell (ES / CA / EN). Web estática generada con Python, sin WordPress.
 
-- `_gen/`: generador. `python3 _gen/build.py` escribe todas las páginas en la raíz del repositorio.
-- `_gen/g/*.txt`: datos del directorio (Google Maps, diciembre de 2026). `python3 _gen/data.py` crea `_gen/fichas.json`.
-- `_gen/sights.py`, `content*.py`: textos de las secciones, monumentos, historia, barrios y Vila-seca y La Pineda.
-- `img/`: fotos de Wikimedia Commons (autor y licencia en `_gen/meta/img.json` y en /creditos-de-las-fotos/).
-- `enviar.php`: formularios. El destinatario se guarda en el servidor (`vf-config.php`, fuera del repositorio).
-
-Se publica en Hostinger con despliegue Git desde la rama `main`.
+- `python3 _gen/build.py` genera todas las páginas en la raíz del repositorio.
+- `_gen/sights.py`, `content*.py`: textos de las secciones, monumentos, historia, personajes, barrios y el capítulo propio de Segur de Calafell.
+- `_gen/g/*.txt`, `data.py`, `fichas.py`: directorio de negocios y zonas.
+- Cada lunes: `python3 _gen/fetch_agenda.py` (agenda de calafell.cat y visit.calafell.cat) y `python3 _gen/fetch_guardias.py` (farmacias de guardia del COFT), luego `build.py`.
+- Fotos en `img/` con sus créditos en `_gen/meta/img.json` (Wikimedia Commons).
+- Se publica desde la rama `calafell-si` en Hostinger, carpeta `site/` de calafell.si.

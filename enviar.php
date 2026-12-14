@@ -1,8 +1,8 @@
 <?php
-// Formularios de salou.si: envía el mensaje por correo y vuelve a la página con ?ok=1
+// Formularios de calafell.si: envía el mensaje por correo y vuelve a la página con ?ok=1
 // El destinatario se guarda en el servidor (public_html/vf-config.php), fuera del repositorio
 $cfg = @include dirname(__DIR__) . '/vf-config.php';
-$to = (is_array($cfg) && !empty($cfg['mail_to'])) ? $cfg['mail_to'] : 'info@salou.si';
+$to = (is_array($cfg) && !empty($cfg['mail_to'])) ? $cfg['mail_to'] : 'info@calafell.si';
 if ($_SERVER['REQUEST_METHOD'] !== 'POST' || !empty($_POST['web_hp'])) { header('Location: /'); exit; }
 $tipo = preg_replace('/[^a-z]/', '', $_POST['tipo'] ?? 'contacto');
 $lines = [];
@@ -12,9 +12,9 @@ foreach ($_POST as $k => $v) {
   if ($v !== '') $lines[] = ucfirst($k) . ': ' . $v;
 }
 $from = filter_var($_POST['email'] ?? '', FILTER_VALIDATE_EMAIL);
-$headers = "From: Salou Si <no-reply@salou.si>\r\nContent-Type: text/plain; charset=UTF-8\r\n";
+$headers = "From: Calafell Si <no-reply@calafell.si>\r\nContent-Type: text/plain; charset=UTF-8\r\n";
 if ($from) $headers .= "Reply-To: $from\r\n";
-@mail($to, "=?UTF-8?B?" . base64_encode("[salou.si] $tipo") . "?=", implode("\n", $lines), $headers);
+@mail($to, "=?UTF-8?B?" . base64_encode("[calafell.si] $tipo") . "?=", implode("\n", $lines), $headers);
 $back = strtok($_SERVER['HTTP_REFERER'] ?? '/', '?#');
-if (strpos($back, 'https://salou.si/') !== 0) $back = '/';
+if (strpos($back, 'https://calafell.si/') !== 0) $back = '/';
 header('Location: ' . $back . '?ok=1');

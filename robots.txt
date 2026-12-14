@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://salou.si/sitemap.xml
+Sitemap: https://calafell.si/sitemap.xml
