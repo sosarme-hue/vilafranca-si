@@ -182,6 +182,16 @@ def is_public(x):
     """Centros e instituciones públicas: sin «¿Es tu negocio?» ni baja."""
     return x['sub'] in ('publ', 'mercat') or any(x['name'].startswith(n) for n in PUBLIC_NAMES)
 
+def wwp_line(x, lang):
+    import wwp
+    if x['slug'].startswith('familia-torres'):
+        k, t = 'torres', {'es': 'Más sobre la bodega y sus vinos en', 'ca': 'Més sobre el celler i els seus vins a', 'en': 'More about the winery and its wines on'}[lang]
+    elif x.get('sec') == 'vino':
+        k, t = 'penedes', {'es': 'Más sobre los vinos de la DO Penedès en', 'ca': 'Més sobre els vins de la DO Penedès a', 'en': 'More about Penedès DO wines on'}[lang]
+    else:
+        return ''
+    return f'<p>{t} <a href="{wwp.url(k, lang)}" rel="noopener" target="_blank">Worldwinepedia</a>.</p>'
+
 def ficha(x, lang):
     sec = x['sec']; sk = sec_key(sec)
     alts = {l2: UF(x['slug'], l2) for l2 in LANGS}
@@ -214,7 +224,7 @@ def ficha(x, lang):
 <article class="ssi-listing__main"><div class="ssi-listing__meta"><span>{fl("upd", lang)}</span></div>
 <h1 class="ssi-h1 ssi-h1--page">{E(x["name"])}</h1>
 <p class="ssi-listing__kind">{E(sl)} · {E(zonelab(x, lang))} · {E(a)}</p>
-<div class="ssi-listing__desc">{"<p>" + editorial(x, lang) + "</p>" if editorial(x, lang) else ""}<p>{desc(x, lang)}</p>{"<p>" + context(x, lang) + "</p>" if context(x, lang) else ""}</div>{"<ul class=\"vf-tags\">" + tags + "</ul>" if tags else ""}</article>
+<div class="ssi-listing__desc">{"<p>" + editorial(x, lang) + "</p>" if editorial(x, lang) else ""}<p>{desc(x, lang)}</p>{"<p>" + context(x, lang) + "</p>" if context(x, lang) else ""}{wwp_line(x, lang)}</div>{"<ul class=\"vf-tags\">" + tags + "</ul>" if tags else ""}</article>
 <aside class="ssi-aside ssi-listing__aside">{"" if pub else GR.box(lang, U("voz", lang, "#ficha"))}
 <div class="ssi-aside-box ssi-facts">{facts}<div class="ssi-map"><iframe title="{fl("mapt", lang)}" loading="lazy" src="{osm}"></iframe></div>
 <div class="ssi-actions"><a class="ssi-btn ssi-btn--line" href="{gmaps(x)}" target="_blank" rel="noopener nofollow">Google Maps ↗</a>{web}</div></div>

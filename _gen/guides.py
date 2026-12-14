@@ -112,7 +112,8 @@ def guide_page(pid, lang):
     more = band(h2(T3(L_['more'], lang)) + _cards([(p, hub['eyebrow']) for p in sib[:6]], lang) +
                 f'<p style="margin-top:14px"><a class="ssi-btn ssi-btn--ink" href="{U(hk, lang)}">{E(T3(hub["h1"], lang))} →</a></p>' + src)
     title = T3(pg.get('title', pg['t']), lang) + ' | Vilafranca Sí'
-    return title, plain(pg['lead'], lang)[:300], head + art + gal + bz + sg + more, hub.get('active')
+    ww = __import__('wwp').box(lang) if hk == 'enoturismo' else ''
+    return title, plain(pg['lead'], lang)[:300], head + art + gal + bz + sg + ww + more, hub.get('active')
 
 def hub_page(hk, lang):
     hub = HUBS[hk]
@@ -124,7 +125,7 @@ def hub_page(hk, lang):
         gh, ids = g
         groups += (h2(E(T3(gh, lang))) if gh else '') + _cards([(PAGES[i][1], hub['eyebrow']) for i in ids], lang)
     body = band(groups, soft=True)
-    extra = hub['extra'](lang) if hub.get('extra') else ''
+    extra = (hub['extra'](lang) if hub.get('extra') else '') + (__import__('wwp').box(lang) if hk == 'enoturismo' else '')
     return T3(hub['title'], lang) + ' | Vilafranca Sí', plain(hub['lead'], lang)[:300], head + intro + body + extra, hub.get('active')
 
 def all_pages():

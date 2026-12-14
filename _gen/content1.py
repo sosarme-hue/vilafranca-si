@@ -146,7 +146,7 @@ def vino(lang):
                (T_('Responsable', 'Responsable', 'Responsibly'), T_('Si conduces, no bebas', 'Si condueixes, no beguis', 'Don\'t drink and drive'), None, T_('Usa la escupidera en las catas o elige a alguien que conduzca.', 'Fes servir l\'escopidora als tastos o tria algú que condueixi.', 'Use the spittoon at tastings or choose a designated driver.'))], four=True))
     return seccion(lang, 'vino', 'vino', T_('Vino y cava', 'Vi i cava', 'Wine & cava'), T_('Vino y cava en Vilafranca y el Penedès', 'Vi i cava a Vilafranca i el Penedès', 'Wine and cava in Vilafranca and the Penedès'),
         T_('Bodegas y caves que se pueden visitar, enoturismo, vinotecas y bares de vino.', 'Cellers i caves que es poden visitar, enoturisme, vinateries i bars de vins.', 'Wineries and cava houses you can visit, wine tourism, wine shops and wine bars.'),
-        'vinyes', T_('Campos y viñas de Vilafranca del Penedès', 'Camps i vinyes de Vilafranca del Penedès', 'Fields and vineyards around Vilafranca del Penedès'), intro=intro)
+        'vinyes', T_('Campos y viñas de Vilafranca del Penedès', 'Camps i vinyes de Vilafranca del Penedès', 'Fields and vineyards around Vilafranca del Penedès'), intro=intro + __import__('wwp').box(lang))
 
 def comprar(lang):
     T_ = lambda es, ca, en: t3(es, ca, en, lang)
