@@ -4,15 +4,16 @@ _G = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, _G); os.chdi
 from content3 import *  # noqa
 from content4 import *  # noqa
 import guides as GD
+import transp as TP
 _hist0, _dep0, _tra0, _apa0 = historia, deporte, transporte, aparcar
 def historia(lang):
     t, d, m, a = _hist0(lang); return t, d, inject(m, historia_chapters(lang)), a
 def deporte(lang):
     t, d, m, a = _dep0(lang); return t, d, inject(m, deporte_extra(lang)), a
 def transporte(lang):
-    t, d, m, a = _tra0(lang); return t, d, inject(m, transporte_extra(lang)), a
+    t, d, m, a = _tra0(lang); return t, d, m + TP.transporte_extra(lang), a
 def aparcar(lang):
-    t, d, m, a = _apa0(lang); return t, d, inject(m, aparcar_extra(lang)), a
+    t, d, m, a = _apa0(lang); return t, d, m + TP.aparcar_extra(lang), a
 OUT = ROOT
 
 def write(path, html_):
