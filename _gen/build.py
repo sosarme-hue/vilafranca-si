@@ -40,7 +40,7 @@ HOME_TR = [  # (es, ca, en)
  ('Arroces frente al mar, cocina mediterránea, tapas, cafés y copas.', 'Arrossos davant del mar, cuina mediterrània, tapes, cafès i copes.', 'Seaside rice dishes, Mediterranean cooking, tapas, cafés and drinks.'),
  ('>Playas y ocio<', '>Platges i lleure<', '>Beaches & fun<'),
  ('Playas y calas, barcos, deportes náuticos, PortAventura y Aquopolis.', 'Platges i cales, vaixells, esports nàutics, PortAventura i Aquopolis.', 'Beaches and coves, boats, water sports, PortAventura and Aquopolis.'),
- ('>Comprar y servicios<', '>Comprar i serveis<', '>Shopping & services<'),
+ ('>Tiendas y negocios<', '>Botigues i negocis<', '>Shops & businesses<'),
  ('Mercados, supermercados, comercio y servicios del día a día.', 'Mercats, supermercats, comerç i serveis del dia a dia.', 'Markets, supermarkets, shops and everyday services.'),
  ('CAP 24 horas, hospitales, farmacias, dentistas y veterinarios.', 'CAP 24 hores, hospitals, farmàcies, dentistes i veterinaris.', '24-hour health centre, hospitals, pharmacies, dentists and vets.'),
  ('>Vivir en Salou<', '>Viure a Salou<', '>Living in Salou<'),
@@ -77,7 +77,7 @@ HOME_TR = [  # (es, ca, en)
 ]
 HOME_LINKS = {'/farmacia-de-guardia-en-salou/': 'farmacia', '/vivir-en-salou/salud/': 'salud', '/agenda/': 'agenda', '/mercados-de-salou/': 'mercado', '/playas-y-ocio/': 'vino',
               '/donde-aparcar-en-salou/': 'aparcar', '/vivir-en-salou/transporte/': 'transporte', '/vivir-en-salou/vivienda/': 'vivienda', '/vivir-en-salou/trabajo/': 'trabajo',
-              '/mapa/': 'mapa', '/visitar/': 'visitar', '/dormir/': 'dormir', '/comer-y-beber/': 'comer', '/comprar-y-servicios/': 'comprar', '/vivir-en-salou/': 'vivir', '/directorio/': 'directorio',
+              '/mapa/': 'mapa', '/visitar/': 'visitar', '/dormir/': 'dormir', '/comer-y-beber/': 'comer', '/tiendas-y-negocios/': 'comprar', '/vivir-en-salou/': 'vivir', '/directorio/': 'directorio',
               '/anade-tu-negocio/': 'anade', '/colabora/': 'colabora', '/servicios-digitales-para-empresas/': 'servicios',
               '/vila-seca-y-la-pineda/': 'vilaseca', '/vila-seca-y-la-pineda/vila-seca/': 'vs_poble', '/vila-seca-y-la-pineda/la-pineda/': 'vs_pineda'}
 

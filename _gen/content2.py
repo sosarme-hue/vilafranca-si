@@ -79,7 +79,7 @@ def farmacia(lang):
 
 def mercado(lang):
     T_ = lambda es, ca, en: t3(es, ca, en, lang)
-    head = pagehead(lang, [(T_('Comprar y servicios', 'Comprar i serveis', 'Shopping & services'), U('comprar', lang)), (T_('Mercados', 'Mercats', 'Markets'), None)], T_('Comprar', 'Comprar', 'Shopping'),
+    head = pagehead(lang, [(T_('Tiendas y negocios', 'Botigues i negocis', 'Shops & businesses'), U('comprar', lang)), (T_('Mercados', 'Mercats', 'Markets'), None)], T_('Comprar', 'Comprar', 'Shopping'),
         T_('Mercados de Salou y Vila-seca', 'Mercats de Salou i Vila-seca', 'Markets in Salou and Vila-seca'),
         T_('El Mercat Municipal de Salou en Via Roma, el mercado de Vila-seca y los mercadillos semanales al aire libre.', 'El Mercat Municipal de Salou a la Via Roma, el mercat de Vila-seca i els mercats setmanals a l\'aire lliure.', 'Salou\'s covered market on Via Roma, Vila-seca\'s market and the weekly open-air street markets.'), 'mercat', T_('Mercat Municipal de Salou', 'Mercat Municipal de Salou', 'Salou covered market'))
     b = band('<div class="vf-prose"><p>' + T_('El Mercat Municipal de Salou (Via Roma, 10) reúne pescaderías, carnicerías, fruterías y charcuterías de proximidad. En Vila-seca, el mercado municipal está en el centro del pueblo, junto al carrer de Josep Anselm Clavé. Además, varios días a la semana se montan mercadillos al aire libre de ropa, frutas y menaje; los días y ubicaciones cambian según la temporada, así que consúltalos en la web de cada Ajuntament.',

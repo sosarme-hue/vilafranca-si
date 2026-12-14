@@ -146,6 +146,8 @@ T.update({
 'Parking lot':('un aparcamiento','un aparcament','a car park'),
 'Cultural center':('un espacio cultural','un espai cultural','a cultural venue'),
 'Catalonian restaurant':('un restaurante de cocina catalana', 'un restaurant de cuina catalana', 'a Catalan restaurant'),
+'Tobacco shop':('un estanco', 'un estanc', 'a tobacconist'),
+'Computer store':('una tienda de informática', 'una botiga d\'informàtica', 'a computer shop'),
 'Cell phone store':('una tienda de telefonía', 'una botiga de telefonia', 'a mobile phone shop'),
 'Indian restaurant':('un restaurante indio', 'un restaurant indi', 'an Indian restaurant'),
 'Appliance store':('una tienda de electrodomésticos', "una botiga d'electrodomèstics", 'a home appliance shop'),

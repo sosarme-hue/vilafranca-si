@@ -4811,6 +4811,26 @@
 "slug": "mercadona-ramon-d-olzina"
 },
 {
+"cid": "14298035875358150733",
+"name": "Alcampo Salou (Amposta)",
+"cats": [
+"Supermarket"
+],
+"type": "Supermarket",
+"street": "Carrer d'Amposta, 16",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34913687857",
+"web": "https://www.alcampo.es/",
+"rating": 4.0,
+"votes": 531,
+"lat": 41.0710854,
+"lon": 1.1496209,
+"sub": "food",
+"sec": "comprar",
+"slug": "alcampo-salou-amposta"
+},
+{
 "cid": "11686850352004838568",
 "name": "Clínica Dental San Pedro Salou",
 "cats": [
@@ -5817,6 +5837,934 @@
 "sub": "esport",
 "sec": "comprar",
 "slug": "decathlon-vila-seca"
+},
+{
+"cid": "12613592233034369558",
+"name": "Souvenirs Salou",
+"cats": [
+"Gift shop",
+"Souvenir store"
+],
+"type": "Gift shop",
+"street": "Passeig de Jaume I, 31",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977383353",
+"web": "http://www.fidel.cat/",
+"rating": 4.3,
+"votes": 138,
+"lat": 41.0739555,
+"lon": 1.1425039,
+"sub": "regal",
+"sec": "comprar",
+"slug": "souvenirs-salou"
+},
+{
+"cid": "18364372743904350062",
+"name": "Merkal Port Halley",
+"cats": [
+"Shoe store"
+],
+"type": "Shoe store",
+"street": "C.C. Port Halley",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977070066",
+"web": "http://www.merkal.com/",
+"rating": 3.3,
+"votes": 125,
+"lat": 41.0958813,
+"lon": 1.1512886,
+"sub": "moda",
+"sec": "comprar",
+"slug": "merkal-port-halley"
+},
+{
+"cid": "10930974485144840597",
+"name": "El Barquito de Papel",
+"cats": [
+"Toy store"
+],
+"type": "Toy store",
+"street": "Carrer de València, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877060579",
+"web": "",
+"rating": 4.5,
+"votes": 112,
+"lat": 41.0771217,
+"lon": 1.1314952,
+"sub": "regal",
+"sec": "comprar",
+"slug": "el-barquito-de-papel"
+},
+{
+"cid": "14945535767679782122",
+"name": "Joieria Maria Rosa",
+"cats": [
+"Jewelry store"
+],
+"type": "Jewelry store",
+"street": "Carrer Major, 57",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977350003",
+"web": "http://www.joyeriamariarosasalou.com/",
+"rating": 4.3,
+"votes": 106,
+"lat": 41.0757546,
+"lon": 1.1427444,
+"sub": "joies",
+"sec": "comprar",
+"slug": "joieria-maria-rosa"
+},
+{
+"cid": "13247147533526681187",
+"name": "Sabateria Rosas Blancas",
+"cats": [
+"Shoe store"
+],
+"type": "Shoe store",
+"street": "Carrer de Barcelona, 35",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34877663685",
+"web": "https://www.rosasblancasonline.com/",
+"rating": 4.8,
+"votes": 94,
+"lat": 41.0784477,
+"lon": 1.1312068,
+"sub": "moda",
+"sec": "comprar",
+"slug": "sabateria-rosas-blancas"
+},
+{
+"cid": "10137221521032319401",
+"name": "Floristeria Estrella Lainez",
+"cats": [
+"Florist"
+],
+"type": "Florist",
+"street": "Carrer de València, 11",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977381277",
+"web": "",
+"rating": 4.6,
+"votes": 85,
+"lat": 41.0768482,
+"lon": 1.1303741,
+"sub": "regal",
+"sec": "comprar",
+"slug": "floristeria-estrella-lainez"
+},
+{
+"cid": "3662490763565699436",
+"name": "Boutique EG10 Salou",
+"cats": [
+"Clothing store",
+"Shoe store"
+],
+"type": "Clothing store",
+"street": "Passeig de Jaume I, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977350723",
+"web": "https://eg10.es/",
+"rating": 4.5,
+"votes": 85,
+"lat": 41.0752507,
+"lon": 1.1355445,
+"sub": "moda",
+"sec": "comprar",
+"slug": "boutique-eg10-salou"
+},
+{
+"cid": "11501114888786530946",
+"name": "Koala Bay Salou",
+"cats": [
+"Clothing store"
+],
+"type": "Clothing store",
+"street": "Carrer de Saragossa, 11",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34662941739",
+"web": "https://koalabay.com/",
+"rating": 4.1,
+"votes": 83,
+"lat": 41.0742887,
+"lon": 1.1457482,
+"sub": "moda",
+"sec": "comprar",
+"slug": "koala-bay-salou"
+},
+{
+"cid": "9127673807921454355",
+"name": "Calzedonia Salou",
+"cats": [
+"Clothing store"
+],
+"type": "Clothing store",
+"street": "Carrer de Barcelona, 23",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977384176",
+"web": "https://www.calzedonia.com/",
+"rating": 4.1,
+"votes": 82,
+"lat": 41.0774322,
+"lon": 1.1314283,
+"sub": "moda",
+"sec": "comprar",
+"slug": "calzedonia-salou"
+},
+{
+"cid": "15201999519464562639",
+"name": "Qualis Outlet Salou",
+"cats": [
+"Clothing store"
+],
+"type": "Clothing store",
+"street": "Passeig de Miramar, 6",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34678627629",
+"web": "",
+"rating": 4.8,
+"votes": 81,
+"lat": 41.0756018,
+"lon": 1.1304163,
+"sub": "moda",
+"sec": "comprar",
+"slug": "qualis-outlet-salou"
+},
+{
+"cid": "6704556067037410317",
+"name": "Carrilet Collection",
+"cats": [
+"Jewelry store",
+"Watch store"
+],
+"type": "Jewelry store",
+"street": "Via Roma, 1",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977381221",
+"web": "https://www.carriletcollection.com/",
+"rating": 4.2,
+"votes": 80,
+"lat": 41.0788892,
+"lon": 1.130426,
+"sub": "joies",
+"sec": "comprar",
+"slug": "carrilet-collection"
+},
+{
+"cid": "15725374450497695339",
+"name": "Cloe Salou",
+"cats": [
+"Clothing store"
+],
+"type": "Clothing store",
+"street": "Passeig de Jaume I, 12",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34633394259",
+"web": "https://cloestyle.com/",
+"rating": 4.2,
+"votes": 74,
+"lat": 41.075209,
+"lon": 1.1363495,
+"sub": "moda",
+"sec": "comprar",
+"slug": "cloe-salou"
+},
+{
+"cid": "6103700754242210025",
+"name": "7 de Flors",
+"cats": [
+"Florist"
+],
+"type": "Florist",
+"street": "Via Roma, 25",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34658568355",
+"web": "https://7deflors.com/",
+"rating": 4.6,
+"votes": 69,
+"lat": 41.0794522,
+"lon": 1.1344462,
+"sub": "regal",
+"sec": "comprar",
+"slug": "7-de-flors"
+},
+{
+"cid": "16409887095730277326",
+"name": "Blau Marí",
+"cats": [
+"Clothing store"
+],
+"type": "Clothing store",
+"street": "Carrer de Barcelona, 19",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34633315582",
+"web": "",
+"rating": 4.0,
+"votes": 67,
+"lat": 41.0773047,
+"lon": 1.1314586,
+"sub": "moda",
+"sec": "comprar",
+"slug": "blau-mari"
+},
+{
+"cid": "7563048207190406884",
+"name": "Omikron",
+"cats": [
+"Jewelry store"
+],
+"type": "Jewelry store",
+"street": "Carrer de Carles Buïgas, 10",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977384693",
+"web": "http://omikronsl.com/",
+"rating": 3.7,
+"votes": 63,
+"lat": 41.0725192,
+"lon": 1.1464993,
+"sub": "joies",
+"sec": "comprar",
+"slug": "omikron"
+},
+{
+"cid": "9657972294128004961",
+"name": "Melé Salou",
+"cats": [
+"Clothing store"
+],
+"type": "Clothing store",
+"street": "Passeig de Jaume I, 17",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977380384",
+"web": "https://www.mele.cat/",
+"rating": 3.9,
+"votes": 45,
+"lat": 41.0749443,
+"lon": 1.138389,
+"sub": "moda",
+"sec": "comprar",
+"slug": "mele-salou"
+},
+{
+"cid": "5167498557452789483",
+"name": "Mundo Marino",
+"cats": [
+"Jewelry store",
+"Gift shop"
+],
+"type": "Jewelry store",
+"street": "Carrer de Barcelona, 7",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34620668072",
+"web": "",
+"rating": 4.8,
+"votes": 43,
+"lat": 41.0767783,
+"lon": 1.1315754,
+"sub": "joies",
+"sec": "comprar",
+"slug": "mundo-marino"
+},
+{
+"cid": "10109058240191095410",
+"name": "Surf Shop PX",
+"cats": [
+"Clothing store",
+"Surf shop"
+],
+"type": "Clothing store",
+"street": "Av. del Principat d'Andorra, 7",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977384982",
+"web": "http://www.surfshoppx.com/",
+"rating": 4.6,
+"votes": 42,
+"lat": 41.0740876,
+"lon": 1.1443703,
+"sub": "moda",
+"sec": "comprar",
+"slug": "surf-shop-px"
+},
+{
+"cid": "1748727414523652557",
+"name": "ENKO & Co.",
+"cats": [
+"Clothing store"
+],
+"type": "Clothing store",
+"street": "Carrer de Saragossa, 15",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "",
+"rating": 4.1,
+"votes": 42,
+"lat": 41.0747538,
+"lon": 1.1461734,
+"sub": "moda",
+"sec": "comprar",
+"slug": "enko-co"
+},
+{
+"cid": "7261161491368125915",
+"name": "Home Salou",
+"cats": [
+"Home goods store",
+"Hardware store"
+],
+"type": "Home goods store",
+"street": "Carrer de Barcelona, 62",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34666963133",
+"web": "",
+"rating": 4.8,
+"votes": 37,
+"lat": 41.0825481,
+"lon": 1.1320263,
+"sub": "llar",
+"sec": "comprar",
+"slug": "home-salou"
+},
+{
+"cid": "3472975323307256267",
+"name": "Violette Home",
+"cats": [
+"Gift shop"
+],
+"type": "Gift shop",
+"street": "Carrer de Barcelona, 63",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34609389000",
+"web": "",
+"rating": 4.8,
+"votes": 29,
+"lat": 41.0815476,
+"lon": 1.1312237,
+"sub": "regal",
+"sec": "comprar",
+"slug": "violette-home"
+},
+{
+"cid": "13505489382487320153",
+"name": "Coachella Salou",
+"cats": [
+"Clothing store"
+],
+"type": "Clothing store",
+"street": "Carrer de Barcelona, 31",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34640081817",
+"web": "",
+"rating": 5.0,
+"votes": 30,
+"lat": 41.078092,
+"lon": 1.1311475,
+"sub": "moda",
+"sec": "comprar",
+"slug": "coachella-salou"
+},
+{
+"cid": "8637526974787319703",
+"name": "Joieria Rovira",
+"cats": [
+"Jewelry store"
+],
+"type": "Jewelry store",
+"street": "Carrer de València, 20",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977380394",
+"web": "",
+"rating": 4.3,
+"votes": 27,
+"lat": 41.0770076,
+"lon": 1.1303737,
+"sub": "joies",
+"sec": "comprar",
+"slug": "joieria-rovira"
+},
+{
+"cid": "9019351492957865136",
+"name": "Andreas Sticar Collection",
+"cats": [
+"Clothing store"
+],
+"type": "Clothing store",
+"street": "Carrer de Barcelona, 28",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977350374",
+"web": "http://www.andreassticar.com/",
+"rating": 4.7,
+"votes": 24,
+"lat": 41.0784632,
+"lon": 1.1316414,
+"sub": "moda",
+"sec": "comprar",
+"slug": "andreas-sticar-collection"
+},
+{
+"cid": "8858565035547539909",
+"name": "Llibreria Roslena",
+"cats": [
+"Book store"
+],
+"type": "Book store",
+"street": "Via Roma, 2",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977388178",
+"web": "",
+"rating": 4.5,
+"votes": 26,
+"lat": 41.0785914,
+"lon": 1.1302618,
+"sub": "regal",
+"sec": "comprar",
+"slug": "llibreria-roslena"
+},
+{
+"cid": "16226958662910429892",
+"name": "Imperium Artesania i Cuir",
+"cats": [
+"Gift shop"
+],
+"type": "Gift shop",
+"street": "Carrer de València, 3",
+"cp": "43840",
+"town": "Salou",
+"tel": "",
+"web": "https://www.instagram.com/imperiumhandmade/",
+"rating": 4.9,
+"votes": 20,
+"lat": 41.0769761,
+"lon": 1.1312212,
+"sub": "regal",
+"sec": "comprar",
+"slug": "imperium-artesania-i-cuir"
+},
+{
+"cid": "7687356781068022381",
+"name": "TEDi Vila-seca",
+"cats": [
+"Home goods store"
+],
+"type": "Home goods store",
+"street": "Av. de Ramon d'Olzina, 646",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34961367900",
+"web": "https://www.tedi.com/",
+"rating": 3.8,
+"votes": 627,
+"lat": 41.1088789,
+"lon": 1.1529953,
+"sub": "llar",
+"sec": "comprar",
+"slug": "tedi-vila-seca"
+},
+{
+"cid": "16558218396828513022",
+"name": "Apartmueble",
+"cats": [
+"Furniture store"
+],
+"type": "Furniture store",
+"street": "Polígon Industrial Alba, Parcel·la 16",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977393878",
+"web": "http://www.apartmueble.com/",
+"rating": 4.8,
+"votes": 363,
+"lat": 41.115321,
+"lon": 1.154524,
+"sub": "llar",
+"sec": "comprar",
+"slug": "apartmueble"
+},
+{
+"cid": "8769036298155594866",
+"name": "Tienda Orange Salou",
+"cats": [
+"Cell phone store"
+],
+"type": "Cell phone store",
+"street": "Carrer de Barcelona, 41",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34653822442",
+"web": "https://www.orange.es/",
+"rating": 4.4,
+"votes": 352,
+"lat": 41.0790289,
+"lon": 1.1310029,
+"sub": "tec",
+"sec": "comprar",
+"slug": "tienda-orange-salou"
+},
+{
+"cid": "3713872274608361175",
+"name": "Estanc Carles Buïgas",
+"cats": [
+"Tobacco shop"
+],
+"type": "Tobacco shop",
+"street": "Carrer de Carles Buïgas, 7",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977383584",
+"web": "",
+"rating": 4.0,
+"votes": 333,
+"lat": 41.0730822,
+"lon": 1.1453247,
+"sub": "estanc",
+"sec": "comprar",
+"slug": "estanc-carles-buigas"
+},
+{
+"cid": "13041976894971398610",
+"name": "Estanc Miramar",
+"cats": [
+"Tobacco shop"
+],
+"type": "Tobacco shop",
+"street": "Passeig de Miramar, 20",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977382831",
+"web": "",
+"rating": 4.3,
+"votes": 295,
+"lat": 41.075492,
+"lon": 1.1269011,
+"sub": "estanc",
+"sec": "comprar",
+"slug": "estanc-miramar"
+},
+{
+"cid": "14161427622901112524",
+"name": "Botiga Movistar Salou",
+"cats": [
+"Cell phone store"
+],
+"type": "Cell phone store",
+"street": "Via Roma, 8",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34659401565",
+"web": "https://tiendas.movistar.es/",
+"rating": 4.1,
+"votes": 284,
+"lat": 41.07896,
+"lon": 1.1318,
+"sub": "tec",
+"sec": "comprar",
+"slug": "botiga-movistar-salou"
+},
+{
+"cid": "8884122598976449165",
+"name": "Ferreteria Burgos (Optimus)",
+"cats": [
+"Hardware store"
+],
+"type": "Hardware store",
+"street": "Via Roma, 32",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977353305",
+"web": "http://www.ferreteriaburgos.com/",
+"rating": 4.5,
+"votes": 259,
+"lat": 41.0804071,
+"lon": 1.1366099,
+"sub": "llar",
+"sec": "comprar",
+"slug": "ferreteria-burgos-optimus"
+},
+{
+"cid": "4579278559202070406",
+"name": "Cheapy Shop Salou",
+"cats": [
+"Home goods store"
+],
+"type": "Home goods store",
+"street": "Carrer de Barcelona, 56",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977384155",
+"web": "https://cheapyshop.com/",
+"rating": 4.8,
+"votes": 224,
+"lat": 41.0816917,
+"lon": 1.1315877,
+"sub": "llar",
+"sec": "comprar",
+"slug": "cheapy-shop-salou"
+},
+{
+"cid": "8931184578989411919",
+"name": "Vodafone Salou",
+"cats": [
+"Cell phone store"
+],
+"type": "Cell phone store",
+"street": "Via Roma, 13",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34673759483",
+"web": "https://tiendas.vodafone.es/",
+"rating": 3.4,
+"votes": 154,
+"lat": 41.0792141,
+"lon": 1.1327812,
+"sub": "tec",
+"sec": "comprar",
+"slug": "vodafone-salou"
+},
+{
+"cid": "5438160098492960850",
+"name": "Estanc Exp. núm. 1 Vila-seca",
+"cats": [
+"Tobacco shop"
+],
+"type": "Tobacco shop",
+"street": "Carrer de Tarragona, 2",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977391171",
+"web": "",
+"rating": 4.3,
+"votes": 147,
+"lat": 41.1096529,
+"lon": 1.1473008,
+"sub": "estanc",
+"sec": "comprar",
+"slug": "estanc-exp-num-1-vila-seca"
+},
+{
+"cid": "12050205747332868725",
+"name": "Mobile House",
+"cats": [
+"Cell phone store"
+],
+"type": "Cell phone store",
+"street": "Carrer de Josep Carner, 16",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34632646157",
+"web": "",
+"rating": 4.8,
+"votes": 146,
+"lat": 41.0758921,
+"lon": 1.1427629,
+"sub": "tec",
+"sec": "comprar",
+"slug": "mobile-house"
+},
+{
+"cid": "18262470079903530988",
+"name": "BEEP Informàtica Salou",
+"cats": [
+"Computer store",
+"Electronics store"
+],
+"type": "Computer store",
+"street": "Carrer del Francolí, 5",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977388300",
+"web": "https://www.beep.es/",
+"rating": 4.3,
+"votes": 129,
+"lat": 41.0811913,
+"lon": 1.1319173,
+"sub": "tec",
+"sec": "comprar",
+"slug": "beep-informatica-salou"
+},
+{
+"cid": "17815758247541198071",
+"name": "Estanc La Pineda",
+"cats": [
+"Tobacco shop"
+],
+"type": "Tobacco shop",
+"street": "Passeig de Pau Casals, 76",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977370852",
+"web": "",
+"rating": 4.0,
+"votes": 120,
+"lat": 41.0754691,
+"lon": 1.1813018,
+"sub": "estanc",
+"sec": "comprar",
+"slug": "estanc-la-pineda"
+},
+{
+"cid": "1085108799515902318",
+"name": "Mobles Abitare",
+"cats": [
+"Furniture store"
+],
+"type": "Furniture store",
+"street": "N-340, km 1155",
+"cp": "43480",
+"town": "Vila-seca",
+"tel": "+34977551975",
+"web": "",
+"rating": 4.1,
+"votes": 117,
+"lat": 41.1145053,
+"lon": 1.1708296,
+"sub": "llar",
+"sec": "comprar",
+"slug": "mobles-abitare"
+},
+{
+"cid": "6759921708910305169",
+"name": "Ferreteria Bricocasals La Pineda",
+"cats": [
+"Hardware store"
+],
+"type": "Hardware store",
+"street": "Passeig de Pau Casals, 95",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "+34977371212",
+"web": "https://www.cadena88.com/es/store/bricocasals",
+"rating": 4.7,
+"votes": 104,
+"lat": 41.0773067,
+"lon": 1.1813857,
+"sub": "llar",
+"sec": "comprar",
+"slug": "ferreteria-bricocasals-la-pineda"
+},
+{
+"cid": "17364498926537719413",
+"name": "Ferreteria Ros",
+"cats": [
+"Hardware store"
+],
+"type": "Hardware store",
+"street": "Via Roma, 21",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977352498",
+"web": "http://ferreteriaros.es/",
+"rating": 4.2,
+"votes": 97,
+"lat": 41.0793273,
+"lon": 1.1336498,
+"sub": "llar",
+"sec": "comprar",
+"slug": "ferreteria-ros"
+},
+{
+"cid": "8925189136350918158",
+"name": "Estanc Pineda 2",
+"cats": [
+"Tobacco shop"
+],
+"type": "Tobacco shop",
+"street": "Passeig de Pau Casals, 45",
+"cp": "43481",
+"town": "La Pineda",
+"tel": "",
+"web": "",
+"rating": 4.3,
+"votes": 85,
+"lat": 41.0690721,
+"lon": 1.1774572,
+"sub": "estanc",
+"sec": "comprar",
+"slug": "estanc-pineda-2"
+},
+{
+"cid": "16648531931510986504",
+"name": "Ferreteria Duart",
+"cats": [
+"Hardware store"
+],
+"type": "Hardware store",
+"street": "Carrer del Carril, 4",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977380342",
+"web": "",
+"rating": 3.8,
+"votes": 79,
+"lat": 41.0773457,
+"lon": 1.1308688,
+"sub": "llar",
+"sec": "comprar",
+"slug": "ferreteria-duart"
+},
+{
+"cid": "13239811163304015731",
+"name": "Estanc núm. 7 Salou",
+"cats": [
+"Tobacco shop"
+],
+"type": "Tobacco shop",
+"street": "Carrer de Carles Buïgas, 20",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977911100",
+"web": "https://estanc7salou.com/",
+"rating": 4.2,
+"votes": 70,
+"lat": 41.0720829,
+"lon": 1.1481461,
+"sub": "estanc",
+"sec": "comprar",
+"slug": "estanc-num-7-salou"
+},
+{
+"cid": "8265828544904671406",
+"name": "Cotton Botiga Roba de Llar",
+"cats": [
+"Home goods store",
+"Bedding store"
+],
+"type": "Home goods store",
+"street": "Carrer de Barcelona, 30",
+"cp": "43840",
+"town": "Salou",
+"tel": "+34977385648",
+"web": "https://www.cottonsalou.com/",
+"rating": 4.4,
+"votes": 64,
+"lat": 41.0786458,
+"lon": 1.1315095,
+"sub": "llar",
+"sec": "comprar",
+"slug": "cotton-botiga-roba-de-llar"
 },
 {
 "cid": "5559214335638464441",

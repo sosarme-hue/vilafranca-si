@@ -28,6 +28,8 @@ SUB={
 'joies':('comprar','Joyerías','Joieries','Jewellers'),
 'regal':('comprar','Libros, regalos y flores','Llibres, regals i flors','Books, gifts & flowers'),
 'llar':('comprar','Hogar y ferretería','Llar i ferreteria','Home & hardware'),
+'tec':('comprar','Telefonía e informática','Telefonia i informàtica','Phones & computers'),
+'estanc':('comprar','Estancos','Estancs','Tobacconists'),
 'bell':('comprar','Belleza y peluquería','Bellesa i perruqueria','Beauty & hairdressers'),
 'esport':('comprar','Deporte y gimnasios','Esport i gimnasos','Sport & gyms'),
 'edu':('comprar','Academias y autoescuelas','Acadèmies i autoescoles','Schools & driving schools'),
@@ -85,6 +87,8 @@ def classify(fn,cats,name):
         if 'Jewel' in p: return 'joies'
         if p in ('Book store','Comic book store','Gift shop','Florist','Candle store','Print shop','Toy store'): return 'regal'
         if p in ('Sporting goods store',): return 'esport'
+        if p in ('Tobacco shop',): return 'estanc'
+        if p in ('Cell phone store','Computer store','Electronics store'): return 'tec'
         return 'llar'
     if fn=='sport': return 'esport'
     if fn=='edu': return 'edu'

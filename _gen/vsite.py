@@ -18,7 +18,7 @@ R = {  # clave -> (es, ca, en)
  'vilaseca': ('vila-seca-y-la-pineda', 'vila-seca-i-la-pineda', 'vila-seca-and-la-pineda'),
  'vs_poble': ('vila-seca-y-la-pineda/vila-seca', 'vila-seca-i-la-pineda/vila-seca', 'vila-seca-and-la-pineda/vila-seca'),
  'vs_pineda': ('vila-seca-y-la-pineda/la-pineda', 'vila-seca-i-la-pineda/la-pineda', 'vila-seca-and-la-pineda/la-pineda'),
- 'comprar': ('comprar-y-servicios', 'comprar-i-serveis', 'shopping-and-services'),
+ 'comprar': ('tiendas-y-negocios', 'botigues-i-negocis', 'shops-and-businesses'),
  'vivir': ('vivir-en-salou', 'viure-a-salou', 'living-in-salou'),
  'salud': ('vivir-en-salou/salud', 'viure-a-salou/salut', 'living-in-salou/health'),
  'vivienda': ('vivir-en-salou/vivienda', 'viure-a-salou/habitatge', 'living-in-salou/housing'),
@@ -68,11 +68,12 @@ UI = {
  'who': ('Quiénes somos', 'Qui som', 'About us'),
  'nav_visitar': ('Visitar', 'Visitar', 'Visit'),
  'nav_dormir': ('Dormir', 'Dormir', 'Stay'),
- 'nav_comer': ('Comer y beber', 'Menjar i beure', 'Eat & drink'),
+ 'nav_comer': ('Comer', 'Menjar', 'Eat & drink'),
  'nav_vino': ('Playas y ocio', 'Platges i lleure', 'Beaches & fun'),
  'nav_vs': ('Vila-seca y La Pineda', 'Vila-seca i la Pineda', 'Vila-seca & La Pineda'),
  'sub_vilaseca': ('Vila-seca y La Pineda', 'Vila-seca i la Pineda', 'Vila-seca & La Pineda'), 'sub_vs_poble': ('Vila-seca', 'Vila-seca', 'Vila-seca'), 'sub_vs_pineda': ('La Pineda', 'La Pineda', 'La Pineda'),
- 'nav_comprar': ('Comprar y servicios', 'Comprar i serveis', 'Shopping & services'),
+ 'nav_comprar': ('Tiendas', 'Botigues', 'Shops'),
+ 'nav_comprar_full': ('Tiendas y negocios', 'Botigues i negocis', 'Shops & businesses'),
  'nav_vivir': ('Vivir aquí', 'Viure-hi', 'Living here'),
  'sub_vivir': ('Vivir en Salou', 'Viure a Salou', 'Living in Salou'), 'sub_salud': ('Salud', 'Salut', 'Health'),
  'sub_farmacia': ('Farmacia de guardia', 'Farmàcia de guàrdia', 'Duty pharmacy'), 'sub_transporte': ('Transporte', 'Transport', 'Transport'),
@@ -143,7 +144,7 @@ def header(lang, alts, active=None):
     SUB = {'vivir': ['vivir', 'salud', 'farmacia', 'transporte', 'aparcar', 'deporte', 'mercado', 'vivienda', 'barrios', 'trabajo', 'ninos'],
            'vilaseca': ['vilaseca', 'vs_poble', 'vs_pineda'],
            'historia': ['historia', 'personajes']}
-    items = [('vilaseca', 'nav_vs'), ('visitar', 'nav_visitar'), ('vino', 'nav_vino'), ('dormir', 'nav_dormir'), ('comer', 'nav_comer'),
+    items = [('vilaseca', 'nav_vs'), ('visitar', 'nav_visitar'), ('vino', 'nav_vino'), ('dormir', 'nav_dormir'), ('comer', 'nav_comer'), ('comprar', 'nav_comprar'),
              ('vivir', 'nav_vivir'), ('agenda', 'nav_agenda'), ('historia', 'nav_historia')]
     lis = []
     for k, lab in items:
@@ -165,7 +166,7 @@ def header(lang, alts, active=None):
 
 def footer(lang, alts):
     g = [(U('vilaseca', lang), ui('nav_vs', lang)), (U('visitar', lang), ui('nav_visitar', lang)), (U('comer', lang), ui('nav_comer', lang)), (U('vino', lang), ui('nav_vino', lang)),
-         (U('comprar', lang), ui('nav_comprar', lang)), (U('salud', lang), ui('salud', lang)), (U('vivir', lang), ui('vivir_full', lang)),
+         (U('comprar', lang), ui('nav_comprar_full', lang)), (U('salud', lang), ui('salud', lang)), (U('vivir', lang), ui('vivir_full', lang)),
          (U('agenda', lang), ui('nav_agenda', lang)), (U('historia', lang), ui('hist_full', lang)), (U('directorio', lang), ui('dir', lang))]
     p = [(U('voz', lang), ui('opinion', lang)), (U('anade', lang), ui('add', lang)), (U('servicios', lang), ui('servicios', lang)),
          (U('voz', lang, '#idea'), ui('idea', lang)), (U('normas', lang), ui('normas', lang)), (U('colabora', lang), ui('colabora', lang))]
@@ -210,7 +211,7 @@ def page(lang, alts, title, desc, main, active=None, body_cls='', canonical=None
 {footer(lang, alts)}
 </div>
 <script>window.kadenceConfig={{screenReader:{{expand:"Abrir",expandOf:"Abrir",collapse:"Cerrar",collapseOf:"Cerrar"}},breakPoints:{{desktop:"1024",tablet:768}},scrollOffset:0}};</script><script src="/assets/navigation.min.js" async></script>
-<script src="/assets/vf.js?v=3" defer></script><script src="/assets/search.js?v=3" defer></script>
+<script src="/assets/vf.js?v=5" defer></script><script src="/assets/search.js?v=3" defer></script>
 {scripts}
 </body></html>'''
 

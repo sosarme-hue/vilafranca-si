@@ -21,3 +21,4 @@
 6931160195735392236|Aldi Vila-seca|Supermarket|Raval de la Mar, 14, 43480 Vila-seca|+34900902466|https://www.aldi.es/|4.2|1928|41.106232|1.1521158|1
 1225405527548881665|Lidl Vila-seca|Discount supermarket|Raval de la Mar, 43480 Vila-seca|+34900958311|https://www.lidl.es/|4.1|1717|41.10765|1.15074|1
 9652346884481503381|Mercadona Ramon d'Olzina|Supermarket|Av. de Ramon d'Olzina, 59, 43480 Vila-seca|+34977392799|https://www.mercadona.es/|4.0|1445|41.1089407|1.1506095|1
+14298035875358150733|Alcampo Salou (Amposta)|Supermarket|Carrer d'Amposta, 16, 43840 Salou|+34913687857|https://www.alcampo.es/|4.0|531|41.0710854|1.1496209|1
