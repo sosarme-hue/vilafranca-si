@@ -139,7 +139,7 @@ SIGHTS = [
 
  dict(key='platja', area='visitar', slug=L('playas-de-cambrils', 'platges-de-cambrils', 'cambrils-beaches'),
   name=L('Playas de Cambrils', 'Platges de Cambrils', 'Cambrils beaches'),
-  addr='Passeig marítim · del Cap de Sant Pere a la Llosa', ll=(41.06760, 1.07380), photos=['platja', 'platja2', 'posta', 'passeig'],
+  addr='Passeig marítim · del Cap de Sant Pere a la Llosa', ll=(41.06760, 1.07380), photos=['platja', 'platja2', 'passeig2', 'passeig'],
   kind=L('9 km de playas de arena fina', '9 km de platges de sorra fina', '9 km of fine-sand beaches'),
   lead=L('Nueve kilómetros de arena dorada y agua poco profunda, con un paseo marítimo continuo y carril bici, del Cap de Sant Pere, junto a Salou, hasta la Llosa y l\'Ardiaca.',
          'Nou quilòmetres de sorra daurada i aigua poc fonda, amb un passeig marítim continu i carril bici, del Cap de Sant Pere, tocant a Salou, fins a la Llosa i l\'Ardiaca.',

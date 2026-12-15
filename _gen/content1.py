@@ -106,7 +106,7 @@ def vino(lang):
         more_link(T_('Ficha completa de las playas de Cambrils', 'Fitxa completa de les platges de Cambrils', 'Full guide to the Cambrils beaches'), U('visitar', lang) + L_slug('platja', lang)))
     return seccion(lang, 'vino', 'vino', T_('Playas y ocio', 'Platges i lleure', 'Beaches & fun'), T_('Playas, mar y ocio en Cambrils', 'Platges, mar i lleure a Cambrils', 'Beaches, sea and fun in Cambrils'),
         T_('Nueve kilómetros de playa familiar, vela y paddle surf, salidas en barca desde el Port y actividades para toda la familia.', 'Nou quilòmetres de platja familiar, vela i surf de rem, sortides en barca des del Port i activitats per a tota la família.', 'Nine kilometres of family beach, sailing and paddleboarding, boat trips from the harbour and activities for the whole family.'),
-        'posta', T_('Atardecer en Cambrils', 'Posta de sol a Cambrils', 'Sunset in Cambrils'), intro=intro)
+        'passeig2', T_('Paseo marítimo frente al Port', 'Passeig marítim davant del Port', 'Seafront promenade by the harbour'), intro=intro)
 
 def L_slug(key, lang):
     from sights import SIGHTS

@@ -71,12 +71,6 @@
   "lic": "CC BY-SA 4.0",
   "artist": "Jordi Gili"
  },
- "posta": {
-  "title": "File:Atardecer en Cambrils - panoramio.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AAtardecer_en_Cambrils_-_panoramio.jpg",
-  "lic": "CC BY 3.0",
-  "artist": "Santi Garcia"
- },
  "passeig": {
   "title": "File:Passeig de les Palmeres.jpg",
   "page": "https://commons.wikimedia.org/wiki/File%3APasseig_de_les_Palmeres.jpg",
@@ -102,10 +96,10 @@
   "artist": "Azulino"
  },
  "moli": {
-  "title": "File:Cambrils-Museu Moli Tres Eres.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3ACambrils-Museu_Moli_Tres_Eres.jpg",
-  "lic": "CC BY-SA 3.0",
-  "artist": "Coricm"
+  "title": "File:Molí de les tres eres 05.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AMol%C3%AD_de_les_tres_eres_05.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Jordi G"
  },
  "portal": {
   "title": "File:Cambrils (51537415562).jpg",
@@ -132,10 +126,10 @@
   "artist": "Mguerrar"
  },
  "llosa": {
-  "title": "File:Vila romana 2.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AVila_romana_2.jpg",
+  "title": "File:Foto llosa.png",
+  "page": "https://commons.wikimedia.org/wiki/File%3AFoto_llosa.png",
   "lic": "CC BY-SA 4.0",
-  "artist": "Cristian Schwartz"
+  "artist": "Luque-"
  },
  "festa": {
   "title": "File:2022 - Festa Mare de Déu del Carme - Cambrils 04.jpg",
@@ -156,8 +150,8 @@
   "artist": "Jordi Gili"
  },
  "agricola": {
-  "title": "File:Celler del Sindicat Agrícola de Cambrils 01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3ACeller_del_Sindicat_Agr%C3%ADcola_de_Cambrils_01.jpg",
+  "title": "File:Celler del Sindicat Agrícola de Cambrils 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ACeller_del_Sindicat_Agr%C3%ADcola_de_Cambrils_02.jpg",
   "lic": "CC BY-SA 4.0",
   "artist": "Jordi Gili"
  },
@@ -208,5 +202,23 @@
   "page": "https://commons.wikimedia.org/wiki/File%3AIvan_CERVANTES_WEC_Italy_2010.jpg",
   "lic": "CC BY 2.0",
   "artist": "Mark"
+ },
+ "casa18": {
+  "title": "File:Casa del S. XVIII a quatre vessants, a Cambrils.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ACasa_del_S._XVIII_a_quatre_vessants%2C_a_Cambrils.jpeg",
+  "lic": "CC0",
+  "artist": "Antoni Gallardo i Garriga (1935)"
+ },
+ "passeig2": {
+  "title": "File:Paseo marítimo frente al puerto de Cambrils.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APaseo_mar%C3%ADtimo_frente_al_puerto_de_Cambrils.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Juan Emilio Prades Bel"
+ },
+ "vilafortuny2": {
+  "title": "File:Castell de Vilafortuny (4).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ACastell_de_Vilafortuny_%284%29.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Lligalbe"
  }
 }

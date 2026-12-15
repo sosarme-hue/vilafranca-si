@@ -18,7 +18,7 @@ EVENTS = [  # (mes es/ca/en, fecha, título, texto, foto)
  (('Julio', 'Juliol', 'July'), ('Julio y agosto', 'Juliol i agost', 'July and August'), ('Festival de Música de Cambrils', 'Festival de Música de Cambrils', 'Cambrils Music Festival'),
   ('Conciertos de verano en los jardines del Parc Samà.', 'Concerts d\'estiu als jardins del Parc Samà.', 'Summer concerts in the Parc Samà gardens.'), 'sama'),
  (('Agosto', 'Agost', 'August'), ('Agosto', 'Agost', 'August'), ('Cantada de havaneres', 'Cantada d\'havaneres', 'Havaneres singing'),
-  ('Canciones de taberna marinera y ron cremat junto al mar.', 'Cançons de taverna marinera i rom cremat arran de mar.', 'Sea shanties and flaming rum by the sea.'), 'posta'),
+  ('Canciones de taberna marinera y ron cremat junto al mar.', 'Cançons de taverna marinera i rom cremat arran de mar.', 'Sea shanties and flaming rum by the sea.'), 'passeig2'),
  (('Septiembre', 'Setembre', 'September'), ('8 de septiembre', '8 de setembre', '8 September'), ('Fiesta de la Mare de Déu del Camí', 'Festa de la Mare de Déu del Camí', 'Mare de Déu del Camí festival'),
   ('La fiesta de la patrona en la Vila, con procesión hasta la Ermita y cultura popular.', 'La festa de la patrona a la Vila, amb processó fins a l\'Ermita i cultura popular.', 'The patron saint\'s festival in the old town, with a procession to the sanctuary and folk culture.'), 'ermita'),
  (('Diciembre', 'Desembre', 'December'), ('8 de diciembre', '8 de desembre', '8 December'), ('Fiesta de la Immaculada', 'Festa de la Immaculada', 'Immaculate Conception festival'),

@@ -50,7 +50,7 @@ BARRIS = [
  dict(key='vilafortuny', c=(41.0705, 1.0930), slug=L('vilafortuny', 'vilafortuny', 'vilafortuny'),
   name=L('Vilafortuny', 'Vilafortuny', 'Vilafortuny'),
   where=L('Entre pinos, junto a Salou', 'Entre pins, tocant a Salou', 'Among pines, next to Salou'),
-  photos=['vilafortuny', 'posta'], sights=['vilafortuny'],
+  photos=['vilafortuny', 'vilafortuny2'], sights=['vilafortuny'],
   lead=L('Antiguo señorío medieval, hoy barrio de casas con jardín, pinares, el castillo de 1152 y las playas de Vilafortuny y el Cap de Sant Pere.', 'Antiga senyoria medieval, avui barri de cases amb jardí, pinedes, el castell del 1152 i les platges de Vilafortuny i el Cap de Sant Pere.', 'A former medieval lordship, now a neighbourhood of houses with gardens, pine woods, the 1152 castle and the Vilafortuny and Cap de Sant Pere beaches.'),
   body=[L('Vilafortuny fue un señorío propio hasta la Edad Moderna y hoy es el barrio más verde de Cambrils: casas unifamiliares, pinares, campings y playas más recogidas. Linda con Salou y PortAventura, y tiene parada de autobús hacia el centro y hacia Salou.',
           'Vilafortuny va ser una senyoria pròpia fins a l\'edat moderna i avui és el barri més verd de Cambrils: cases unifamiliars, pinedes, càmpings i platges més recollides. Limita amb Salou i PortAventura, i té parada d\'autobús cap al centre i cap a Salou.',

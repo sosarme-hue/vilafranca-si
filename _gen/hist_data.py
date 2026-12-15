@@ -5,7 +5,7 @@
 def L(es, ca, en): return (es, ca, en)
 
 HIST = [
- ('origenes', L('Del Mesolítico a los íberos', 'Del mesolític als ibers', 'From the Mesolithic to the Iberians'), 'llosa', [
+ ('origenes', L('Del Mesolítico a los íberos', 'Del mesolític als ibers', 'From the Mesolithic to the Iberians'), 'vilafortuny2', [
   L('El término de Cambrils está habitado desde hace muchos miles de años. El yacimiento del Cavet, junto a la playa del mismo nombre, conserva al menos trece niveles de ocupación. Allí vivió una de las comunidades de agricultores y pastores neolíticos más antiguas de la península Ibérica, y se ha documentado un posible foso defensivo de unos 6.800 años.',
     'El terme de Cambrils està habitat des de fa molts milers d\'anys. El jaciment del Cavet, al costat de la platja del mateix nom, conserva almenys tretze nivells d\'ocupació. Allà hi va viure una de les comunitats d\'agricultors i pastors neolítics més antigues de la península Ibèrica, i s\'hi ha documentat un possible fossat defensiu d\'uns 6.800 anys.',
     'People have lived in Cambrils for many thousands of years. The Cavet site, beside the beach of the same name, holds at least thirteen layers of settlement. It was home to one of the oldest Neolithic farming and herding communities in the Iberian Peninsula, and a possible defensive ditch some 6,800 years old has been recorded there.'),
@@ -15,7 +15,7 @@ HIST = [
   L('Siglos después, la zona formaba parte del territorio de los cosetanos, el pueblo íbero de la costa de Tarragona. Entre enero y marzo de 2018, las excavaciones junto al castillo de Vilafortuny sacaron a la luz casas y obras defensivas de los siglos III y II a.C., probablemente el borde de un poblado fortificado.',
     'Segles després, la zona formava part del territori dels cossetans, el poble iber de la costa de Tarragona. Entre el gener i el març del 2018, les excavacions al costat del castell de Vilafortuny van treure a la llum cases i obres defensives dels segles III i II aC, probablement la vora d\'un poblat fortificat.',
     'Centuries later the area belonged to the Cossetani, the Iberian people of the Tarragona coast. Between January and March 2018, excavations beside Vilafortuny castle uncovered houses and defensive works from the 3rd and 2nd centuries BC, probably the edge of a fortified village.')]),
- ('romanos', L('Romanos, visigodos y frontera', 'Romans, visigots i frontera', 'Romans, Visigoths and a frontier'), 'moli', [
+ ('romanos', L('Romanos, visigodos y frontera', 'Romans, visigots i frontera', 'Romans, Visigoths and a frontier'), 'llosa', [
   L('La romanización empezó en el siglo III a.C. La Via Augusta, la gran calzada que unía Roma con Cádiz, cruzaba el término de Cambrils, y todavía quedan restos dispersos de aquella época. Tarraco, la capital de la Hispania Citerior, estaba a pocas horas de camino.',
     'La romanització va començar al segle III aC. La Via Augusta, la gran calçada que unia Roma amb Cadis, travessava el terme de Cambrils, i encara en queden restes escampades. Tàrraco, la capital de la Hispània Citerior, era a poques hores de camí.',
     'Romanisation began in the 3rd century BC. The Via Augusta, the great road linking Rome with Cádiz, crossed the Cambrils area, and scattered remains of that era survive. Tarraco, capital of Hispania Citerior, lay a few hours away.'),
@@ -25,7 +25,7 @@ HIST = [
   L('Los visigodos tomaron Tarragona en el año 476, con el rey Eurico, y la conquista árabe y bereber llegó entre 714 y 716. Durante más de cuatro siglos, la costa del Camp de Tarragona fue una tierra de frontera, poco poblada y expuesta a las incursiones de unos y otros.',
     'Els visigots van prendre Tarragona l\'any 476, amb el rei Euric, i la conquesta àrab i berber va arribar entre el 714 i el 716. Durant més de quatre segles, la costa del Camp de Tarragona va ser una terra de frontera, poc poblada i exposada a les incursions dels uns i dels altres.',
     'The Visigoths took Tarragona in 476 under King Euric, and the Arab and Berber conquest came between 714 and 716. For more than four centuries the coast of the Camp de Tarragona was a thinly settled frontier, exposed to raids from both sides.')]),
- ('nombre', L('Un nombre misterioso', 'Un nom misteriós', 'A mysterious name'), 'posta', [
+ ('nombre', L('Un nombre misterioso', 'Un nom misteriós', 'A mysterious name'), 'casa18', [
   L('Nadie sabe con certeza de dónde viene el nombre de Cambrils. Unos lo relacionan con un topónimo árabe, Qámrila; otros con una raíz prerromana de origen pirenaico o ibérico. El filólogo Joan Coromines proponía que viene de «cambra», en el sentido de cámara o almacén. El debate sigue abierto.',
     'Ningú no sap amb certesa d\'on ve el nom de Cambrils. Uns el relacionen amb un topònim àrab, Qámrila; d\'altres amb una arrel preromana d\'origen pirinenc o ibèric. El filòleg Joan Coromines proposava que ve de «cambra», en el sentit de magatzem. El debat continua obert.',
     'No one knows for sure where the name Cambrils comes from. Some link it to an Arabic place name, Qámrila; others to a pre-Roman root of Pyrenean or Iberian origin. The philologist Joan Coromines suggested it comes from "cambra", meaning a chamber or storehouse. The debate remains open.'),
