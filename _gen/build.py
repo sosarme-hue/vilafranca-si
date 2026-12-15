@@ -138,7 +138,7 @@ def home(lang):
     fr = ''.join(f'<article class="ssi-fresh__item ssi-fresh__item--noimg"><p class="ssi-kicker">{E(sublab(x["sub"], lang))}</p><h3><a href="{UF(x["slug"], lang)}">{E(x["name"])}</a></h3><p class="ssi-meta">{E(x["street"])}</p></article>' for x in pick[:4])
     m = re.sub(r'<div class="ssi-fresh">.*?</div>\n</div></div>', lambda _: f'<div class="ssi-fresh">{fr}</div>\n</div></div>', m, count=1, flags=re.S)
     m = m.replace('El directorio de Calafell', {'es': 'Del directorio de Calafell', 'ca': 'Del directori de Calafell', 'en': 'From the Calafell directory'}[lang])
-    cr = [k for k in ('hero', 'castell', 'platja2', 'arrossejat', 'segurplatja2', 'vilamar', 'ajuntament', 'estacio', 'havaneres', 'botigues', 'santmiquel', 'segurplatja', 'port') if has(k)]
+    cr = [k for k in ('hero', 'castell-b', 'platja2', 'arrossejat', 'segurplatja2', 'vilamar', 'ajuntament', 'estacio', 'havaneres', 'botigues', 'santmiquel', 'segurplatja', 'port') if has(k)]
     seen = set(); cl = []
     for k in cr:
         i = IMG[k]

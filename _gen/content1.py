@@ -11,7 +11,7 @@ def visitar(lang):
         T_('Un castillo del siglo XI sobre el pueblo, una ciudadela ibérica reconstruida, la casa del editor Carlos Barral entre las botigues de pescadores y 5 km de playa tranquila. Y, con sección propia, Segur de Calafell.',
            'Un castell del segle XI dalt del poble, una ciutadella ibèrica reconstruïda, la casa de l\'editor Carlos Barral entre les botigues de pescadors i 5 km de platja tranquil·la. I, amb secció pròpia, Segur de Calafell.',
            'An 11th-century castle above the village, a rebuilt Iberian citadel, publisher Carlos Barral\'s house among the fishermen\'s stores and 5 km of calm beach. Plus Segur de Calafell, with a section of its own.'),
-        'castell', T_('Castillo de la Santa Creu de Calafell', 'Castell de la Santa Creu de Calafell', 'Santa Creu Castle, Calafell'),
+        'castell-a', T_('Castillo de la Santa Creu de Calafell', 'Castell de la Santa Creu de Calafell', 'Santa Creu Castle, Calafell'),
         chips=[(T_('Imprescindibles', 'Imprescindibles', 'Must-sees'), '#imprescindibles'), (T_('Ruta a pie', 'Ruta a peu', 'Walking route'), '#ruta'),
                (T_('Fiestas', 'Festes', 'Festivals'), '#fiestas'), (T_('Segur de Calafell', 'Segur de Calafell', 'Segur de Calafell'), '#vilaseca'),
                (T_('Alrededores', 'Voltants', 'Nearby'), '#alrededores'), (T_('Información turística', 'Informació turística', 'Tourist information'), '#info')])

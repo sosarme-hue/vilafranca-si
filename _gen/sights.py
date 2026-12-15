@@ -11,7 +11,7 @@ SIGHTS = [
  # ---------------- CALAFELL ----------------
  dict(key='castell', area='visitar', slug=L('castillo-de-la-santa-creu', 'castell-de-la-santa-creu', 'santa-creu-castle'),
   name=L('Castillo de la Santa Creu de Calafell', 'Castell de la Santa Creu de Calafell', 'Santa Creu Castle, Calafell'),
-  addr='Carrer de les Penyes, 11 · Calafell Poble', ll=(41.20172, 1.56870), photos=['castell', 'castell2', 'castell3', 'scnau', 'murals', 'histcastell'],
+  addr='Carrer de les Penyes, 11 · Calafell Poble', ll=(41.20172, 1.56870), photos=['castell-b', 'castell-a', 'castell', 'castell2', 'castell3', 'scnau', 'murals', 'histcastell'],
   kind=L('Castillo medieval · Iglesia románica · Parque arqueológico', 'Castell medieval · Església romànica · Parc arqueològic', 'Medieval castle · Romanesque church · Archaeological park'),
   lead=L('Sobre la colina del pueblo, el castillo documentado en 1037 y la iglesia románica de la Santa Creu, del siglo XI, forman el monumento más emblemático de Calafell. Desde arriba se ve todo el municipio y el mar.',
          'Dalt del turó del poble, el castell documentat el 1037 i l\'església romànica de la Santa Creu, del segle XI, formen el monument més emblemàtic de Calafell. Des de dalt es veu tot el municipi i el mar.',

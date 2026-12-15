@@ -202,5 +202,17 @@
   "page": "https://commons.wikimedia.org/wiki/File%3ACarlos_Barral_i_Agesta.jpg",
   "lic": "CC BY-SA 4.0",
   "artist": "Judesba"
+ },
+ "castell-a": {
+  "title": "Castell de la Santa Creu de Calafell, passarel·la",
+  "page": "https://calafell.si/",
+  "lic": "cedida",
+  "artist": "Calafell Sí"
+ },
+ "castell-b": {
+  "title": "Castell de la Santa Creu de Calafell, pati",
+  "page": "https://calafell.si/",
+  "lic": "cedida",
+  "artist": "Calafell Sí"
  }
 }
