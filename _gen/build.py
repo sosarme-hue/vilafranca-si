@@ -3,6 +3,7 @@ import os, sys, re, json, shutil
 _G = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, _G); os.chdir(_G)
 from content3 import *  # noqa
 from content4 import *  # noqa
+import blog as BLOG
 import guides as GD
 import transp as TP
 _hist0, _dep0, _tra0, _apa0 = historia, deporte, transporte, aparcar
@@ -143,6 +144,7 @@ def home(lang):
     desc = {'es': 'Guía ciudadana de Salou, Vila-seca y La Pineda: playas y calas, qué ver, dónde comer y dormir, PortAventura, salud, farmacias, agenda y directorio de negocios.',
             'ca': 'Guia ciutadana de Salou, Vila-seca i la Pineda: platges i cales, què veure, on menjar i dormir, PortAventura, salut, farmàcies, agenda i directori de negocis.',
             'en': 'Citizens\' guide to Salou, Vila-seca and La Pineda: beaches and coves, sights, where to eat and stay, PortAventura, health, pharmacies, events and business directory.'}[lang]
+    m += BLOG.home_block(lang)
     return title, desc, m, None
 
 PAGES = {'home': home, 'pa': GD.pa_hub, 'plan': GD.plan_hub, 'vilaseca': vilaseca, 'vs_poble': vs_poble, 'vs_pineda': vs_pineda, 'visitar': visitar, 'dormir': dormir, 'comer': comer, 'vino': vino, 'comprar': comprar, 'vivir': vivir, 'salud': salud,
@@ -235,6 +237,8 @@ def main(only=None, fichas_too=True):
         for x in F:
             for lang in LANGS:
                 write(UF(x['slug'], lang), ficha(x, lang)); urls.append(UF(x['slug'], lang))
+    if not only or 'blog' in only:
+        urls += BLOG.build(write)
     return urls
 
 if __name__ == '__main__':
