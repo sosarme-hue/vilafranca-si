@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-19",
+ "slug": "2026-12-19-parque-natural-ses-salines",
+ "status": "publish",
+ "img_id": 530,
+ "credit": "",
+ "title": {
+  "es": "Parque Natural de ses Salines: 25 años protegiendo el sur de Eivissa y el norte de Formentera",
+  "ca": "Parc Natural de ses Salines: 25 anys protegint el sud d'Eivissa i el nord de Formentera",
+  "en": "Ses Salines Natural Park: 25 years protecting southern Ibiza and northern Formentera"
+ },
+ "lead": {
+  "es": "Salinas todavía en uso, lagunas con flamencos, dunas, sabinares y praderas de posidonia. El 19 de diciembre de 2001 se aprobó la ley que lo declaró parque natural; el invierno es un buen momento para recorrerlo.",
+  "ca": "Salines encara en ús, estanys amb flamencs, dunes, savinars i praderies de posidònia. El 19 de desembre de 2001 es va aprovar la llei que el va declarar parc natural; l'hivern és un bon moment per recórrer-lo.",
+  "en": "Salt pans still in use, lagoons with flamingos, dunes, juniper woods and posidonia meadows. The law that made it a natural park was passed on 19 December 2001, and winter is a good time to explore it."
+ },
+ "body": {
+  "es": [
+   "Entre el extremo sur de Eivissa y el norte de Formentera hay un espacio que une las dos islas por tierra y por mar: el Parque Natural de ses Salines. Se reparte entre los municipios de Sant Josep de sa Talaia y Formentera, e incluye el brazo de mar que los separa, con sus islotes.",
+   "## Un cuarto de siglo de parque natural",
+   "La protección llegó por etapas. En 1991 la zona fue declarada Área Natural de Especial Interés; la Ley 26/1995 la convirtió en reserva natural, y la Ley 17/2001, de 19 de diciembre, la reclasificó como parque natural. Hoy se cumplen, por tanto, 25 años de esa ley. Según el Govern balear, el parque ocupa unas 2.750 hectáreas de tierra y unas 14.000 de mar: el mar es alrededor del 85 % de su superficie.",
+   "## Sal, aves y posidonia",
+   "Las salinas dan nombre al parque y a su paisaje. En el lado de Eivissa la sal se sigue extrayendo, antes completamente a mano, y buena parte se exporta al norte de Europa. Las salinas del norte de Formentera se explotaron hasta 1984 y hoy sus balsas son refugio de aves acuáticas.",
+   "En el parque se han registrado unas 210 especies de aves. Entre las más conocidas están el flamenco, la cigüeñuela, el tarro blanco, el chorlitejo patinegro, la gaviota de Audouin y la pardela balear. También viven aquí la lagartija pitiusa, endémica de las islas, y unas 178 especies de plantas, desde los sabinares costeros hasta la vegetación de los saladares y las dunas.",
+   "Bajo el agua están las praderas de Posidonia oceanica, una planta marina exclusiva del Mediterráneo. Forman parte del conjunto que la UNESCO declaró Patrimonio Mundial en 1999.",
+   "## Qué ver en cada isla",
+   "- **En Eivissa:** las balsas de las salinas, las playas de ses Salines y es Cavallet y la Torre de ses Portes, una torre de defensa del siglo XVI en la punta sur, a la que se llega con un paseo por la costa.",
+   "- **En Formentera:** el Estany Pudent y el Estany des Peix, la península de es Trucadors con la playa de ses Illetes y la isla de s'Espalmador, el único islote del parque en el que se permite desembarcar. Allí el baño de barro de la antigua charca está prohibido para proteger el ecosistema.",
+   "## Centros de interpretación",
+   "El parque tiene dos: el de Sant Francesc, junto a la iglesia de Sant Francesc de s'Estany, en Sant Josep, y el de Can Marroig, en una finca pública de Formentera.",
+   "## Consejos para el invierno",
+   "Los caminos entre las balsas son llanos y se pueden hacer a pie o en bici; las mejores horas son las primeras de la mañana y el atardecer. Respeta las zonas señalizadas: en Cap des Falcó, por ejemplo, el acceso se restringe del 1 de marzo al 31 de julio, durante la época de nidificación.",
+   "Más rutas y espacios protegidos en nuestras páginas de naturaleza de [Sant Josep](/sant-josep/naturaleza/) y de [Formentera](/formentera/naturaleza/)."
+  ],
+  "ca": [
+   "Entre l'extrem sud d'Eivissa i el nord de Formentera hi ha un espai que uneix les dues illes per terra i per mar: el Parc Natural de ses Salines. Es reparteix entre els municipis de Sant Josep de sa Talaia i Formentera, i inclou el braç de mar que els separa, amb els seus illots.",
+   "## Un quart de segle de parc natural",
+   "La protecció va arribar per etapes. El 1991 la zona va ser declarada Àrea Natural d'Especial Interès; la Llei 26/1995 la va convertir en reserva natural, i la Llei 17/2001, de 19 de desembre, la va reclassificar com a parc natural. Avui, doncs, fa 25 anys d'aquesta llei. Segons el Govern balear, el parc ocupa unes 2.750 hectàrees de terra i unes 14.000 de mar: el mar és al voltant del 85 % de la seva superfície.",
+   "## Sal, aus i posidònia",
+   "Les salines donen nom al parc i al seu paisatge. A la banda d'Eivissa la sal s'hi continua extraient, abans completament a mà, i bona part s'exporta al nord d'Europa. Les salines del nord de Formentera es van explotar fins al 1984 i avui les seves basses són refugi d'aus aquàtiques.",
+   "Al parc s'hi han registrat unes 210 espècies d'aus. Entre les més conegudes hi ha el flamenc, el cames-llargues, l'ànec blanc, el corriol camanegre, la gavina corsa i la baldritja balear. També hi viuen la sargantana pitiüsa, endèmica de les illes, i unes 178 espècies de plantes, des dels savinars costaners fins a la vegetació dels salobrars i les dunes.",
+   "Sota l'aigua hi ha les praderies de Posidonia oceanica, una planta marina exclusiva de la Mediterrània. Formen part del conjunt que la UNESCO va declarar Patrimoni Mundial el 1999.",
+   "## Què veure a cada illa",
+   "- **A Eivissa:** les basses de les salines, les platges de ses Salines i es Cavallet i la Torre de ses Portes, una torre de defensa del segle XVI a la punta sud, on s'arriba amb un passeig per la costa.",
+   "- **A Formentera:** l'Estany Pudent i l'Estany des Peix, la península des Trucadors amb la platja de ses Illetes i l'illa de s'Espalmador, l'únic illot del parc on es permet desembarcar. Allà el bany de fang de l'antiga bassa està prohibit per protegir l'ecosistema.",
+   "## Centres d'interpretació",
+   "El parc en té dos: el de Sant Francesc, al costat de l'església de Sant Francesc de s'Estany, a Sant Josep, i el de Can Marroig, en una finca pública de Formentera.",
+   "## Consells per a l'hivern",
+   "Els camins entre les basses són plans i es poden fer a peu o en bici; les millors hores són les primeres del matí i el capvespre. Respecta les zones senyalitzades: al Cap des Falcó, per exemple, l'accés es restringeix de l'1 de març al 31 de juliol, durant l'època de nidificació.",
+   "Més rutes i espais protegits a les nostres pàgines de natura de [Sant Josep](/ca/sant-josep-de-sa-talaia/natura/) i de [Formentera](/ca/illa-de-formentera/natura/)."
+  ],
+  "en": [
+   "Between the southern tip of Ibiza and the north of Formentera lies an area that joins the two islands by land and sea: Ses Salines Natural Park. It is shared between the municipalities of Sant Josep de sa Talaia and Formentera, and it includes the stretch of sea between them, with its islets.",
+   "## A quarter of a century as a natural park",
+   "Protection came in stages. In 1991 the area was declared a Natural Area of Special Interest; Law 26/1995 made it a nature reserve, and Law 17/2001 of 19 December reclassified it as a natural park. So today marks 25 years since that law. According to the Balearic government, the park covers about 2,750 hectares of land and about 14,000 hectares of sea: the sea makes up around 85% of its area.",
+   "## Salt, birds and posidonia",
+   "The salt pans give the park its name and its landscape. On the Ibiza side salt is still harvested, once entirely by hand, and much of it is exported to northern Europe. The salt pans in the north of Formentera were worked until 1984, and today their ponds are a refuge for water birds.",
+   "Around 210 bird species have been recorded in the park. The best known include the flamingo, the black-winged stilt, the shelduck, the Kentish plover, Audouin's gull and the Balearic shearwater. It is also home to the Ibiza wall lizard, endemic to the islands, and to about 178 plant species, from coastal juniper woods to the plants of the salt marshes and dunes.",
+   "Under the water lie the meadows of Posidonia oceanica, a seagrass found only in the Mediterranean. They are part of the site that UNESCO listed as World Heritage in 1999.",
+   "## What to see on each island",
+   "- **On Ibiza:** the salt pans, the beaches of ses Salines and es Cavallet, and the Torre de ses Portes, a 16th-century defence tower at the southern tip, reached by a walk along the coast.",
+   "- **On Formentera:** the Estany Pudent and Estany des Peix lagoons, the es Trucadors peninsula with ses Illetes beach, and the island of s'Espalmador, the only islet in the park where landing is allowed. Mud bathing in its old pond is banned there to protect the ecosystem.",
+   "## Visitor centres",
+   "The park has two: one next to the church of Sant Francesc de s'Estany, in Sant Josep, and one at Can Marroig, a public estate on Formentera.",
+   "## Winter tips",
+   "The tracks between the ponds are flat and easy on foot or by bike; the best times are early morning and sunset. Keep to the signposted areas: at Cap des Falcó, for example, access is restricted from 1 March to 31 July, during the nesting season.",
+   "More walks and protected areas on our nature pages for [Sant Josep](/en/sant-josep-ibiza/nature/) and [Formentera](/en/formentera-island/nature/)."
+  ]
+ }
+}
